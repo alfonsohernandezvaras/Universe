@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>-∞ — Om</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+
+        <div class="bg"></div>
+        <div class="bg-grid"></div>
+
+        <main class="layout">
+
+            <aside class="col izquierda">
+
+                <section class="card categoria">
+                    <div class="kicker">Explicación</div>
+                    <h1>Om</h1>
+                    <p class="meta">India texto sagrado hinduista</p>
+                    <p>
+                        Sílaba sagrada considerada condensación sonora del absoluto y del universo entero. Om resume creación, conservación y disolución, y funciona como signo oral del principio supremo en múltiples corrientes del hinduismo.
+                    </p>
+                </section>
+
+                <section class="card mini imagen-card">
+                    <div class="mini-titulo">Conceptual</div>
+                    <div class="media-box">
+                        <img src="media/imagen_01.jpg" alt="Imagen conceptual 1"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder">Agregar<br>media/imagen_01.jpg</div>
+                    </div>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Conceptos</div>
+                    <ul>
+                        <li>Sílaba sagrada</li>
+                        <li>Resumen del cosmos</li>
+                        <li>Mantra supremo</li>
+                        <li>Absoluto sonoro</li>
+                        <li>Unidad y totalidad</li>
+                    </ul>
+                </section>
+
+            </aside>
+
+            <section class="centro">
+
+                <div class="video-shell card">
+
+                    <div class="video-topbar">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <div class="video-label">Dale play al video</div>
+                    </div>
+
+                    <div class="video-wrap">
+
+                        <video id="mainVideo" controls autoplay loop playsinline poster="media/poster.jpg">
+                            <source src="media/video.mp4" type="video/mp4">
+                            Tu navegador no soporta video HTML5.
+                        </video>
+
+                        <div id="videoFallback" class="video-fallback">
+                            <div class="fallback-inner">
+                                <div class="fallback-title">Video pendiente</div>
+                                <div class="fallback-text">
+                                    Agrega tu archivo en <strong>media/video.mp4</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="video-caption">
+                        Om concentra en una sola emisión la totalidad del proceso cósmico: origen, permanencia, transformación y retorno.
+                    </div>
+
+                </div>
+
+            </section>
+
+            <aside class="col derecha">
+
+                <section class="card mini imagen-card">
+                    <div class="mini-titulo">Conceptual</div>
+                    <div class="media-box">
+                        <img src="media/imagen_02.jpg" alt="Representación"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder">Agregar<br>media/imagen_02.jpg</div>
+                    </div>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Contexto</div>
+                    <p>
+                        El Om ocupa un lugar privilegiado en Upanishads, mantras y prácticas meditativas. Se lo entiende como sonido primordial, símbolo del Brahman y representación de la totalidad de la experiencia. Sus componentes fonéticos han sido interpretados como estados de conciencia, fases del universo o dimensiones del ser. Más que una simple palabra, Om es una fórmula metafísica: al pronunciarse, se actualiza la intuición de que todo proviene de una unidad sonora anterior a la división entre sujeto y objeto.
+                    </p>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Conclusión</div>
+                    <p>
+                        Om es la forma sonora de la totalidad: una sílaba que sintetiza el origen del cosmos y la presencia del absoluto en toda existencia.
+                    </p>
+                </section>
+
+            </aside>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

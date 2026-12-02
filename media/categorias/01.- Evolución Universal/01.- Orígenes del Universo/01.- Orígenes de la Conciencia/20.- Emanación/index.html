@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>-∞ — Emanación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+
+        <div class="bg"></div>
+        <div class="bg-grid"></div>
+
+        <main class="layout">
+
+            <aside class="col izquierda">
+
+                <section class="card categoria">
+                    <div class="kicker">Explicación</div>
+                    <h1>Emanación</h1>
+                    <p class="meta">Grecia neoplatónica filosófica</p>
+                    <p>
+                        Doctrina según la cual toda realidad procede por desbordamiento gradual desde un principio supremo. El origen no se da como fabricación externa, sino como irradiación de niveles decrecientes de unidad y perfección.
+                    </p>
+                </section>
+
+                <section class="card mini imagen-card">
+                    <div class="mini-titulo">Conceptual</div>
+                    <div class="media-box">
+                        <img src="media/imagen_01.jpg" alt="Imagen conceptual 1"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder">Agregar<br>media/imagen_01.jpg</div>
+                    </div>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Conceptos</div>
+                    <ul>
+                        <li>Desbordamiento del Uno</li>
+                        <li>Jerarquía del ser</li>
+                        <li>Procesión ontológica</li>
+                        <li>Gradación de la realidad</li>
+                        <li>Retorno a la fuente</li>
+                    </ul>
+                </section>
+
+            </aside>
+
+            <section class="centro">
+
+                <div class="video-shell card">
+
+                    <div class="video-topbar">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <div class="video-label">Dale play al video</div>
+                    </div>
+
+                    <div class="video-wrap">
+
+                        <video id="mainVideo" controls autoplay loop playsinline poster="media/poster.jpg">
+                            <source src="media/video.mp4" type="video/mp4">
+                            Tu navegador no soporta video HTML5.
+                        </video>
+
+                        <div id="videoFallback" class="video-fallback">
+                            <div class="fallback-inner">
+                                <div class="fallback-title">Video pendiente</div>
+                                <div class="fallback-text">
+                                    Agrega tu archivo en <strong>media/video.mp4</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="video-caption">
+                        La emanación imagina el origen como irradiación continua: todo proviene del principio supremo sin separarse totalmente de él.
+                    </div>
+
+                </div>
+
+            </section>
+
+            <aside class="col derecha">
+
+                <section class="card mini imagen-card">
+                    <div class="mini-titulo">Conceptual</div>
+                    <div class="media-box">
+                        <img src="media/imagen_02.jpg" alt="Representación"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder">Agregar<br>media/imagen_02.jpg</div>
+                    </div>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Contexto</div>
+                    <p>
+                        En el neoplatonismo, especialmente en Plotino, el Uno es tan pleno que de su perfección procede una serie de niveles: intelecto, alma y mundo sensible. No hay una creación manual ni una decisión temporal estricta, sino una procesión eterna del ser. Cada nivel conserva algo de la fuente y, al mismo tiempo, se encuentra más alejado de su simplicidad. Esta idea permitió pensar la relación entre trascendencia y multiplicidad sin reducir lo absoluto al mundo material.
+                    </p>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Conclusión</div>
+                    <p>
+                        La emanación es un modelo del origen como irradiación del ser: la multiplicidad surge del exceso de plenitud del principio primero.
+                    </p>
+                </section>
+
+            </aside>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>02. — Ser absoluto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+
+        <div class="bg"></div>
+        <div class="bg-grid"></div>
+
+        <main class="layout">
+
+            <aside class="col izquierda">
+
+                <section class="card categoria">
+                    <div class="kicker">Explicación</div>
+                    <h1>Ser absoluto</h1>
+                    <p class="meta">Metafisico - multicultural - filosofia</p>
+                    <p>
+                        El ser absoluto es la realidad plena, autosuficiente e incondicionada. No depende de otra causa, no surge de un proceso y no necesita soporte externo para existir. En la historia de la filosofía, este concepto se usa para señalar el fundamento último del todo: aquello que es por sí mismo y del cual dependen los seres contingentes.
+                    </p>
+                </section>
+
+                <section class="card mini imagen-card">
+                    <div class="mini-titulo">Conceptual</div>
+                    <div class="media-box">
+                        <img src="media/imagen_01.jpg" alt="Imagen conceptual 1"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder">Agregar<br>media/imagen_01.jpg</div>
+                    </div>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Conceptos</div>
+                    <ul>
+                        <li>Realidad autosuficiente</li>
+                        <li>Fundamento último</li>
+                        <li>Plenitud ontológica</li>
+                        <li>No contingente</li>
+                        <li>Principio universal</li>
+                    </ul>
+                </section>
+
+            </aside>
+
+            <section class="centro">
+
+                <div class="video-shell card">
+
+                    <div class="video-topbar">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <div class="video-label">Dale play al video</div>
+                    </div>
+
+                    <div class="video-wrap">
+
+                        <video id="mainVideo" controls autoplay loop playsinline poster="media/poster.jpg">
+                            <source src="media/video.mp4" type="video/mp4">
+                            Tu navegador no soporta video HTML5.
+                        </video>
+
+                        <div id="videoFallback" class="video-fallback">
+                            <div class="fallback-inner">
+                                <div class="fallback-title">Video pendiente</div>
+                                <div class="fallback-text">
+                                    Agrega tu archivo en <strong>media/video.mp4</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="video-caption">
+                        El ser absoluto como fundamento total: no una cosa entre otras, sino la base incondicionada que hace posible toda existencia.
+                    </div>
+
+                </div>
+
+            </section>
+
+            <aside class="col derecha">
+
+                <section class="card mini imagen-card">
+    <div class="mini-titulo">Conceptual</div>
+    <div class="contenido-texto">
+        <ul>
+            <li>Grecia: Platón (s. IV a.C.) (Ideas) Bien supremo</li>
+            <li>Grecia: Parménides (s. V a.C.) (Ser) Uno e inmutable</li>
+            <li>India: Upanishads (800–300 a.C.) (Brahman) Realidad absoluta</li>
+            <li>India: Shankara (s. VIII) (Advaita) No dualidad</li>
+            <li>China: Lao-Tsé (s. VI a.C.) (Tao) Principio absoluto</li>
+            <li>China: Tao Te Ching (s. IV a.C.) (Tao) Totalidad</li>
+            <li>Islam: Avicena (s. XI) (Ser necesario) Existencia absoluta</li>
+            <li>Europa: Tomás de Aquino (s. XIII) (Acto puro) Ser absoluto</li>
+            <li>Alemania: Hegel (s. XIX) (Absoluto) Proceso dialéctico</li>
+            <li>Países Bajos: Spinoza (s. XVII) (Sustancia) Dios/Naturaleza</li>
+            <li>Judaísmo: Cábala (Edad Media) (Ein Sof) Infinito</li>
+            <li>Cristianismo: Agustín (s. IV–V) (Dios) Verdad absoluta</li>
+        </ul>
+    </div>
+</section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Contexto</div>
+                    <p>El ser absoluto es el fundamento del ser. Se expresa como sustancia, principio o realidad suprema en distintas tradiciones: Ser griego, Brahman, Tao o Dios absoluto.</p>
+                </section>
+
+                
+
+            </aside>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+*{box-sizing:border-box}
+
+html,body{
+  margin:0;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  background:#050609;
+  color:#eef2ff;
+  font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+  background:#050609;
+}
+
+#app{
+  position:relative;
+  width:100vw;
+  height:100vh;
+}
+
+.bg,.bg-grid{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+}
+
+.bg{
+  background-image:
+    linear-gradient(180deg, rgba(255,255,255,.02), rgba(0,0,0,.18) 30%, rgba(0,0,0,.55)),
+    url("media/background.png");
+  background-repeat:no-repeat, no-repeat;
+  background-position:center center, center center;
+  background-size:cover, cover;
+  z-index:0;
+}
+
+.bg-grid{
+  z-index:1;
+  opacity:.12;
+  background-image:
+    linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
+  background-size:24px 24px;
+  mask-image:radial-gradient(circle at center, black 30%, transparent 90%);
+  -webkit-mask-image:radial-gradient(circle at center, black 30%, transparent 90%);
+}
+
+.layout{
+  position:relative;
+  z-index:2;
+  width:100%;
+  height:100%;
+  display:grid;
+  grid-template-columns:minmax(280px, 330px) minmax(640px, 1fr) minmax(280px, 330px);
+  gap:20px;
+  padding:20px;
+}
+
+.col,.centro{
+  min-height:0;
+}
+
+.col{
+  display:grid;
+  gap:16px;
+  grid-auto-rows:min-content;
+}
+
+.centro{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.card{
+  background:rgba(10,14,24,.72);
+  border:1px solid rgba(255,255,255,.10);
+  border-radius:18px;
+  box-shadow:0 18px 44px rgba(0,0,0,.34);
+  backdrop-filter:blur(10px);
+}
+
+.categoria{
+  padding:22px;
+}
+
+.kicker,.mini-titulo,.video-label{
+  text-transform:uppercase;
+  letter-spacing:1.4px;
+  font-size:12px;
+  color:#aeb8d8;
+}
+
+h1{
+  margin:10px 0 10px;
+  font-size:40px;
+  line-height:1.02;
+}
+
+.meta{
+  margin:0 0 16px;
+  color:#9ea9cc;
+  font-size:14px;
+}
+
+.categoria p{
+  margin:0;
+  line-height:1.55;
+  color:#edf1ff;
+}
+
+.mini{
+  padding:16px;
+}
+
+.media-box{
+  margin-top:10px;
+  width:100%;
+  aspect-ratio:16/10;
+  border-radius:14px;
+  overflow:hidden;
+  position:relative;
+  background:linear-gradient(135deg, rgba(255,255,255,.05), rgba(255,255,255,.01));
+  border:1px solid rgba(255,255,255,.08);
+}
+
+.media-box img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+.placeholder{
+  position:absolute;
+  inset:0;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#9ba5c7;
+  font-size:15px;
+  line-height:1.5;
+  padding:20px;
+  background:radial-gradient(circle at center, rgba(120,120,255,.10), rgba(0,0,0,.12));
+}
+
+.texto-card p,
+.texto-card li,
+.categoria li{
+  color:#eef2ff;
+  line-height:1.5;
+}
+
+.texto-card ul,
+.categoria ul{
+  margin:10px 0 0 18px;
+  padding:0;
+}
+
+.video-shell{
+  width:min(100%, 1100px);
+  padding:0;
+  overflow:hidden;
+}
+
+.video-topbar{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:14px 16px;
+  border-bottom:1px solid rgba(255,255,255,.08);
+  background:rgba(255,255,255,.03);
+}
+
+.dot{
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:rgba(255,255,255,.22);
+}
+
+.video-label{
+  margin-left:6px;
+}
+
+.video-wrap{
+  position:relative;
+  background:#000;
+  aspect-ratio:16/9;
+}
+
+#mainVideo{
+  width:100%;
+  height:100%;
+  display:block;
+  background:#000;
+}
+
+.video-fallback{
+  position:absolute;
+  inset:0;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  background:
+    radial-gradient(circle at center, rgba(117,126,255,.16), transparent 35%),
+    linear-gradient(180deg, rgba(255,255,255,.03), rgba(0,0,0,.25));
+}
+
+.fallback-inner{
+  text-align:center;
+  padding:24px;
+  color:#eef2ff;
+}
+
+.fallback-title{
+  font-size:26px;
+  margin-bottom:8px;
+}
+
+.fallback-text{
+  font-size:16px;
+  color:#c8d0ea;
+}
+
+.video-caption{
+  padding:16px 18px 18px;
+  line-height:1.55;
+  color:#d7def5;
+}
+
+@media (max-width: 1200px){
+  .layout{
+    grid-template-columns:300px 1fr;
+  }
+  .derecha{
+    display:none;
+  }
+}
+
+@media (max-width: 900px){
+  html,body{overflow:auto;}
+  .layout{
+    height:auto;
+    min-height:100vh;
+    grid-template-columns:1fr;
+  }
+  .centro{order:-1;}
+  h1{font-size:32px;}
+}

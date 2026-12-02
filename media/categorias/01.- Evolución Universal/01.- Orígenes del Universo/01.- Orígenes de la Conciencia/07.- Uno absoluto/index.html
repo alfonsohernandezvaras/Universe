@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>07. — Uno absoluto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+
+        <div class="bg"></div>
+        <div class="bg-grid"></div>
+
+        <main class="layout">
+
+            <aside class="col izquierda">
+
+                <section class="card categoria">
+                    <div class="kicker">Explicación</div>
+                    <h1>Uno absoluto</h1>
+                    <p class="meta">Grecia - neoplatonismo - filosofia</p>
+                    <p>
+                        El Uno absoluto, especialmente en tradición neoplatónica, es el principio supremo que trasciende todo ser determinado. No puede reducirse a una cosa, atributo o concepto ordinario. Es fuente de toda realidad y, al mismo tiempo, superior a todo lo que de él procede.
+                    </p>
+                </section>
+
+                <section class="card mini imagen-card">
+                    <div class="mini-titulo">Conceptual</div>
+                    <div class="media-box">
+                        <img src="media/imagen_01.jpg" alt="Imagen conceptual 1"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder">Agregar<br>media/imagen_01.jpg</div>
+                    </div>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Conceptos</div>
+                    <ul>
+                        <li>Principio supremo</li>
+                        <li>Más allá del ser</li>
+                        <li>Fuente de emanación</li>
+                        <li>Unidad perfecta</li>
+                        <li>Trascendencia radical</li>
+                    </ul>
+                </section>
+
+            </aside>
+
+            <section class="centro">
+
+                <div class="video-shell card">
+
+                    <div class="video-topbar">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <div class="video-label">Dale play al video</div>
+                    </div>
+
+                    <div class="video-wrap">
+
+                        <video id="mainVideo" controls autoplay loop playsinline poster="media/poster.jpg">
+                            <source src="media/video.mp4" type="video/mp4">
+                            Tu navegador no soporta video HTML5.
+                        </video>
+
+                        <div id="videoFallback" class="video-fallback">
+                            <div class="fallback-inner">
+                                <div class="fallback-title">Video pendiente</div>
+                                <div class="fallback-text">
+                                    Agrega tu archivo en <strong>media/video.mp4</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="video-caption">
+                        El Uno absoluto como principio trascendente: origen de lo real sin dejar de ser simple, indiviso y superior a toda determinación.
+                    </div>
+
+                </div>
+
+            </section>
+
+            <aside class="col derecha">
+
+                <section class="card mini imagen-card">
+                    <div class="mini-titulo">Conceptual</div>
+                    <div class="media-box">
+                        <img src="media/imagen_02.jpg" alt="Representación"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder">Agregar<br>media/imagen_02.jpg</div>
+                    </div>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Contexto</div>
+                    <p>
+                        En la filosofía neoplatónica, el Uno desborda incluso las categorías del pensamiento común. De él emanan niveles de realidad sin que pierda su simplicidad. Por eso, el Uno absoluto no es simplemente unidad numérica, sino una trascendencia originaria que funda lo múltiple.
+                    </p>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Conclusión</div>
+                    <p>
+                        Como idea del origen, ofrece una de las formulaciones más refinadas de la fuente única de todo cuanto existe.
+                    </p>
+                </section>
+
+            </aside>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

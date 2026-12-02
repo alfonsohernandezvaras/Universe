@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>08. — Caos primordial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+
+        <div class="bg"></div>
+        <div class="bg-grid"></div>
+
+        <main class="layout">
+
+            <aside class="col izquierda">
+
+                <section class="card categoria">
+                    <div class="kicker">Explicación</div>
+                    <h1>Caos primordial</h1>
+                    <p class="meta">Global - multicultural - mitologia</p>
+                    <p>
+                        El caos primordial es la condición originaria previa al orden cósmico. No debe entenderse siempre como desorden vulgar, sino como mezcla indiferenciada, profundidad abierta o estado sin jerarquía definida del cual surgirán la forma, la ley y la separación de elementos.
+                    </p>
+                </section>
+
+                <section class="card mini imagen-card">
+                    <div class="mini-titulo">Conceptual</div>
+                    <div class="media-box">
+                        <img src="media/imagen_01.jpg" alt="Imagen conceptual 1"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder">Agregar<br>media/imagen_01.jpg</div>
+                    </div>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Conceptos</div>
+                    <ul>
+                        <li>Antes del orden</li>
+                        <li>Mezcla indiferenciada</li>
+                        <li>Profundidad original</li>
+                        <li>Materia sin forma estable</li>
+                        <li>Inicio cosmogónico</li>
+                    </ul>
+                </section>
+
+            </aside>
+
+            <section class="centro">
+
+                <div class="video-shell card">
+
+                    <div class="video-topbar">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <div class="video-label">Dale play al video</div>
+                    </div>
+
+                    <div class="video-wrap">
+
+                        <video id="mainVideo" controls autoplay loop playsinline poster="media/poster.jpg">
+                            <source src="media/video.mp4" type="video/mp4">
+                            Tu navegador no soporta video HTML5.
+                        </video>
+
+                        <div id="videoFallback" class="video-fallback">
+                            <div class="fallback-inner">
+                                <div class="fallback-title">Video pendiente</div>
+                                <div class="fallback-text">
+                                    Agrega tu archivo en <strong>media/video.mp4</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="video-caption">
+                        El caos primordial como matriz cosmogónica: no simple confusión, sino estado original desde el que nace el orden del mundo.
+                    </div>
+
+                </div>
+
+            </section>
+
+            <aside class="col derecha">
+
+                <section class="card mini imagen-card">
+                    <div class="mini-titulo">Conceptual</div>
+                    <div class="media-box">
+                        <img src="media/imagen_02.jpg" alt="Representación"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder">Agregar<br>media/imagen_02.jpg</div>
+                    </div>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Contexto</div>
+                    <p>
+                        Muchas cosmogonías describen un caos primero: una realidad sin organización plena, donde aún no existe el cosmos articulado. Desde allí se separan aguas, luces, tierras, cielos o generaciones divinas. El caos primordial es, así, una etapa generativa y no solo destructiva.
+                    </p>
+                </section>
+
+                <section class="card mini texto-card">
+                    <div class="mini-titulo">Conclusión</div>
+                    <p>
+                        Su importancia está en mostrar que el orden del universo puede emerger desde una condición previa no estructurada.
+                    </p>
+                </section>
+
+            </aside>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
