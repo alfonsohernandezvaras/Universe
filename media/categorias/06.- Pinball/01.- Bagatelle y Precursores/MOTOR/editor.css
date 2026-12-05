@@ -1,0 +1,15 @@
+/* 01. Contraste del editor, aislado de los estilos de la mesa. */
+#bag-editor { color-scheme: dark; color: #fff !important; }
+#bag-editor label, #bag-editor h3, #bag-editor p { color: #fff; }
+#bag-editor input, #bag-editor select, #bag-editor option {
+    color: #fff !important;
+    -webkit-text-fill-color: #fff;
+    background: #30251b !important;
+    border: 1px solid #b88b43;
+    opacity: 1;
+    font: 14px Arial, sans-serif;
+}
+/* 02. Controles en flujo normal, sin posicionamiento del panel. */
+#bag-editor input, #bag-editor select { position: static; padding: 4px; }
+#bag-editor input:focus, #bag-editor select:focus { outline: 2px solid #ffd27a; }
+#bag-editor button { position: static; color: #fff; }

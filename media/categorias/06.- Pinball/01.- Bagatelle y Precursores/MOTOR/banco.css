@@ -1,0 +1,27 @@
+/* UNIVERSE - Estilos de presentación, sin lógica física. */
+body {
+    background:#17191c;
+    color:#eee;
+    font:16px Arial;
+    text-align:center;
+    margin:12px;
+}
+
+canvas {
+    height:min(70vh,720px);
+    max-width:95vw;
+    object-fit:contain;
+}
+
+button,input {
+    margin:8px;
+}
+
+button {
+    padding:10px 20px;
+}
+
+label {
+    display:inline-block;
+}
+

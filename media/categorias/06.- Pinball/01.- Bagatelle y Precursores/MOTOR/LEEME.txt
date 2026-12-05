@@ -1,0 +1,6 @@
+BAGATELLE ENGINE V01
+Extraer MOTOR dentro de 01.- Bagatelle y Precursores.
+Abrir por WAMP: MOTOR/banco.php (no index.php, para evitar lanzador automatico).
+Banco sintetico: no reproduce una maquina historica concreta.
+Motor JS con paso fijo 240 Hz, gravedad en px/s2, friccion viscosa, bolas de igual masa, paredes segmentadas, clavijas y cavidades circulares. Lanzamiento por velocidad y angulo; resorte y taco usan la misma primitiva. No hay simulacion detallada de resorte, giro, arcos, retorno mecanico ni sonido aun. Colisiones discretas: limitar velocidades y tamanos para evitar atravesar obstaculos. El banco permite lanzar y reiniciar. Las reglas particulares se implementaran en cada KIOSK. MOTOR debe excluirse del frontend si aparece como card.
+Prueba automatica: node test.js. No requiere dependencias externas.
