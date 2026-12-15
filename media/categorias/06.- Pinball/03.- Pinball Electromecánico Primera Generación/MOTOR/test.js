@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict');const EM=require('./em1');
+const c={radius:5,gravity:0,drag:0,restitution:.8,pins:[],walls:[],holes:[],captureSpeed:100,drainY:1000,bounds:[0,1000]};
+const circuit={contacts:[{id:'A',hole:'a'},{id:'B',hole:'b'}],coils:[{id:'K',all:['A','B'],delay:.02}],actuators:[{coil:'K',hole:'a',vx:100,vy:-200}]};
+const e=new EM(c,circuit);e.balls=[{x:100,y:100,held:true,hole:'a',vx:0,vy:0}];e.step(.01);assert(e.balls[0].held);e.balls.push({x:200,y:200,held:true,hole:'b',vx:0,vy:0});e.step(.01);assert(e.balls[0].held);e.step(.01);assert(!e.balls[0].held);assert.equal(e.balls[0].vy,-200);e.reset();assert.equal(e.balls.length,0);e.electrical.power=false;e.balls=[{x:100,y:100,held:true,hole:'a'},{x:200,y:200,held:true,hole:'b'}];e.step(.1);assert(e.balls[0].held);console.log('OK: contacto doble, retardo, expulsión, reset, corte de alimentación');

@@ -1,0 +1,17 @@
+UNIVERSE — MOTOR EM1 V01
+Instalar MOTOR en 03.- Pinball Electromecánico Primera Generación.
+Base: copia independiente de MOTOR mecánico FIX03. No instalar sobre otras categorías.
+Orden scripts: engine.js, electrical.js, solenoids.js, em1.js, audio.js, editor.js.
+new EM1Engine(machine, circuit, callback); launch(power); step(dt); reset().
+Paso fijo recomendado 1/240 s. Coordenadas en píxeles del panel.
+Circuito: contacts (id,hole o x,y,r), relays/coils/lamps (id,all,any,not), coils delay en segundos; actuators (coil,hole,vx,vy,cooldown).
+Contactos de ocupación usan identificadores de cavidades. Los de paso usan círculos.
+Para editar contactos de paso, asignar machine.contacts = circuit.contacts antes de crear MechanicalEditor.
+Modelo lógico, no simulación analógica de corriente. Sin plano original de Contact confirmado.
+Prueba: node test.js. KIOSK y panel de Contact no incluidos.
+
+V02: extensión opcional machine.emObjects. Tipos: rollover (id,ax,ay,bx,by,width,score,nc), activeBumper (id,x,y,r,impulse,score), lamp (id,input), stepUp (id,input,positions), camMotor (id,input,period,cams:[{id,start,end}]). Tiempos segundos. Estado emValues; eventos rollover, activeBumper y bonus. El kiosk debe consumir bonus y representar lámparas/alambre; no se modifica ningún kiosk en este paquete. Los contactos nuevos llegan al circuito en el paso siguiente. F8 permite arrastrar extremos. La lista numérica particular del kiosk requiere ampliación posterior. Modelos lógicos preliminares, no circuito histórico certificado.
+
+V03: rubberRebounder opcional en machine.emObjects. Ejemplo:
+{"type":"rubberRebounder","id":"RB01","ax":600,"ay":300,"bx":630,"by":350,"width":12,"restitution":0.95,"damping":0.02}
+Extremos en píxeles, ancho total, restitución y amortiguación entre 0 y 1. Sin puntuación ni alimentación. No duplicar el mismo elemento como wall/pin. F8 violeta, extremos arrastrables. Longitud y ángulo derivados de extremos. Sonido rubber. Modelo de colisión elástica a paso fijo, no deformación dinámica ni rigidez de resorte explícita; no garantiza detección a velocidades extremas. Kiosk V03 debe declarar objetos y actualizar lista/animación si corresponde. Los kiosks anteriores no se modifican. Pruebas: node test.js; node test-v02.js; node test-v03.js.

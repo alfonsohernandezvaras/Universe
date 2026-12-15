@@ -1,0 +1,5 @@
+SUSPENSE V03 - requiere MOTOR EM1 V03.
+Seis reboteadores ovalados pasivos, al final de emObjects. F8: extremos violetas, ancho, restitucion y amortiguacion.
+Se conserva panel y configuracion base V02. No hay colisiones rigidas coincidentes con estas seis piezas en la base V02.
+La calibracion V02 guardada no se borra, pero V03 inicia con los valores de fabrica; guardar genera machine.v03.json.
+Coordenadas aproximadas, ajustar en Chrome. No modifica MOTOR ni Contact.

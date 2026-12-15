@@ -1,0 +1,1 @@
+Pee-Wee V01. Extraer en 02.- Pinball Mecánico. Requiere MOTOR FIX03 existente, no se reemplaza. Espacio o palanca: mantener y soltar. F8: editar geometría; GUARDAR persiste machine.json. Reconstrucción interpretativa. Calibración inicial aproximada; probar en Chrome.

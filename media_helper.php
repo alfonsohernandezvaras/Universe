@@ -11,6 +11,9 @@ function universeFolders(string $relative = ''): array {
     foreach (new DirectoryIterator($path) as $entry) {
         if (!$entry->isDir() || $entry->isDot() || str_starts_with($entry->getFilename(),'.')) continue;
         $folder=$entry->getFilename();
+        // Excluir infraestructura del catalogo en todos los niveles.
+        // Los motores permanecen accesibles para los emuladores.
+        if (in_array(strtolower($folder), ['motor', 'motores'], true)) continue;
         $name=preg_replace('/^\d+\s*\.-\s*/u','',$folder);
         $child=($relative===''?'':$relative.'/').$folder;
         $out[]=['folder'=>$folder,'name'=>$name,'relative'=>$child,'image'=>universeFolderImage($child,$name)];

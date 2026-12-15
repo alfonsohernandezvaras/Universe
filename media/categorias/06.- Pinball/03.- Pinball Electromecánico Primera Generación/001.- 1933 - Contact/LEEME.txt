@@ -1,0 +1,2 @@
+CONTACT V02 — reconstrucción basada en fotografía aportada.
+32 cavidades visibles contando CONTACT y el par central 1000. El par se modela con 1000 cada una; CONTACT sin puntos. Cinco bolas, última blanca: hipótesis. Circuito provisional: CONTACT y 3000 ocupadas activan expulsión de 3000. No se conoce cableado original. Clavijas aproximadas, calibrar F8. Panel artístico generado; conserva una pequeña marca oscura en canal y palanca fija. Guardado independiente machine.v02.json. MOTOR EM1 V01 intacto.

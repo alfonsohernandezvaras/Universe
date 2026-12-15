@@ -1,0 +1,32 @@
+{
+  "contacts": [
+    {
+      "id": "CONTACT",
+      "hole": 0
+    },
+    {
+      "id": "H3000",
+      "hole": 21
+    }
+  ],
+  "coils": [
+    {
+      "id": "K3000",
+      "all": [
+        "CONTACT",
+        "H3000"
+      ],
+      "delay": 0.12
+    }
+  ],
+  "actuators": [
+    {
+      "coil": "K3000",
+      "hole": 21,
+      "vx": 85,
+      "vy": -330,
+      "cooldown": 0.6
+    }
+  ],
+  "lamps": []
+}

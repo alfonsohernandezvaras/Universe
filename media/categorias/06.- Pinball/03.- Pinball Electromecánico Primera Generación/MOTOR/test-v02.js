@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict');const EM=require('./em1');
+const c={radius:5,gravity:0,drag:0,restitution:.8,pins:[],walls:[],holes:[],captureSpeed:100,drainY:1000,bounds:[0,1000],emObjects:[{type:'rollover',id:'R',ax:100,ay:80,bx:100,by:120,score:5000}]};
+let scores=[];const e=new EM(c,{},(t,v)=>{if(t==='bonus')scores.push(v)});e.balls=[{x:80,y:100,vx:400,vy:0}];e.step(.1);assert.equal(e.balls[0].vx,400);assert.deepEqual(scores,[5000]);e.step(.1);assert.equal(scores.length,1);e.reset();assert.equal(e.emStates.size,0);e.electrical.power=false;e.balls=[{x:80,y:100,vx:400,vy:0}];e.step(.1);assert.equal(scores.length,1);console.log('OK: cruce rápido, sin colisión, pulso único, reset y corte');

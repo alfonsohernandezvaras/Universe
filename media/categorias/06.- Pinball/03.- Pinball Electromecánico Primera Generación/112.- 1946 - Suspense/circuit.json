@@ -1,0 +1,300 @@
+{
+  "contacts": [
+    {
+      "id": "H0",
+      "hole": 0
+    },
+    {
+      "id": "H1",
+      "hole": 1
+    },
+    {
+      "id": "H2",
+      "hole": 2
+    }
+  ],
+  "relays": [
+    {
+      "id": "RBU",
+      "all": [
+        "BU"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RBP",
+      "all": [
+        "BP"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RBE1",
+      "all": [
+        "BE1"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RBN",
+      "all": [
+        "BN"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RBE2",
+      "all": [
+        "BE2"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RB1",
+      "all": [
+        "B1"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RB2",
+      "all": [
+        "B2"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RB3",
+      "all": [
+        "B3"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RB4",
+      "all": [
+        "B4"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RB5",
+      "all": [
+        "B5"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RB6",
+      "all": [
+        "B6"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RH0",
+      "all": [
+        "H0"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RH1",
+      "all": [
+        "H1"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RH2",
+      "all": [
+        "H2"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RRO_TOP",
+      "all": [
+        "RO_TOP"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RRO_CENTER",
+      "all": [
+        "RO_CENTER"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RRO_LEFT",
+      "all": [
+        "RO_LEFT"
+      ],
+      "latch": true
+    },
+    {
+      "id": "RRO_RIGHT",
+      "all": [
+        "RO_RIGHT"
+      ],
+      "latch": true
+    }
+  ],
+  "coils": [
+    {
+      "id": "K0",
+      "all": [
+        "H0"
+      ],
+      "delay": 0.3
+    },
+    {
+      "id": "K1",
+      "all": [
+        "H1"
+      ],
+      "delay": 0.3
+    },
+    {
+      "id": "K2",
+      "all": [
+        "H2"
+      ],
+      "delay": 0.3
+    }
+  ],
+  "actuators": [
+    {
+      "coil": "K0",
+      "hole": 0,
+      "vx": 90,
+      "vy": -420,
+      "cooldown": 0.8
+    },
+    {
+      "coil": "K1",
+      "hole": 1,
+      "vx": -90,
+      "vy": -420,
+      "cooldown": 0.8
+    },
+    {
+      "coil": "K2",
+      "hole": 2,
+      "vx": 90,
+      "vy": -420,
+      "cooldown": 0.8
+    }
+  ],
+  "lamps": [
+    {
+      "id": "LBU",
+      "all": [
+        "RBU"
+      ]
+    },
+    {
+      "id": "LBP",
+      "all": [
+        "RBP"
+      ]
+    },
+    {
+      "id": "LBE1",
+      "all": [
+        "RBE1"
+      ]
+    },
+    {
+      "id": "LBN",
+      "all": [
+        "RBN"
+      ]
+    },
+    {
+      "id": "LBE2",
+      "all": [
+        "RBE2"
+      ]
+    },
+    {
+      "id": "LB1",
+      "all": [
+        "RB1"
+      ]
+    },
+    {
+      "id": "LB2",
+      "all": [
+        "RB2"
+      ]
+    },
+    {
+      "id": "LB3",
+      "all": [
+        "RB3"
+      ]
+    },
+    {
+      "id": "LB4",
+      "all": [
+        "RB4"
+      ]
+    },
+    {
+      "id": "LB5",
+      "all": [
+        "RB5"
+      ]
+    },
+    {
+      "id": "LB6",
+      "all": [
+        "RB6"
+      ]
+    },
+    {
+      "id": "LH0",
+      "all": [
+        "RH0"
+      ]
+    },
+    {
+      "id": "LH1",
+      "all": [
+        "RH1"
+      ]
+    },
+    {
+      "id": "LH2",
+      "all": [
+        "RH2"
+      ]
+    },
+    {
+      "id": "LRO_TOP",
+      "all": [
+        "RRO_TOP"
+      ]
+    },
+    {
+      "id": "LRO_CENTER",
+      "all": [
+        "RRO_CENTER"
+      ]
+    },
+    {
+      "id": "LRO_LEFT",
+      "all": [
+        "RRO_LEFT"
+      ]
+    },
+    {
+      "id": "LRO_RIGHT",
+      "all": [
+        "RRO_RIGHT"
+      ]
+    }
+  ]
+}
