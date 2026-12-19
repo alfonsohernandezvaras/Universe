@@ -1,0 +1,20 @@
+{
+  "id": "ASM-006",
+  "motor": "IBM 701",
+  "entorno": "ASM genérico",
+  "renderizador": "IBM 701",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "IBM 701",
+  "motor_candidato_original": "ASM-IBM 701",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-015",
+      "motor": "IBM 701"
+    }
+  ]
+}

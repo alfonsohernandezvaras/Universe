@@ -1,0 +1,14 @@
+{
+  "id": "MC-002",
+  "motor": "Manchester Mark I",
+  "entorno": "CPU histórica",
+  "renderizador": "Manchester Mark I",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / Manchester Mark I",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

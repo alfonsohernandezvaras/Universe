@@ -1,0 +1,14 @@
+{
+  "id": "MC-027",
+  "motor": "Intel 4004",
+  "entorno": "CPU nativa",
+  "renderizador": "Intel 4004",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / Intel 4004",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

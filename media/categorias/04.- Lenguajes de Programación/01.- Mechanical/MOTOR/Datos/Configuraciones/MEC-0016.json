@@ -1,0 +1,9 @@
+{
+  "id": "MEC-0016",
+  "motor": "MEC-ANA",
+  "entorno": "MEC-ANA",
+  "renderizador": "MEC-ANA",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Tabla de operaciones"
+}

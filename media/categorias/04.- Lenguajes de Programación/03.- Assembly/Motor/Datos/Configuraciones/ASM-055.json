@@ -1,0 +1,20 @@
+{
+  "id": "ASM-055",
+  "motor": "Alpha",
+  "entorno": "ASM genérico",
+  "renderizador": "Alpha",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Alpha",
+  "motor_candidato_original": "ASM-Alpha",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-043",
+      "motor": "DEC Alpha"
+    }
+  ]
+}

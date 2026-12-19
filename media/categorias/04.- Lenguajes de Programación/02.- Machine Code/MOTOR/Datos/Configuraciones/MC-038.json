@@ -1,0 +1,14 @@
+{
+  "id": "MC-038",
+  "motor": "Intel 80386",
+  "entorno": "CPU nativa",
+  "renderizador": "Intel 80386",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / Intel 80386",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

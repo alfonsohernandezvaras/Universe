@@ -1,0 +1,15 @@
+{
+  "id": "ASM-029",
+  "motor": "JVM",
+  "entorno": "ASM genérico",
+  "renderizador": "JVM",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "JVM",
+  "motor_candidato_original": "ASM-JVM",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-VM"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

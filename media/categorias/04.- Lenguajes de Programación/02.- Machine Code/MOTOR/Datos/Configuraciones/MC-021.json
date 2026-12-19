@@ -1,0 +1,14 @@
+{
+  "id": "MC-021",
+  "motor": "IBM 1401",
+  "entorno": "CPU histórica",
+  "renderizador": "IBM 1401",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / IBM 1401",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

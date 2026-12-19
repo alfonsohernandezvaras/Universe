@@ -1,0 +1,14 @@
+{
+  "id": "MC-012",
+  "motor": "Ferranti Mark 1",
+  "entorno": "CPU histórica",
+  "renderizador": "Ferranti Mark 1",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / Ferranti Mark 1",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

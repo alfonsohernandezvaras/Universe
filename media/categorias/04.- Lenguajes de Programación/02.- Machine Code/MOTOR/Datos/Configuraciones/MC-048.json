@@ -1,0 +1,14 @@
+{
+  "id": "MC-048",
+  "motor": "ARMv8-A",
+  "entorno": "CPU nativa",
+  "renderizador": "ARMv8-A",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / ARMv8-A",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

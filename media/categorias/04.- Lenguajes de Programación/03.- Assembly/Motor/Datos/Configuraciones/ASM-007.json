@@ -1,0 +1,20 @@
+{
+  "id": "ASM-007",
+  "motor": "IBM 650",
+  "entorno": "ASM genérico",
+  "renderizador": "IBM 650",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "IBM 650",
+  "motor_candidato_original": "ASM-IBM 650",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-017",
+      "motor": "IBM 650"
+    }
+  ]
+}

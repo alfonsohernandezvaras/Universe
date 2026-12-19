@@ -1,0 +1,15 @@
+{
+  "id": "ASM-067",
+  "motor": "Apollo AGC",
+  "entorno": "ASM genérico",
+  "renderizador": "Apollo AGC",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Apollo AGC",
+  "motor_candidato_original": "ASM-Apollo AGC",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

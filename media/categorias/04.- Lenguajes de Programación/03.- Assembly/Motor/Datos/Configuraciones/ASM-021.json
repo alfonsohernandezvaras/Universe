@@ -1,0 +1,24 @@
+{
+  "id": "ASM-021",
+  "motor": "ARM",
+  "entorno": "ASM genérico",
+  "renderizador": "ARM",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "ARM",
+  "motor_candidato_original": "ASM-ARM",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-039",
+      "motor": "ARM1"
+    },
+    {
+      "id": "MC-048",
+      "motor": "ARMv8-A"
+    }
+  ]
+}

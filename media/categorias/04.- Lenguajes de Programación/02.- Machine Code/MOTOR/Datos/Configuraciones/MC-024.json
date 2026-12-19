@@ -1,0 +1,14 @@
+{
+  "id": "MC-024",
+  "motor": "CDC 6600",
+  "entorno": "CPU histórica",
+  "renderizador": "CDC 6600",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / CDC 6600",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

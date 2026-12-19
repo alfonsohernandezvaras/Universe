@@ -1,0 +1,4 @@
+﻿ID;Alcance;Estado
+ASM-CORE;Lexer, parser, símbolos, relocaciones;Propuesto
+ASM-ISA;Codificación por arquitectura;Propuesto
+ASM-VM;Ensambladores de máquinas virtuales;Propuesto

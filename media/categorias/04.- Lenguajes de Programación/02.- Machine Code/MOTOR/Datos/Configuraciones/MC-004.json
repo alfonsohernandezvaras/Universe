@@ -1,0 +1,14 @@
+{
+  "id": "MC-004",
+  "motor": "CSIRAC",
+  "entorno": "CPU histórica",
+  "renderizador": "CSIRAC",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / CSIRAC",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "categoria_id": "02",
+  "nombre": "Machine Code",
+  "cards": 50,
+  "motores_candidatos": 49,
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ],
+  "csv_delimitador": ";",
+  "csv_codificacion": "UTF-8 con BOM",
+  "fuente_original": "02.- Machine Code.xlsx",
+  "fuente_sha256": "20ba70b4431232d15a94362907acc3157f86656003bfe741a50a58aeb39622ca",
+  "estado": "infraestructura_propuesta",
+  "rutas_relativas_a": "categoria",
+  "nota": "48 candidatos de CPU y una agrupacion provisional CPU compatible para dos extensiones ISA. No implica compatibilidad mutua ni motores implementados."
+}

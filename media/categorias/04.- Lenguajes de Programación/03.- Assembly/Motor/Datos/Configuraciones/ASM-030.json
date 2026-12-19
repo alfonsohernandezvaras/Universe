@@ -1,0 +1,14 @@
+{
+  "id": "ASM-030",
+  "motor": "Por identificar",
+  "entorno": "ASM genérico",
+  "renderizador": "Por identificar",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Por identificar",
+  "motor_candidato_original": "ASM-Por identificar",
+  "componentes_transversales": [
+    "ASM-CORE"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

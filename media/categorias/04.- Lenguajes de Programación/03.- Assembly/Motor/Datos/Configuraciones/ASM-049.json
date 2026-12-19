@@ -1,0 +1,15 @@
+{
+  "id": "ASM-049",
+  "motor": "6809",
+  "entorno": "ASM genérico",
+  "renderizador": "6809",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "6809",
+  "motor_candidato_original": "ASM-6809",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ASM-060",
+  "motor": "MARIE",
+  "entorno": "ASM genérico",
+  "renderizador": "MARIE",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "MARIE",
+  "motor_candidato_original": "ASM-MARIE",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

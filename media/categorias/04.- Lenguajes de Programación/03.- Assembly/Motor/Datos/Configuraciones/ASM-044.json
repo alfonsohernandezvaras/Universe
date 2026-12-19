@@ -1,0 +1,20 @@
+{
+  "id": "ASM-044",
+  "motor": "AVR",
+  "entorno": "ASM genérico",
+  "renderizador": "AVR",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "AVR",
+  "motor_candidato_original": "ASM-AVR",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-045",
+      "motor": "Atmel AVR"
+    }
+  ]
+}

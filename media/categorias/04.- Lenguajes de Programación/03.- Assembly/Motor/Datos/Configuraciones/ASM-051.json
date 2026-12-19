@@ -1,0 +1,20 @@
+{
+  "id": "ASM-051",
+  "motor": "8085",
+  "entorno": "ASM genérico",
+  "renderizador": "8085",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "8085",
+  "motor_candidato_original": "ASM-8085",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-033",
+      "motor": "Intel 8085"
+    }
+  ]
+}

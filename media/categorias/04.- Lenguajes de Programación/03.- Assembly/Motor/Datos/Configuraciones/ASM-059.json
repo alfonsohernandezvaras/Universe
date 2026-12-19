@@ -1,0 +1,15 @@
+{
+  "id": "ASM-059",
+  "motor": "LC-3",
+  "entorno": "ASM genérico",
+  "renderizador": "LC-3",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "LC-3",
+  "motor_candidato_original": "ASM-LC-3",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

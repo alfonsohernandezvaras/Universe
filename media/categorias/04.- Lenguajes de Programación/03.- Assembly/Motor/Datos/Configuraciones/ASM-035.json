@@ -1,0 +1,15 @@
+{
+  "id": "ASM-035",
+  "motor": "IBM Z",
+  "entorno": "ASM genérico",
+  "renderizador": "IBM Z",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "IBM Z",
+  "motor_candidato_original": "ASM-IBM Z",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

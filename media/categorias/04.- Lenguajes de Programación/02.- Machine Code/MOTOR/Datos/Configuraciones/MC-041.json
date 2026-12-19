@@ -1,0 +1,14 @@
+{
+  "id": "MC-041",
+  "motor": "SPARC V7",
+  "entorno": "CPU nativa",
+  "renderizador": "SPARC V7",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / SPARC V7",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

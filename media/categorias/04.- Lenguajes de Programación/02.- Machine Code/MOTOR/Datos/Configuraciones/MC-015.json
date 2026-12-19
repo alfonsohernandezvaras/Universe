@@ -1,0 +1,14 @@
+{
+  "id": "MC-015",
+  "motor": "IBM 701",
+  "entorno": "CPU histórica",
+  "renderizador": "IBM 701",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / IBM 701",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

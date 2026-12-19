@@ -1,0 +1,20 @@
+{
+  "id": "ASM-040",
+  "motor": "MIPS",
+  "entorno": "ASM genérico",
+  "renderizador": "MIPS",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "MIPS",
+  "motor_candidato_original": "ASM-MIPS",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-040",
+      "motor": "MIPS R2000"
+    }
+  ]
+}

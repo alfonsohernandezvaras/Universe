@@ -1,0 +1,20 @@
+{
+  "id": "ASM-002",
+  "motor": "EDSAC",
+  "entorno": "ASM genérico",
+  "renderizador": "EDSAC",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "EDSAC",
+  "motor_candidato_original": "ASM-EDSAC",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-003",
+      "motor": "EDSAC"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "MC-028",
+  "motor": "Intel 8008",
+  "entorno": "CPU nativa",
+  "renderizador": "Intel 8008",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / Intel 8008",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

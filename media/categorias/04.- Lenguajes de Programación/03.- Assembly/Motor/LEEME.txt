@@ -1,0 +1,10 @@
+DELTA 7 - Assembly R02
+Cinco CSV de fuente conservan valores y cabeceras del Excel. UTF-8 con BOM; separador punto y coma.
+Motores/motores.csv registra ASM-CORE, ASM-ISA y ASM-VM, componentes genericos previstos en la raiz de Motores.
+Motores/motores_candidatos.csv relaciona cada candidato con su carpeta especifica. Multiple y Por identificar son provisionales.
+Entornos: ASM generico del Excel; perfiles de dialecto pendientes. Renderizadores: candidatos por agrupacion.
+Datos/dependencias.csv: posibles vinculos con Machine Code por arquitectura; no se ha verificado compatibilidad ISA, modos ni ejecucion.
+Datos/relaciones.csv: asociaciones propuestas; se contrastan carpetas por numero y nombre. No se generan imagenes.
+Configuraciones sin parametros inventados. Pruebas/pruebas.csv no contiene resultados.
+Archivos existentes conservados. Excel original conserva nueve hojas; 36 hallazgos ya incluidos en INVENTARIO.
+No se modifica ninguna carpeta Motor fuera de la categoria ni dentro de las cards.

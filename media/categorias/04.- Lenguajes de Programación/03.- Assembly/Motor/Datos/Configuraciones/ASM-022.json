@@ -1,0 +1,20 @@
+{
+  "id": "ASM-022",
+  "motor": "8051",
+  "entorno": "ASM genérico",
+  "renderizador": "8051",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "8051",
+  "motor_candidato_original": "ASM-8051",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-036",
+      "motor": "Intel 8051"
+    }
+  ]
+}

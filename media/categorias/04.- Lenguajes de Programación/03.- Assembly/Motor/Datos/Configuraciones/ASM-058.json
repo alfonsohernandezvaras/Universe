@@ -1,0 +1,15 @@
+{
+  "id": "ASM-058",
+  "motor": "SIC-XE",
+  "entorno": "ASM genérico",
+  "renderizador": "SIC-XE",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "SIC/XE",
+  "motor_candidato_original": "ASM-SIC/XE",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ASM-004",
+  "motor": "OMNIBAC",
+  "entorno": "ASM genérico",
+  "renderizador": "OMNIBAC",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "OMNIBAC",
+  "motor_candidato_original": "ASM-OMNIBAC",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

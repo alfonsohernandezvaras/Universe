@@ -1,0 +1,15 @@
+{
+  "id": "ASM-053",
+  "motor": "SuperH",
+  "entorno": "ASM genérico",
+  "renderizador": "SuperH",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "SuperH",
+  "motor_candidato_original": "ASM-SuperH",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

@@ -1,0 +1,9 @@
+DELTA 7 - Machine Code R05
+Cinco CSV de fuente conservan valores y cabeceras del Excel. UTF-8 con BOM; separador punto y coma.
+Motores/motores.csv registra MC-CPU y MC-IO, componentes genericos previstos para la raiz de Motores.
+Motores/motores_candidatos.csv relaciona cada candidato con la carpeta especifica. CPU compatible es provisional y no supone compatibilidad mutua.
+Entornos: CPU historica y CPU nativa; asociaciones por subfamilia propuestas. Renderizadores: candidatos por arquitectura.
+Datos/relaciones.csv: asociaciones propuestas; se contrastan las carpetas por numero y nombre. Las imagenes esperadas no se generan.
+Las configuraciones no incluyen parametros inventados. Pruebas/pruebas.csv no contiene resultados.
+Archivos existentes conservados. Excel original conserva nueve hojas; 45 nuevos hallazgos ya incluidos en INVENTARIO.
+No se modifica ninguna carpeta Motor antigua fuera de la categoria ni dentro de las cards.

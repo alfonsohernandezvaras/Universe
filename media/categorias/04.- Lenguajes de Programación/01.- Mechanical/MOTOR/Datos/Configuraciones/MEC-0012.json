@@ -1,0 +1,9 @@
+{
+  "id": "MEC-0012",
+  "motor": "MEC-CIL",
+  "entorno": "MEC-CIL",
+  "renderizador": "MEC-CIL",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Cilindro con pines"
+}

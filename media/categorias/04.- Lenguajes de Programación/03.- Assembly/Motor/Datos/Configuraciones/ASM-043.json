@@ -1,0 +1,20 @@
+{
+  "id": "ASM-043",
+  "motor": "RISC-V",
+  "entorno": "ASM genérico",
+  "renderizador": "RISC-V",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "RISC-V",
+  "motor_candidato_original": "ASM-RISC-V",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-047",
+      "motor": "RISC-V"
+    }
+  ]
+}

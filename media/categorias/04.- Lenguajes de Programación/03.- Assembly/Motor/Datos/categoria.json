@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "categoria_id": "03",
+  "nombre": "Assembly",
+  "cards": 68,
+  "motores_candidatos": 53,
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA",
+    "ASM-VM"
+  ],
+  "csv_delimitador": ";",
+  "csv_codificacion": "UTF-8 con BOM",
+  "fuente_original": "03.- Assembly.xlsx",
+  "fuente_sha256": "276511e44398fa8f9bb0bd1bc91a64e018975f4f764c109d532cc6a7cd4fab94",
+  "estado": "infraestructura_propuesta",
+  "rutas_relativas_a": "categoria",
+  "nota": "Dependencias Machine Code son propuestas por soporte, no compatibilidad demostrada. Renderizadores pendientes."
+}

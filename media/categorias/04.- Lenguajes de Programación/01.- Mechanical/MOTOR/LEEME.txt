@@ -1,0 +1,6 @@
+DELTA 7 - Mechanical R03
+Los cinco CSV de fuente conservan valores y cabeceras del Excel. CSV UTF-8 con BOM, separador punto y coma.
+Datos/relaciones.csv: asociaciones propuestas; rutas obtenidas por numero de carpeta, revisar correspondencia historica.
+Las configuraciones no incluyen parametros tecnicos inventados. Pruebas/pruebas.csv es una plantilla sin resultados.
+Los CSV existentes nunca se sobreescriben. Para actualizar datos, comparar y respaldar primero.
+Excel original conserva nueve hojas; los 14 nuevos hallazgos ya existen en INVENTARIO.

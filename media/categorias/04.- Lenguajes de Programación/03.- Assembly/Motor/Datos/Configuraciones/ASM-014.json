@@ -1,0 +1,20 @@
+{
+  "id": "ASM-014",
+  "motor": "8080",
+  "entorno": "ASM genérico",
+  "renderizador": "8080",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "8080",
+  "motor_candidato_original": "ASM-8080",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-029",
+      "motor": "Intel 8080"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ASM-017",
+  "motor": "PDP-10",
+  "entorno": "ASM genérico",
+  "renderizador": "PDP-10",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "PDP-10",
+  "motor_candidato_original": "ASM-PDP-10",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

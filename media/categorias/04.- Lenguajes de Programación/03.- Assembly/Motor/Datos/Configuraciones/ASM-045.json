@@ -1,0 +1,15 @@
+{
+  "id": "ASM-045",
+  "motor": "PIC",
+  "entorno": "ASM genérico",
+  "renderizador": "PIC",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "PIC",
+  "motor_candidato_original": "ASM-PIC",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

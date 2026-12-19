@@ -1,0 +1,15 @@
+{
+  "id": "ASM-054",
+  "motor": "Xtensa",
+  "entorno": "ASM genérico",
+  "renderizador": "Xtensa",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Xtensa",
+  "motor_candidato_original": "ASM-Xtensa",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

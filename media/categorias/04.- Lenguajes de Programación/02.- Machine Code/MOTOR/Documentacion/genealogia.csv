@@ -1,0 +1,4 @@
+﻿Origen;Destino;Relación;Fuente
+Intel 8086;Intel 80286;Evolución ISA;https://bitsavers.org/pdf/
+Intel 80286;Intel 80386;Evolución ISA;https://bitsavers.org/pdf/
+Intel 80386;AMD64;"Linaje x86; verificar extensiones";https://bitsavers.org/pdf/

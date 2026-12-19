@@ -1,0 +1,14 @@
+{
+  "id": "MC-030",
+  "motor": "Motorola 6800",
+  "entorno": "CPU nativa",
+  "renderizador": "Motorola 6800",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / Motorola 6800",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

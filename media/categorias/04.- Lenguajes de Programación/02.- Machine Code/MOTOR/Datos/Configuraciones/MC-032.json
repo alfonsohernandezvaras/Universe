@@ -1,0 +1,14 @@
+{
+  "id": "MC-032",
+  "motor": "Zilog Z80",
+  "entorno": "CPU nativa",
+  "renderizador": "Zilog Z80",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / Zilog Z80",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

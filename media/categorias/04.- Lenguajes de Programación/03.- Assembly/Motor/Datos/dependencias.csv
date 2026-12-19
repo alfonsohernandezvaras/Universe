@@ -1,0 +1,69 @@
+﻿id_assembly;motor_assembly;soporte;categoria_destino;ids_candidatos;motores_candidatos;estado
+ASM-001;ARC;ARC;;;;sin vinculo propuesto
+ASM-002;EDSAC;EDSAC;02.- Machine Code;MC-003;EDSAC;"propuesto; validar ISA y modo"
+ASM-003;Whirlwind;Whirlwind;02.- Machine Code;MC-010;Whirlwind I;"propuesto; validar ISA y modo"
+ASM-004;OMNIBAC;OMNIBAC;;;;sin vinculo propuesto
+ASM-005;IBM 650;IBM 650;02.- Machine Code;MC-017;IBM 650;"propuesto; validar ISA y modo"
+ASM-006;IBM 701;IBM 701;02.- Machine Code;MC-015;IBM 701;"propuesto; validar ISA y modo"
+ASM-007;IBM 650;IBM 650;02.- Machine Code;MC-017;IBM 650;"propuesto; validar ISA y modo"
+ASM-008;Por identificar;Por identificar;;;;sin vinculo propuesto
+ASM-009;IBM 709-7090;IBM 709/7090;02.- Machine Code;MC-020;IBM 709;"propuesto; validar ISA y modo"
+ASM-010;IBM System-360;IBM System/360;02.- Machine Code;MC-023;IBM System-360;"propuesto; validar ISA y modo"
+ASM-011;PDP-Unix;PDP / Unix;;;;sin vinculo propuesto
+ASM-012;PDP-11;PDP-11;02.- Machine Code;MC-026;PDP-11;"propuesto; validar ISA y modo"
+ASM-013;x86;x86;02.- Machine Code;MC-034|MC-037|MC-038|MC-046;Intel 8086|Intel 80286|Intel 80386|AMD64;"propuesto; validar ISA y modo"
+ASM-014;8080;8080;02.- Machine Code;MC-029;Intel 8080;"propuesto; validar ISA y modo"
+ASM-015;Z80;Z80;02.- Machine Code;MC-032;Zilog Z80;"propuesto; validar ISA y modo"
+ASM-016;Múltiple;Múltiple;;;;sin vinculo propuesto
+ASM-017;PDP-10;PDP-10;;;;sin vinculo propuesto
+ASM-018;68k;68k;02.- Machine Code;MC-035;Motorola 68000;"propuesto; validar ISA y modo"
+ASM-019;Por identificar;Por identificar;;;;sin vinculo propuesto
+ASM-020;x86;x86;02.- Machine Code;MC-034|MC-037|MC-038|MC-046;Intel 8086|Intel 80286|Intel 80386|AMD64;"propuesto; validar ISA y modo"
+ASM-021;ARM;ARM;02.- Machine Code;MC-039|MC-048;ARM1|ARMv8-A;"propuesto; validar ISA y modo"
+ASM-022;8051;8051;02.- Machine Code;MC-036;Intel 8051;"propuesto; validar ISA y modo"
+ASM-023;x86;x86;02.- Machine Code;MC-034|MC-037|MC-038|MC-046;Intel 8086|Intel 80286|Intel 80386|AMD64;"propuesto; validar ISA y modo"
+ASM-024;6502;6502;02.- Machine Code;MC-031;MOS 6502;"propuesto; validar ISA y modo"
+ASM-025;x86;x86;02.- Machine Code;MC-034|MC-037|MC-038|MC-046;Intel 8086|Intel 80286|Intel 80386|AMD64;"propuesto; validar ISA y modo"
+ASM-026;x86;x86;02.- Machine Code;MC-034|MC-037|MC-038|MC-046;Intel 8086|Intel 80286|Intel 80386|AMD64;"propuesto; validar ISA y modo"
+ASM-027;Parrot;Parrot;;;;sin vinculo propuesto
+ASM-028;x86;x86;02.- Machine Code;MC-034|MC-037|MC-038|MC-046;Intel 8086|Intel 80286|Intel 80386|AMD64;"propuesto; validar ISA y modo"
+ASM-029;JVM;JVM;;;;sin vinculo propuesto
+ASM-030;Por identificar;Por identificar;;;;sin vinculo propuesto
+ASM-031;V8;V8;;;;sin vinculo propuesto
+ASM-032;PDP-8;PDP-8;02.- Machine Code;MC-025;PDP-8;"propuesto; validar ISA y modo"
+ASM-033;PDP-8;PDP-8;02.- Machine Code;MC-025;PDP-8;"propuesto; validar ISA y modo"
+ASM-034;VAX;VAX;;;;sin vinculo propuesto
+ASM-035;IBM Z;IBM Z;;;;sin vinculo propuesto
+ASM-036;Múltiple;Múltiple;;;;sin vinculo propuesto
+ASM-037;Múltiple;Múltiple;;;;sin vinculo propuesto
+ASM-038;x86;x86;02.- Machine Code;MC-034|MC-037|MC-038|MC-046;Intel 8086|Intel 80286|Intel 80386|AMD64;"propuesto; validar ISA y modo"
+ASM-039;x86;x86;02.- Machine Code;MC-034|MC-037|MC-038|MC-046;Intel 8086|Intel 80286|Intel 80386|AMD64;"propuesto; validar ISA y modo"
+ASM-040;MIPS;MIPS;02.- Machine Code;MC-040;MIPS R2000;"propuesto; validar ISA y modo"
+ASM-041;SPARC;SPARC;02.- Machine Code;MC-041;SPARC V7;"propuesto; validar ISA y modo"
+ASM-042;PowerPC;PowerPC;02.- Machine Code;MC-044;PowerPC;"propuesto; validar ISA y modo"
+ASM-043;RISC-V;RISC-V;02.- Machine Code;MC-047;RISC-V;"propuesto; validar ISA y modo"
+ASM-044;AVR;AVR;02.- Machine Code;MC-045;Atmel AVR;"propuesto; validar ISA y modo"
+ASM-045;PIC;PIC;;;;sin vinculo propuesto
+ASM-046;MSP430;MSP430;;;;sin vinculo propuesto
+ASM-047;6502;6502;02.- Machine Code;MC-031;MOS 6502;"propuesto; validar ISA y modo"
+ASM-048;6800;6800;02.- Machine Code;MC-030;Motorola 6800;"propuesto; validar ISA y modo"
+ASM-049;6809;6809;;;;sin vinculo propuesto
+ASM-050;65816;65816;;;;sin vinculo propuesto
+ASM-051;8085;8085;02.- Machine Code;MC-033;Intel 8085;"propuesto; validar ISA y modo"
+ASM-052;8048;8048;;;;sin vinculo propuesto
+ASM-053;SuperH;SuperH;;;;sin vinculo propuesto
+ASM-054;Xtensa;Xtensa;;;;sin vinculo propuesto
+ASM-055;Alpha;Alpha;02.- Machine Code;MC-043;DEC Alpha;"propuesto; validar ISA y modo"
+ASM-056;PA-RISC;PA-RISC;;;;sin vinculo propuesto
+ASM-057;IA-64;IA-64;;;;sin vinculo propuesto
+ASM-058;SIC-XE;SIC/XE;;;;sin vinculo propuesto
+ASM-059;LC-3;LC-3;;;;sin vinculo propuesto
+ASM-060;MARIE;MARIE;;;;sin vinculo propuesto
+ASM-061;MMIX;MMIX;;;;sin vinculo propuesto
+ASM-062;MIX;MIX;;;;sin vinculo propuesto
+ASM-063;Wasm;Wasm;;;;sin vinculo propuesto
+ASM-064;Dalvik;Dalvik;;;;sin vinculo propuesto
+ASM-065;CLR;CLR;;;;sin vinculo propuesto
+ASM-066;NVIDIA;NVIDIA;;;;sin vinculo propuesto
+ASM-067;Apollo AGC;Apollo AGC;;;;sin vinculo propuesto
+ASM-068;Apollo AGC;Apollo AGC;;;;sin vinculo propuesto

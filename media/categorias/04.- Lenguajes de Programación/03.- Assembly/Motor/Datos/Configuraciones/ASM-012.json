@@ -1,0 +1,20 @@
+{
+  "id": "ASM-012",
+  "motor": "PDP-11",
+  "entorno": "ASM genérico",
+  "renderizador": "PDP-11",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "PDP-11",
+  "motor_candidato_original": "ASM-PDP-11",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-026",
+      "motor": "PDP-11"
+    }
+  ]
+}

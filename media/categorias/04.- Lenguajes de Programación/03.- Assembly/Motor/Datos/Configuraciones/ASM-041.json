@@ -1,0 +1,20 @@
+{
+  "id": "ASM-041",
+  "motor": "SPARC",
+  "entorno": "ASM genérico",
+  "renderizador": "SPARC",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "SPARC",
+  "motor_candidato_original": "ASM-SPARC",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-041",
+      "motor": "SPARC V7"
+    }
+  ]
+}

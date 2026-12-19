@@ -1,0 +1,9 @@
+{
+  "id": "MEC-0005",
+  "motor": "MEC-TEX",
+  "entorno": "MEC-TEX",
+  "renderizador": "MEC-TEX",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Papel perforado"
+}

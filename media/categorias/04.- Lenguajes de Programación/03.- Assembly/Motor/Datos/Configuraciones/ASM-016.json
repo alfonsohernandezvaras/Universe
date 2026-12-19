@@ -1,0 +1,14 @@
+{
+  "id": "ASM-016",
+  "motor": "Múltiple",
+  "entorno": "ASM genérico",
+  "renderizador": "Múltiple",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Múltiple",
+  "motor_candidato_original": "ASM-Múltiple",
+  "componentes_transversales": [
+    "ASM-CORE"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

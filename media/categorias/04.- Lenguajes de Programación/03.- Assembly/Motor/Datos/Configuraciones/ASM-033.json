@@ -1,0 +1,20 @@
+{
+  "id": "ASM-033",
+  "motor": "PDP-8",
+  "entorno": "ASM genérico",
+  "renderizador": "PDP-8",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "PDP-8",
+  "motor_candidato_original": "ASM-PDP-8",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-025",
+      "motor": "PDP-8"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ASM-031",
+  "motor": "V8",
+  "entorno": "ASM genérico",
+  "renderizador": "V8",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "V8",
+  "motor_candidato_original": "ASM-V8",
+  "componentes_transversales": [
+    "ASM-CORE"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

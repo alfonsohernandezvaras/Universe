@@ -1,0 +1,32 @@
+{
+  "id": "ASM-028",
+  "motor": "x86",
+  "entorno": "ASM genérico",
+  "renderizador": "x86",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "x86",
+  "motor_candidato_original": "ASM-x86",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-034",
+      "motor": "Intel 8086"
+    },
+    {
+      "id": "MC-037",
+      "motor": "Intel 80286"
+    },
+    {
+      "id": "MC-038",
+      "motor": "Intel 80386"
+    },
+    {
+      "id": "MC-046",
+      "motor": "AMD64"
+    }
+  ]
+}

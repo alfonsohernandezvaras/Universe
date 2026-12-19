@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "categoria_id": "01",
+  "nombre": "Mechanical",
+  "cards": 17,
+  "motores_candidatos": 4,
+  "csv_delimitador": ";",
+  "csv_codificacion": "UTF-8 con BOM",
+  "fuente_original": "01.- Mechanical(1).xlsx",
+  "fuente_sha256": "ca6013d1d79368b8895f7bc3f3e20986309b0814c7186f0eda857dd6553dfee3",
+  "estado": "infraestructura_propuesta",
+  "rutas_relativas_a": "categoria",
+  "nota": "Las relaciones y los renderizadores son propuestas; no hay motores implementados."
+}

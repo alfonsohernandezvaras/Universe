@@ -1,0 +1,15 @@
+{
+  "id": "ASM-056",
+  "motor": "PA-RISC",
+  "entorno": "ASM genérico",
+  "renderizador": "PA-RISC",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "PA-RISC",
+  "motor_candidato_original": "ASM-PA-RISC",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

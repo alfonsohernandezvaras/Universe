@@ -1,0 +1,54 @@
+﻿ID;Motor;Alcance propuesto;Estado
+ARC;ARC;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+EDSAC;EDSAC;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+Whirlwind;Whirlwind;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+OMNIBAC;OMNIBAC;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+IBM 650;IBM 650;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+IBM 701;IBM 701;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+Por identificar;Por identificar;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+IBM 709-7090;IBM 709-7090;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+IBM System-360;IBM System-360;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+PDP-Unix;PDP-Unix;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+PDP-11;PDP-11;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+x86;x86;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+8080;8080;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+Z80;Z80;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+Múltiple;Múltiple;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+PDP-10;PDP-10;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+68k;68k;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+ARM;ARM;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+8051;8051;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+6502;6502;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+Parrot;Parrot;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+JVM;JVM;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+V8;V8;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+PDP-8;PDP-8;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+VAX;VAX;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+IBM Z;IBM Z;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+MIPS;MIPS;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+SPARC;SPARC;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+PowerPC;PowerPC;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+RISC-V;RISC-V;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+AVR;AVR;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+PIC;PIC;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+MSP430;MSP430;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+6800;6800;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+6809;6809;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+65816;65816;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+8085;8085;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+8048;8048;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+SuperH;SuperH;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+Xtensa;Xtensa;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+Alpha;Alpha;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+PA-RISC;PA-RISC;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+IA-64;IA-64;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+SIC-XE;SIC-XE;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+LC-3;LC-3;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+MARIE;MARIE;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+MMIX;MMIX;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+MIX;MIX;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+Wasm;Wasm;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+Dalvik;Dalvik;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+CLR;CLR;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+NVIDIA;NVIDIA;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto
+Apollo AGC;Apollo AGC;"Representacion del estado de ejecucion; reutilizar HMI compatible donde proceda";Propuesto

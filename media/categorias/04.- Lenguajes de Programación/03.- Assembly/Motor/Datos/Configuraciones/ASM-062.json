@@ -1,0 +1,15 @@
+{
+  "id": "ASM-062",
+  "motor": "MIX",
+  "entorno": "ASM genérico",
+  "renderizador": "MIX",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "MIX",
+  "motor_candidato_original": "ASM-MIX",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

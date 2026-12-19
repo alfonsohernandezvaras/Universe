@@ -1,0 +1,14 @@
+{
+  "id": "ASM-066",
+  "motor": "NVIDIA",
+  "entorno": "ASM genérico",
+  "renderizador": "NVIDIA",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "NVIDIA",
+  "motor_candidato_original": "ASM-NVIDIA",
+  "componentes_transversales": [
+    "ASM-CORE"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

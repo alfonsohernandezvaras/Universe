@@ -1,0 +1,15 @@
+{
+  "id": "ASM-057",
+  "motor": "IA-64",
+  "entorno": "ASM genérico",
+  "renderizador": "IA-64",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "IA-64",
+  "motor_candidato_original": "ASM-IA-64",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

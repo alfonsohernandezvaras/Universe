@@ -1,0 +1,14 @@
+{
+  "id": "MC-046",
+  "motor": "AMD64",
+  "entorno": "CPU nativa",
+  "renderizador": "AMD64",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / AMD64",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ASM-018",
+  "motor": "68k",
+  "entorno": "ASM genérico",
+  "renderizador": "68k",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "68k",
+  "motor_candidato_original": "ASM-68k",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-035",
+      "motor": "Motorola 68000"
+    }
+  ]
+}

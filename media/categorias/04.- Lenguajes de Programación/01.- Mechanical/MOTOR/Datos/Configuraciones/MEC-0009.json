@@ -1,0 +1,9 @@
+{
+  "id": "MEC-0009",
+  "motor": "MEC-AUT",
+  "entorno": "MEC-AUT",
+  "renderizador": "MEC-AUT",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Mecanismo de secuencia"
+}

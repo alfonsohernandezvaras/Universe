@@ -1,0 +1,20 @@
+{
+  "id": "ASM-048",
+  "motor": "6800",
+  "entorno": "ASM genérico",
+  "renderizador": "6800",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "6800",
+  "motor_candidato_original": "ASM-6800",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-030",
+      "motor": "Motorola 6800"
+    }
+  ]
+}

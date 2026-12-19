@@ -1,0 +1,4 @@
+﻿Origen;Destino;Relación;Fuente
+8080 Assembly;Z80 Assembly;Compatibilidad parcial de instrucciones;Pendiente
+6502 Assembly;65816 Assembly;Extensión arquitectónica;Pendiente
+x86 Assembly;MASM / NASM / TASM;Dialecto / implementación;Pendiente

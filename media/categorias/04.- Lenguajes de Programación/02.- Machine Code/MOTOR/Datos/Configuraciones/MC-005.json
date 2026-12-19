@@ -1,0 +1,14 @@
+{
+  "id": "MC-005",
+  "motor": "BINAC",
+  "entorno": "CPU histórica",
+  "renderizador": "BINAC",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / BINAC",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

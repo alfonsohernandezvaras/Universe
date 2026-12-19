@@ -1,0 +1,14 @@
+{
+  "id": "MC-042",
+  "motor": "IBM POWER",
+  "entorno": "CPU nativa",
+  "renderizador": "IBM POWER",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / IBM POWER",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

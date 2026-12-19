@@ -1,0 +1,14 @@
+{
+  "id": "MC-008",
+  "motor": "SWAC",
+  "entorno": "CPU histórica",
+  "renderizador": "SWAC",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / SWAC",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

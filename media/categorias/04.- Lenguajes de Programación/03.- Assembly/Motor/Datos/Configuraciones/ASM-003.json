@@ -1,0 +1,20 @@
+{
+  "id": "ASM-003",
+  "motor": "Whirlwind",
+  "entorno": "ASM genérico",
+  "renderizador": "Whirlwind",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Whirlwind",
+  "motor_candidato_original": "ASM-Whirlwind",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-010",
+      "motor": "Whirlwind I"
+    }
+  ]
+}

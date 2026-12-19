@@ -1,0 +1,15 @@
+{
+  "id": "ASM-034",
+  "motor": "VAX",
+  "entorno": "ASM genérico",
+  "renderizador": "VAX",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "VAX",
+  "motor_candidato_original": "ASM-VAX",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

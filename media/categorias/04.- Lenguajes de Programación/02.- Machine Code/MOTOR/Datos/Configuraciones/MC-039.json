@@ -1,0 +1,14 @@
+{
+  "id": "MC-039",
+  "motor": "ARM1",
+  "entorno": "CPU nativa",
+  "renderizador": "ARM1",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / ARM1",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

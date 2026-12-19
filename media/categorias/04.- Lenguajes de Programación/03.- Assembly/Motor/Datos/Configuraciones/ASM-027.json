@@ -1,0 +1,15 @@
+{
+  "id": "ASM-027",
+  "motor": "Parrot",
+  "entorno": "ASM genérico",
+  "renderizador": "Parrot",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Parrot",
+  "motor_candidato_original": "ASM-Parrot",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-VM"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

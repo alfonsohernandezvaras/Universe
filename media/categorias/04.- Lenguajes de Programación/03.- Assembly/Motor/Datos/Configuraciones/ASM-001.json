@@ -1,0 +1,15 @@
+{
+  "id": "ASM-001",
+  "motor": "ARC",
+  "entorno": "ASM genérico",
+  "renderizador": "ARC",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "ARC",
+  "motor_candidato_original": "ASM-ARC",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

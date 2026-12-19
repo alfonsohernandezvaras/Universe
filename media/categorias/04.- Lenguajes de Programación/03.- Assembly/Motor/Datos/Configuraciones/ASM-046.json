@@ -1,0 +1,15 @@
+{
+  "id": "ASM-046",
+  "motor": "MSP430",
+  "entorno": "ASM genérico",
+  "renderizador": "MSP430",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "MSP430",
+  "motor_candidato_original": "ASM-MSP430",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "MC-010",
+  "motor": "Whirlwind I",
+  "entorno": "CPU histórica",
+  "renderizador": "Whirlwind I",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / Whirlwind I",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}

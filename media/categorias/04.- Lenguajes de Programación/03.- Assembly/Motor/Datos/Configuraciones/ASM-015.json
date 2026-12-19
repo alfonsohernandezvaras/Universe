@@ -1,0 +1,20 @@
+{
+  "id": "ASM-015",
+  "motor": "Z80",
+  "entorno": "ASM genérico",
+  "renderizador": "Z80",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Z80",
+  "motor_candidato_original": "ASM-Z80",
+  "componentes_transversales": [
+    "ASM-CORE",
+    "ASM-ISA"
+  ],
+  "ejecucion_machine_code_candidatos": [
+    {
+      "id": "MC-032",
+      "motor": "Zilog Z80"
+    }
+  ]
+}

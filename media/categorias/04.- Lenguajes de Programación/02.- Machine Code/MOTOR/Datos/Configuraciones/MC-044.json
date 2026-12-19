@@ -1,0 +1,14 @@
+{
+  "id": "MC-044",
+  "motor": "PowerPC",
+  "entorno": "CPU nativa",
+  "renderizador": "PowerPC",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Instrucciones nativas",
+  "motor_candidato_original": "CPU / PowerPC",
+  "componentes_transversales": [
+    "MC-CPU",
+    "MC-IO"
+  ]
+}
