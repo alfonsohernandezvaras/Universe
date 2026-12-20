@@ -1,0 +1,9 @@
+DELTA 7 - LISP R01
+Cinco CSV conservan los valores y cabeceras del Excel. UTF-8 con BOM, delimitador punto y coma.
+93 nuevos hallazgos ya incluidos en INVENTARIO. El Excel original conserva las nueve hojas.
+LSP-CORE: parser S-expression y adaptadores semanticos por dialecto; un motor candidato, no implementado.
+No asumir compatibilidad entre versiones o dialectos; no clasificar todos los registros como estandares independientes.
+Soporte por verificar. Tres registros ARC/Birkbeck se conservan y se marcan para revision; posible correspondencia con ASM-001, no dependencia de ejecucion.
+Nombres Windows: barras a guiones; tres alias cortos documentados en Datos/revision_clasificacion.csv. Originales intactos.
+Identidad: categoria 10 + ID del inventario; parametros tecnicos pendientes sin inventar valores.
+Conserva los archivos existentes. Anade .gitkeep a carpetas vacias; no ejecuta commit ni push.

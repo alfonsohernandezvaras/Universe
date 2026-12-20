@@ -1,0 +1,11 @@
+{
+  "id": "MC-0015",
+  "categoria_id": "04",
+  "motor": "MC03",
+  "entorno": "MC03",
+  "renderizador": "MC03",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "MIC-1",
+  "dependencias_candidatas": []
+}

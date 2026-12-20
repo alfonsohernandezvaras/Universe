@@ -1,0 +1,19 @@
+{
+  "id": "FORT-038",
+  "categoria_id": "06",
+  "motor": "M06-02",
+  "entorno": "M06-02",
+  "renderizador": "M06-02",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": [
+    {
+      "categoria": "03.- Assembly",
+      "id": "ASM-034",
+      "motor": "VAX",
+      "relacion": "Familia VAX segun nombre del registro; validar plataforma, ABI y formato de objeto antes de asociar",
+      "estado": "pendiente_validacion"
+    }
+  ]
+}

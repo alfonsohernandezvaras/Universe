@@ -1,0 +1,11 @@
+{
+  "id": "MC-0002",
+  "categoria_id": "04",
+  "motor": "MC01",
+  "entorno": "MC01",
+  "renderizador": "MC01",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "EDSAC 2",
+  "dependencias_candidatas": []
+}

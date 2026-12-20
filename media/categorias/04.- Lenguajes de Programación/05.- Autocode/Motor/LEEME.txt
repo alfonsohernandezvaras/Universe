@@ -1,0 +1,8 @@
+DELTA 7 - Autocode R01
+Cinco CSV conservan los valores y cabeceras del Excel. UTF-8 con BOM, delimitador punto y coma.
+5 nuevos hallazgos ya incluidos en INVENTARIO. El Excel original conserva las nueve hojas.
+M05-01: Manchester / Mercury; M05-02: IBM Autocoder y adaptadores ISA; M05-03: Pegasus; M05-04: Atlas.
+No asumir compatibilidad entre dialectos ni genealogia entre Autocode britanico e IBM Autocoder.
+Los enlaces a Machine Code son propuestas por plataforma; no dependencias implementadas.
+Identidad: categoria 05 + ID del inventario; parametros tecnicos pendientes sin inventar valores.
+Conserva los archivos existentes. Anade .gitkeep a carpetas vacias; no ejecuta commit ni push.

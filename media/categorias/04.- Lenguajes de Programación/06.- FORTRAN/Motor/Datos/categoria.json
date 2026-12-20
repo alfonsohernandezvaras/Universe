@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "categoria_id": "06",
+  "nombre": "FORTRAN",
+  "cards": 44,
+  "motores_candidatos": 2,
+  "csv_delimitador": ";",
+  "csv_codificacion": "UTF-8 con BOM",
+  "fuente_original": "06.- FORTRAN.xlsx",
+  "fuente_sha256": "d972c2dcc0d3c64efef7122f6b560cb3756e31f58d12266364b777fc7457a336",
+  "estado": "infraestructura_propuesta",
+  "rutas_relativas_a": "categoria",
+  "nota": "44 registros candidatos; no todos son lenguajes o estandares independientes. Los soportes estan por verificar. Dos familias de motores propuestas, con configuraciones independientes por registro. El vinculo VAX es candidato por nombre de familia, no dependencia implementada."
+}

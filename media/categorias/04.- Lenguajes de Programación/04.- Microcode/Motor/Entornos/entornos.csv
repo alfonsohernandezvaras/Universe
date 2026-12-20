@@ -1,0 +1,4 @@
+﻿Motor;Editor propuesto;Salida;Estado
+MC01;Editor de microinstrucciones;ROM de control según arquitectura;Propuesta
+MC02;Editor bit-slice;Palabras de control;Propuesta
+MC03;Editor MAL;Imagen de control MIC;Propuesta

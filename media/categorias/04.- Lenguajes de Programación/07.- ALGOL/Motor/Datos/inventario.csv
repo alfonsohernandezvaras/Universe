@@ -1,0 +1,33 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+ALG-001;1961;SMALGOL;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1961
+ALG-002;1962;Elliott ALGOL;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1962, 1990
+ALG-003;1963;ALGOL X;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1963
+ALG-004;1966;ABC ALGOL;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1966, 1973, 1990
+ALG-005;1966;ALGOL W;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1966, 1990
+ALG-006;1967;ALGOL N;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1967
+ALG-007;1968;ALGOL 68;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1968, 1990
+ALG-008;1970;ALGOL 68-R;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1970
+ALG-009;1970;Data Communications ALGOL;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1970
+ALG-010;1972;ALGOL-E;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1972
+ALG-011;1979;ALGOL 68-RT;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1979
+ALG-012;1979;S-algol;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1979, 1990
+ALG-013;1981;PS-algol;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1981, 1990
+ALG-014;1985;DAP-Algol;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1985
+ALG-015;1958;ALGOL 58;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1958, 1990
+ALG-016;1960;ALGOL 60;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1960, 1990
+ALG-017;1960;Dartmouth ALGOL 30;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1960, 1990
+ALG-018;1957;GIER ALGOL;ALGOL / dialecto;Por verificar;M07-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1957
+ALG-019;1970;ALGOL 68C;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-020;;ALGOL 68S;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-021;;ALGOL 68RS;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-022;;ALGOL 68 Genie;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-023;1973;ALGOL 68 Revised Report;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-024;1959;JOVIAL;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-025;1959;MAD;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-026;1958;NELIAC;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-027;1959;ALGO;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-028;1960;BALGOL;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-029;;Burroughs Extended ALGOL;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-030;;Burroughs NEWP;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-031;;Burroughs ESPOL;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"
+ALG-032;1963;ALGOL 60 Revised Report;Derivado / versión / implementación;Por verificar;M07-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Naturaleza y fecha por verificar; no implica lenguaje independiente"

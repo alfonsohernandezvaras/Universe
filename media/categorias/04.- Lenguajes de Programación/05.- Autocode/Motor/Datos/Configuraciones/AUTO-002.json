@@ -1,0 +1,19 @@
+{
+  "id": "AUTO-002",
+  "categoria_id": "05",
+  "motor": "M05-01",
+  "entorno": "M05-01",
+  "renderizador": "M05-01",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Manchester Mark 1",
+  "dependencias_candidatas": [
+    {
+      "categoria": "02.- Machine Code",
+      "id": "MC-002",
+      "motor": "Manchester Mark I",
+      "relacion": "Manchester Mark I: candidato por nombre de plataforma; verificar maquina efectiva y conjunto de instrucciones",
+      "estado": "pendiente_validacion"
+    }
+  ]
+}

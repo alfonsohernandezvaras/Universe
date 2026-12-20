@@ -1,0 +1,19 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+MC-0001;1951;Microcode;Concepto;Unidad de control;MC01;MASTER;Pendiente de verificación;"MASTER: milenio 1.86 fila 3; Estimado fila 3544";"Concepto general; no lenguaje concreto"
+MC-0002;;EDSAC 2 microprogramming;Microprogramación histórica;EDSAC 2;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";Verificar notación original
+MC-0003;1964;IBM System/360 microprogramming;Microprogramación histórica;System/360;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";"Familia de implementaciones; separar modelos"
+MC-0004;;IBM 360 Model 30 microcode;Microprogramación histórica;360/30;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";Verificar lenguaje y formato ROS
+MC-0005;;IBM 360 Model 40 microcode;Microprogramación histórica;360/40;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";Verificar formato específico
+MC-0006;;IBM 360 Model 50 microcode;Microprogramación histórica;360/50;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";Verificar formato específico
+MC-0007;;DEC PDP-11/60 microcode;Microensamblador;PDP-11/60;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";Verificar herramientas WCS
+MC-0008;;DEC VAX-11/780 microcode;Microensamblador;VAX-11/780;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";Verificar sintaxis original
+MC-0009;;AMD Am2900 microprogramming;Microprogramación bit-slice;Am2900;MC02;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";"Familia de herramientas; no lenguaje único"
+MC-0010;;AMD Am2910 microprogramming;Microprogramación bit-slice;Am2910;MC02;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";"Secuenciador; verificar herramientas"
+MC-0011;;Xerox Alto microcode;Microensamblador;Alto;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";Verificar Micro assembler y formato
+MC-0012;;Xerox Dandelion microcode;Microensamblador;Dandelion;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";Verificar herramientas
+MC-0013;;MAL (MIC-1);Lenguaje educativo;MIC-1;MC03;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";"Micro Assembly Language; distinguir variantes"
+MC-0014;;MAL (MIC-2);Lenguaje educativo;MIC-2;MC03;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";Verificar diferencias respecto de MIC-1
+MC-0015;;Racket MIC-1 MAL;Lenguaje educativo;MIC-1;MC03;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";"Implementación específica; https://docs.racket-lang.org/mic1/"
+MC-0016;;Intel 8086 microcode;Microcódigo propietario;8086;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";"Formato interno; no asumir lenguaje público"
+MC-0017;;Motorola 68000 microcode;Microcódigo propietario;68000;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";Verificar microinstrucciones y nanocódigo
+MC-0018;;HP 2100 microprogramming;Microprogramación histórica;HP 2100;MC01;Candidato;Pendiente de verificación;"Conocimiento técnico; fuente documental pendiente";Verificar modelos y opciones firmware

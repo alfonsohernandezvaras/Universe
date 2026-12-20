@@ -1,0 +1,11 @@
+{
+  "id": "MC-0010",
+  "categoria_id": "04",
+  "motor": "MC02",
+  "entorno": "MC02",
+  "renderizador": "MC02",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Am2910",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,13 @@
+﻿id_autocode;motor_autocode;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+AUTO-001;M05-01;Manchester Mark 1;02.- Machine Code;MC-002;Manchester Mark I;"Manchester Mark I: candidato por nombre de plataforma; verificar maquina efectiva y conjunto de instrucciones";pendiente_validacion
+AUTO-002;M05-01;Manchester Mark 1;02.- Machine Code;MC-002;Manchester Mark I;"Manchester Mark I: candidato por nombre de plataforma; verificar maquina efectiva y conjunto de instrucciones";pendiente_validacion
+AUTO-003;M05-02;IBM 702/705;;;;Plataforma o dialecto sin correspondencia propuesta en inventario previo;sin_vinculo_propuesto
+AUTO-004;M05-02;IBM;;;;Plataforma o dialecto sin correspondencia propuesta en inventario previo;sin_vinculo_propuesto
+AUTO-005;M05-02;IBM;;;;Plataforma o dialecto sin correspondencia propuesta en inventario previo;sin_vinculo_propuesto
+AUTO-006;M05-03;Ferranti Pegasus;;;;Plataforma o dialecto sin correspondencia propuesta en inventario previo;sin_vinculo_propuesto
+AUTO-007;M05-04;Atlas;;;;Plataforma o dialecto sin correspondencia propuesta en inventario previo;sin_vinculo_propuesto
+AUTO-008;M05-01;Ferranti Mercury;;;;Plataforma o dialecto sin correspondencia propuesta en inventario previo;sin_vinculo_propuesto
+AUTO-009;M05-02;IBM 1401;02.- Machine Code;MC-021;IBM 1401;IBM 1401: candidato por plataforma, validar codificacion y compatibilidad del binario;pendiente_validacion
+AUTO-010;M05-02;IBM 1410;;;;Plataforma o dialecto sin correspondencia propuesta en inventario previo;sin_vinculo_propuesto
+AUTO-011;M05-02;IBM 7070;;;;Plataforma o dialecto sin correspondencia propuesta en inventario previo;sin_vinculo_propuesto
+AUTO-012;M05-02;IBM 7080;;;;Plataforma o dialecto sin correspondencia propuesta en inventario previo;sin_vinculo_propuesto

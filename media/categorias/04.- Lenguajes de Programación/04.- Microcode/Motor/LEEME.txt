@@ -1,0 +1,7 @@
+DELTA 7 - Microcode R01
+Cinco CSV conservan los valores y cabeceras del Excel. UTF-8 con BOM, delimitador punto y coma.
+17 nuevos hallazgos ya incluidos en INVENTARIO. El Excel original conserva las nueve hojas.
+MC01: unidad de control; MC02: bit-slice; MC03: MIC y variantes. Motores y renderizadores no implementados.
+Las dependencias hacia Machine Code y Assembly son propuestas; no equivalencias verificadas.
+Identidad: categoria 04 + ID del inventario; parametros tecnicos pendientes sin inventar valores.
+Conserva los archivos existentes. Anade .gitkeep a carpetas vacias; no ejecuta commit ni push.

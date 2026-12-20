@@ -1,0 +1,11 @@
+{
+  "id": "AUTO-006",
+  "categoria_id": "05",
+  "motor": "M05-03",
+  "entorno": "M05-03",
+  "renderizador": "M05-03",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Ferranti Pegasus",
+  "dependencias_candidatas": []
+}

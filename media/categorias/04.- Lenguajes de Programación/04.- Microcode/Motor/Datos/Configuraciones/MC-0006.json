@@ -1,0 +1,26 @@
+{
+  "id": "MC-0006",
+  "categoria_id": "04",
+  "motor": "MC01",
+  "entorno": "MC01",
+  "renderizador": "MC01",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "360/50",
+  "dependencias_candidatas": [
+    {
+      "categoria": "02.- Machine Code",
+      "id": "MC-023",
+      "motor": "IBM System-360",
+      "relacion": "Familia System/360; modelo y control por verificar",
+      "estado": "pendiente_validacion"
+    },
+    {
+      "categoria": "03.- Assembly",
+      "id": "ASM-010",
+      "motor": "IBM System-360",
+      "relacion": "Capa ISA; no equivale al microcodigo del modelo",
+      "estado": "pendiente_validacion"
+    }
+  ]
+}

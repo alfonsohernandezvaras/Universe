@@ -1,0 +1,346 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+BAS-001;;Dartmouth BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1964, 1990
+BAS-002;1968;Tymshare SuperBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1968
+BAS-003;;BASIC-PLUS;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1969, 1972, 1975
+BAS-004;;Data General Business Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1969, 1970
+BAS-005;;HP Time-Shared BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1969, 1990
+BAS-006;1970;BeeBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1970
+BAS-007;1970;Business Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1970
+BAS-008;;TI-BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1970, 1978, 1990
+BAS-009;1970;X11-Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1970
+BAS-010;;Altair BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1974, 1975
+BAS-011;;Microsoft BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1974, 1975
+BAS-012;;Tiny BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1974, 1975
+BAS-013;;BASIC 8;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1975, 1990
+BAS-014;1976;AlphaBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1976
+BAS-015;;Applesoft BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1976, 1977, 1979
+BAS-016;1976;BASIC-11;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1976
+BAS-017;1976;BASIC-E;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1976
+BAS-018;;Commodore BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1976, 1977
+BAS-019;;Integer BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1976, 1977
+BAS-020;1976;Level I BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1976
+BAS-021;;CBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1977, 1982, 1990
+BAS-022;1977;NorthStar BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1977
+BAS-023;1978;Apple BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1978
+BAS-024;;Atari BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1978, 1979, 1983
+BAS-025;;BASIC09;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1978, 1985, 1990
+BAS-026;;Acorn System BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1979, 1990
+BAS-027;;BASIC Programming;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1979, 1990
+BAS-028;;Sinclair BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1979, 1990
+BAS-029;1980;ANSI BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980
+BAS-030;1980;BASICODE;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980
+BAS-031;;BBC BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980, 1981, 1987
+BAS-032;;Chinese BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980, 1990
+BAS-033;;Color BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980, 1990
+BAS-034;;IBM BASICA;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980, 1981
+BAS-035;;IBM BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980, 1981
+BAS-036;1980;Multi-user BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980
+BAS-037;;Visual Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980, 1990, 1991
+BAS-038;1980;ZBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980
+BAS-039;1981;Atari Microsoft BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1981
+BAS-040;;BASIC A+;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1982, 1983
+BAS-041;;GW-BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1982, 1983
+BAS-042;;HP BASIC for OpenVMS;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1982, 1990
+BAS-043;;MSX BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1982, 1984
+BAS-044;;True BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1982, 1983
+BAS-045;1983;Beta BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983
+BAS-046;1983;Galaksija BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983
+BAS-047;1983;Graphics BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983
+BAS-048;1983;HC-BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983
+BAS-049;;Locomotive BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983, 1984
+BAS-050;;MBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983, 1990
+BAS-051;1983;SBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983
+BAS-052;1983;Simons' BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983
+BAS-053;;Atari ST BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1984, 1985
+BAS-054;1984;Family BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1984
+BAS-055;;SuperBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1984, 1990
+BAS-056;;Vilnius BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1984, 1986
+BAS-057;;AmigaBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985, 1990
+BAS-058;;GFA BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985, 1986, 1995
+BAS-059;1985;Hyper Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985
+BAS-060;1985;MacBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985
+BAS-061;1985;Mallard BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985
+BAS-062;1985;Omikron BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985
+BAS-063;;QuickBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985, 1990, 1995
+BAS-064;;rbasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985, 1988
+BAS-065;;Turbo-Basic XL;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985, 1990
+BAS-066;1986;B32 Business Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986
+BAS-067;1986;BASIC A+ (Morgan Stanley);Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986
+BAS-068;1986;Tiger-BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986
+BAS-069;;Turbo Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986, 1987
+BAS-070;;STOS BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1987, 1988
+BAS-071;;X-BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1987, 1988, 1990
+BAS-072;1988;High Tech BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988
+BAS-073;1988;PBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988
+BAS-074;;PowerBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988, 1989
+BAS-075;;Rocky Mountain BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988, 1990
+BAS-076;1988;SAM BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988
+BAS-077;1988;WordBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988
+BAS-078;;Chipmunk Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1989, 1990
+BAS-079;;ActiveBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2000
+BAS-080;;Basic For Qt;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2000
+BAS-081;;Basic4android;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2011
+BAS-082;;Basic4GL;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2002
+BAS-083;;Basic4ppc;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2005
+BAS-084;;BasicX;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1998, 2000
+BAS-085;;BlitzBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1991, 2000
+BAS-086;;Casio BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2006
+BAS-087;1990;Disk Extended Color BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-088;1990;Embedded Visual Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-089;1990;EP-BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-090;1990;EX-BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-091;1990;Extended Syntax of Sinclair BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-092;;FreeBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2004
+BAS-093;1990;Full BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-094;;FutureBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1992
+BAS-095;1990;IBM Disk BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-096;1990;IBM System/36 BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-097;;Izibasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2004
+BAS-098;1990;JR-BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-099;1990;Just BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-100;1990;Laser BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-101;1990;Logic Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-102;;MapBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1997
+BAS-103;1990;Minimal BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-104;1990;MS BASIC for Macintosh;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-105;;NS Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1994
+BAS-106;;Phoenix Object Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2001
+BAS-107;;PureBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1998
+BAS-108;;QBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1991
+BAS-109;;REALbasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1996
+BAS-110;;Run BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2008
+BAS-111;;SmallBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2001
+BAS-112;1990;SpiderBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-113;;thinBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2004
+BAS-114;1990;TI-BASIC 83;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-115;;Visual Basic for Applications;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1992, 1993
+BAS-116;;VBScript;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1995, 1996
+BAS-117;;Visual Basic .NET;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2001
+BAS-118;1990;Visual Basic 6.0;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-119;;wxBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2002
+BAS-120;;Xojo;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1996
+BAS-121;1990;YS MegaBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+BAS-122;;Liberty BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1991, 1992
+BAS-123;1991;UBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1991
+BAS-124;1992;Bywater BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1992
+BAS-125;1993;WinWrap Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1993
+BAS-126;1995;IBM Personal Computer BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1995
+BAS-127;1995;KBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1995
+BAS-128;1995;Yabasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1995
+BAS-129;1996;IBM Rational SQABasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1996
+BAS-130;1997;CachÃ© Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1997
+BAS-131;;DARK BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1997, 1999, 2000
+BAS-132;;Gambas;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1998, 1999
+BAS-133;1999;Gnome Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1999
+BAS-134;1999;NetBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1999
+BAS-135;1999;ScriptBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1999
+BAS-136;2000;OWBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2000
+BAS-137;2000;StarOffice Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2000
+BAS-138;2000;Tibbo BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2000
+BAS-139;2002;Mobile BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2002
+BAS-140;2002;SdlBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2002
+BAS-141;2003;DragonBASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2003
+BAS-142;2003;GLBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2003
+BAS-143;2007;Basic-256;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2007
+BAS-144;2007;Batari Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2007
+BAS-145;2007;Hbasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2007
+BAS-146;2008;Creative Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2008
+BAS-147;2008;Microsoft Small Basic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2008
+BAS-148;2008;Vintage BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2008
+BAS-149;2009;BeBasic;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2009
+BAS-150;2009;Parrot BASIC;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2009
+BAS-151;1960;Southampton BASIC System;Dialect / versión por clasificar;Por verificar;BAS-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1960
+BAS-152;;Visual Basic 1.0 (Windows);Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-153;;Visual Basic 1.0 (DOS);Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-154;;Visual Basic 2.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-155;;Visual Basic 3.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-156;;Visual Basic 4.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-157;;Visual Basic 5.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-158;;Visual Basic 2002;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-159;;Visual Basic 2003;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-160;;Visual Basic 2005;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-161;;Visual Basic 2008;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-162;;Visual Basic 2010;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-163;;Visual Basic 2012;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-164;;Visual Basic 2013;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-165;;Visual Basic 2015;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-166;;Visual Basic 2017;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-167;;Visual Basic 2019;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-168;;Visual Basic 2022;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-169;;QuickBASIC 4.5;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-170;;Microsoft BASIC PDS 7.1;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-171;;Commodore BASIC 2.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-172;;Commodore BASIC 3.5;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-173;;Commodore BASIC 4.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-174;;Commodore BASIC 7.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-175;;Commodore BASIC 10;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-176;;MSX BASIC 1.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-177;;MSX BASIC 2.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-178;;MSX BASIC 2.1;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-179;;MSX BASIC 3.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-180;;Extended Color BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-181;;TRS-80 Level II BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-182;;TRS-80 Model 100 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-183;;ZX80 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-184;;ZX81 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-185;;ZX Spectrum BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-186;;TI Extended BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-187;;TI-89 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-188;;TI-Nspire BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-189;;HP 2000 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-190;;HP 71B BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-191;;HP 75 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-192;;HP 85 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-193;;HP 9830 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-194;;BBC BASIC II;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-195;;BBC BASIC V;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-196;;BBC BASIC for Windows;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-197;;BBC BASIC for SDL 2.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-198;;BBC BASIC (Z80);Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-199;;BBC BASIC (6502);Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-200;;BBC BASIC (ARM);Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-201;;BBC BASIC (x86);Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-202;;BBC BASIC (68000);Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-203;;BASIC-PLUS-2;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-204;;DEC BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-205;;VAX BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-206;;AMOS BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-207;;AMOS Professional;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-208;;Blitz3D;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-209;;BlitzMax;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-210;;BlitzPlus;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-211;;DarkBASIC Professional;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-212;;Monkey X;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-213;;Cerberus X;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-214;;QB64;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-215;;QB64 Phoenix Edition;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-216;;QBJS;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-217;;PC-BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-218;;GW-BASIC 3.23;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-219;;QBasic 1.1;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-220;;FreeBASIC 1.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-221;;B4J;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-222;;B4i;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-223;;B4R;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-224;;OpenOffice Basic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-225;;LibreOffice Basic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-226;;PIC BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-227;;PICBASIC PRO;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-228;;Great Cow BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-229;;mikroBasic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-230;;Proton BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-231;;Swordfish BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-232;;MMBasic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-233;;PicoMite BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-234;;Annex WiFi RDS BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-235;;ESP8266 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-236;;BASIC Engine;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-237;;RFO BASIC!;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-238;;OliBasic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-239;;Mintoris Basic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-240;;BBC BASIC for Android;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-241;;Tiny BASIC Extended;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-242;;Palo Alto Tiny BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-243;;Pittman Tiny BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-244;;Tiny BASIC Plus;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-245;;BASIC-80;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-246;;BASIC-52;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-247;;Dragon BASIC (Dragon 32);Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-248;;Oric BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-249;;Sord BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-250;;Sharp BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-251;;Sharp MZ BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-252;;Sharp Pocket Computer BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-253;;Casio Pocket Computer BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-254;;Epson HX-20 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-255;;NEC N-BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-256;;NEC N88-BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-257;;NEC N88-BASIC(86);Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-258;;NEC N60-BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-259;;Fujitsu F-BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-260;;Hitachi BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-261;;Sanyo BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-262;;Panasonic BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-263;;Canon BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-264;;Sega SC-3000 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-265;;Mattel Aquarius BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-266;;Coleco Adam SmartBASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-267;;SmartBASIC 2.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-268;;BASIC XL;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-269;;BASIC XE;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-270;;Atari FastBasic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-271;;SMSQ/E SBasic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-272;;SAM Coupé BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-273;;Cambridge Z88 BBC BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-274;;ZX Spectrum Next BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-275;;SpecBAS;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-276;;SmileBASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-277;;Petit Computer BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-278;;FUZE BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-279;;FUZE4;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-280;;Small Basic Online;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-281;;Small Visual Basic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-282;;BASIC Anywhere Machine;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-283;;Brandy BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-284;;Matrix Brandy BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-285;;Gambas 2;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-286;;Gambas 3;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-287;;PureBasic 5;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-288;;PureBasic 6;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-289;;PowerBASIC for DOS;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-290;;PowerBASIC for Windows;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-291;;PowerBASIC Console Compiler;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-292;;PowerBASIC DLL Compiler;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-293;;Turbo Basic 1.0;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-294;;Turbo Basic 1.1;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-295;;ASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-296;;FirstBASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-297;;RapidQ;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-298;;RealBasic 5;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-299;;Liberty BASIC 4;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-300;;Just BASIC 1;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-301;;LB Booster;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-302;;HotBasic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-303;;Emergence BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-304;;IonicWind BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-305;;IBasic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-306;;IBasic Professional;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-307;;Basic4GL Mobile;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-308;;Q7Basic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-309;;VB-compatible Basic (Mono);Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-310;;NS Basic/AppStudio;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-311;;NS Basic/Palm;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-312;;NS Basic/CE;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-313;;NS Basic/Newton;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-314;;VBScript 5.8;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-315;;VBA 6;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-316;;VBA 7;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-317;;VBA 7.1;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-318;;LotusScript;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-319;;Pick BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-320;;UniBasic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-321;;UniVerse BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-322;;UniData BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-323;;jBASE BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-324;;Reality DataBasic;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-325;;D3 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-326;;OpenQM BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-327;;MultiValue BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-328;;BBx;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-329;;BBj;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-330;;PRO/5;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-331;;Visual PRO/5;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-332;;ProvideX;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-333;;PxPlus;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-334;;Business BASIC (MAI);Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-335;;Wang BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-336;;Wang 2200 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-337;;Wang BASIC-2;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-338;;IBM 5100 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-339;;IBM 5110 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-340;;IBM 5120 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-341;;IBM System/23 BASIC;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-342;;IBM BASIC Compiler;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-343;;HP BASIC/WS;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-344;;HP BASIC 6.2;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+BAS-345;;HP BASIC 7;Versión / dialecto / implementación;Por verificar;BAS-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes

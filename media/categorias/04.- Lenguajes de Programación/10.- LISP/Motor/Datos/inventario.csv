@@ -1,0 +1,230 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+LSP-001;;Basic PDP-1 Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1963
+LSP-002;;LISP 2;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1963
+LSP-003;;ByteLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1965
+LSP-004;;Interlisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1966
+LSP-005;;Maclisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1966, 1990
+LSP-006;;BBN LISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1960, 1967, 1990
+LSP-007;;LISP A;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1968
+LSP-008;;Franz Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1970, 1985, 1990
+LSP-009;;META/LISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1970
+LSP-010;;RLISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1970
+LSP-011;;Scheme;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1970, 1990
+LSP-012;;MLISP2;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1972
+LSP-013;;CLISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1973, 1990
+LSP-014;;MAGMA-Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1973
+LSP-015;;Lisp Machine Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1974, 1975
+LSP-016;;MLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1975, 1990
+LSP-017;;ZetaLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1978, 1990
+LSP-018;;CMU Common Lisp;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1979, 1980
+LSP-019;;Standard Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1979
+LSP-020;;Le Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980, 1984, 1990
+LSP-021;;LOGLISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980
+LSP-022;;MODLISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980
+LSP-023;;Portable Standard Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980, 1990
+LSP-024;;Scheme Scribe;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980, 1990
+LSP-025;;Spice Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1980, 1990
+LSP-026;;Interlisp-VAX;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1981
+LSP-027;;Mocklisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1981, 1990
+LSP-028;;MultiLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1981, 1990
+LSP-029;;2Lisp (extensión paralela de Lisp);LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1982
+LSP-030;;3-LISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1982
+LSP-031;;Atari LOGO - Atari;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983
+LSP-032;;IBM Logo;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983
+LSP-033;;Lisp Object-Oriented Programming System;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983
+LSP-034;;ObjVlisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983, 1984
+LSP-035;;rapidgen-rpl;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1983
+LSP-036;;Chez Scheme;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1984, 1994
+LSP-037;;Common Lisp;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1984, 1990
+LSP-038;;Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1958, 1984
+LSP-039;;Macintosh Common Lisp;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1984, 1990
+LSP-040;;Acornsoft Logo;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985
+LSP-041;;Emacs Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985, 1987, 1990
+LSP-042;;EuLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985, 1989
+LSP-043;;Oaklisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1985, 1986
+LSP-044;;3D Logo;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986
+LSP-045;;Allegro Common Lisp;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986, 1990
+LSP-046;;AutoLISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986, 1990
+LSP-047;;Connection Machine LISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986
+LSP-048;;EusLisp Robot Programming Language;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986, 1990
+LSP-049;;MIT/GNU Scheme;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986, 1990
+LSP-050;;Object Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986, 1990
+LSP-051;;PaiLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1986
+LSP-052;;GNU Common Lisp;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1987, 1990
+LSP-053;;Lisptalk;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988
+LSP-054;;NU-Prolog;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988
+LSP-055;;OpenLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988, 1990
+LSP-056;;PicoLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988, 1990
+LSP-057;;QLISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988
+LSP-058;;RefLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1988
+LSP-059;;Cadence SKILL;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1989, 1990
+LSP-060;;Common Lisp Music;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1989, 1990
+LSP-061;;LispWorks;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1989, 1990
+LSP-062;;Apple Dylan;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-063;;Arc - Lenguaje general;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-064;;Atari LOGO;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-065;;Atari LOGO - Lenguaje general;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-066;;Avalon/Common LISP;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-067;;Chibi Scheme;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2013
+LSP-068;;ClojureScript;Clojure;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2011
+LSP-069;;Cyclone;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2001
+LSP-070;;Dylan - Apple;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-071;;Dylan.NET;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-072;;Fennel;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2016
+LSP-073;;Gambit;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-074;;Game Oriented Assembly Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1993, 1995
+LSP-075;;GNU Guile (GNU Ubiquitous Intelligent Language for Extensions);LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-076;;GOAL - Lenguaje general;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-077;;IronLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2007
+LSP-078;;IronScheme;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2007
+LSP-079;;ISLISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2007
+LSP-080;;LFE;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2008
+LSP-081;;Logo - Lenguaje general;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-082;;LogScheme;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-083;;Lush;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1995
+LSP-084;;NewLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1991
+LSP-085;;Otus Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2013
+LSP-086;;PL/Scheme;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2000
+LSP-087;;Racket;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 1994
+LSP-088;;Shen;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2011
+LSP-089;;Swift LispKit;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990, 2020
+LSP-090;;Visual LISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1990
+LSP-091;;M-LISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1991
+LSP-092;;ConstraintLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1992
+LSP-093;;GNU Guile;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1992
+LSP-094;;Butterfly Common LISP;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1993
+LSP-095;;Guile;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1993
+LSP-096;;Apple Dylan - Apple;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1995
+LSP-097;;ARC processor;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1995
+LSP-098;;Bigloo;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1995
+LSP-099;;Corman Common Lisp;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1995
+LSP-100;;Hyperlisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1995
+LSP-101;;klisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1995
+LSP-102;;Low Level Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1995
+LSP-103;;readable-lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1995
+LSP-104;;BaLinda Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1996
+LSP-105;;Kawa;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1996, 1998
+LSP-106;;TinyScheme;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1997
+LSP-107;;Gauche;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1998
+LSP-108;;Steel Bank Common Lisp;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1999
+LSP-109;;Arc - Paul Graham;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2001
+LSP-110;;Scieneer Common Lisp;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2002
+LSP-111;;Scsh;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2002
+LSP-112;;Clojure;Clojure;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2007
+LSP-113;;Ikarus;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2007
+LSP-114;;SISC;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2007
+LSP-115;;Armed Bear Common Lisp;Common Lisp;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2008
+LSP-116;;edgelisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2008
+LSP-117;;femtolisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2008
+LSP-118;;LispMe;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2008
+LSP-119;;wescheme;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2009
+LSP-120;;lispyscript;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2012
+LSP-121;;chicken-lang;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2013
+LSP-122;;chrysaLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2015
+LSP-123;;Gerbil Scheme;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2016
+LSP-124;;ulisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2016
+LSP-125;;Larceny;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2017
+LSP-126;;LIPS;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2018
+LSP-127;;dreamlisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2019
+LSP-128;;kilo-lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2019
+LSP-129;;Datalisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2020
+LSP-130;;Scheme 2-D;Scheme / Racket;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2021
+LSP-131;;Simple Stackless Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 2022
+LSP-132;;Arc Assembly (sistema precursor de traducción mnemónica desarrollado para la computadora analítica ARC de Kathleen Booth);LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1947
+LSP-133;;Birkbeck Assembler (implementación ejecutable del código mnemónico de Kathleen Booth para automatizar la carga de software en la máquina ARC);LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1949
+LSP-134;;Birkbeck Assembler - Bajo nivel / Ensamblador  (entorno de traducción directo que convierte los mnemónicos escritos a comandos nativos de la CPU ARC);LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1949
+LSP-135;;LISP 1.5;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1959
+LSP-136;;CGOL;LISP / dialecto por clasificar;Por verificar;LSP-CORE;MASTER;Pendiente verificación;MASTER V2;Años originales: 1960
+LSP-137;;Lisp 1;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-138;;Common Lisp ANSI;Common Lisp;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-139;;Scheme R5RS;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-140;;Scheme R6RS;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-141;;Scheme R7RS-small;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-142;;PLT Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-143;;MzScheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-144;;MrEd;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-145;;CHICKEN Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-146;;Gambit Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-147;;RScheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-148;;STklos;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-149;;STk;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-150;;s7 Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-151;;Ribbit Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-152;;BiwaScheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-153;;Cyclone Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-154;;LIPS Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-155;;Nu Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-156;;Qi Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-157;;TXR Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-158;;Arc;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-159;;Hy;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-160;;Janet;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-161;;Carp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-162;;Bel;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-163;;Dylan;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-164;;SKILL;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-165;;XEmacs Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-166;;XLISP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-167;;XLISP-STAT;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-168;;Embeddable Common Lisp;Common Lisp;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-169;;CLASP;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-170;;Clozure CL;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-171;;Austin Kyoto Common Lisp;Common Lisp;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-172;;Kyoto Common Lisp;Common Lisp;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-173;;LispKit Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-174;;Lisp 1.6;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-175;;Lisp 370;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-176;;Lisp/360;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-177;;Lisp/VM;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-178;;Interlisp-D;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-179;;Interlisp-10;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-180;;Interlisp-65;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-181;;NIL Lisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-182;;T Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-183;;T3;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-184;;Scheme 48;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-185;;Scheme 84;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-186;;Scheme 9 from Empty Space;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-187;;Schemik;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-188;;Ypsilon Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-189;;Sagittarius Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-190;;Picrin;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-191;;Husk Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-192;;Foment;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-193;;Digamma;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-194;;SigScheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-195;;Ksi Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-196;;Vicare Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-197;;Petite Chez Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-198;;Mosh Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-199;;Typed Racket;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-200;;Rhombus;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-201;;Lazy Racket;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-202;;Swindle;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-203;;FrTime;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-204;;Rosette;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-205;;Hackett;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-206;;Pollen;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-207;;Scribble;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-208;;ClojureCLR;Clojure;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-209;;ClojureDart;Clojure;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-210;;Babashka;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-211;;SCI;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-212;;Jank;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-213;;Ferret;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-214;;Pixie;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-215;;Basilisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-216;;Lumo;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-217;;Planck;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-218;;LispBM;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-219;;miniPicoLisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-220;;LispE;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-221;;Parenscript;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-222;;Wisp;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-223;;Sibilant;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-224;;MAL (Make a Lisp);LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-225;;Lambdatalk;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-226;;Elk Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-227;;SIOD;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-228;;Mini-Scheme;Scheme / Racket;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes
+LSP-229;;Lisp500;LISP / dialecto por clasificar;Por verificar;LSP-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Identidad, fecha y tipo pendientes

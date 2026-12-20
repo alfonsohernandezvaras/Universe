@@ -1,0 +1,11 @@
+{
+  "id": "AUTO-007",
+  "categoria_id": "05",
+  "motor": "M05-04",
+  "entorno": "M05-04",
+  "renderizador": "M05-04",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Atlas",
+  "dependencias_candidatas": []
+}

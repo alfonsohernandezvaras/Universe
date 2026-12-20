@@ -1,0 +1,12 @@
+{
+  "id": "LSP-172",
+  "categoria_id": "10",
+  "motor": "LSP-CORE",
+  "entorno": "LSP-CORE",
+  "renderizador": "LSP-CORE",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Common Lisp",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

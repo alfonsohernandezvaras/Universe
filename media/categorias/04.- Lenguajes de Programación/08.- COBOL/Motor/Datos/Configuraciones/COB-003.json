@@ -1,0 +1,11 @@
+{
+  "id": "COB-003",
+  "categoria_id": "08",
+  "motor": "COB-CORE",
+  "entorno": "COB-CORE",
+  "renderizador": "COB-CORE",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

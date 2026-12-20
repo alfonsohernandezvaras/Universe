@@ -1,0 +1,4 @@
+﻿Motor;Editor propuesto;Salida;Estado
+BAS-CORE;Editor BASIC clásico;Fuente / tokens;Propuesto
+BAS-VB;IDE formularios y eventos;Proyecto / binario según compilador;Propuesto
+BAS-NET;Editor .NET;Fuente / ensamblado .NET;Propuesto

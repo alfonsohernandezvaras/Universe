@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "categoria_id": "04",
+  "nombre": "Microcode",
+  "cards": 18,
+  "motores_candidatos": 3,
+  "csv_delimitador": ";",
+  "csv_codificacion": "UTF-8 con BOM",
+  "fuente_original": "04.- Microcode.xlsx",
+  "fuente_sha256": "7e812a5851be6d3297e2909cce735e0b247ec55d5462f50e5930089bb440c62f",
+  "estado": "infraestructura_propuesta",
+  "rutas_relativas_a": "categoria",
+  "nota": "18 entradas candidatas, no 18 lenguajes confirmados. Dependencias son propuestas por plataforma y no equivalencias de microcodigo/ISA."
+}

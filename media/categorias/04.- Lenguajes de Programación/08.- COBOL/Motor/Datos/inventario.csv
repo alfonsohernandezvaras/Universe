@@ -1,0 +1,35 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+COB-001;1959;COBOL;Base;Por verificar;COB-CORE;MASTER;Pendiente verificación;MASTER V2;"Fecha propuesta; conservar fechas originales"
+COB-002;1980;MCOBOL;Implementación;Por verificar;COB-CORE;MASTER;Pendiente verificación;MASTER V2;"Fecha propuesta; conservar fechas originales"
+COB-003;1987;ACUCOBOL;Dialecto comercial;Por verificar;COB-CORE;MASTER;Pendiente verificación;MASTER V2;"Fecha propuesta; conservar fechas originales"
+COB-004;2002;COBOL.NET;Dialecto .NET;Por verificar;COB-CORE;MASTER;Pendiente verificación;MASTER V2;"Fecha propuesta; conservar fechas originales"
+COB-005;1999;CobolScript;Dialecto scripting;Por verificar;COB-CORE;MASTER;Pendiente verificación;MASTER V2;"Fecha propuesta; conservar fechas originales"
+COB-006;1990;Delta COBOL;Dialecto;Por verificar;COB-CORE;MASTER;Pendiente verificación;MASTER V2;"Fecha propuesta; conservar fechas originales"
+COB-007;2001;GnuCOBOL;Implementación;Por verificar;COB-CORE;MASTER;Pendiente verificación;MASTER V2;"Fecha propuesta; conservar fechas originales"
+COB-008;2015;typecobol;Extensión;Por verificar;COB-CORE;MASTER;Pendiente verificación;MASTER V2;"Fecha propuesta; conservar fechas originales"
+COB-009;1960;COBOL-60;Estándar histórico;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-010;1961;COBOL-61;Estándar histórico;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-011;1965;COBOL-65;Estándar histórico;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-012;1968;COBOL-68;Estándar ANSI;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-013;1974;COBOL-74;Estándar ANSI;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-014;1985;COBOL-85;Estándar ANSI;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-015;2002;COBOL 2002;Estándar ISO;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-016;2014;COBOL 2014;Estándar ISO;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-017;2023;COBOL 2023;Estándar ISO;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-018;;IBM Enterprise COBOL;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-019;;IBM VS COBOL II;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-020;;IBM OS/VS COBOL;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-021;;IBM ILE COBOL;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-022;;Micro Focus Visual COBOL;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-023;;Micro Focus Server Express;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-024;;RM/COBOL;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-025;;Fujitsu NetCOBOL;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-026;;Fujitsu COBOL;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-027;;Unisys COBOL;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-028;;DEC COBOL;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-029;;HP COBOL;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-030;;COBOL-IT;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-031;;COBOL/2;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-032;;COBOL for GCC;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-033;;COBOL-80;Implementación;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada
+COB-034;;COBOL-85 Report Writer;Extensión;Por verificar;COB-CORE;Candidato nuevo;Pendiente verificación;"Conocimiento histórico; sin fuente consultada";Fecha vacía si no confirmada

@@ -1,0 +1,8 @@
+DELTA 7 - FORTRAN R01
+Cinco CSV conservan los valores y cabeceras del Excel. UTF-8 con BOM, delimitador punto y coma.
+23 nuevos hallazgos ya incluidos en INVENTARIO. El Excel original conserva las nueve hojas.
+M06-01: FORTRAN estandar por version; M06-02: dialectos y extensiones.
+No asumir compatibilidad entre versiones o dialectos; no clasificar todos los registros como estandares independientes.
+Soporte por verificar en los 44 registros. Vinculo VAX con Assembly propuesto por nombre, no implementado.
+Identidad: categoria 06 + ID del inventario; parametros tecnicos pendientes sin inventar valores.
+Conserva los archivos existentes. Anade .gitkeep a carpetas vacias; no ejecuta commit ni push.

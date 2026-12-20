@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "categoria_id": "05",
+  "nombre": "Autocode",
+  "cards": 12,
+  "motores_candidatos": 4,
+  "csv_delimitador": ";",
+  "csv_codificacion": "UTF-8 con BOM",
+  "fuente_original": "05.- Autocode.xlsx",
+  "fuente_sha256": "efca79e336dd54e1aae593d751b0cc7da7aa55a694d127614970b58f6edec647",
+  "estado": "infraestructura_propuesta",
+  "rutas_relativas_a": "categoria",
+  "nota": "12 registros candidatos. Los motores no implican compatibilidad entre dialectos. Los enlaces a Machine Code son candidatos por plataforma, no dependencias implementadas. No asumir genealogia entre Autocode britanico e IBM Autocoder."
+}

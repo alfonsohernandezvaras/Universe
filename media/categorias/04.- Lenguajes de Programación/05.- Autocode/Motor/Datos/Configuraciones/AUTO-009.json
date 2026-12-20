@@ -1,0 +1,19 @@
+{
+  "id": "AUTO-009",
+  "categoria_id": "05",
+  "motor": "M05-02",
+  "entorno": "M05-02",
+  "renderizador": "M05-02",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "IBM 1401",
+  "dependencias_candidatas": [
+    {
+      "categoria": "02.- Machine Code",
+      "id": "MC-021",
+      "motor": "IBM 1401",
+      "relacion": "IBM 1401: candidato por plataforma, validar codificacion y compatibilidad del binario",
+      "estado": "pendiente_validacion"
+    }
+  ]
+}

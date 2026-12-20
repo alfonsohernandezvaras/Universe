@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "categoria_id": "08",
+  "nombre": "COBOL",
+  "cards": 34,
+  "motores_candidatos": 1,
+  "csv_delimitador": ";",
+  "csv_codificacion": "UTF-8 con BOM",
+  "fuente_original": "08.- COBOL.xlsx",
+  "fuente_sha256": "74f7a51b35230c8fb879759e1c255eb5b5b0b849edab156729830e49fd2ed827",
+  "estado": "infraestructura_propuesta",
+  "rutas_relativas_a": "categoria",
+  "nota": "34 registros candidatos. COB-CORE: parser comun y adaptadores de dialecto propuestos; cada card tiene configuracion independiente. No asumir compatibilidad entre versiones, dialectos ni implementaciones. Soportes por verificar; dependencias externas sin asignar. Las barras de los nombres se sustituyen por guiones solo en rutas Windows; los originales se conservan en inventario."
+}

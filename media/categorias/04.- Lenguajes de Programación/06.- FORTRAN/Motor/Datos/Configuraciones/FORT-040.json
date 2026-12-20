@@ -1,0 +1,11 @@
+{
+  "id": "FORT-040",
+  "categoria_id": "06",
+  "motor": "M06-02",
+  "entorno": "M06-02",
+  "renderizador": "M06-02",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ALG-020",
+  "categoria_id": "07",
+  "motor": "M07-02",
+  "entorno": "M07-02",
+  "renderizador": "M07-02",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "MC-0008",
+  "categoria_id": "04",
+  "motor": "MC01",
+  "entorno": "MC01",
+  "renderizador": "MC01",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "VAX-11/780",
+  "dependencias_candidatas": [
+    {
+      "categoria": "03.- Assembly",
+      "id": "ASM-034",
+      "motor": "VAX",
+      "relacion": "Familia VAX; variante 11/780 pendiente",
+      "estado": "pendiente_validacion"
+    }
+  ]
+}

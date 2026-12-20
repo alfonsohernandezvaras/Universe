@@ -1,0 +1,45 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+FORT-001;1962;FORTRAN IV;Estándar / histórico;Por verificar;M06-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1962
+FORT-002;1963;FORTRAN CEP;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1963
+FORT-003;1966;WATFOR;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1966
+FORT-004;1968;WATFIV;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1968, 1990
+FORT-005;1973;Mortran;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1973, 1990
+FORT-006;1975;DAP FORTRAN;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1957, 1975, 1990
+FORT-007;1976;RATFOR;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1976, 1990
+FORT-008;1977;FORTRAN 77;Estándar / histórico;Por verificar;M06-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1977
+FORT-009;1984;Cedar Fortran;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1984
+FORT-010;1985;EFL - Academia;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1985
+FORT-011;1989;coarray Fortran;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1989
+FORT-012;1990;Fortran 90;Estándar / histórico;Por verificar;M06-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1990
+FORT-013;1991;Fortran D;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1991
+FORT-014;1992;Fortran M;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1992
+FORT-015;1992;High Performance Fortran;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1992
+FORT-016;1992;Pfortran;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1992
+FORT-017;1992;Vienna Fortran;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1992
+FORT-018;1956;FORTRANSIT;Dialecto / extensión / implementación;Por verificar;M06-02;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1956
+FORT-019;1957;Fortran;Estándar / histórico;Por verificar;M06-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1957
+FORT-020;1958;FORTRAN II;Estándar / histórico;Por verificar;M06-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1958
+FORT-021;1958;FORTRAN III;Estándar / histórico;Por verificar;M06-01;MASTER;Pendiente de verificación;MASTER V2;Fechas originales: 1958
+FORT-022;1966;FORTRAN 66;Estándar / histórico;Por verificar;M06-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-023;1997;Fortran 95;Estándar / histórico;Por verificar;M06-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-024;2004;Fortran 2003;Estándar / histórico;Por verificar;M06-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-025;2010;Fortran 2008;Estándar / histórico;Por verificar;M06-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-026;2018;Fortran 2018;Estándar / histórico;Por verificar;M06-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-027;2023;Fortran 2023;Estándar / histórico;Por verificar;M06-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-028;;FORTRAN 10;Estándar / histórico;Por verificar;M06-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-029;;FORTRAN 20;Estándar / histórico;Por verificar;M06-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-030;;FORTRAN V;Estándar / histórico;Por verificar;M06-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-031;;FORTRAN H;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-032;;FORTRAN G;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-033;;SFTRAN;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-034;;SFTRAN3;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-035;;F (Fortran subset);Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-036;;ELF90;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-037;;FLECS;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-038;;VAX FORTRAN;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-039;;Microsoft FORTRAN;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-040;;Lahey Fortran;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-041;;Cray Fortran;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-042;;CUDA Fortran;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-043;;FORTRAN Plus;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"
+FORT-044;;FORTRAN IV-PLUS;Dialecto / extensión / implementación;Por verificar;M06-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";"Candidato histórico; fecha y naturaleza por verificar"

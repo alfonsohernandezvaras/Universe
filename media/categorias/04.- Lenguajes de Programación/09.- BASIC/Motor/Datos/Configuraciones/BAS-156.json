@@ -1,0 +1,13 @@
+{
+  "id": "BAS-156",
+  "categoria_id": "09",
+  "motor": "BAS-CORE",
+  "entorno": "BAS-CORE",
+  "renderizador": "BAS-CORE",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": [],
+  "adaptador_candidato": "BAS-VB",
+  "entorno_adaptador_candidato": "BAS-VB"
+}

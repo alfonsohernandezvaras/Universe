@@ -1,0 +1,8 @@
+DELTA 7 - ALGOL R01
+Cinco CSV conservan los valores y cabeceras del Excel. UTF-8 con BOM, delimitador punto y coma.
+14 nuevos hallazgos ya incluidos en INVENTARIO. El Excel original conserva las nueve hojas.
+M07-01: ALGOL 58/60/68; evaluar motores separados. M07-02: dialectos y derivados.
+No asumir compatibilidad entre versiones o dialectos; no clasificar todos los registros como estandares independientes.
+Soporte por verificar en los 32 registros. No asignar dependencias externas sin evidencia.
+Identidad: categoria 07 + ID del inventario; parametros tecnicos pendientes sin inventar valores.
+Conserva los archivos existentes. Anade .gitkeep a carpetas vacias; no ejecuta commit ni push.

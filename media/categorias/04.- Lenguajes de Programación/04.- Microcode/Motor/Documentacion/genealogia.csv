@@ -1,0 +1,3 @@
+﻿Origen;Destino;Relación;Fuente
+Microcode;MIC-1 MAL;Concepto a lenguaje educativo;Pendiente
+MIC-1 MAL;Racket MIC-1 MAL;Implementación relacionada;https://docs.racket-lang.org/mic1/

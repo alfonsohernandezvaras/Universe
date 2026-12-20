@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "categoria_id": "10",
+  "nombre": "LISP",
+  "cards": 229,
+  "motores_candidatos": 1,
+  "csv_delimitador": ";",
+  "csv_codificacion": "UTF-8 con BOM",
+  "fuente_original": "10.- LISP.xlsx",
+  "fuente_sha256": "84885b3e1c7f17718982ee620f19f84ee47d8e1294c26f285746e6e5f81c87da",
+  "estado": "infraestructura_propuesta",
+  "rutas_relativas_a": "categoria",
+  "nota": "229 registros candidatos, todos asignados a LSP-CORE en el Excel. Los perfiles semanticos se conservan como subfamilias del inventario: Lisp, Scheme/Racket, Common Lisp y Clojure. Tres registros ARC/Birkbeck requieren revision de clasificacion; no se eliminan ni se presume que LSP-CORE los ejecuta. Rutas Windows normalizadas; tres alias cortos documentados por longitud. Soportes por verificar.",
+  "registros_revision_clasificacion": [
+    "LSP-132",
+    "LSP-133",
+    "LSP-134"
+  ]
+}

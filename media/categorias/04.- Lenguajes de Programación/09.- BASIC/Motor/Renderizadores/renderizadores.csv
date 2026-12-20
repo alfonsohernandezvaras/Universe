@@ -1,0 +1,4 @@
+﻿ID;Motor;Alcance propuesto;Estado
+BAS-CORE;BAS-CORE;"Editor BASIC clasico; terminal y salida segun dialecto";Propuesto
+BAS-VB;BAS-VB;"IDE de formularios y eventos; salida segun compilador";Propuesto
+BAS-NET;BAS-NET;Editor .NET y salida segun entorno objetivo;Propuesto

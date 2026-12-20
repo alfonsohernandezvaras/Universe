@@ -1,0 +1,26 @@
+{
+  "id": "MC-0017",
+  "categoria_id": "04",
+  "motor": "MC01",
+  "entorno": "MC01",
+  "renderizador": "MC01",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "68000",
+  "dependencias_candidatas": [
+    {
+      "categoria": "02.- Machine Code",
+      "id": "MC-035",
+      "motor": "Motorola 68000",
+      "relacion": "Misma plataforma nominada; micro/nanocodigo pendiente",
+      "estado": "pendiente_validacion"
+    },
+    {
+      "categoria": "03.- Assembly",
+      "id": "ASM-018",
+      "motor": "68k",
+      "relacion": "Capa ensamblador de la familia 68k",
+      "estado": "pendiente_validacion"
+    }
+  ]
+}

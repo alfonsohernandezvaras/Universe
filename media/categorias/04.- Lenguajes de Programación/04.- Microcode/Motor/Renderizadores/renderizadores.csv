@@ -1,0 +1,4 @@
+﻿ID;Motor;Alcance propuesto;Estado
+MC01;MC01;Unidad de control, ROM, registros y senales;Propuesto
+MC02;MC02;Secuenciador bit-slice y palabras de control;Propuesto
+MC03;MC03;Estado MIC, memoria de control y datapath;Propuesto

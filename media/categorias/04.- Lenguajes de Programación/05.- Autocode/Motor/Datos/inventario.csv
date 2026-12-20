@@ -1,0 +1,13 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+AUTO-001;1952;Glennie Autocode;Manchester;Manchester Mark 1;M05-01;MASTER;Pendiente de verificación;MASTER V2;"Año original 1950; propuesta 1952"
+AUTO-002;1954;Mark 1 Autocode (Brooker);Manchester;Manchester Mark 1;M05-01;MASTER;Pendiente de verificación;MASTER V2;Autocode genérico: identificación provisional
+AUTO-003;1955;IBM AUTOCODER;IBM;IBM 702/705;M05-02;MASTER;Pendiente de verificación;MASTER V2;No asumir genealogía británica
+AUTO-004;1958;IBM AUTOCODER II;IBM;IBM;M05-02;MASTER;Pendiente de verificación;MASTER V2;Versión y plataforma pendientes
+AUTO-005;1958;IBM AUTOCODER III;IBM;IBM;M05-02;MASTER;Pendiente de verificación;MASTER V2;Versión y plataforma pendientes
+AUTO-006;1959;Pegasus Autocode;Ferranti;Ferranti Pegasus;M05-03;MASTER;Pendiente de verificación;MASTER V2;Fecha original
+AUTO-007;1960;Atlas Autocode;Manchester;Atlas;M05-04;MASTER;Pendiente de verificación;MASTER V2;Fechas originales 1960, 1964, 1965
+AUTO-008;1958;Mercury Autocode;Manchester;Ferranti Mercury;M05-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";No equiparar sin evidencia a Mercury Programming System
+AUTO-009;;IBM 1401 Autocoder;IBM;IBM 1401;M05-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";Implementación específica
+AUTO-010;;IBM 1410 Autocoder;IBM;IBM 1410;M05-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";Implementación específica
+AUTO-011;;IBM 7070 Autocoder;IBM;IBM 7070;M05-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";Implementación específica
+AUTO-012;;IBM 7080 Autocoder;IBM;IBM 7080;M05-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; fuente pendiente";Implementación específica

@@ -1,0 +1,20 @@
+{
+  "id": "LSP-134",
+  "categoria_id": "10",
+  "motor": "LSP-CORE",
+  "entorno": "LSP-CORE",
+  "renderizador": "LSP-CORE",
+  "estado": "revisar_clasificacion",
+  "subfamilia_inventario": "LISP / dialecto por clasificar",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": [
+    {
+      "categoria": "03.- Assembly",
+      "id": "ASM-001",
+      "motor": "ARC",
+      "relacion": "Posible registro fuera de familia o duplicado; revisar ASM-001. No es una dependencia de ejecucion.",
+      "estado": "revisar_clasificacion"
+    }
+  ]
+}

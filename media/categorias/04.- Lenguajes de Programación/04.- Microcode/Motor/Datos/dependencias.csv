@@ -1,0 +1,26 @@
+﻿id_microcode;motor_microcode;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+MC-0001;MC01;Unidad de control;;;;;sin_vinculo_propuesto
+MC-0002;MC01;EDSAC 2;;;;;sin_vinculo_propuesto
+MC-0003;MC01;System/360;02.- Machine Code;MC-023;IBM System-360;"Familia System/360; modelo y control por verificar";pendiente_validacion
+MC-0003;MC01;System/360;03.- Assembly;ASM-010;IBM System-360;"Capa ISA; no equivale al microcodigo del modelo";pendiente_validacion
+MC-0004;MC01;360/30;02.- Machine Code;MC-023;IBM System-360;"Familia System/360; modelo y control por verificar";pendiente_validacion
+MC-0004;MC01;360/30;03.- Assembly;ASM-010;IBM System-360;"Capa ISA; no equivale al microcodigo del modelo";pendiente_validacion
+MC-0005;MC01;360/40;02.- Machine Code;MC-023;IBM System-360;"Familia System/360; modelo y control por verificar";pendiente_validacion
+MC-0005;MC01;360/40;03.- Assembly;ASM-010;IBM System-360;"Capa ISA; no equivale al microcodigo del modelo";pendiente_validacion
+MC-0006;MC01;360/50;02.- Machine Code;MC-023;IBM System-360;"Familia System/360; modelo y control por verificar";pendiente_validacion
+MC-0006;MC01;360/50;03.- Assembly;ASM-010;IBM System-360;"Capa ISA; no equivale al microcodigo del modelo";pendiente_validacion
+MC-0007;MC01;PDP-11/60;02.- Machine Code;MC-026;PDP-11;"Familia PDP-11; variante 11/60 pendiente";pendiente_validacion
+MC-0007;MC01;PDP-11/60;03.- Assembly;ASM-012;PDP-11;"Capa ensamblador PDP-11; variante pendiente";pendiente_validacion
+MC-0008;MC01;VAX-11/780;03.- Assembly;ASM-034;VAX;"Familia VAX; variante 11/780 pendiente";pendiente_validacion
+MC-0009;MC02;Am2900;;;;;sin_vinculo_propuesto
+MC-0010;MC02;Am2910;;;;;sin_vinculo_propuesto
+MC-0011;MC01;Alto;;;;;sin_vinculo_propuesto
+MC-0012;MC01;Dandelion;;;;;sin_vinculo_propuesto
+MC-0013;MC03;MIC-1;;;;;sin_vinculo_propuesto
+MC-0014;MC03;MIC-2;;;;;sin_vinculo_propuesto
+MC-0015;MC03;MIC-1;;;;;sin_vinculo_propuesto
+MC-0016;MC01;8086;02.- Machine Code;MC-034;Intel 8086;"Misma plataforma nominada; control interno pendiente";pendiente_validacion
+MC-0016;MC01;8086;03.- Assembly;ASM-013;x86;"Familia ISA; modo y dialecto pendientes";pendiente_validacion
+MC-0017;MC01;68000;02.- Machine Code;MC-035;Motorola 68000;"Misma plataforma nominada; micro/nanocodigo pendiente";pendiente_validacion
+MC-0017;MC01;68000;03.- Assembly;ASM-018;68k;Capa ensamblador de la familia 68k;pendiente_validacion
+MC-0018;MC01;HP 2100;;;;;sin_vinculo_propuesto

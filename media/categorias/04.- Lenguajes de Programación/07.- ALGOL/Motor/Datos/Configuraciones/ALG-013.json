@@ -1,0 +1,11 @@
+{
+  "id": "ALG-013",
+  "categoria_id": "07",
+  "motor": "M07-01",
+  "entorno": "M07-01",
+  "renderizador": "M07-01",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

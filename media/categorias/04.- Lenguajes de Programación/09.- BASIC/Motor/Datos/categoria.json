@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "categoria_id": "09",
+  "nombre": "BASIC",
+  "cards": 345,
+  "motores_candidatos": 3,
+  "csv_delimitador": ";",
+  "csv_codificacion": "UTF-8 con BOM",
+  "fuente_original": "09.- BASIC.xlsx",
+  "fuente_sha256": "4ac3a1da3ceb36de636de9df4cdf07617635d0b1b6badae458faf935f571c4e8",
+  "estado": "infraestructura_propuesta",
+  "rutas_relativas_a": "categoria",
+  "nota": "345 registros candidatos, todos asignados a BAS-CORE en el Excel. BAS-VB y BAS-NET existen como adaptadores propuestos. Se sugieren asociaciones adicionales para 6 registros VB y 12 registros .NET, sin alterar la asignacion original. No se garantiza compatibilidad. Soportes por verificar; dependencias externas sin asignar. Las barras se normalizan solo en rutas Windows.",
+  "adaptadores_candidatos": {
+    "BAS-VB": 6,
+    "BAS-NET": 12
+  }
+}

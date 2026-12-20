@@ -1,0 +1,12 @@
+{
+  "id": "LSP-120",
+  "categoria_id": "10",
+  "motor": "LSP-CORE",
+  "entorno": "LSP-CORE",
+  "renderizador": "LSP-CORE",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "LISP / dialecto por clasificar",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

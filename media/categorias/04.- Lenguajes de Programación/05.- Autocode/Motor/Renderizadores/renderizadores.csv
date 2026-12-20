@@ -1,0 +1,5 @@
+﻿ID;Motor;Alcance propuesto;Estado
+M05-01;M05-01;"Editor textual; estado y salida Manchester / Mercury";Propuesto
+M05-02;M05-02;"Editor textual; salida y estado de maquina IBM segun adaptador";Propuesto
+M05-03;M05-03;"Editor textual; salida y estado Pegasus";Propuesto
+M05-04;M05-04;"Editor textual; salida y estado Atlas";Propuesto

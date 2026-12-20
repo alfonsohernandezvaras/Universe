@@ -1,0 +1,4 @@
+﻿ID;Alcance;Estado
+BAS-CORE;Parser común y adaptadores de dialecto;Propuesto
+BAS-VB;Adaptador eventos y formularios;Propuesto
+BAS-NET;Adaptador CLR;Propuesto

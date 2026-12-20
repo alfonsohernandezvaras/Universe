@@ -1,0 +1,26 @@
+{
+  "id": "MC-0016",
+  "categoria_id": "04",
+  "motor": "MC01",
+  "entorno": "MC01",
+  "renderizador": "MC01",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "8086",
+  "dependencias_candidatas": [
+    {
+      "categoria": "02.- Machine Code",
+      "id": "MC-034",
+      "motor": "Intel 8086",
+      "relacion": "Misma plataforma nominada; control interno pendiente",
+      "estado": "pendiente_validacion"
+    },
+    {
+      "categoria": "03.- Assembly",
+      "id": "ASM-013",
+      "motor": "x86",
+      "relacion": "Familia ISA; modo y dialecto pendientes",
+      "estado": "pendiente_validacion"
+    }
+  ]
+}

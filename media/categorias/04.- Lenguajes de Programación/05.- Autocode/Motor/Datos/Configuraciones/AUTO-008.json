@@ -1,0 +1,11 @@
+{
+  "id": "AUTO-008",
+  "categoria_id": "05",
+  "motor": "M05-01",
+  "entorno": "M05-01",
+  "renderizador": "M05-01",
+  "estado": "pendiente_validacion",
+  "parametros": {},
+  "soporte": "Ferranti Mercury",
+  "dependencias_candidatas": []
+}
