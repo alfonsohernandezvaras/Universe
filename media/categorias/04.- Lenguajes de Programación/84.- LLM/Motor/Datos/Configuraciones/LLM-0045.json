@@ -1,0 +1,12 @@
+{
+  "id": "LLM-0045",
+  "categoria_id": "84",
+  "motor": "LLM-04",
+  "entorno": "LLM-04",
+  "renderizador": "LLM-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Biblioteca",
+  "parametros": {},
+  "soporte": "Adaptador local",
+  "dependencias_candidatas": []
+}

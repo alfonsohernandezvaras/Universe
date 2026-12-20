@@ -1,0 +1,12 @@
+{
+  "id": "MOD-019",
+  "categoria_id": "55",
+  "motor": "MOD-OPT",
+  "entorno": "MOD-OPT",
+  "renderizador": "MOD-OPT",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Modelica",
+  "parametros": {},
+  "soporte": "Extensión",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "MLP-0010",
+  "categoria_id": "74",
+  "motor": "MLP-02",
+  "entorno": "MLP-02",
+  "renderizador": "MLP-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Dialecto SQL",
+  "parametros": {},
+  "soporte": "SQL simplificado",
+  "dependencias_candidatas": []
+}

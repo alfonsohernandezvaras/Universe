@@ -1,0 +1,12 @@
+{
+  "id": "FUZ-0012",
+  "categoria_id": "77",
+  "motor": "FUZ-04",
+  "entorno": "FUZ-04",
+  "renderizador": "FUZ-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Dialecto SQL",
+  "parametros": {},
+  "soporte": "Consultas graduales",
+  "dependencias_candidatas": []
+}

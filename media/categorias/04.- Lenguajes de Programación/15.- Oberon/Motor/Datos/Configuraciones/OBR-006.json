@@ -1,0 +1,12 @@
+{
+  "id": "OBR-006",
+  "categoria_id": "15",
+  "motor": "M15-05",
+  "entorno": "M15-05",
+  "renderizador": "M15-05",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Zonnon",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

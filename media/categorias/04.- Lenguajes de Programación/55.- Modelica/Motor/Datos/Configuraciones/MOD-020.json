@@ -1,0 +1,12 @@
+{
+  "id": "MOD-020",
+  "categoria_id": "55",
+  "motor": "MOD-FMI",
+  "entorno": "MOD-FMI",
+  "renderizador": "MOD-FMI",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Modelica",
+  "parametros": {},
+  "soporte": "Formato de intercambio",
+  "dependencias_candidatas": []
+}

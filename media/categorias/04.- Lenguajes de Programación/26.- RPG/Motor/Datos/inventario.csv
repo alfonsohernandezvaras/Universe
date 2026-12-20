@@ -1,0 +1,14 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+RPG-001;1964;RPG II;RPG;Versión;RPG-VM;MASTER;Pendiente;"Estimado!87; Estimado!88; Estimado!136; milenio 1.87!85; milenio 1.87!86; milenio 1.87!134";Fecha original no verificada
+RPG-002;1968;RPG III;RPG;Versión;RPG-VM;MASTER;Pendiente;"Estimado!252; Estimado!711; Estimado!712; milenio 1.87!250";Fecha original no verificada
+RPG-003;1987;RPG/400;RPG;Dialecto;RPG-VM;MASTER;Pendiente;"Estimado!1517; Estimado!1518";Fecha original no verificada
+RPG-004;1990;RPG;RPG;Lenguaje;RPG-VM;MASTER;Pendiente;"Estimado!3057; Estimado!3058; Estimado!4283; milenio 1.86!99";"Fecha original no verificada; año candidato 1959"
+RPG-005;2000;RPG IV;RPG;Versión;RPG-VM;MASTER;Pendiente;"Estimado!6177; Estimado!6178";"Fecha original no verificada; año candidato 1994"
+RPG-006;;ILE RPG;RPG;Dialecto;RPG-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+RPG-007;;RPG/36;RPG;Dialecto;RPG-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+RPG-008;;RPG/38;RPG;Dialecto;RPG-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+RPG-009;;RPG/Free;RPG;Dialecto;RPG-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+RPG-010;;Fully free-form RPG;RPG;Dialecto;RPG-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+RPG-011;;Visual RPG;RPG;Implementación;RPG-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+RPG-012;;ASNA Visual RPG;RPG;Implementación;RPG-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+RPG-013;;IBM Rational Development Studio for i;RPG;Entorno;RPG-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación

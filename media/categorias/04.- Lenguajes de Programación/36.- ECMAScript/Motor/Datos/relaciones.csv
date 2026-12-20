@@ -1,0 +1,55 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+ECS-001;001;ActionScript;ECS-VM;ECS-VM;ECS-VM;001.- ActionScript;ActionScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-001.json;ECMAScript;pendiente_validacion
+ECS-002;002;CoffeeScript;ECS-VM;ECS-VM;ECS-VM;002.- CoffeeScript;CoffeeScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-002.json;ECMAScript;pendiente_validacion
+ECS-003;003;ECMAScript;ECS-VM;ECS-VM;ECS-VM;003.- ECMAScript;ECMAScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-003.json;ECMAScript;pendiente_validacion
+ECS-004;004;JavaScript for Automation;ECS-VM;ECS-VM;ECS-VM;004.- JavaScript for Automation;JavaScript for Automation.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-004.json;ECMAScript;pendiente_validacion
+ECS-005;005;JScript;ECS-VM;ECS-VM;ECS-VM;005.- JScript;JScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-005.json;ECMAScript;pendiente_validacion
+ECS-006;006;JScript .NET;ECS-VM;ECS-VM;ECS-VM;006.- JScript .NET;JScript .NET.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-006.json;ECMAScript;pendiente_validacion
+ECS-007;007;Literate CoffeeScript;ECS-VM;ECS-VM;ECS-VM;007.- Literate CoffeeScript;Literate CoffeeScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-007.json;ECMAScript;pendiente_validacion
+ECS-008;008;LiveScript;ECS-VM;ECS-VM;ECS-VM;008.- LiveScript;LiveScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-008.json;ECMAScript;pendiente_validacion
+ECS-009;009;Qt Script;ECS-VM;ECS-VM;ECS-VM;009.- Qt Script;Qt Script.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-009.json;ECMAScript;pendiente_validacion
+ECS-010;010;JavaScript;ECS-VM;ECS-VM;ECS-VM;010.- JavaScript;JavaScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-010.json;ECMAScript;pendiente_validacion
+ECS-011;011;JS++;ECS-VM;ECS-VM;ECS-VM;011.- JS++;JS++.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-011.json;ECMAScript;pendiente_validacion
+ECS-012;012;TypeScript;ECS-VM;ECS-VM;ECS-VM;012.- TypeScript;TypeScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-012.json;ECMAScript;pendiente_validacion
+ECS-013;013;Static Typescript;ECS-VM;ECS-VM;ECS-VM;013.- Static Typescript;Static Typescript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-013.json;ECMAScript;pendiente_validacion
+ECS-014;014;ECMAScript 1;ECS-VM;ECS-VM;ECS-VM;014.- ECMAScript 1;ECMAScript 1.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-014.json;ECMAScript;pendiente_validacion
+ECS-015;015;ECMAScript 2;ECS-VM;ECS-VM;ECS-VM;015.- ECMAScript 2;ECMAScript 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-015.json;ECMAScript;pendiente_validacion
+ECS-016;016;ECMAScript 3;ECS-VM;ECS-VM;ECS-VM;016.- ECMAScript 3;ECMAScript 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-016.json;ECMAScript;pendiente_validacion
+ECS-017;017;ECMAScript 5;ECS-VM;ECS-VM;ECS-VM;017.- ECMAScript 5;ECMAScript 5.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-017.json;ECMAScript;pendiente_validacion
+ECS-018;018;ECMAScript 5.1;ECS-VM;ECS-VM;ECS-VM;018.- ECMAScript 5.1;ECMAScript 5.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-018.json;ECMAScript;pendiente_validacion
+ECS-019;019;ECMAScript 2015;ECS-VM;ECS-VM;ECS-VM;019.- ECMAScript 2015;ECMAScript 2015.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-019.json;ECMAScript;pendiente_validacion
+ECS-020;020;ECMAScript 2016;ECS-VM;ECS-VM;ECS-VM;020.- ECMAScript 2016;ECMAScript 2016.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-020.json;ECMAScript;pendiente_validacion
+ECS-021;021;ECMAScript 2017;ECS-VM;ECS-VM;ECS-VM;021.- ECMAScript 2017;ECMAScript 2017.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-021.json;ECMAScript;pendiente_validacion
+ECS-022;022;ECMAScript 2018;ECS-VM;ECS-VM;ECS-VM;022.- ECMAScript 2018;ECMAScript 2018.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-022.json;ECMAScript;pendiente_validacion
+ECS-023;023;ECMAScript 2019;ECS-VM;ECS-VM;ECS-VM;023.- ECMAScript 2019;ECMAScript 2019.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-023.json;ECMAScript;pendiente_validacion
+ECS-024;024;ECMAScript 2020;ECS-VM;ECS-VM;ECS-VM;024.- ECMAScript 2020;ECMAScript 2020.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-024.json;ECMAScript;pendiente_validacion
+ECS-025;025;ECMAScript 2021;ECS-VM;ECS-VM;ECS-VM;025.- ECMAScript 2021;ECMAScript 2021.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-025.json;ECMAScript;pendiente_validacion
+ECS-026;026;ECMAScript 2022;ECS-VM;ECS-VM;ECS-VM;026.- ECMAScript 2022;ECMAScript 2022.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-026.json;ECMAScript;pendiente_validacion
+ECS-027;027;ECMAScript 2023;ECS-VM;ECS-VM;ECS-VM;027.- ECMAScript 2023;ECMAScript 2023.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-027.json;ECMAScript;pendiente_validacion
+ECS-028;028;ECMAScript 2024;ECS-VM;ECS-VM;ECS-VM;028.- ECMAScript 2024;ECMAScript 2024.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-028.json;ECMAScript;pendiente_validacion
+ECS-029;029;ECMAScript 2025;ECS-VM;ECS-VM;ECS-VM;029.- ECMAScript 2025;ECMAScript 2025.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-029.json;ECMAScript;pendiente_validacion
+ECS-030;030;ActionScript 1.0;ECS-VM;ECS-VM;ECS-VM;030.- ActionScript 1.0;ActionScript 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-030.json;ECMAScript;pendiente_validacion
+ECS-031;031;ActionScript 2.0;ECS-VM;ECS-VM;ECS-VM;031.- ActionScript 2.0;ActionScript 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-031.json;ECMAScript;pendiente_validacion
+ECS-032;032;ActionScript 3.0;ECS-VM;ECS-VM;ECS-VM;032.- ActionScript 3.0;ActionScript 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-032.json;ECMAScript;pendiente_validacion
+ECS-033;033;CoffeeScript 2;ECS-VM;ECS-VM;ECS-VM;033.- CoffeeScript 2;CoffeeScript 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-033.json;ECMAScript;pendiente_validacion
+ECS-034;034;Coco;ECS-VM;ECS-VM;ECS-VM;034.- Coco;Coco.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-034.json;ECMAScript;pendiente_validacion
+ECS-035;035;IcedCoffeeScript;ECS-VM;ECS-VM;ECS-VM;035.- IcedCoffeeScript;IcedCoffeeScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-035.json;ECMAScript;pendiente_validacion
+ECS-036;036;AssemblyScript;ECS-VM;ECS-VM;ECS-VM;036.- AssemblyScript;AssemblyScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-036.json;ECMAScript;pendiente_validacion
+ECS-037;037;HOP;ECS-VM;ECS-VM;ECS-VM;037.- HOP;HOP.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-037.json;ECMAScript;pendiente_validacion
+ECS-038;038;ExtendScript;ECS-VM;ECS-VM;ECS-VM;038.- ExtendScript;ExtendScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-038.json;ECMAScript;pendiente_validacion
+ECS-039;039;ECMAScript for XML;ECS-VM;ECS-VM;ECS-VM;039.- ECMAScript for XML;ECMAScript for XML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-039.json;ECMAScript;pendiente_validacion
+ECS-040;040;E4X;ECS-VM;ECS-VM;ECS-VM;040.- E4X;E4X.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-040.json;ECMAScript;pendiente_validacion
+ECS-041;041;Nashorn;ECS-VM;ECS-VM;ECS-VM;041.- Nashorn;Nashorn.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-041.json;ECMAScript;pendiente_validacion
+ECS-042;042;Rhino;ECS-VM;ECS-VM;ECS-VM;042.- Rhino;Rhino.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-042.json;ECMAScript;pendiente_validacion
+ECS-043;043;SpiderMonkey;ECS-VM;ECS-VM;ECS-VM;043.- SpiderMonkey;SpiderMonkey.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-043.json;ECMAScript;pendiente_validacion
+ECS-044;044;JavaScriptCore;ECS-VM;ECS-VM;ECS-VM;044.- JavaScriptCore;JavaScriptCore.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-044.json;ECMAScript;pendiente_validacion
+ECS-045;045;V8;ECS-VM;ECS-VM;ECS-VM;045.- V8;V8.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-045.json;ECMAScript;pendiente_validacion
+ECS-046;046;Chakra;ECS-VM;ECS-VM;ECS-VM;046.- Chakra;Chakra.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-046.json;ECMAScript;pendiente_validacion
+ECS-047;047;QuickJS;ECS-VM;ECS-VM;ECS-VM;047.- QuickJS;QuickJS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-047.json;ECMAScript;pendiente_validacion
+ECS-048;048;Duktape;ECS-VM;ECS-VM;ECS-VM;048.- Duktape;Duktape.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-048.json;ECMAScript;pendiente_validacion
+ECS-049;049;JerryScript;ECS-VM;ECS-VM;ECS-VM;049.- JerryScript;JerryScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-049.json;ECMAScript;pendiente_validacion
+ECS-050;050;MuJS;ECS-VM;ECS-VM;ECS-VM;050.- MuJS;MuJS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-050.json;ECMAScript;pendiente_validacion
+ECS-051;051;Espruino;ECS-VM;ECS-VM;ECS-VM;051.- Espruino;Espruino.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-051.json;ECMAScript;pendiente_validacion
+ECS-052;052;Moddable XS;ECS-VM;ECS-VM;ECS-VM;052.- Moddable XS;Moddable XS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-052.json;ECMAScript;pendiente_validacion
+ECS-053;053;Hermes;ECS-VM;ECS-VM;ECS-VM;053.- Hermes;Hermes.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-053.json;ECMAScript;pendiente_validacion
+ECS-054;054;Boa;ECS-VM;ECS-VM;ECS-VM;054.- Boa;Boa.png;creada_desde_inventario;Motor/Datos/Configuraciones/ECS-054.json;ECMAScript;pendiente_validacion

@@ -1,0 +1,158 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+MUS-001;001;MUSIC-N;MUS-DSP;MUS-DSP;MUS-DSP;001.- MUSIC-N;MUSIC-N.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-001.json;Music Programming;pendiente_validacion
+MUS-002;002;MUSIC I;MUS-DSP;MUS-DSP;MUS-DSP;002.- MUSIC I;MUSIC I.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-002.json;Music Programming;pendiente_validacion
+MUS-003;003;MUSIC II;MUS-DSP;MUS-DSP;MUS-DSP;003.- MUSIC II;MUSIC II.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-003.json;Music Programming;pendiente_validacion
+MUS-004;004;MUSIC III;MUS-DSP;MUS-DSP;MUS-DSP;004.- MUSIC III;MUSIC III.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-004.json;Music Programming;pendiente_validacion
+MUS-005;005;MUSIC IV;MUS-DSP;MUS-DSP;MUS-DSP;005.- MUSIC IV;MUSIC IV.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-005.json;Music Programming;pendiente_validacion
+MUS-006;006;MUSIC V;MUS-DSP;MUS-DSP;MUS-DSP;006.- MUSIC V;MUSIC V.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-006.json;Music Programming;pendiente_validacion
+MUS-007;007;MUSIC IV-B;MUS-DSP;MUS-DSP;MUS-DSP;007.- MUSIC IV-B;MUSIC IV-B.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-007.json;Music Programming;pendiente_validacion
+MUS-008;008;MUSIC 4BF;MUS-DSP;MUS-DSP;MUS-DSP;008.- MUSIC 4BF;MUSIC 4BF.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-008.json;Music Programming;pendiente_validacion
+MUS-009;009;MUSIC 360;MUS-DSP;MUS-DSP;MUS-DSP;009.- MUSIC 360;MUSIC 360.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-009.json;Music Programming;pendiente_validacion
+MUS-010;010;MUSIC 11;MUS-DSP;MUS-DSP;MUS-DSP;010.- MUSIC 11;MUSIC 11.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-010.json;Music Programming;pendiente_validacion
+MUS-011;011;cmusic;MUS-DSP;MUS-DSP;MUS-DSP;011.- cmusic;cmusic.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-011.json;Music Programming;pendiente_validacion
+MUS-012;012;Csound;MUS-DSP;MUS-DSP;MUS-DSP;012.- Csound;Csound.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-012.json;Music Programming;pendiente_validacion
+MUS-013;013;Csound orchestra;MUS-DSP;MUS-DSP;MUS-DSP;013.- Csound orchestra;Csound orchestra.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-013.json;Music Programming;pendiente_validacion
+MUS-014;014;Csound Score;MUS-EVT;MUS-EVT;MUS-EVT;014.- Csound Score;Csound Score.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-014.json;Music Programming;pendiente_validacion
+MUS-015;015;Csound Document;MUS-DSP;MUS-DSP;MUS-DSP;015.- Csound Document;Csound Document.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-015.json;Music Programming;pendiente_validacion
+MUS-016;016;SuperCollider (sclang);MUS-EVT;MUS-EVT;MUS-EVT;016.- SuperCollider (sclang);SuperCollider (sclang).png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-016.json;Music Programming;pendiente_validacion
+MUS-017;017;scsynth;MUS-DSP;MUS-DSP;MUS-DSP;017.- scsynth;scsynth.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-017.json;Music Programming;pendiente_validacion
+MUS-018;018;supernova;MUS-DSP;MUS-DSP;MUS-DSP;018.- supernova;supernova.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-018.json;Music Programming;pendiente_validacion
+MUS-019;019;scide;MUS-EVT;MUS-EVT;MUS-EVT;019.- scide;scide.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-019.json;Music Programming;pendiente_validacion
+MUS-020;020;ChucK;MUS-EVT;MUS-EVT;MUS-EVT;020.- ChucK;ChucK.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-020.json;Music Programming;pendiente_validacion
+MUS-021;021;WebChucK;MUS-EVT;MUS-EVT;MUS-EVT;021.- WebChucK;WebChucK.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-021.json;Music Programming;pendiente_validacion
+MUS-022;022;FaucK;MUS-DSP;MUS-DSP;MUS-DSP;022.- FaucK;FaucK.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-022.json;Music Programming;pendiente_validacion
+MUS-023;023;Faust;MUS-DSP;MUS-DSP;MUS-DSP;023.- Faust;Faust.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-023.json;Music Programming;pendiente_validacion
+MUS-024;024;Pure Data;MUS-PATCH;MUS-PATCH;MUS-PATCH;024.- Pure Data;Pure Data.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-024.json;Music Programming;pendiente_validacion
+MUS-025;025;Max (audio programming);MUS-PATCH;MUS-PATCH;MUS-PATCH;025.- Max (audio programming);Max (audio programming).png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-025.json;Music Programming;pendiente_validacion
+MUS-026;026;Max/MSP;MUS-PATCH;MUS-PATCH;MUS-PATCH;026.- Max-MSP;Max-MSP.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-026.json;Music Programming;pendiente_validacion
+MUS-027;027;TidalCycles;MUS-EVT;MUS-EVT;MUS-EVT;027.- TidalCycles;TidalCycles.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-027.json;Music Programming;pendiente_validacion
+MUS-028;028;Strudel;MUS-EVT;MUS-EVT;MUS-EVT;028.- Strudel;Strudel.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-028.json;Music Programming;pendiente_validacion
+MUS-029;029;Sonic Pi;MUS-EVT;MUS-EVT;MUS-EVT;029.- Sonic Pi;Sonic Pi.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-029.json;Music Programming;pendiente_validacion
+MUS-030;030;MusicXML;MUS-NOT;MUS-NOT;MUS-NOT;030.- MusicXML;MusicXML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-030.json;Music Programming;pendiente_validacion
+MUS-031;031;LilyPond;MUS-NOT;MUS-NOT;MUS-NOT;031.- LilyPond;LilyPond.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-031.json;Music Programming;pendiente_validacion
+MUS-032;032;Nyquist;MUS-DSP;MUS-DSP;MUS-DSP;032.- Nyquist;Nyquist.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-032.json;Music Programming;pendiente_validacion
+MUS-033;033;Common Lisp Music;MUS-DSP;MUS-DSP;MUS-DSP;033.- Common Lisp Music;Common Lisp Music.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-033.json;Music Programming;pendiente_validacion
+MUS-034;034;Hierarchical Music Specification Language (HMSL);MUS-EVT;MUS-EVT;MUS-EVT;034.- Hierarchical Music Specification Language (HMSL);Hierarchical Music Specification Language (HMSL).png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-034.json;Music Programming;pendiente_validacion
+MUS-035;035;Structured Audio Orchestra Language (SAOL);MUS-DSP;MUS-DSP;MUS-DSP;035.- Structured Audio Orchestra Language (SAOL);Structured Audio Orchestra Language (SAOL).png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-035.json;Music Programming;pendiente_validacion
+MUS-036;036;Music Macro Language (MML);MUS-NOT;MUS-NOT;MUS-NOT;036.- Music Macro Language (MML);Music Macro Language (MML).png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-036.json;Music Programming;pendiente_validacion
+MUS-037;037;Music Markup Language;MUS-NOT;MUS-NOT;MUS-NOT;037.- Music Markup Language;Music Markup Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-037.json;Music Programming;pendiente_validacion
+MUS-038;038;Basic Sound Extension;MUS-EVT;MUS-EVT;MUS-EVT;038.- Basic Sound Extension;Basic Sound Extension.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-038.json;Music Programming;pendiente_validacion
+MUS-039;039;MUSIC IVBF;MUS-EVT;MUS-EVT;MUS-EVT;039.- MUSIC IVBF;MUSIC IVBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-039.json;Music Programming;pendiente_validacion
+MUS-040;040;MUSIC 10;MUS-EVT;MUS-EVT;MUS-EVT;040.- MUSIC 10;MUSIC 10.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-040.json;Music Programming;pendiente_validacion
+MUS-041;041;MUSIC 15;MUS-EVT;MUS-EVT;MUS-EVT;041.- MUSIC 15;MUSIC 15.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-041.json;Music Programming;pendiente_validacion
+MUS-042;042;MUSIC 7;MUS-EVT;MUS-EVT;MUS-EVT;042.- MUSIC 7;MUSIC 7.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-042.json;Music Programming;pendiente_validacion
+MUS-043;043;MUSIC 1000;MUS-EVT;MUS-EVT;MUS-EVT;043.- MUSIC 1000;MUSIC 1000.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-043.json;Music Programming;pendiente_validacion
+MUS-044;044;MUSIC 4C;MUS-EVT;MUS-EVT;MUS-EVT;044.- MUSIC 4C;MUSIC 4C.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-044.json;Music Programming;pendiente_validacion
+MUS-045;045;CHANT;MUS-EVT;MUS-EVT;MUS-EVT;045.- CHANT;CHANT.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-045.json;Music Programming;pendiente_validacion
+MUS-046;046;RTSKED;MUS-EVT;MUS-EVT;MUS-EVT;046.- RTSKED;RTSKED.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-046.json;Music Programming;pendiente_validacion
+MUS-047;047;RTcmix;MUS-EVT;MUS-EVT;MUS-EVT;047.- RTcmix;RTcmix.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-047.json;Music Programming;pendiente_validacion
+MUS-048;048;CMIX;MUS-EVT;MUS-EVT;MUS-EVT;048.- CMIX;CMIX.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-048.json;Music Programming;pendiente_validacion
+MUS-049;049;M4C;MUS-EVT;MUS-EVT;MUS-EVT;049.- M4C;M4C.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-049.json;Music Programming;pendiente_validacion
+MUS-050;050;MUSIC 4BE;MUS-EVT;MUS-EVT;MUS-EVT;050.- MUSIC 4BE;MUSIC 4BE.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-050.json;Music Programming;pendiente_validacion
+MUS-051;051;SCORE (music notation);MUS-EVT;MUS-EVT;MUS-EVT;051.- SCORE (music notation);SCORE (music notation).png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-051.json;Music Programming;pendiente_validacion
+MUS-052;052;Siren;MUS-EVT;MUS-EVT;MUS-EVT;052.- Siren;Siren.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-052.json;Music Programming;pendiente_validacion
+MUS-053;053;CLM-2;MUS-EVT;MUS-EVT;MUS-EVT;053.- CLM-2;CLM-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-053.json;Music Programming;pendiente_validacion
+MUS-054;054;Common Music;MUS-EVT;MUS-EVT;MUS-EVT;054.- Common Music;Common Music.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-054.json;Music Programming;pendiente_validacion
+MUS-055;055;CMN;MUS-EVT;MUS-EVT;MUS-EVT;055.- CMN;CMN.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-055.json;Music Programming;pendiente_validacion
+MUS-056;056;OpenMusic;MUS-EVT;MUS-EVT;MUS-EVT;056.- OpenMusic;OpenMusic.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-056.json;Music Programming;pendiente_validacion
+MUS-057;057;PatchWork;MUS-EVT;MUS-EVT;MUS-EVT;057.- PatchWork;PatchWork.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-057.json;Music Programming;pendiente_validacion
+MUS-058;058;PWGL;MUS-EVT;MUS-EVT;MUS-EVT;058.- PWGL;PWGL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-058.json;Music Programming;pendiente_validacion
+MUS-059;059;Elody;MUS-EVT;MUS-EVT;MUS-EVT;059.- Elody;Elody.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-059.json;Music Programming;pendiente_validacion
+MUS-060;060;Mosaic (music);MUS-EVT;MUS-EVT;MUS-EVT;060.- Mosaic (music);Mosaic (music).png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-060.json;Music Programming;pendiente_validacion
+MUS-061;061;FORMES;MUS-EVT;MUS-EVT;MUS-EVT;061.- FORMES;FORMES.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-061.json;Music Programming;pendiente_validacion
+MUS-062;062;MUSICOL;MUS-EVT;MUS-EVT;MUS-EVT;062.- MUSICOL;MUSICOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-062.json;Music Programming;pendiente_validacion
+MUS-063;063;MUSIGOL;MUS-EVT;MUS-EVT;MUS-EVT;063.- MUSIGOL;MUSIGOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-063.json;Music Programming;pendiente_validacion
+MUS-064;064;GROOVE;MUS-EVT;MUS-EVT;MUS-EVT;064.- GROOVE;GROOVE.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-064.json;Music Programming;pendiente_validacion
+MUS-065;065;SAWDUST;MUS-EVT;MUS-EVT;MUS-EVT;065.- SAWDUST;SAWDUST.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-065.json;Music Programming;pendiente_validacion
+MUS-066;066;Moxie;MUS-EVT;MUS-EVT;MUS-EVT;066.- Moxie;Moxie.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-066.json;Music Programming;pendiente_validacion
+MUS-067;067;MUSICOMP;MUS-EVT;MUS-EVT;MUS-EVT;067.- MUSICOMP;MUSICOMP.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-067.json;Music Programming;pendiente_validacion
+MUS-068;068;MUS10;MUS-EVT;MUS-EVT;MUS-EVT;068.- MUS10;MUS10.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-068.json;Music Programming;pendiente_validacion
+MUS-069;069;MUSYS;MUS-EVT;MUS-EVT;MUS-EVT;069.- MUSYS;MUSYS.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-069.json;Music Programming;pendiente_validacion
+MUS-070;070;MUSICAL;MUS-EVT;MUS-EVT;MUS-EVT;070.- MUSICAL;MUSICAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-070.json;Music Programming;pendiente_validacion
+MUS-071;071;MUSCRIPT;MUS-EVT;MUS-EVT;MUS-EVT;071.- MUSCRIPT;MUSCRIPT.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-071.json;Music Programming;pendiente_validacion
+MUS-072;072;ABC notation;MUS-NOT;MUS-NOT;MUS-NOT;072.- ABC notation;ABC notation.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-072.json;Music Programming;pendiente_validacion
+MUS-073;073;MML BASIC dialect;MUS-NOT;MUS-NOT;MUS-NOT;073.- MML BASIC dialect;MML BASIC dialect.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-073.json;Music Programming;pendiente_validacion
+MUS-074;074;MML MCK;MUS-NOT;MUS-NOT;MUS-NOT;074.- MML MCK;MML MCK.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-074.json;Music Programming;pendiente_validacion
+MUS-075;075;MML PMD;MUS-NOT;MUS-NOT;MUS-NOT;075.- MML PMD;MML PMD.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-075.json;Music Programming;pendiente_validacion
+MUS-076;076;MML FMP;MUS-NOT;MUS-NOT;MUS-NOT;076.- MML FMP;MML FMP.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-076.json;Music Programming;pendiente_validacion
+MUS-077;077;MML N106;MUS-NOT;MUS-NOT;MUS-NOT;077.- MML N106;MML N106.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-077.json;Music Programming;pendiente_validacion
+MUS-078;078;MML PPMCK;MUS-NOT;MUS-NOT;MUS-NOT;078.- MML PPMCK;MML PPMCK.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-078.json;Music Programming;pendiente_validacion
+MUS-079;079;MML Mabinogi;MUS-NOT;MUS-NOT;MUS-NOT;079.- MML Mabinogi;MML Mabinogi.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-079.json;Music Programming;pendiente_validacion
+MUS-080;080;MML SiON;MUS-NOT;MUS-NOT;MUS-NOT;080.- MML SiON;MML SiON.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-080.json;Music Programming;pendiente_validacion
+MUS-081;081;MML Z-MUSIC;MUS-NOT;MUS-NOT;MUS-NOT;081.- MML Z-MUSIC;MML Z-MUSIC.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-081.json;Music Programming;pendiente_validacion
+MUS-082;082;Humdrum **kern;MUS-NOT;MUS-NOT;MUS-NOT;082.- Humdrum --kern;Humdrum --kern.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-082.json;Music Programming;pendiente_validacion
+MUS-083;083;MuseData;MUS-NOT;MUS-NOT;MUS-NOT;083.- MuseData;MuseData.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-083.json;Music Programming;pendiente_validacion
+MUS-084;084;Guido Music Notation;MUS-NOT;MUS-NOT;MUS-NOT;084.- Guido Music Notation;Guido Music Notation.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-084.json;Music Programming;pendiente_validacion
+MUS-085;085;MEI;MUS-NOT;MUS-NOT;MUS-NOT;085.- MEI;MEI.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-085.json;Music Programming;pendiente_validacion
+MUS-086;086;NIFF;MUS-NOT;MUS-NOT;MUS-NOT;086.- NIFF;NIFF.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-086.json;Music Programming;pendiente_validacion
+MUS-087;087;SMDL;MUS-NOT;MUS-NOT;MUS-NOT;087.- SMDL;SMDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-087.json;Music Programming;pendiente_validacion
+MUS-088;088;LilyPond Scheme;MUS-NOT;MUS-NOT;MUS-NOT;088.- LilyPond Scheme;LilyPond Scheme.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-088.json;Music Programming;pendiente_validacion
+MUS-089;089;Music Encoding Initiative;MUS-NOT;MUS-NOT;MUS-NOT;089.- Music Encoding Initiative;Music Encoding Initiative.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-089.json;Music Programming;pendiente_validacion
+MUS-090;090;MusicXML 4.0;MUS-NOT;MUS-NOT;MUS-NOT;090.- MusicXML 4.0;MusicXML 4.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-090.json;Music Programming;pendiente_validacion
+MUS-091;091;KernScores;MUS-NOT;MUS-NOT;MUS-NOT;091.- KernScores;KernScores.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-091.json;Music Programming;pendiente_validacion
+MUS-092;092;Lomse;MUS-NOT;MUS-NOT;MUS-NOT;092.- Lomse;Lomse.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-092.json;Music Programming;pendiente_validacion
+MUS-093;093;SASL (Structured Audio Score Language);MUS-EVT;MUS-EVT;MUS-EVT;093.- SASL (Structured Audio Score Language);SASL (Structured Audio Score Language).png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-093.json;Music Programming;pendiente_validacion
+MUS-094;094;Extempore;MUS-EVT;MUS-EVT;MUS-EVT;094.- Extempore;Extempore.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-094.json;Music Programming;pendiente_validacion
+MUS-095;095;Impromptu;MUS-EVT;MUS-EVT;MUS-EVT;095.- Impromptu;Impromptu.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-095.json;Music Programming;pendiente_validacion
+MUS-096;096;Overtone;MUS-EVT;MUS-EVT;MUS-EVT;096.- Overtone;Overtone.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-096.json;Music Programming;pendiente_validacion
+MUS-097;097;FoxDot;MUS-EVT;MUS-EVT;MUS-EVT;097.- FoxDot;FoxDot.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-097.json;Music Programming;pendiente_validacion
+MUS-098;098;Dirt;MUS-EVT;MUS-EVT;MUS-EVT;098.- Dirt;Dirt.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-098.json;Music Programming;pendiente_validacion
+MUS-099;099;SuperDirt;MUS-EVT;MUS-EVT;MUS-EVT;099.- SuperDirt;SuperDirt.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-099.json;Music Programming;pendiente_validacion
+MUS-100;100;Gibber;MUS-EVT;MUS-EVT;MUS-EVT;100.- Gibber;Gibber.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-100.json;Music Programming;pendiente_validacion
+MUS-101;101;Gibberwocky;MUS-EVT;MUS-EVT;MUS-EVT;101.- Gibberwocky;Gibberwocky.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-101.json;Music Programming;pendiente_validacion
+MUS-102;102;Hydra live coding;MUS-EVT;MUS-EVT;MUS-EVT;102.- Hydra live coding;Hydra live coding.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-102.json;Music Programming;pendiente_validacion
+MUS-103;103;Sardine;MUS-EVT;MUS-EVT;MUS-EVT;103.- Sardine;Sardine.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-103.json;Music Programming;pendiente_validacion
+MUS-104;104;Topos;MUS-EVT;MUS-EVT;MUS-EVT;104.- Topos;Topos.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-104.json;Music Programming;pendiente_validacion
+MUS-105;105;Tana;MUS-EVT;MUS-EVT;MUS-EVT;105.- Tana;Tana.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-105.json;Music Programming;pendiente_validacion
+MUS-106;106;Orca (live coding);MUS-EVT;MUS-EVT;MUS-EVT;106.- Orca (live coding);Orca (live coding).png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-106.json;Music Programming;pendiente_validacion
+MUS-107;107;Ixi Lang;MUS-EVT;MUS-EVT;MUS-EVT;107.- Ixi Lang;Ixi Lang.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-107.json;Music Programming;pendiente_validacion
+MUS-108;108;MiniTidal;MUS-EVT;MUS-EVT;MUS-EVT;108.- MiniTidal;MiniTidal.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-108.json;Music Programming;pendiente_validacion
+MUS-109;109;Tidal mini-notation;MUS-EVT;MUS-EVT;MUS-EVT;109.- Tidal mini-notation;Tidal mini-notation.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-109.json;Music Programming;pendiente_validacion
+MUS-110;110;Punctual;MUS-EVT;MUS-EVT;MUS-EVT;110.- Punctual;Punctual.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-110.json;Music Programming;pendiente_validacion
+MUS-111;111;Klang;MUS-EVT;MUS-EVT;MUS-EVT;111.- Klang;Klang.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-111.json;Music Programming;pendiente_validacion
+MUS-112;112;JythonMusic;MUS-EVT;MUS-EVT;MUS-EVT;112.- JythonMusic;JythonMusic.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-112.json;Music Programming;pendiente_validacion
+MUS-113;113;JFugue;MUS-EVT;MUS-EVT;MUS-EVT;113.- JFugue;JFugue.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-113.json;Music Programming;pendiente_validacion
+MUS-114;114;JMusic;MUS-EVT;MUS-EVT;MUS-EVT;114.- JMusic;JMusic.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-114.json;Music Programming;pendiente_validacion
+MUS-115;115;JSyn;MUS-EVT;MUS-EVT;MUS-EVT;115.- JSyn;JSyn.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-115.json;Music Programming;pendiente_validacion
+MUS-116;116;Euterpea;MUS-EVT;MUS-EVT;MUS-EVT;116.- Euterpea;Euterpea.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-116.json;Music Programming;pendiente_validacion
+MUS-117;117;Haskore;MUS-EVT;MUS-EVT;MUS-EVT;117.- Haskore;Haskore.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-117.json;Music Programming;pendiente_validacion
+MUS-118;118;MUSIC21;MUS-EVT;MUS-EVT;MUS-EVT;118.- MUSIC21;MUSIC21.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-118.json;Music Programming;pendiente_validacion
+MUS-119;119;pyo;MUS-EVT;MUS-EVT;MUS-EVT;119.- pyo;pyo.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-119.json;Music Programming;pendiente_validacion
+MUS-120;120;Soundpipe;MUS-EVT;MUS-EVT;MUS-EVT;120.- Soundpipe;Soundpipe.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-120.json;Music Programming;pendiente_validacion
+MUS-121;121;Sporth;MUS-EVT;MUS-EVT;MUS-EVT;121.- Sporth;Sporth.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-121.json;Music Programming;pendiente_validacion
+MUS-122;122;SoundFont SF2;MUS-EVT;MUS-EVT;MUS-EVT;122.- SoundFont SF2;SoundFont SF2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-122.json;Music Programming;pendiente_validacion
+MUS-123;123;MIDI SMF;MUS-EVT;MUS-EVT;MUS-EVT;123.- MIDI SMF;MIDI SMF.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-123.json;Music Programming;pendiente_validacion
+MUS-124;124;MIDI 2.0 UMP;MUS-EVT;MUS-EVT;MUS-EVT;124.- MIDI 2.0 UMP;MIDI 2.0 UMP.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-124.json;Music Programming;pendiente_validacion
+MUS-125;125;OSC;MUS-EVT;MUS-EVT;MUS-EVT;125.- OSC;OSC.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-125.json;Music Programming;pendiente_validacion
+MUS-126;126;VST;MUS-EVT;MUS-EVT;MUS-EVT;126.- VST;VST.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-126.json;Music Programming;pendiente_validacion
+MUS-127;127;LV2;MUS-EVT;MUS-EVT;MUS-EVT;127.- LV2;LV2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-127.json;Music Programming;pendiente_validacion
+MUS-128;128;LADSPA;MUS-EVT;MUS-EVT;MUS-EVT;128.- LADSPA;LADSPA.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-128.json;Music Programming;pendiente_validacion
+MUS-129;129;Max GenExpr;MUS-DSP;MUS-DSP;MUS-DSP;129.- Max GenExpr;Max GenExpr.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-129.json;Music Programming;pendiente_validacion
+MUS-130;130;Max gen~;MUS-DSP;MUS-DSP;MUS-DSP;130.- Max gen~;Max gen~.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-130.json;Music Programming;pendiente_validacion
+MUS-131;131;Max RNBO;MUS-DSP;MUS-DSP;MUS-DSP;131.- Max RNBO;Max RNBO.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-131.json;Music Programming;pendiente_validacion
+MUS-132;132;PlugData;MUS-DSP;MUS-DSP;MUS-DSP;132.- PlugData;PlugData.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-132.json;Music Programming;pendiente_validacion
+MUS-133;133;Purr Data;MUS-DSP;MUS-DSP;MUS-DSP;133.- Purr Data;Purr Data.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-133.json;Music Programming;pendiente_validacion
+MUS-134;134;Pd Vanilla;MUS-DSP;MUS-DSP;MUS-DSP;134.- Pd Vanilla;Pd Vanilla.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-134.json;Music Programming;pendiente_validacion
+MUS-135;135;Pd Extended;MUS-DSP;MUS-DSP;MUS-DSP;135.- Pd Extended;Pd Extended.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-135.json;Music Programming;pendiente_validacion
+MUS-136;136;Pure Data GEM;MUS-DSP;MUS-DSP;MUS-DSP;136.- Pure Data GEM;Pure Data GEM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-136.json;Music Programming;pendiente_validacion
+MUS-137;137;Reaktor Core;MUS-DSP;MUS-DSP;MUS-DSP;137.- Reaktor Core;Reaktor Core.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-137.json;Music Programming;pendiente_validacion
+MUS-138;138;Reaktor Primary;MUS-DSP;MUS-DSP;MUS-DSP;138.- Reaktor Primary;Reaktor Primary.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-138.json;Music Programming;pendiente_validacion
+MUS-139;139;AudioMulch;MUS-DSP;MUS-DSP;MUS-DSP;139.- AudioMulch;AudioMulch.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-139.json;Music Programming;pendiente_validacion
+MUS-140;140;Bela;MUS-DSP;MUS-DSP;MUS-DSP;140.- Bela;Bela.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-140.json;Music Programming;pendiente_validacion
+MUS-141;141;VCV Rack;MUS-DSP;MUS-DSP;MUS-DSP;141.- VCV Rack;VCV Rack.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-141.json;Music Programming;pendiente_validacion
+MUS-142;142;SynthEdit;MUS-DSP;MUS-DSP;MUS-DSP;142.- SynthEdit;SynthEdit.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-142.json;Music Programming;pendiente_validacion
+MUS-143;143;SynthMaker;MUS-DSP;MUS-DSP;MUS-DSP;143.- SynthMaker;SynthMaker.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-143.json;Music Programming;pendiente_validacion
+MUS-144;144;FlowStone;MUS-DSP;MUS-DSP;MUS-DSP;144.- FlowStone;FlowStone.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-144.json;Music Programming;pendiente_validacion
+MUS-145;145;SOUL;MUS-DSP;MUS-DSP;MUS-DSP;145.- SOUL;SOUL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-145.json;Music Programming;pendiente_validacion
+MUS-146;146;Cmajor;MUS-DSP;MUS-DSP;MUS-DSP;146.- Cmajor;Cmajor.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-146.json;Music Programming;pendiente_validacion
+MUS-147;147;Kronos DSP;MUS-DSP;MUS-DSP;MUS-DSP;147.- Kronos DSP;Kronos DSP.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-147.json;Music Programming;pendiente_validacion
+MUS-148;148;FAUST Web IDE;MUS-DSP;MUS-DSP;MUS-DSP;148.- FAUST Web IDE;FAUST Web IDE.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-148.json;Music Programming;pendiente_validacion
+MUS-149;149;CsoundQt;MUS-DSP;MUS-DSP;MUS-DSP;149.- CsoundQt;CsoundQt.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-149.json;Music Programming;pendiente_validacion
+MUS-150;150;Blue (Csound);MUS-DSP;MUS-DSP;MUS-DSP;150.- Blue (Csound);Blue (Csound).png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-150.json;Music Programming;pendiente_validacion
+MUS-151;151;Cabbage;MUS-DSP;MUS-DSP;MUS-DSP;151.- Cabbage;Cabbage.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-151.json;Music Programming;pendiente_validacion
+MUS-152;152;Csound 6;MUS-DSP;MUS-DSP;MUS-DSP;152.- Csound 6;Csound 6.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-152.json;Music Programming;pendiente_validacion
+MUS-153;153;Csound 7;MUS-DSP;MUS-DSP;MUS-DSP;153.- Csound 7;Csound 7.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-153.json;Music Programming;pendiente_validacion
+MUS-154;154;ChucK miniAudicle;MUS-DSP;MUS-DSP;MUS-DSP;154.- ChucK miniAudicle;ChucK miniAudicle.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-154.json;Music Programming;pendiente_validacion
+MUS-155;155;SuperCollider 2;MUS-DSP;MUS-DSP;MUS-DSP;155.- SuperCollider 2;SuperCollider 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-155.json;Music Programming;pendiente_validacion
+MUS-156;156;SuperCollider 3;MUS-DSP;MUS-DSP;MUS-DSP;156.- SuperCollider 3;SuperCollider 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-156.json;Music Programming;pendiente_validacion
+MUS-157;157;Elementary Audio;MUS-DSP;MUS-DSP;MUS-DSP;157.- Elementary Audio;Elementary Audio.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUS-157.json;Music Programming;pendiente_validacion

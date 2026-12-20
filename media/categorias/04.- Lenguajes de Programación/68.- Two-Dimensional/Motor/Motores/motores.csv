@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+TD-01;Cuadrícula textual, cursor (x,y), dirección, límites, pila/memoria y E/S;Propuesto
+TD-02;Intérprete de imágenes, píxeles o bloques, color y dirección;Propuesto
+TD-03;Red de rutas ASCII, agentes concurrentes y eventos;Propuesto
+TD-04;Memoria 2D configurable con perfil de pila o cinta;Propuesto

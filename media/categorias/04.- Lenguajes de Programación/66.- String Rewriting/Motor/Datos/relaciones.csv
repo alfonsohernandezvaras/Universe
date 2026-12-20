@@ -1,0 +1,173 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+SR-0001;001;Semi-Thue system;SR-01;SR-01;SR-01;001.- Semi-Thue system;Semi-Thue system.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0001.json;Modelo computacional;pendiente_validacion
+SR-0002;002;Markov algorithm;SR-02;SR-02;SR-02;002.- Markov algorithm;Markov algorithm.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0002.json;Modelo computacional;pendiente_validacion
+SR-0003;003;Tag system;SR-03;SR-03;SR-03;003.- Tag system;Tag system.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0003.json;Modelo computacional;pendiente_validacion
+SR-0004;004;Cyclic tag system;SR-03;SR-03;SR-03;004.- Cyclic tag system;Cyclic tag system.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0004.json;Modelo computacional;pendiente_validacion
+SR-0005;005;Tag;SR-03;SR-03;SR-03;005.- Tag;Tag.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0005.json;Lenguaje;pendiente_validacion
+SR-0006;006;Thue;SR-01;SR-01;SR-01;006.- Thue;Thue.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0006.json;Lenguaje;pendiente_validacion
+SR-0007;007;REFAL;SR-04;SR-04;SR-04;007.- REFAL;REFAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0007.json;Lenguaje;pendiente_validacion
+SR-0008;008;REFAL-5;SR-04;SR-04;SR-04;008.- REFAL-5;REFAL-5.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0008.json;Versión / dialecto;pendiente_validacion
+SR-0009;009;sed;SR-05;SR-05;SR-05;009.- sed;sed.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0009.json;DSL de transformación;pendiente_validacion
+SR-0010;010;Transet;SR-02;SR-02;SR-02;010.- Transet;Transet.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0010.json;Lenguaje / variante;pendiente_validacion
+SR-0011;011;( );SR-01;SR-01;SR-01;011.- ( );( ).png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0011.json;Lenguaje / candidato;pendiente_validacion
+SR-0012;012;((()))(((())))=5;SR-01;SR-01;SR-01;012.- ((()))(((())))=5;((()))(((())))=5.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0012.json;Lenguaje / candidato;pendiente_validacion
+SR-0013;013;(());SR-01;SR-01;SR-01;013.- (());(()).png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0013.json;Lenguaje / candidato;pendiente_validacion
+SR-0014;014;.chat;SR-01;SR-01;SR-01;014.- chat;chat.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0014.json;Lenguaje / candidato;pendiente_validacion
+SR-0015;015;/;SR-01;SR-01;SR-01;015.- -;-.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0015.json;Lenguaje / candidato;pendiente_validacion
+SR-0016;016;///;SR-01;SR-01;SR-01;016.- ---;---.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0016.json;Lenguaje / candidato;pendiente_validacion
+SR-0017;017;0134;SR-01;SR-01;SR-01;017.- 0134;0134.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0017.json;Lenguaje / candidato;pendiente_validacion
+SR-0018;018;0x80070050;SR-01;SR-01;SR-01;018.- 0x80070050;0x80070050.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0018.json;Lenguaje / candidato;pendiente_validacion
+SR-0019;019;1.1;SR-02;SR-02;SR-02;019.- 1.1;1.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0019.json;Lenguaje / candidato;pendiente_validacion
+SR-0020;020;111;SR-01;SR-01;SR-01;020.- 111;111.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0020.json;Lenguaje / candidato;pendiente_validacion
+SR-0021;021;1cnis;SR-01;SR-01;SR-01;021.- 1cnis;1cnis.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0021.json;Lenguaje / candidato;pendiente_validacion
+SR-0022;022;2022;SR-01;SR-01;SR-01;022.- 2022;2022.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0022.json;Lenguaje / candidato;pendiente_validacion
+SR-0023;023;2C;SR-01;SR-01;SR-01;023.- 2C;2C.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0023.json;Lenguaje / candidato;pendiente_validacion
+SR-0024;024;2Definer;SR-01;SR-01;SR-01;024.- 2Definer;2Definer.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0024.json;Lenguaje / candidato;pendiente_validacion
+SR-0025;025;5MAT;SR-01;SR-01;SR-01;025.- 5MAT;5MAT.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0025.json;Lenguaje / candidato;pendiente_validacion
+SR-0026;026;7;SR-01;SR-01;SR-01;026.- 7;7.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0026.json;Lenguaje / candidato;pendiente_validacion
+SR-0027;027;"; ;;";SR-01;SR-01;SR-01;"027.- ; ;;";"; ;;.png";creada_desde_inventario;Motor/Datos/Configuraciones/SR-0027.json;Lenguaje / candidato;pendiente_validacion
+SR-0028;028;?Q?;SR-01;SR-01;SR-01;028.- -Q-;-Q-.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0028.json;Lenguaje / candidato;pendiente_validacion
+SR-0029;029;@text;SR-01;SR-01;SR-01;029.- @text;@text.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0029.json;Lenguaje / candidato;pendiente_validacion
+SR-0030;030;A=B;SR-01;SR-01;SR-01;030.- A=B;A=B.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0030.json;Lenguaje / candidato;pendiente_validacion
+SR-0031;031;Aarkinitio;SR-01;SR-01;SR-01;031.- Aarkinitio;Aarkinitio.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0031.json;Lenguaje / candidato;pendiente_validacion
+SR-0032;032;ABCstr;SR-01;SR-01;SR-01;032.- ABCstr;ABCstr.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0032.json;Lenguaje / candidato;pendiente_validacion
+SR-0033;033;Alkmini;SR-01;SR-01;SR-01;033.- Alkmini;Alkmini.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0033.json;Lenguaje / candidato;pendiente_validacion
+SR-0034;034;An Odd Rewriting System;SR-01;SR-01;SR-01;034.- An Odd Rewriting System;An Odd Rewriting System.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0034.json;Lenguaje / candidato;pendiente_validacion
+SR-0035;035;Antigram;SR-01;SR-01;SR-01;035.- Antigram;Antigram.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0035.json;Lenguaje / candidato;pendiente_validacion
+SR-0036;036;Apraxia;SR-01;SR-01;SR-01;036.- Apraxia;Apraxia.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0036.json;Lenguaje / candidato;pendiente_validacion
+SR-0037;037;Arís;SR-01;SR-01;SR-01;037.- Arís;Arís.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0037.json;Lenguaje / candidato;pendiente_validacion
+SR-0038;038;ASM;SR-01;SR-01;SR-01;038.- ASM;ASM.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0038.json;Lenguaje / candidato;pendiente_validacion
+SR-0039;039;ASRL?;SR-01;SR-01;SR-01;039.- ASRL-;ASRL-.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0039.json;Lenguaje / candidato;pendiente_validacion
+SR-0040;040;Baulk;SR-01;SR-01;SR-01;040.- Baulk;Baulk.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0040.json;Lenguaje / candidato;pendiente_validacion
+SR-0041;041;Beautiful day;SR-01;SR-01;SR-01;041.- Beautiful day;Beautiful day.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0041.json;Lenguaje / candidato;pendiente_validacion
+SR-0042;042;Binary ///;SR-01;SR-01;SR-01;042.- Binary ---;Binary ---.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0042.json;Lenguaje / candidato;pendiente_validacion
+SR-0043;043;BitBounce;SR-01;SR-01;SR-01;043.- BitBounce;BitBounce.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0043.json;Lenguaje / candidato;pendiente_validacion
+SR-0044;044;Bitwise Trance;SR-01;SR-01;SR-01;044.- Bitwise Trance;Bitwise Trance.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0044.json;Lenguaje / candidato;pendiente_validacion
+SR-0045;045;Brainrot (Yayimhere);SR-01;SR-01;SR-01;045.- Brainrot (Yayimhere);Brainrot (Yayimhere).png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0045.json;Lenguaje / candidato;pendiente_validacion
+SR-0046;046;Categorial;SR-01;SR-01;SR-01;046.- Categorial;Categorial.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0046.json;Lenguaje / candidato;pendiente_validacion
+SR-0047;047;Cathain;SR-01;SR-01;SR-01;047.- Cathain;Cathain.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0047.json;Lenguaje / candidato;pendiente_validacion
+SR-0048;048;Cells;SR-01;SR-01;SR-01;048.- Cells;Cells.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0048.json;Lenguaje / candidato;pendiente_validacion
+SR-0049;049;Cirt e mys;SR-01;SR-01;SR-01;049.- Cirt e mys;Cirt e mys.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0049.json;Lenguaje / candidato;pendiente_validacion
+SR-0050;050;Classical CT;SR-01;SR-01;SR-01;050.- Classical CT;Classical CT.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0050.json;Lenguaje / candidato;pendiente_validacion
+SR-0051;051;Dafne;SR-01;SR-01;SR-01;051.- Dafne;Dafne.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0051.json;Lenguaje / candidato;pendiente_validacion
+SR-0052;052;Definer;SR-01;SR-01;SR-01;052.- Definer;Definer.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0052.json;Lenguaje / candidato;pendiente_validacion
+SR-0053;053;Div;SR-01;SR-01;SR-01;053.- Div;Div.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0053.json;Lenguaje / candidato;pendiente_validacion
+SR-0054;054;DOESNT;SR-01;SR-01;SR-01;054.- DOESNT;DOESNT.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0054.json;Lenguaje / candidato;pendiente_validacion
+SR-0055;055;Egaharjb;SR-01;SR-01;SR-01;055.- Egaharjb;Egaharjb.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0055.json;Lenguaje / candidato;pendiente_validacion
+SR-0056;056;Encapsulation;SR-01;SR-01;SR-01;056.- Encapsulation;Encapsulation.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0056.json;Lenguaje / candidato;pendiente_validacion
+SR-0057;057;Etl;SR-01;SR-01;SR-01;057.- Etl;Etl.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0057.json;Lenguaje / candidato;pendiente_validacion
+SR-0058;058;Expansion;SR-01;SR-01;SR-01;058.- Expansion;Expansion.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0058.json;Lenguaje / candidato;pendiente_validacion
+SR-0059;059;FThue;SR-01;SR-01;SR-01;059.- FThue;FThue.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0059.json;Lenguaje / variante;pendiente_validacion
+SR-0060;060;Fuun DNA;SR-01;SR-01;SR-01;060.- Fuun DNA;Fuun DNA.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0060.json;Lenguaje / candidato;pendiente_validacion
+SR-0061;061;Gecko;SR-01;SR-01;SR-01;061.- Gecko;Gecko.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0061.json;Lenguaje / candidato;pendiente_validacion
+SR-0062;062;Globe;SR-01;SR-01;SR-01;062.- Globe;Globe.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0062.json;Lenguaje / candidato;pendiente_validacion
+SR-0063;063;Grammar;SR-01;SR-01;SR-01;063.- Grammar;Grammar.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0063.json;Modelo / concepto;pendiente_validacion
+SR-0064;064;Grr;SR-01;SR-01;SR-01;064.- Grr;Grr.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0064.json;Lenguaje / candidato;pendiente_validacion
+SR-0065;065;Grue;SR-01;SR-01;SR-01;065.- Grue;Grue.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0065.json;Lenguaje / candidato;pendiente_validacion
+SR-0066;066;Gummy Bear;SR-01;SR-01;SR-01;066.- Gummy Bear;Gummy Bear.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0066.json;Lenguaje / candidato;pendiente_validacion
+SR-0067;067;HashWalk;SR-01;SR-01;SR-01;067.- HashWalk;HashWalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0067.json;Lenguaje / candidato;pendiente_validacion
+SR-0068;068;HELP (Preprocessor);SR-01;SR-01;SR-01;068.- HELP (Preprocessor);HELP (Preprocessor).png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0068.json;Preprocesador;pendiente_validacion
+SR-0069;069;InputSet;SR-01;SR-01;SR-01;069.- InputSet;InputSet.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0069.json;Lenguaje / candidato;pendiente_validacion
+SR-0070;070;Insercle;SR-01;SR-01;SR-01;070.- Insercle;Insercle.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0070.json;Lenguaje / candidato;pendiente_validacion
+SR-0071;071;Itera;SR-01;SR-01;SR-01;071.- Itera;Itera.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0071.json;Lenguaje / candidato;pendiente_validacion
+SR-0072;072;Itflabtijtslwi;SR-01;SR-01;SR-01;072.- Itflabtijtslwi;Itflabtijtslwi.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0072.json;Lenguaje / candidato;pendiente_validacion
+SR-0073;073;J;SR-01;SR-01;SR-01;073.- J;J.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0073.json;Lenguaje / candidato;pendiente_validacion
+SR-0074;074;Lalala;SR-01;SR-01;SR-01;074.- Lalala;Lalala.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0074.json;Lenguaje / candidato;pendiente_validacion
+SR-0075;075;Leszek;SR-01;SR-01;SR-01;075.- Leszek;Leszek.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0075.json;Lenguaje / candidato;pendiente_validacion
+SR-0076;076;Let's Rewrite String!;SR-01;SR-01;SR-01;076.- Let's Rewrite String!;Let's Rewrite String!.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0076.json;Lenguaje / candidato;pendiente_validacion
+SR-0077;077;Lete;SR-01;SR-01;SR-01;077.- Lete;Lete.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0077.json;Lenguaje / candidato;pendiente_validacion
+SR-0078;078;Liberation;SR-01;SR-01;SR-01;078.- Liberation;Liberation.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0078.json;Lenguaje / candidato;pendiente_validacion
+SR-0079;079;Lindenmayer;SR-01;SR-01;SR-01;079.- Lindenmayer;Lindenmayer.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0079.json;Modelo / concepto;pendiente_validacion
+SR-0080;080;Lines;SR-01;SR-01;SR-01;080.- Lines;Lines.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0080.json;Lenguaje / candidato;pendiente_validacion
+SR-0081;081;Lorem Ipsum;SR-01;SR-01;SR-01;081.- Lorem Ipsum;Lorem Ipsum.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0081.json;Lenguaje / candidato;pendiente_validacion
+SR-0082;082;Loss't;SR-01;SR-01;SR-01;082.- Loss't;Loss't.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0082.json;Lenguaje / candidato;pendiente_validacion
+SR-0083;083;Luigi;SR-01;SR-01;SR-01;083.- Luigi;Luigi.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0083.json;Lenguaje / candidato;pendiente_validacion
+SR-0084;084;Mango;SR-01;SR-01;SR-01;084.- Mango;Mango.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0084.json;Lenguaje / candidato;pendiente_validacion
+SR-0085;085;Marthue;SR-02;SR-02;SR-02;085.- Marthue;Marthue.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0085.json;Lenguaje / candidato;pendiente_validacion
+SR-0086;086;McCulloch's second machine;SR-01;SR-01;SR-01;086.- McCulloch's second machine;McCulloch's second machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0086.json;Modelo / concepto;pendiente_validacion
+SR-0087;087;McCulloch's third machine;SR-01;SR-01;SR-01;087.- McCulloch's third machine;McCulloch's third machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0087.json;Modelo / concepto;pendiente_validacion
+SR-0088;088;MinusGreater;SR-01;SR-01;SR-01;088.- MinusGreater;MinusGreater.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0088.json;Lenguaje / candidato;pendiente_validacion
+SR-0089;089;Muriel;SR-01;SR-01;SR-01;089.- Muriel;Muriel.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0089.json;Lenguaje / candidato;pendiente_validacion
+SR-0090;090;Myth;SR-01;SR-01;SR-01;090.- Myth;Myth.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0090.json;Lenguaje / candidato;pendiente_validacion
+SR-0091;091;Night Shift;SR-01;SR-01;SR-01;091.- Night Shift;Night Shift.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0091.json;Lenguaje / candidato;pendiente_validacion
+SR-0092;092;Noisett;SR-01;SR-01;SR-01;092.- Noisett;Noisett.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0092.json;Lenguaje / candidato;pendiente_validacion
+SR-0093;093;Novice;SR-01;SR-01;SR-01;093.- Novice;Novice.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0093.json;Lenguaje / candidato;pendiente_validacion
+SR-0094;094;NRSRSSOMN;SR-01;SR-01;SR-01;094.- NRSRSSOMN;NRSRSSOMN.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0094.json;Lenguaje / candidato;pendiente_validacion
+SR-0095;095;Number Seventy-Four;SR-01;SR-01;SR-01;095.- Number Seventy-Four;Number Seventy-Four.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0095.json;Lenguaje / candidato;pendiente_validacion
+SR-0096;096;Numeric Batch;SR-01;SR-01;SR-01;096.- Numeric Batch;Numeric Batch.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0096.json;Lenguaje / candidato;pendiente_validacion
+SR-0097;097;Object oriented Thue;SR-01;SR-01;SR-01;097.- Object oriented Thue;Object oriented Thue.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0097.json;Lenguaje / variante;pendiente_validacion
+SR-0098;098;Osmarkscalculator;SR-01;SR-01;SR-01;098.- Osmarkscalculator;Osmarkscalculator.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0098.json;Lenguaje / candidato;pendiente_validacion
+SR-0099;099;Parentheses only;SR-01;SR-01;SR-01;099.- Parentheses only;Parentheses only.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0099.json;Lenguaje / candidato;pendiente_validacion
+SR-0100;100;Patterns;SR-01;SR-01;SR-01;100.- Patterns;Patterns.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0100.json;Lenguaje / candidato;pendiente_validacion
+SR-0101;101;PISW;SR-01;SR-01;SR-01;101.- PISW;PISW.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0101.json;Lenguaje / candidato;pendiente_validacion
+SR-0102;102;Precognition;SR-01;SR-01;SR-01;102.- Precognition;Precognition.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0102.json;Lenguaje / candidato;pendiente_validacion
+SR-0103;103;Preparation;SR-01;SR-01;SR-01;103.- Preparation;Preparation.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0103.json;Lenguaje / candidato;pendiente_validacion
+SR-0104;104;Procedural Footnote Language;SR-01;SR-01;SR-01;104.- Procedural Footnote Language;Procedural Footnote Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0104.json;Lenguaje / candidato;pendiente_validacion
+SR-0105;105;PROLAN/M;SR-01;SR-01;SR-01;105.- PROLAN-M;PROLAN-M.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0105.json;Lenguaje / candidato;pendiente_validacion
+SR-0106;106;P𝐋𝕆𝕺𝑷Ӌ;SR-01;SR-01;SR-01;106.- P𝐋𝕆𝕺𝑷Ӌ;P𝐋𝕆𝕺𝑷Ӌ.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0106.json;Lenguaje / candidato;pendiente_validacion
+SR-0107;107;R++;SR-01;SR-01;SR-01;107.- R++;R++.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0107.json;Lenguaje / candidato;pendiente_validacion
+SR-0108;108;Random;SR-01;SR-01;SR-01;108.- Random;Random.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0108.json;Lenguaje / candidato;pendiente_validacion
+SR-0109;109;REBEL;SR-02;SR-02;SR-02;109.- REBEL;REBEL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0109.json;Lenguaje / candidato;pendiente_validacion
+SR-0110;110;REG.TYPE = STR TRUE;SR-01;SR-01;SR-01;110.- REG.TYPE = STR TRUE;REG.TYPE = STR TRUE.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0110.json;Lenguaje / candidato;pendiente_validacion
+SR-0111;111;RegexPL;SR-05;SR-05;SR-05;111.- RegexPL;RegexPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0111.json;Lenguaje / candidato;pendiente_validacion
+SR-0112;112;RegRep;SR-05;SR-05;SR-05;112.- RegRep;RegRep.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0112.json;Lenguaje / candidato;pendiente_validacion
+SR-0113;113;REGXY;SR-05;SR-05;SR-05;113.- REGXY;REGXY.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0113.json;Lenguaje / candidato;pendiente_validacion
+SR-0114;114;REsKrIb!lo;SR-01;SR-01;SR-01;114.- REsKrIb!lo;REsKrIb!lo.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0114.json;Lenguaje / candidato;pendiente_validacion
+SR-0115;115;RIfP;SR-01;SR-01;SR-01;115.- RIfP;RIfP.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0115.json;Lenguaje / candidato;pendiente_validacion
+SR-0116;116;ROT-13;SR-01;SR-01;SR-01;116.- ROT-13;ROT-13.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0116.json;Lenguaje / candidato;pendiente_validacion
+SR-0117;117;Rеlаng;SR-01;SR-01;SR-01;117.- Rеlаng;Rеlаng.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0117.json;Lenguaje / candidato;pendiente_validacion
+SR-0118;118;Semper dissolubilis;SR-01;SR-01;SR-01;118.- Semper dissolubilis;Semper dissolubilis.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0118.json;Lenguaje / candidato;pendiente_validacion
+SR-0119;119;Shinjusou;SR-01;SR-01;SR-01;119.- Shinjusou;Shinjusou.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0119.json;Lenguaje / candidato;pendiente_validacion
+SR-0120;120;SIMPLE (preprocessor);SR-01;SR-01;SR-01;120.- SIMPLE (preprocessor);SIMPLE (preprocessor).png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0120.json;Preprocesador;pendiente_validacion
+SR-0121;121;Something positive;SR-01;SR-01;SR-01;121.- Something positive;Something positive.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0121.json;Lenguaje / candidato;pendiente_validacion
+SR-0122;122;Sonata;SR-01;SR-01;SR-01;122.- Sonata;Sonata.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0122.json;Lenguaje / candidato;pendiente_validacion
+SR-0123;123;Sorry the image you are looking for is copyrighted lol;SR-01;SR-01;SR-01;123.- Sorry the image you are looking for is copyrighted lol;Sorry the image you are looking for is copyrighted lol.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0123.json;Lenguaje / candidato;pendiente_validacion
+SR-0124;124;Sortle;SR-01;SR-01;SR-01;124.- Sortle;Sortle.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0124.json;Lenguaje / candidato;pendiente_validacion
+SR-0125;125;Splitreverse;SR-01;SR-01;SR-01;125.- Splitreverse;Splitreverse.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0125.json;Lenguaje / candidato;pendiente_validacion
+SR-0126;126;Squishy2K;SR-01;SR-01;SR-01;126.- Squishy2K;Squishy2K.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0126.json;Lenguaje / candidato;pendiente_validacion
+SR-0127;127;SSREPL;SR-01;SR-01;SR-01;127.- SSREPL;SSREPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0127.json;Lenguaje / candidato;pendiente_validacion
+SR-0128;128;SSREPL```;SR-01;SR-01;SR-01;128.- SSREPL```;SSREPL```.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0128.json;Lenguaje / candidato;pendiente_validacion
+SR-0129;129;Stopload;SR-01;SR-01;SR-01;129.- Stopload;Stopload.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0129.json;Lenguaje / candidato;pendiente_validacion
+SR-0130;130;String-rewriting paradigm;SR-01;SR-01;SR-01;130.- String-rewriting paradigm;String-rewriting paradigm.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0130.json;Modelo / concepto;pendiente_validacion
+SR-0131;131;StrML;SR-01;SR-01;SR-01;131.- StrML;StrML.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0131.json;Lenguaje / candidato;pendiente_validacion
+SR-0132;132;STRong;SR-01;SR-01;SR-01;132.- STRong;STRong.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0132.json;Lenguaje / candidato;pendiente_validacion
+SR-0133;133;Strvar;SR-01;SR-01;SR-01;133.- Strvar;Strvar.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0133.json;Lenguaje / candidato;pendiente_validacion
+SR-0134;134;StubScript;SR-01;SR-01;SR-01;134.- StubScript;StubScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0134.json;Lenguaje / candidato;pendiente_validacion
+SR-0135;135;Sultan's daughter;SR-01;SR-01;SR-01;135.- Sultan's daughter;Sultan's daughter.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0135.json;Lenguaje / candidato;pendiente_validacion
+SR-0136;136;Swap;SR-01;SR-01;SR-01;136.- Swap;Swap.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0136.json;Lenguaje / candidato;pendiente_validacion
+SR-0137;137;T-Regs;SR-01;SR-01;SR-01;137.- T-Regs;T-Regs.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0137.json;Lenguaje / candidato;pendiente_validacion
+SR-0138;138;Tandem;SR-01;SR-01;SR-01;138.- Tandem;Tandem.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0138.json;Lenguaje / candidato;pendiente_validacion
+SR-0139;139;Tarski;SR-01;SR-01;SR-01;139.- Tarski;Tarski.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0139.json;Lenguaje / candidato;pendiente_validacion
+SR-0140;140;Tetanus;SR-01;SR-01;SR-01;140.- Tetanus;Tetanus.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0140.json;Lenguaje / candidato;pendiente_validacion
+SR-0141;141;Tetra;SR-01;SR-01;SR-01;141.- Tetra;Tetra.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0141.json;Lenguaje / candidato;pendiente_validacion
+SR-0142;142;The Subtyping Machine;SR-01;SR-01;SR-01;142.- The Subtyping Machine;The Subtyping Machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0142.json;Lenguaje / candidato;pendiente_validacion
+SR-0143;143;Thubi;SR-01;SR-01;SR-01;143.- Thubi;Thubi.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0143.json;Lenguaje / candidato;pendiente_validacion
+SR-0144;144;Thue++;SR-01;SR-01;SR-01;144.- Thue++;Thue++.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0144.json;Lenguaje / variante;pendiente_validacion
+SR-0145;145;Thupit;SR-01;SR-01;SR-01;145.- Thupit;Thupit.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0145.json;Lenguaje / variante;pendiente_validacion
+SR-0146;146;Thutu;SR-01;SR-01;SR-01;146.- Thutu;Thutu.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0146.json;Lenguaje / variante;pendiente_validacion
+SR-0147;147;ToFunction;SR-01;SR-01;SR-01;147.- ToFunction;ToFunction.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0147.json;Lenguaje / candidato;pendiente_validacion
+SR-0148;148;Translator;SR-01;SR-01;SR-01;148.- Translator;Translator.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0148.json;Lenguaje / candidato;pendiente_validacion
+SR-0149;149;Treee;SR-01;SR-01;SR-01;149.- Treee;Treee.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0149.json;Lenguaje / candidato;pendiente_validacion
+SR-0150;150;Treesolang;SR-01;SR-01;SR-01;150.- Treesolang;Treesolang.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0150.json;Lenguaje / candidato;pendiente_validacion
+SR-0151;151;Triskaidekalogophilia;SR-01;SR-01;SR-01;151.- Triskaidekalogophilia;Triskaidekalogophilia.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0151.json;Lenguaje / candidato;pendiente_validacion
+SR-0152;152;Two commands;SR-01;SR-01;SR-01;152.- Two commands;Two commands.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0152.json;Lenguaje / candidato;pendiente_validacion
+SR-0153;153;Twoee;SR-01;SR-01;SR-01;153.- Twoee;Twoee.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0153.json;Lenguaje / candidato;pendiente_validacion
+SR-0154;154;ULEX;SR-01;SR-01;SR-01;154.- ULEX;ULEX.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0154.json;Lenguaje / candidato;pendiente_validacion
+SR-0155;155;Underchaos;SR-01;SR-01;SR-01;155.- Underchaos;Underchaos.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0155.json;Lenguaje / candidato;pendiente_validacion
+SR-0156;156;Unrepetition;SR-01;SR-01;SR-01;156.- Unrepetition;Unrepetition.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0156.json;Lenguaje / candidato;pendiente_validacion
+SR-0157;157;V'ger;SR-01;SR-01;SR-01;157.- V'ger;V'ger.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0157.json;Lenguaje / candidato;pendiente_validacion
+SR-0158;158;Varigen;SR-01;SR-01;SR-01;158.- Varigen;Varigen.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0158.json;Lenguaje / candidato;pendiente_validacion
+SR-0159;159;Width (yayimhere);SR-01;SR-01;SR-01;159.- Width (yayimhere);Width (yayimhere).png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0159.json;Lenguaje / candidato;pendiente_validacion
+SR-0160;160;Word worm;SR-01;SR-01;SR-01;160.- Word worm;Word worm.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0160.json;Lenguaje / candidato;pendiente_validacion
+SR-0161;161;Your Time Is Up;SR-01;SR-01;SR-01;161.- Your Time Is Up;Your Time Is Up.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0161.json;Lenguaje / candidato;pendiente_validacion
+SR-0162;162;Zeryx;SR-01;SR-01;SR-01;162.- Zeryx;Zeryx.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0162.json;Lenguaje / candidato;pendiente_validacion
+SR-0163;163;Zone;SR-01;SR-01;SR-01;163.- Zone;Zone.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0163.json;Lenguaje / candidato;pendiente_validacion
+SR-0164;164;\\\;SR-01;SR-01;SR-01;164.- ---;---.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0164.json;Lenguaje / candidato;pendiente_validacion
+SR-0165;165;¯\;SR-01;SR-01;SR-01;165.- ¯-;¯-.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0165.json;Lenguaje / candidato;pendiente_validacion
+SR-0166;166;Ételp moc gniruttéy gnitir wérgnirts;SR-01;SR-01;SR-01;166.- Ételp moc gniruttéy gnitir wérgnirts;Ételp moc gniruttéy gnitir wérgnirts.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0166.json;Lenguaje / candidato;pendiente_validacion
+SR-0167;167;Éšœłãñg;SR-01;SR-01;SR-01;167.- Éšœłãñg;Éšœłãñg.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0167.json;Lenguaje / candidato;pendiente_validacion
+SR-0168;168;Марковский;SR-01;SR-01;SR-01;168.- Марковский;Марковский.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0168.json;Lenguaje / candidato;pendiente_validacion
+SR-0169;169;Собачка;SR-01;SR-01;SR-01;169.- Собачка;Собачка.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0169.json;Lenguaje / candidato;pendiente_validacion
+SR-0170;170;™;SR-01;SR-01;SR-01;170.- ™;™.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0170.json;Lenguaje / candidato;pendiente_validacion
+SR-0171;171;→;SR-01;SR-01;SR-01;171.- →;→.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0171.json;Lenguaje / candidato;pendiente_validacion
+SR-0172;172;＿;SR-01;SR-01;SR-01;172.- ＿;＿.png;creada_desde_inventario;Motor/Datos/Configuraciones/SR-0172.json;Lenguaje / candidato;pendiente_validacion

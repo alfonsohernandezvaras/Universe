@@ -1,0 +1,8 @@
+﻿ID;Alcance;Estado
+PLC-RUNTIME;Runtime compartido con LD/ST/FBD/SFC;Propuesto
+PLC-IL;"Máquina de instrucciones, acumulador, operadores, saltos y llamadas; control de ciclos";Propuesto
+PLC-IL-AWL;Adaptador de registros, direccionamiento y nemónicos Siemens;Propuesto
+PLC-IL-S5;Perfil de CPU S5 separado;Propuesto
+PLC-IL-MEL;Adaptador de instrucciones Mitsubishi y cruce LD/SFC;Propuesto
+PLC-IL-OM;Adaptador Omron con tablas de instrucciones y direccionamiento;Propuesto
+PLC-XML;"Importador histórico; validar edición";Propuesto

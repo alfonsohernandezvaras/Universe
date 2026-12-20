@@ -1,0 +1,12 @@
+{
+  "id": "CNC-047",
+  "categoria_id": "49",
+  "motor": "CNC-ADD",
+  "entorno": "CNC-ADD",
+  "renderizador": "CNC-ADD",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "G-code",
+  "parametros": {},
+  "soporte": "Perfil de implementación",
+  "dependencias_candidatas": []
+}

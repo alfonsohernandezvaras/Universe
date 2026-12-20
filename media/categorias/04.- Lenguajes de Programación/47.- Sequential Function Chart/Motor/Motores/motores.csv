@@ -1,0 +1,8 @@
+﻿ID;Alcance;Estado
+PLC-RUNTIME;Compartir scan, reloj, tags y memoria de 44–46;Propuesto
+PLC-SFC;"Grafo de pasos/transiciones, ramas paralelas/alternativas, acciones, calificadores y temporizadores; trazas reproducibles";Propuesto
+PLC-GRAFCET;Modelo de especificación y reglas separadas;Propuesto
+PLC-SFC-GRAPH;"Adaptador S7-GRAPH por generación; comprobar supervisión y transiciones";Propuesto
+PLC-SFC-DCS;Secuencias de fases y recetas virtuales;Propuesto
+PLC-SFC-MEL;Relés de estado y traducción Step Ladder;Propuesto
+PLC-SFC-IO;"Importación PLCopen XML y L5X; detectar extensiones";Propuesto

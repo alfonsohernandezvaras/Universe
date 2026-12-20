@@ -1,0 +1,12 @@
+{
+  "id": "BF-0983",
+  "categoria_id": "60",
+  "motor": "BF-DECODE",
+  "entorno": "BF-DECODE",
+  "renderizador": "BF-DECODE",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Brainfuck Based",
+  "parametros": {},
+  "soporte": "Codificación equivalente",
+  "dependencias_candidatas": []
+}

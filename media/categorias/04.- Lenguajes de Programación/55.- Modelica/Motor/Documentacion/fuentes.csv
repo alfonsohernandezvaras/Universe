@@ -1,0 +1,73 @@
+﻿Fuente;URL o archivo;Estado
+MASTER;LENGUAJES_MASTER_FINAL_V2(2).xlsx;Consultado
+Modelica;https://specification.modelica.org/;Consultado
+Dymola (lenguaje histórico);https://iea-ebc.org/Data/publications/IEA_EBC_Annex_60_Final_Report.pdf;Consultado
+NMF (Neutral Model Format);https://iea-ebc.org/Data/publications/IEA_EBC_Annex_60_Final_Report.pdf;Consultado
+Allan;https://modelica.org/association/;Consultado
+ObjectMath;https://modelica.org/association/;Consultado
+Omola;https://modelica.org/association/;Consultado
+SIDOPS+;https://modelica.org/association/;Consultado
+Smile (modeling language);https://modelica.org/association/;Consultado
+OpenModelica;https://modelica.org/tools/;Consultado
+OMC;https://openmodelica.org/useresresources/tools/;Consultado
+OpenModelica scripting (.mos);https://openmodelica.org/useresresources/tools/;Consultado
+OMEdit;https://openmodelica.org/useresresources/tools/omedit/;Consultado
+OMNotebook;https://openmodelica.org/useresresources/tools/omedit/;Consultado
+OMShell;https://openmodelica.org/useresresources/tools/;Consultado
+OMSimulator;https://openmodelica.org/useresresources/tools/omsimulator/;Consultado
+OMSimulatorGui;https://openmodelica.org/useresresources/tools/omsimulator/;Consultado
+FMI;https://fmi-standard.org/;Consultado
+FMU;https://fmi-standard.org/;Consultado
+FMI Model Exchange;https://github.com/modelica/fmi-standard/blob/main/docs/3___model_exchange.adoc;Consultado
+FMI Co-Simulation;https://github.com/modelica/fmi-standard/blob/main/docs/4___co-simulation.adoc;Consultado
+FMI Scheduled Execution;https://fmi-standard.org/;Consultado
+SSP (System Structure and Parameterization);https://openmodelica.org/useresresources/tools/omsimulator/;Consultado
+Modelica Standard Library (MSL);https://modelica.org/tools/;Consultado
+Modelica 1.0;https://specification.modelica.org/;Consultado
+Modelica 1.1;https://specification.modelica.org/;Consultado
+Modelica 1.2;https://specification.modelica.org/;Consultado
+Modelica 1.3;https://specification.modelica.org/;Consultado
+Modelica 1.4;https://specification.modelica.org/;Consultado
+Modelica 2.0;https://specification.modelica.org/;Consultado
+Modelica 2.1;https://specification.modelica.org/;Consultado
+Modelica 2.2;https://specification.modelica.org/;Consultado
+Modelica 3.0;https://specification.modelica.org/;Consultado
+Modelica 3.1;https://specification.modelica.org/;Consultado
+Modelica 3.2;https://specification.modelica.org/;Consultado
+Modelica 3.3;https://specification.modelica.org/;Consultado
+Modelica 3.2rev1;https://specification.modelica.org/;Consultado
+Modelica 3.2rev2;https://specification.modelica.org/;Consultado
+Modelica 3.3rev1;https://specification.modelica.org/;Consultado
+Modelica 3.4;https://specification.modelica.org/;Consultado
+Modelica 3.5;https://specification.modelica.org/;Consultado
+Modelica 3.6;https://specification.modelica.org/;Consultado
+Modelica 3.7;https://specification.modelica.org/;Consultado
+Modelica 3.8-dev;https://specification.modelica.org/;Consultado
+FMI 1.0;https://fmi-standard.org/;Consultado
+FMI 1.0.1;https://fmi-standard.org/;Consultado
+FMI 2.0;https://fmi-standard.org/;Consultado
+FMI 2.0.1;https://fmi-standard.org/;Consultado
+FMI 2.0.2;https://fmi-standard.org/;Consultado
+FMI 2.0.3;https://fmi-standard.org/;Consultado
+FMI 2.0.4;https://fmi-standard.org/;Consultado
+FMI 2.0.5;https://fmi-standard.org/;Consultado
+FMI 3.0;https://fmi-standard.org/;Consultado
+FMI 3.0.1;https://fmi-standard.org/;Consultado
+FMI 3.0.2;https://fmi-standard.org/;Consultado
+Dymola (producto);https://modelica.org/tools/;Consultado
+SimulationX;https://modelica.org/tools/;Consultado
+MapleSim;https://modelica.org/tools/;Consultado
+Modelon Impact;https://modelica.org/tools/;Consultado
+rumoca;https://modelica.org/tools/;Consultado
+Modicalc;https://modelica.org/tools/;Consultado
+Modiator;https://modelica.org/tools/;Consultado
+Wolfram SystemModeler;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf;Consultado
+Altair Activate;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf;Consultado
+Simcenter Amesim;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf;Consultado
+MWORKS;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf;Consultado
+IDA Simulation Environment;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf;Consultado
+ANSYS Simplorer (Modelica);https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf;Consultado
+ABB Optimax (Modelica);https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf;Consultado
+Bosch Rexroth Control Edge Designer;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf;Consultado
+MIKE DHI (Modelica);https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf;Consultado
+Neutralidad FMI respecto de Modelica;https://fmi-standard.org/faq/;Consultado

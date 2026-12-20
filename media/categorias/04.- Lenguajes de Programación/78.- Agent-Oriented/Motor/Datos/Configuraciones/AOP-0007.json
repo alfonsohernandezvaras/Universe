@@ -1,0 +1,12 @@
+{
+  "id": "AOP-0007",
+  "categoria_id": "78",
+  "motor": "AOP-01",
+  "entorno": "AOP-01",
+  "renderizador": "AOP-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Intérprete / variante",
+  "parametros": {},
+  "soporte": "Motor BDI",
+  "dependencias_candidatas": []
+}

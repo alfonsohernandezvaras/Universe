@@ -1,0 +1,58 @@
+﻿Origen;Destino;Relación;Fuente
+Symbolic AI Based;Planner;"Afinidad técnica; no implica descendencia directa";https://graphsearch.epfl.ch/en/concept/46143
+Planner;microPLANNER;Relación técnica documentada;https://irt.org/foldoc/microPLANNER.htm
+Planner;Pico-Planner;Relación técnica documentada;https://graphsearch.epfl.ch/en/concept/46143
+Planner;Popler;Relación técnica documentada;https://graphsearch.epfl.ch/en/concept/46143
+Planner;Conniver;Relación técnica documentada;https://graphsearch.epfl.ch/en/concept/46143
+Symbolic AI Based;QA4;"Afinidad técnica; no implica descendencia directa";https://graphsearch.epfl.ch/en/concept/46143
+Symbolic AI Based;QLISP;"Afinidad técnica; no implica descendencia directa";https://graphsearch.epfl.ch/en/concept/46143
+Symbolic AI Based;Ether;"Afinidad técnica; no implica descendencia directa";https://graphsearch.epfl.ch/en/concept/46143
+Symbolic AI Based;PLANNER-73;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;STRIPS;"Afinidad técnica; no implica descendencia directa";https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+Symbolic AI Based;ADL;"Afinidad técnica; no implica descendencia directa";https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+Symbolic AI Based;PDDL;"Afinidad técnica; no implica descendencia directa";https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+PDDL;PDDL 1.2;Relación técnica documentada;https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+PDDL;PDDL 2.1;Relación técnica documentada;https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+PDDL;PDDL 3.0;Relación técnica documentada;https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+Symbolic AI Based;KRL;"Afinidad técnica; no implica descendencia directa";https://doi.org/10.1016/S0364-0213(77)80003-7
+KRL;KRL-0;Relación técnica documentada;https://doi.org/10.1016/S0364-0213(77)80003-7
+KRL;KRL-1;Relación técnica documentada;https://ijcai.org/proceedings/1977/227
+Symbolic AI Based;KL-ONE;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;FRL;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;KIF;"Afinidad técnica; no implica descendencia directa";https://www.isi.edu/websites/LOOM/PowerLoom/
+Symbolic AI Based;Loom;"Afinidad técnica; no implica descendencia directa";https://www.isi.edu/websites/LOOM/PowerLoom/
+Loom;PowerLoom;Relación técnica documentada;https://www.isi.edu/websites/LOOM/PowerLoom/
+Symbolic AI Based;STELLA;"Afinidad técnica; no implica descendencia directa";https://www.isi.edu/websites/LOOM/PowerLoom/
+Symbolic AI Based;CycL;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;SubL;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;Common Logic;"Afinidad técnica; no implica descendencia directa";https://www.isi.edu/websites/LOOM/PowerLoom/
+Symbolic AI Based;CLIF;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;RDF;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/TR/rif-rdf-owl/
+Symbolic AI Based;RDFS;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/TR/rif-rdf-owl/
+Symbolic AI Based;OWL;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/TR/owl-primer/
+OWL;OWL 2;Relación técnica documentada;https://www.w3.org/TR/owl-primer/
+OWL;OWL 2 EL;Relación técnica documentada;https://www.w3.org/TR/owl-primer/
+OWL;OWL 2 QL;Relación técnica documentada;https://www.w3.org/TR/owl-primer/
+OWL;OWL 2 RL;Relación técnica documentada;https://www.w3.org/TR/owl-primer/
+Symbolic AI Based;RIF;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/TR/rif-rdf-owl/
+Symbolic AI Based;SWRL;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/TR/rif-rdf-owl/
+Symbolic AI Based;Golog;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;ConGolog;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;IndiGolog;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;KQML;"Afinidad técnica; no implica descendencia directa";https://ebiquity.umbc.edu/paper/html/id/979/KQML-A-Language-and-Protocol-for-Knowledge-and-Information-Exchange
+Symbolic AI Based;FIPA ACL;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;Soar Markup Language;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;Soar production language;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;ACT-R production language;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;OpenCog Atomese;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;MeTTa;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;Conceptual Graph Interchange Format;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;DAML+OIL;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;DARPA Agent Markup Language;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;OWL DL;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/TR/owl-primer/
+Symbolic AI Based;OWL Lite;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/TR/owl-primer/
+Symbolic AI Based;OWL Full;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/TR/owl-primer/
+Symbolic AI Based;Agent-K;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;Legal Knowledge Interchange Format;"Afinidad técnica; no implica descendencia directa";
+Symbolic AI Based;KARL;"Afinidad técnica; no implica descendencia directa";https://hopl.info/showlanguage2.prx?exp=4189
+Symbolic AI Based;Trellis-Owl;"Afinidad técnica; no implica descendencia directa";

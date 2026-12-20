@@ -1,0 +1,37 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+SFC-001;PLC-SFC;Lenguaje base;;;;;sin_vinculo_propuesto
+SFC-002;PLC-GRAFCET;Precursor;;;;;sin_vinculo_propuesto
+SFC-003;PLC-SFC-GRAPH;Dialecto;;;;;sin_vinculo_propuesto
+SFC-004;PLC-SFC-DCS;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-005;PLC-SFC-DCS;Perfil de modelado;;;;;sin_vinculo_propuesto
+SFC-006;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-007;PLC-SFC-DCS;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SFC-008;PLC-SFC-IO;Formato de intercambio;;;;;sin_vinculo_propuesto
+SFC-009;PLC-SFC-MEL;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-010;PLC-SFC-MEL;Dialecto;;;;;sin_vinculo_propuesto
+SFC-011;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-012;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-013;PLC-SFC-IO;Formato de intercambio;;;;;sin_vinculo_propuesto
+SFC-014;PLC-SFC;Perfil normativo;;;;;sin_vinculo_propuesto
+SFC-015;PLC-SFC;Perfil normativo;;;;;sin_vinculo_propuesto
+SFC-016;PLC-SFC;Perfil normativo;;;;;sin_vinculo_propuesto
+SFC-017;PLC-SFC;Perfil normativo;;;;;sin_vinculo_propuesto
+SFC-018;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-019;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-020;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-021;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-022;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-023;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-024;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-025;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-026;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-027;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-028;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-029;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-030;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-031;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-032;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-033;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-034;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-035;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+SFC-036;PLC-SFC;Perfil de implementación;;;;;sin_vinculo_propuesto

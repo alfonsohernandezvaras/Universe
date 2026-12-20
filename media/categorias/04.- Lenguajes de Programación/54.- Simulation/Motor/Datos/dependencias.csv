@@ -1,0 +1,158 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+SIM-001;SIM-DES;Lenguaje base;;;;;sin_vinculo_propuesto
+SIM-002;SIM-DES;Lenguaje base;;;;;sin_vinculo_propuesto
+SIM-003;SIM-DES;Lenguaje base;;;;;sin_vinculo_propuesto
+SIM-004;SIM-DES;Lenguaje base;;;;;sin_vinculo_propuesto
+SIM-005;SIM-SD;Lenguaje base;;;;;sin_vinculo_propuesto
+SIM-006;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-007;SIM-DES;Lenguaje base;;;;;sin_vinculo_propuesto
+SIM-008;SIM-DES;Versión;;;;;sin_vinculo_propuesto
+SIM-009;SIM-DES;Lenguaje base;;;;;sin_vinculo_propuesto
+SIM-010;SIM-ODE;Lenguaje base;;;;;sin_vinculo_propuesto
+SIM-011;SIM-ODE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-012;SIM-ODE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-013;SIM-ODE;Versión;;;;;sin_vinculo_propuesto
+SIM-014;SIM-ODE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-015;SIM-ODE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-016;SIM-ABM;Lenguaje base;;;;;sin_vinculo_propuesto
+SIM-017;SIM-ABM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-018;SIM-NET;Lenguaje base;;;;;sin_vinculo_propuesto
+SIM-019;SIM-NET;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-020;SIM-BLOCK;Perfil de producto;;;;;sin_vinculo_propuesto
+SIM-021;SIM-SD;Perfil de producto;;;;;sin_vinculo_propuesto
+SIM-022;SIM-DES;Versión;;;;;sin_vinculo_propuesto
+SIM-023;SIM-DES;Versión;;;;;sin_vinculo_propuesto
+SIM-024;SIM-DES;Versión;;;;;sin_vinculo_propuesto
+SIM-025;SIM-DES;Versión;;;;;sin_vinculo_propuesto
+SIM-026;SIM-DES;Versión;;;;;sin_vinculo_propuesto
+SIM-027;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-028;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-029;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-030;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-031;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-032;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-033;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-034;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-035;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-036;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-037;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-038;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-039;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-040;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-041;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-042;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-043;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-044;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-045;SIM-DES;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SIM-046;SIM-DES;Perfil de producto;;;;;sin_vinculo_propuesto
+SIM-047;SIM-DES;Perfil de producto;;;;;sin_vinculo_propuesto
+SIM-048;SIM-DES;Perfil de producto;;;;;sin_vinculo_propuesto
+SIM-049;SIM-SD;Perfil de producto;;;;;sin_vinculo_propuesto
+SIM-050;SIM-DES;Perfil de producto;;;;;sin_vinculo_propuesto
+SIM-051;SIM-DES;Perfil de producto;;;;;sin_vinculo_propuesto
+SIM-052;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-053;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-054;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-055;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-056;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-057;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-058;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-059;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-060;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-061;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-062;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-063;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-064;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-065;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-066;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-067;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-068;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-069;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-070;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-071;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-072;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-073;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-074;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-075;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-076;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-077;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-078;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-079;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-080;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-081;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-082;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-083;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-084;SIM-ODE;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-085;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-086;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-087;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-088;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-089;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-090;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-091;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-092;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-093;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-094;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-095;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-096;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-097;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-098;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-099;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-100;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-101;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-102;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-103;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-104;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-105;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-106;SIM-DES;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-107;SIM-NET;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-108;SIM-NET;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-109;SIM-NET;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-110;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-111;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-112;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-113;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-114;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-115;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-116;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-117;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-118;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-119;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-120;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-121;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-122;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-123;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-124;SIM-NET;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-125;SIM-SD;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-126;SIM-SD;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-127;SIM-SD;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-128;SIM-SD;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-129;SIM-SD;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-130;SIM-SD;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-131;SIM-SD;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-132;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-133;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-134;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-135;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-136;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-137;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-138;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-139;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-140;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-141;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-142;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-143;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-144;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-145;SIM-ABM;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-146;SIM-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-147;SIM-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-148;SIM-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-149;SIM-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-150;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-151;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-152;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-153;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-154;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-155;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-156;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SIM-157;SIM-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto

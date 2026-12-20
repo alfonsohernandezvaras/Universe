@@ -1,0 +1,12 @@
+{
+  "id": "FBD-008",
+  "categoria_id": "46",
+  "motor": "PLC-FBD",
+  "entorno": "PLC-FBD",
+  "renderizador": "PLC-FBD",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Function Block Diagram (FBD)",
+  "parametros": {},
+  "soporte": "Perfil de implementación",
+  "dependencias_candidatas": []
+}

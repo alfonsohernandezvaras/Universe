@@ -1,0 +1,57 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+VHD-001;HDL-VHDL;Lenguaje base;;;;;sin_vinculo_propuesto
+VHD-002;HDL-AMS;Extensión;;;;;sin_vinculo_propuesto
+VHD-003;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-004;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-005;HDL-SYN;Implementación;;;;;sin_vinculo_propuesto
+VHD-006;HDL-AMS;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-007;HDL-AMS;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-008;HDL-AMS;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-009;HDL-VERIFY;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VHD-010;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-011;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-012;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-013;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-014;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-015;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-016;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-017;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-018;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-019;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-020;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-021;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-022;HDL-VHDL;Perfil normativo;;;;;sin_vinculo_propuesto
+VHD-023;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-024;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-025;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-026;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-027;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-028;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-029;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-030;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-031;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-032;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-033;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-034;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-035;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-036;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-037;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-038;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-039;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-040;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-041;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-042;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-043;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-044;HDL-VHDL;Implementación;;;;;sin_vinculo_propuesto
+VHD-045;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VHD-046;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VHD-047;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VHD-048;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VHD-049;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VHD-050;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VHD-051;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VHD-052;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VHD-053;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VHD-054;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VHD-055;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VHD-056;HDL-VERIFY;Afinidad / revisar;;;;;sin_vinculo_propuesto

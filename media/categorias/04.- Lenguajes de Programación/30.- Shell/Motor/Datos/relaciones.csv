@@ -1,0 +1,49 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+SHL-001;001;sh;SHL-VM;SHL-VM;SHL-VM;001.- sh;sh.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-001.json;Shell;pendiente_validacion
+SHL-002;002;Bourne shell;SHL-VM;SHL-VM;SHL-VM;002.- Bourne shell;Bourne shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-002.json;Shell;pendiente_validacion
+SHL-003;003;C shell;SHL-VM;SHL-VM;SHL-VM;003.- C shell;C shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-003.json;Shell;pendiente_validacion
+SHL-004;004;Korn shell;SHL-VM;SHL-VM;SHL-VM;004.- Korn shell;Korn shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-004.json;Shell;pendiente_validacion
+SHL-005;005;tcsh;SHL-VM;SHL-VM;SHL-VM;005.- tcsh;tcsh.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-005.json;Shell;pendiente_validacion
+SHL-006;006;4DOS;SHL-VM;SHL-VM;SHL-VM;006.- 4DOS;4DOS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-006.json;Shell;pendiente_validacion
+SHL-007;007;Almquist shell;SHL-VM;SHL-VM;SHL-VM;007.- Almquist shell;Almquist shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-007.json;Shell;pendiente_validacion
+SHL-008;008;Bash;SHL-VM;SHL-VM;SHL-VM;008.- Bash;Bash.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-008.json;Shell;pendiente_validacion
+SHL-009;009;fish;SHL-VM;SHL-VM;SHL-VM;009.- fish;fish.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-009.json;Shell;pendiente_validacion
+SHL-010;010;Hamilton C shell;SHL-VM;SHL-VM;SHL-VM;010.- Hamilton C shell;Hamilton C shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-010.json;Shell;pendiente_validacion
+SHL-011;011;Nushell;SHL-VM;SHL-VM;SHL-VM;011.- Nushell;Nushell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-011.json;Shell;pendiente_validacion
+SHL-012;012;PowerShell;SHL-VM;SHL-VM;SHL-VM;012.- PowerShell;PowerShell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-012.json;Shell;pendiente_validacion
+SHL-013;013;Zsh;SHL-VM;SHL-VM;SHL-VM;013.- Zsh;Zsh.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-013.json;Shell;pendiente_validacion
+SHL-014;014;Rc shell;SHL-VM;SHL-VM;SHL-VM;014.- Rc shell;Rc shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-014.json;Shell;pendiente_validacion
+SHL-015;015;PWB shell;SHL-VM;SHL-VM;SHL-VM;015.- PWB shell;PWB shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-015.json;Shell;pendiente_validacion
+SHL-016;016;dash;SHL-VM;SHL-VM;SHL-VM;016.- dash;dash.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-016.json;Shell;pendiente_validacion
+SHL-017;017;BusyBox ash;SHL-VM;SHL-VM;SHL-VM;017.- BusyBox ash;BusyBox ash.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-017.json;Shell;pendiente_validacion
+SHL-018;018;mksh;SHL-VM;SHL-VM;SHL-VM;018.- mksh;mksh.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-018.json;Shell;pendiente_validacion
+SHL-019;019;pdksh;SHL-VM;SHL-VM;SHL-VM;019.- pdksh;pdksh.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-019.json;Shell;pendiente_validacion
+SHL-020;020;oksh;SHL-VM;SHL-VM;SHL-VM;020.- oksh;oksh.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-020.json;Shell;pendiente_validacion
+SHL-021;021;yash;SHL-VM;SHL-VM;SHL-VM;021.- yash;yash.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-021.json;Shell;pendiente_validacion
+SHL-022;022;posh;SHL-VM;SHL-VM;SHL-VM;022.- posh;posh.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-022.json;Shell;pendiente_validacion
+SHL-023;023;Windows PowerShell;SHL-VM;SHL-VM;SHL-VM;023.- Windows PowerShell;Windows PowerShell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-023.json;Shell;pendiente_validacion
+SHL-024;024;MS-DOS batch;SHL-VM;SHL-VM;SHL-VM;024.- MS-DOS batch;MS-DOS batch.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-024.json;Shell;pendiente_validacion
+SHL-025;025;Windows CMD batch;SHL-VM;SHL-VM;SHL-VM;025.- Windows CMD batch;Windows CMD batch.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-025.json;Shell;pendiente_validacion
+SHL-026;026;4NT;SHL-VM;SHL-VM;SHL-VM;026.- 4NT;4NT.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-026.json;Shell;pendiente_validacion
+SHL-027;027;Take Command;SHL-VM;SHL-VM;SHL-VM;027.- Take Command;Take Command.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-027.json;Shell;pendiente_validacion
+SHL-028;028;COMMAND.COM;SHL-VM;SHL-VM;SHL-VM;028.- COMMAND.COM;COMMAND.COM.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-028.json;Shell;pendiente_validacion
+SHL-029;029;es;SHL-VM;SHL-VM;SHL-VM;029.- es;es.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-029.json;Shell;pendiente_validacion
+SHL-030;030;execline;SHL-VM;SHL-VM;SHL-VM;030.- execline;execline.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-030.json;Shell;pendiente_validacion
+SHL-031;031;Oil Shell;SHL-VM;SHL-VM;SHL-VM;031.- Oil Shell;Oil Shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-031.json;Shell;pendiente_validacion
+SHL-032;032;YSH;SHL-VM;SHL-VM;SHL-VM;032.- YSH;YSH.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-032.json;Shell;pendiente_validacion
+SHL-033;033;OSH;SHL-VM;SHL-VM;SHL-VM;033.- OSH;OSH.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-033.json;Shell;pendiente_validacion
+SHL-034;034;Elvish;SHL-VM;SHL-VM;SHL-VM;034.- Elvish;Elvish.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-034.json;Shell;pendiente_validacion
+SHL-035;035;Xonsh;SHL-VM;SHL-VM;SHL-VM;035.- Xonsh;Xonsh.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-035.json;Shell;pendiente_validacion
+SHL-036;036;Ion shell;SHL-VM;SHL-VM;SHL-VM;036.- Ion shell;Ion shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-036.json;Shell;pendiente_validacion
+SHL-037;037;Ammonite shell;SHL-VM;SHL-VM;SHL-VM;037.- Ammonite shell;Ammonite shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-037.json;Shell;pendiente_validacion
+SHL-038;038;Murex;SHL-VM;SHL-VM;SHL-VM;038.- Murex;Murex.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-038.json;Shell;pendiente_validacion
+SHL-039;039;Squirrel Shell;SHL-VM;SHL-VM;SHL-VM;039.- Squirrel Shell;Squirrel Shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-039.json;Shell;pendiente_validacion
+SHL-040;040;Scsh;SHL-VM;SHL-VM;SHL-VM;040.- Scsh;Scsh.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-040.json;Shell;pendiente_validacion
+SHL-041;041;Win-Bash;SHL-VM;SHL-VM;SHL-VM;041.- Win-Bash;Win-Bash.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-041.json;Shell;pendiente_validacion
+SHL-042;042;Git Bash;SHL-VM;SHL-VM;SHL-VM;042.- Git Bash;Git Bash.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-042.json;Shell;pendiente_validacion
+SHL-043;043;MSYS2 Bash;SHL-VM;SHL-VM;SHL-VM;043.- MSYS2 Bash;MSYS2 Bash.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-043.json;Shell;pendiente_validacion
+SHL-044;044;U-Boot hush;SHL-VM;SHL-VM;SHL-VM;044.- U-Boot hush;U-Boot hush.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-044.json;Shell;pendiente_validacion
+SHL-045;045;Hush shell;SHL-VM;SHL-VM;SHL-VM;045.- Hush shell;Hush shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-045.json;Shell;pendiente_validacion
+SHL-046;046;Rush shell;SHL-VM;SHL-VM;SHL-VM;046.- Rush shell;Rush shell.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-046.json;Shell;pendiente_validacion
+SHL-047;047;Zoidberg;SHL-VM;SHL-VM;SHL-VM;047.- Zoidberg;Zoidberg.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-047.json;Shell;pendiente_validacion
+SHL-048;048;Fizsh;SHL-VM;SHL-VM;SHL-VM;048.- Fizsh;Fizsh.png;creada_desde_inventario;Motor/Datos/Configuraciones/SHL-048.json;Shell;pendiente_validacion

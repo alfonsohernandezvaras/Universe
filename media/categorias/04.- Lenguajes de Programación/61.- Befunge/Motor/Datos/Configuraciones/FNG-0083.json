@@ -1,0 +1,12 @@
+{
+  "id": "FNG-0083",
+  "categoria_id": "61",
+  "motor": "FUNGE-FP",
+  "entorno": "FUNGE-FP",
+  "renderizador": "FUNGE-FP",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Befunge Based",
+  "parametros": {},
+  "soporte": "Extensión cargable (fingerprint)",
+  "dependencias_candidatas": []
+}

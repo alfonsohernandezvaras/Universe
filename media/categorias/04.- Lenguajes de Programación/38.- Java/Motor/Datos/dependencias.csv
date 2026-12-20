@@ -1,0 +1,61 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+JAV-001;JAVA-JVM;Lenguaje base;;;;;sin_vinculo_propuesto
+JAV-002;JAVA-JVM;Precursor;;;;;sin_vinculo_propuesto
+JAV-003;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-004;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-005;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-006;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-007;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-008;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-009;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-010;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-011;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-012;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-013;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-014;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-015;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-016;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-017;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-018;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-019;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-020;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-021;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-022;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-023;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-024;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-025;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-026;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-027;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-028;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-029;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-030;JAVA-JVM;Versión;;;;;sin_vinculo_propuesto
+JAV-031;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-032;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-033;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-034;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-035;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-036;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-037;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-038;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-039;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-040;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-041;JAVA-JVM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+JAV-042;JAVA-JVM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+JAV-043;JAVA-JVM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+JAV-044;JAVA-JVM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+JAV-045;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-046;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-047;JAVA-JVM;Dialecto;;;;;sin_vinculo_propuesto
+JAV-048;JAVA-CLR;Dialecto;;;;;sin_vinculo_propuesto
+JAV-049;JAVA-JVM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+JAV-050;JAVA-JVM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+JAV-051;JAVA-JVM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+JAV-052;JAVA-JVM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+JAV-053;JAVA-JVM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+JAV-054;JAVA-JVM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+JAV-055;JAVA-JVM;Intermedio;;;;;sin_vinculo_propuesto
+JAV-056;JAVA-JVM;DSL;;;;;sin_vinculo_propuesto
+JAV-057;JAVA-JVM;DSL;;;;;sin_vinculo_propuesto
+JAV-058;JAVA-JVM;Formato declarativo;;;;;sin_vinculo_propuesto
+JAV-059;JAVA-JVM;DSL;;;;;sin_vinculo_propuesto
+JAV-060;JAVA-JVM;Implementación;;;;;sin_vinculo_propuesto

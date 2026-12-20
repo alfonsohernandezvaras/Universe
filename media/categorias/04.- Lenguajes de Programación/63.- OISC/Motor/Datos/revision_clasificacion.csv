@@ -1,0 +1,9 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+OISC-0046;Hexagon says jump to line a if cell b is n and increment cell b by c if cell b equals d and output cell b is cell b equals e.;Hexagon says jump to line a if cell b is n and i - OISC-0046;;;revisar;Adaptación para ruta Windows
+OISC-0048;I/D machine;I-D machine;;;revisar;Adaptación para ruta Windows
+OISC-0049;I/M Machine;I-M Machine;;;revisar;Adaptación para ruta Windows
+OISC-0080;OISC:2;OISC-2;;;revisar;Adaptación para ruta Windows
+OISC-0081;OISC:2bis;OISC-2bis;;;revisar;Adaptación para ruta Windows
+OISC-0082;OISC:3;OISC-3;;;revisar;Adaptación para ruta Windows
+OISC-0084;OISCalypse with I/O;OISCalypse with I-O;;;revisar;Adaptación para ruta Windows
+OISC-0095;S*bleq;S-bleq;;;revisar;Adaptación para ruta Windows

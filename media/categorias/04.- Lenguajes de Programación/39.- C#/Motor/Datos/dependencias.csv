@@ -1,0 +1,33 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+CS-001;CS-CLR;Lenguaje base;;;;;sin_vinculo_propuesto
+CS-002;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-003;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-004;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-005;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-006;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-007;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-008;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-009;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-010;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-011;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-012;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-013;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-014;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-015;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-016;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-017;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-018;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-019;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-020;CS-CLR;Versión;;;;;sin_vinculo_propuesto
+CS-021;CS-CLR;Dialecto;;;;;sin_vinculo_propuesto
+CS-022;CS-CLR;Dialecto;;;;;sin_vinculo_propuesto
+CS-023;CS-CLR;Dialecto;;;;;sin_vinculo_propuesto
+CS-024;CS-CLR;Dialecto;;;;;sin_vinculo_propuesto
+CS-025;CS-CLR;Dialecto;;;;;sin_vinculo_propuesto
+CS-026;CS-CLR;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CS-027;CS-NATIVE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CS-028;CS-WEB;DSL;;;;;sin_vinculo_propuesto
+CS-029;CS-CLR;Implementación;;;;;sin_vinculo_propuesto
+CS-030;CS-CLR;Implementación;;;;;sin_vinculo_propuesto
+CS-031;CS-CLR;Dialecto;;;;;sin_vinculo_propuesto
+CS-032;CS-CLR;Intermedio;;;;;sin_vinculo_propuesto

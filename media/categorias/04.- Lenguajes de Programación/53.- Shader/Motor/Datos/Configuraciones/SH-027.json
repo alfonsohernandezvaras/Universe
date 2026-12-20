@@ -1,0 +1,12 @@
+{
+  "id": "SH-027",
+  "categoria_id": "53",
+  "motor": "SH-GL",
+  "entorno": "SH-GL",
+  "renderizador": "SH-GL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shader Languages",
+  "parametros": {},
+  "soporte": "Perfil normativo",
+  "dependencias_candidatas": []
+}

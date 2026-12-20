@@ -1,0 +1,12 @@
+{
+  "id": "SH-034",
+  "categoria_id": "53",
+  "motor": "SH-HL",
+  "entorno": "SH-HL",
+  "renderizador": "SH-HL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shader Languages",
+  "parametros": {},
+  "soporte": "Perfil de ejecución",
+  "dependencias_candidatas": []
+}

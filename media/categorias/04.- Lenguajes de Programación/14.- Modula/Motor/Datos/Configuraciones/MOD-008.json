@@ -1,0 +1,12 @@
+{
+  "id": "MOD-008",
+  "categoria_id": "14",
+  "motor": "M14-01",
+  "entorno": "M14-01",
+  "renderizador": "M14-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Modula / afines",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

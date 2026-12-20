@@ -1,0 +1,12 @@
+{
+  "id": "RUB-026",
+  "categoria_id": "34",
+  "motor": "RUB-VM",
+  "entorno": "RUB-VM",
+  "renderizador": "RUB-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Ruby",
+  "parametros": {},
+  "soporte": "Por clasificar",
+  "dependencias_candidatas": []
+}

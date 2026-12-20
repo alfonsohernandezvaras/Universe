@@ -1,0 +1,76 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+PY-001;001;Cython;PY-VM;PY-VM;PY-VM;001.- Cython;Cython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-001.json;Python;pendiente_validacion
+PY-002;002;Jython;PY-VM;PY-VM;PY-VM;002.- Jython;Jython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-002.json;Python;pendiente_validacion
+PY-003;003;Python 3;PY-VM;PY-VM;PY-VM;003.- Python 3;Python 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-003.json;Python;pendiente_validacion
+PY-004;004;Python for S60;PY-VM;PY-VM;PY-VM;004.- Python for S60;Python for S60.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-004.json;Python;pendiente_validacion
+PY-005;005;RPython;PY-VM;PY-VM;PY-VM;005.- RPython;RPython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-005.json;Python;pendiente_validacion
+PY-006;006;Stackless Python;PY-VM;PY-VM;PY-VM;006.- Stackless Python;Stackless Python.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-006.json;Python;pendiente_validacion
+PY-007;007;Python;PY-VM;PY-VM;PY-VM;007.- Python;Python.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-007.json;Python;pendiente_validacion
+PY-008;008;ChinesePython;PY-VM;PY-VM;PY-VM;008.- ChinesePython;ChinesePython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-008.json;Python;pendiente_validacion
+PY-009;009;Restricted Python;PY-VM;PY-VM;PY-VM;009.- Restricted Python;Restricted Python.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-009.json;Python;pendiente_validacion
+PY-010;010;skulpt;PY-VM;PY-VM;PY-VM;010.- skulpt;skulpt.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-010.json;Python;pendiente_validacion
+PY-011;011;MicroPython;PY-VM;PY-VM;PY-VM;011.- MicroPython;MicroPython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-011.json;Python;pendiente_validacion
+PY-012;012;Python 0.9;PY-VM;PY-VM;PY-VM;012.- Python 0.9;Python 0.9.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-012.json;Python;pendiente_validacion
+PY-013;013;Python 1.0;PY-VM;PY-VM;PY-VM;013.- Python 1.0;Python 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-013.json;Python;pendiente_validacion
+PY-014;014;Python 1.5;PY-VM;PY-VM;PY-VM;014.- Python 1.5;Python 1.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-014.json;Python;pendiente_validacion
+PY-015;015;Python 1.6;PY-VM;PY-VM;PY-VM;015.- Python 1.6;Python 1.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-015.json;Python;pendiente_validacion
+PY-016;016;Python 2.0;PY-VM;PY-VM;PY-VM;016.- Python 2.0;Python 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-016.json;Python;pendiente_validacion
+PY-017;017;Python 2.1;PY-VM;PY-VM;PY-VM;017.- Python 2.1;Python 2.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-017.json;Python;pendiente_validacion
+PY-018;018;Python 2.2;PY-VM;PY-VM;PY-VM;018.- Python 2.2;Python 2.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-018.json;Python;pendiente_validacion
+PY-019;019;Python 2.3;PY-VM;PY-VM;PY-VM;019.- Python 2.3;Python 2.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-019.json;Python;pendiente_validacion
+PY-020;020;Python 2.4;PY-VM;PY-VM;PY-VM;020.- Python 2.4;Python 2.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-020.json;Python;pendiente_validacion
+PY-021;021;Python 2.5;PY-VM;PY-VM;PY-VM;021.- Python 2.5;Python 2.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-021.json;Python;pendiente_validacion
+PY-022;022;Python 2.6;PY-VM;PY-VM;PY-VM;022.- Python 2.6;Python 2.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-022.json;Python;pendiente_validacion
+PY-023;023;Python 2.7;PY-VM;PY-VM;PY-VM;023.- Python 2.7;Python 2.7.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-023.json;Python;pendiente_validacion
+PY-024;024;Python 3.0;PY-VM;PY-VM;PY-VM;024.- Python 3.0;Python 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-024.json;Python;pendiente_validacion
+PY-025;025;Python 3.1;PY-VM;PY-VM;PY-VM;025.- Python 3.1;Python 3.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-025.json;Python;pendiente_validacion
+PY-026;026;Python 3.2;PY-VM;PY-VM;PY-VM;026.- Python 3.2;Python 3.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-026.json;Python;pendiente_validacion
+PY-027;027;Python 3.3;PY-VM;PY-VM;PY-VM;027.- Python 3.3;Python 3.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-027.json;Python;pendiente_validacion
+PY-028;028;Python 3.4;PY-VM;PY-VM;PY-VM;028.- Python 3.4;Python 3.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-028.json;Python;pendiente_validacion
+PY-029;029;Python 3.5;PY-VM;PY-VM;PY-VM;029.- Python 3.5;Python 3.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-029.json;Python;pendiente_validacion
+PY-030;030;Python 3.6;PY-VM;PY-VM;PY-VM;030.- Python 3.6;Python 3.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-030.json;Python;pendiente_validacion
+PY-031;031;Python 3.7;PY-VM;PY-VM;PY-VM;031.- Python 3.7;Python 3.7.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-031.json;Python;pendiente_validacion
+PY-032;032;Python 3.8;PY-VM;PY-VM;PY-VM;032.- Python 3.8;Python 3.8.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-032.json;Python;pendiente_validacion
+PY-033;033;Python 3.9;PY-VM;PY-VM;PY-VM;033.- Python 3.9;Python 3.9.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-033.json;Python;pendiente_validacion
+PY-034;034;Python 3.10;PY-VM;PY-VM;PY-VM;034.- Python 3.10;Python 3.10.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-034.json;Python;pendiente_validacion
+PY-035;035;Python 3.11;PY-VM;PY-VM;PY-VM;035.- Python 3.11;Python 3.11.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-035.json;Python;pendiente_validacion
+PY-036;036;Python 3.12;PY-VM;PY-VM;PY-VM;036.- Python 3.12;Python 3.12.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-036.json;Python;pendiente_validacion
+PY-037;037;Python 3.13;PY-VM;PY-VM;PY-VM;037.- Python 3.13;Python 3.13.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-037.json;Python;pendiente_validacion
+PY-038;038;Python 3.14;PY-VM;PY-VM;PY-VM;038.- Python 3.14;Python 3.14.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-038.json;Python;pendiente_validacion
+PY-039;039;CPython;PY-VM;PY-VM;PY-VM;039.- CPython;CPython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-039.json;Python;pendiente_validacion
+PY-040;040;PyPy;PY-VM;PY-VM;PY-VM;040.- PyPy;PyPy.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-040.json;Python;pendiente_validacion
+PY-041;041;IronPython;PY-VM;PY-VM;PY-VM;041.- IronPython;IronPython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-041.json;Python;pendiente_validacion
+PY-042;042;GraalPy;PY-VM;PY-VM;PY-VM;042.- GraalPy;GraalPy.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-042.json;Python;pendiente_validacion
+PY-043;043;CircuitPython;PY-VM;PY-VM;PY-VM;043.- CircuitPython;CircuitPython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-043.json;Python;pendiente_validacion
+PY-044;044;Pyston;PY-VM;PY-VM;PY-VM;044.- Pyston;Pyston.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-044.json;Python;pendiente_validacion
+PY-045;045;Brython;PY-VM;PY-VM;PY-VM;045.- Brython;Brython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-045.json;Python;pendiente_validacion
+PY-046;046;Transcrypt;PY-VM;PY-VM;PY-VM;046.- Transcrypt;Transcrypt.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-046.json;Python;pendiente_validacion
+PY-047;047;Nuitka;PY-VM;PY-VM;PY-VM;047.- Nuitka;Nuitka.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-047.json;Python;pendiente_validacion
+PY-048;048;Numba;PY-VM;PY-VM;PY-VM;048.- Numba;Numba.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-048.json;Python;pendiente_validacion
+PY-049;049;Codon;PY-VM;PY-VM;PY-VM;049.- Codon;Codon.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-049.json;Python;pendiente_validacion
+PY-050;050;Mojo;PY-VM;PY-VM;PY-VM;050.- Mojo;Mojo.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-050.json;Python;pendiente_validacion
+PY-051;051;Shed Skin;PY-VM;PY-VM;PY-VM;051.- Shed Skin;Shed Skin.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-051.json;Python;pendiente_validacion
+PY-052;052;Pythran;PY-VM;PY-VM;PY-VM;052.- Pythran;Pythran.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-052.json;Python;pendiente_validacion
+PY-053;053;Pyjamas;PY-VM;PY-VM;PY-VM;053.- Pyjamas;Pyjamas.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-053.json;Python;pendiente_validacion
+PY-054;054;Pyodide;PY-VM;PY-VM;PY-VM;054.- Pyodide;Pyodide.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-054.json;Python;pendiente_validacion
+PY-055;055;RustPython;PY-VM;PY-VM;PY-VM;055.- RustPython;RustPython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-055.json;Python;pendiente_validacion
+PY-056;056;PocketPy;PY-VM;PY-VM;PY-VM;056.- PocketPy;PocketPy.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-056.json;Python;pendiente_validacion
+PY-057;057;Batavia;PY-VM;PY-VM;PY-VM;057.- Batavia;Batavia.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-057.json;Python;pendiente_validacion
+PY-058;058;VOC;PY-VM;PY-VM;PY-VM;058.- VOC;VOC.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-058.json;Python;pendiente_validacion
+PY-059;059;BeeWare Batavia;PY-VM;PY-VM;PY-VM;059.- BeeWare Batavia;BeeWare Batavia.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-059.json;Python;pendiente_validacion
+PY-060;060;Tinypy;PY-VM;PY-VM;PY-VM;060.- Tinypy;Tinypy.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-060.json;Python;pendiente_validacion
+PY-061;061;PikaPython;PY-VM;PY-VM;PY-VM;061.- PikaPython;PikaPython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-061.json;Python;pendiente_validacion
+PY-062;062;Snek;PY-VM;PY-VM;PY-VM;062.- Snek;Snek.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-062.json;Python;pendiente_validacion
+PY-063;063;PyMite;PY-VM;PY-VM;PY-VM;063.- PyMite;PyMite.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-063.json;Python;pendiente_validacion
+PY-064;064;Pycopy;PY-VM;PY-VM;PY-VM;064.- Pycopy;Pycopy.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-064.json;Python;pendiente_validacion
+PY-065;065;Zerynth Python;PY-VM;PY-VM;PY-VM;065.- Zerynth Python;Zerynth Python.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-065.json;Python;pendiente_validacion
+PY-066;066;Starlark;PY-VM;PY-VM;PY-VM;066.- Starlark;Starlark.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-066.json;Python;pendiente_validacion
+PY-067;067;Coconut;PY-VM;PY-VM;PY-VM;067.- Coconut;Coconut.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-067.json;Python;pendiente_validacion
+PY-068;068;Hy;PY-VM;PY-VM;PY-VM;068.- Hy;Hy.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-068.json;Python;pendiente_validacion
+PY-069;069;Boo;PY-VM;PY-VM;PY-VM;069.- Boo;Boo.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-069.json;Python;pendiente_validacion
+PY-070;070;RapydScript;PY-VM;PY-VM;PY-VM;070.- RapydScript;RapydScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-070.json;Python;pendiente_validacion
+PY-071;071;SikuliX Jython;PY-VM;PY-VM;PY-VM;071.- SikuliX Jython;SikuliX Jython.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-071.json;Python;pendiente_validacion
+PY-072;072;Unladen Swallow;PY-VM;PY-VM;PY-VM;072.- Unladen Swallow;Unladen Swallow.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-072.json;Python;pendiente_validacion
+PY-073;073;Psyco;PY-VM;PY-VM;PY-VM;073.- Psyco;Psyco.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-073.json;Python;pendiente_validacion
+PY-074;074;Python.NET;PY-VM;PY-VM;PY-VM;074.- Python.NET;Python.NET.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-074.json;Python;pendiente_validacion
+PY-075;075;PyPy.js;PY-VM;PY-VM;PY-VM;075.- PyPy.js;PyPy.js.png;creada_desde_inventario;Motor/Datos/Configuraciones/PY-075.json;Python;pendiente_validacion

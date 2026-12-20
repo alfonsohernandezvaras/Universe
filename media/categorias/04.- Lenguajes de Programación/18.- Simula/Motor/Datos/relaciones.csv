@@ -1,0 +1,9 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+SIM-001;001;Simula I;M18-01;M18-01;M18-01;001.- Simula I;Simula I.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-001.json;Simula;pendiente_validacion
+SIM-002;002;Simula 67;M18-02;M18-02;M18-02;002.- Simula 67;Simula 67.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-002.json;Simula;pendiente_validacion
+SIM-003;003;Simula Standard (1986);M18-02;M18-02;M18-02;003.- Simula Standard (1986);Simula Standard (1986).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-003.json;Simula 67;pendiente_validacion
+SIM-004;004;CIM Simula;M18-02;M18-02;M18-02;004.- CIM Simula;CIM Simula.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-004.json;Simula 67;pendiente_validacion
+SIM-005;005;Portable Simula;M18-02;M18-02;M18-02;005.- Portable Simula;Portable Simula.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-005.json;Simula 67;pendiente_validacion
+SIM-006;006;Simula for Java;M18-02;M18-02;M18-02;006.- Simula for Java;Simula for Java.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-006.json;Simula 67;pendiente_validacion
+SIM-007;007;DECsystem-10 Simula;M18-02;M18-02;M18-02;007.- DECsystem-10 Simula;DECsystem-10 Simula.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-007.json;Simula 67;pendiente_validacion
+SIM-008;008;Lund Simula;M18-02;M18-02;M18-02;008.- Lund Simula;Lund Simula.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-008.json;Simula 67;pendiente_validacion

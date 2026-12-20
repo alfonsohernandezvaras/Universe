@@ -1,0 +1,81 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+PL-001;001;Prolog;PL-VM;PL-VM;PL-VM;001.- Prolog;Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-001.json;Prolog / afines;pendiente_validacion
+PL-002;002;Datalog;PL-VM;PL-VM;PL-VM;002.- Datalog;Datalog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-002.json;Prolog / afines;pendiente_validacion
+PL-003;003;BNR Prolog;PL-VM;PL-VM;PL-VM;003.- BNR Prolog;BNR Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-003.json;Prolog / afines;pendiente_validacion
+PL-004;004;Micro-PROLOG;PL-VM;PL-VM;PL-VM;004.- Micro-PROLOG;Micro-PROLOG.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-004.json;Prolog / afines;pendiente_validacion
+PL-005;005;Concurrent Prolog;PL-VM;PL-VM;PL-VM;005.- Concurrent Prolog;Concurrent Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-005.json;Prolog / afines;pendiente_validacion
+PL-006;006;Parlog;PL-VM;PL-VM;PL-VM;006.- Parlog;Parlog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-006.json;Prolog / afines;pendiente_validacion
+PL-007;007;Temporal Prolog;PL-VM;PL-VM;PL-VM;007.- Temporal Prolog;Temporal Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-007.json;Prolog / afines;pendiente_validacion
+PL-008;008;Delta Prolog;PL-VM;PL-VM;PL-VM;008.- Delta Prolog;Delta Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-008.json;Prolog / afines;pendiente_validacion
+PL-009;009;Prolog III;PL-VM;PL-VM;PL-VM;009.- Prolog III;Prolog III.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-009.json;Prolog / afines;pendiente_validacion
+PL-010;010;Prolog/KR;PL-VM;PL-VM;PL-VM;010.- Prolog-KR;Prolog-KR.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-010.json;Prolog / afines;pendiente_validacion
+PL-011;011;N-Prolog;PL-VM;PL-VM;PL-VM;011.- N-Prolog;N-Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-011.json;Prolog / afines;pendiente_validacion
+PL-012;012;Prolog-ELF;PL-VM;PL-VM;PL-VM;012.- Prolog-ELF;Prolog-ELF.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-012.json;Prolog / afines;pendiente_validacion
+PL-013;013;B-Prolog;PL-VM;PL-VM;PL-VM;013.- B-Prolog;B-Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-013.json;Prolog / afines;pendiente_validacion
+PL-014;014;Î›Prolog;PL-VM;PL-VM;PL-VM;014.- Î›Prolog;Î›Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-014.json;Prolog / afines;pendiente_validacion
+PL-015;015;P-Prolog;PL-VM;PL-VM;PL-VM;015.- P-Prolog;P-Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-015.json;Prolog / afines;pendiente_validacion
+PL-016;016;SWI-Prolog;PL-VM;PL-VM;PL-VM;016.- SWI-Prolog;SWI-Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-016.json;Prolog / afines;pendiente_validacion
+PL-017;017;DatalogZ;PL-VM;PL-VM;PL-VM;017.- DatalogZ;DatalogZ.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-017.json;Prolog / afines;pendiente_validacion
+PL-018;018;SICStus Prolog;PL-VM;PL-VM;PL-VM;018.- SICStus Prolog;SICStus Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-018.json;Prolog / afines;pendiente_validacion
+PL-019;019;NU-Prolog;PL-VM;PL-VM;PL-VM;019.- NU-Prolog;NU-Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-019.json;Prolog / afines;pendiente_validacion
+PL-020;020;ObjVProlog;PL-VM;PL-VM;PL-VM;020.- ObjVProlog;ObjVProlog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-020.json;Prolog / afines;pendiente_validacion
+PL-021;021;Aquarius Prolog;PL-VM;PL-VM;PL-VM;021.- Aquarius Prolog;Aquarius Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-021.json;Prolog / afines;pendiente_validacion
+PL-022;022;Complex-Prolog;PL-VM;PL-VM;PL-VM;022.- Complex-Prolog;Complex-Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-022.json;Prolog / afines;pendiente_validacion
+PL-023;023;Prolog-Linda;PL-VM;PL-VM;PL-VM;023.- Prolog-Linda;Prolog-Linda.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-023.json;Prolog / afines;pendiente_validacion
+PL-024;024;Alma-0;PL-VM;PL-VM;PL-VM;024.- Alma-0;Alma-0.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-024.json;Prolog / afines;pendiente_validacion
+PL-025;025;frontier-guarded Datalog;PL-VM;PL-VM;PL-VM;025.- frontier-guarded Datalog;frontier-guarded Datalog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-025.json;Prolog / afines;pendiente_validacion
+PL-026;026;Gödel;PL-VM;PL-VM;PL-VM;026.- Gödel;Gödel.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-026.json;Prolog / afines;pendiente_validacion
+PL-027;027;guarded Datalog;PL-VM;PL-VM;PL-VM;027.- guarded Datalog;guarded Datalog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-027.json;Prolog / afines;pendiente_validacion
+PL-028;028;linear Datalog;PL-VM;PL-VM;PL-VM;028.- linear Datalog;linear Datalog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-028.json;Prolog / afines;pendiente_validacion
+PL-029;029;Logtalk;PL-VM;PL-VM;PL-VM;029.- Logtalk;Logtalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-029.json;Prolog / afines;pendiente_validacion
+PL-030;030;Mercury;PL-VM;PL-VM;PL-VM;030.- Mercury;Mercury.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-030.json;Prolog / afines;pendiente_validacion
+PL-031;031;Prolog-D-Linda;PL-VM;PL-VM;PL-VM;031.- Prolog-D-Linda;Prolog-D-Linda.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-031.json;Prolog / afines;pendiente_validacion
+PL-032;032;Shared Prolog;PL-VM;PL-VM;PL-VM;032.- Shared Prolog;Shared Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-032.json;Prolog / afines;pendiente_validacion
+PL-033;033;Visual Prolog;PL-VM;PL-VM;PL-VM;033.- Visual Prolog;Visual Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-033.json;Prolog / afines;pendiente_validacion
+PL-034;034;λProlog;PL-VM;PL-VM;PL-VM;034.- λProlog;λProlog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-034.json;Prolog / afines;pendiente_validacion
+PL-035;035;NUA-Prolog;PL-VM;PL-VM;PL-VM;035.- NUA-Prolog;NUA-Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-035.json;Prolog / afines;pendiente_validacion
+PL-036;036;Beta-Prolog;PL-VM;PL-VM;PL-VM;036.- Beta-Prolog;Beta-Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-036.json;Prolog / afines;pendiente_validacion
+PL-037;037;Modular Prolog;PL-VM;PL-VM;PL-VM;037.- Modular Prolog;Modular Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-037.json;Prolog / afines;pendiente_validacion
+PL-038;038;Prolog++;PL-VM;PL-VM;PL-VM;038.- Prolog++;Prolog++.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-038.json;Prolog / afines;pendiente_validacion
+PL-039;039;GNU Prolog;PL-VM;PL-VM;PL-VM;039.- GNU Prolog;GNU Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-039.json;Prolog / afines;pendiente_validacion
+PL-040;040;Active-U-Datalog;PL-VM;PL-VM;PL-VM;040.- Active-U-Datalog;Active-U-Datalog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-040.json;Prolog / afines;pendiente_validacion
+PL-041;041;U-Datalog;PL-VM;PL-VM;PL-VM;041.- U-Datalog;U-Datalog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-041.json;Prolog / afines;pendiente_validacion
+PL-042;042;Picat;PL-VM;PL-VM;PL-VM;042.- Picat;Picat.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-042.json;Prolog / afines;pendiente_validacion
+PL-043;043;miniprolog;PL-VM;PL-VM;PL-VM;043.- miniprolog;miniprolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-043.json;Prolog / afines;pendiente_validacion
+PL-044;044;Prolog II;PL-VM;PL-VM;PL-VM;044.- Prolog II;Prolog II.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-044.json;Prolog / afines;pendiente_validacion
+PL-045;045;Prolog IV;PL-VM;PL-VM;PL-VM;045.- Prolog IV;Prolog IV.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-045.json;Prolog / afines;pendiente_validacion
+PL-046;046;ISO Prolog;PL-VM;PL-VM;PL-VM;046.- ISO Prolog;ISO Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-046.json;Prolog / afines;pendiente_validacion
+PL-047;047;Edinburgh Prolog;PL-VM;PL-VM;PL-VM;047.- Edinburgh Prolog;Edinburgh Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-047.json;Prolog / afines;pendiente_validacion
+PL-048;048;DEC-10 Prolog;PL-VM;PL-VM;PL-VM;048.- DEC-10 Prolog;DEC-10 Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-048.json;Prolog / afines;pendiente_validacion
+PL-049;049;Quintus Prolog;PL-VM;PL-VM;PL-VM;049.- Quintus Prolog;Quintus Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-049.json;Prolog / afines;pendiente_validacion
+PL-050;050;C-Prolog;PL-VM;PL-VM;PL-VM;050.- C-Prolog;C-Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-050.json;Prolog / afines;pendiente_validacion
+PL-051;051;YAP Prolog;PL-VM;PL-VM;PL-VM;051.- YAP Prolog;YAP Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-051.json;Prolog / afines;pendiente_validacion
+PL-052;052;XSB Prolog;PL-VM;PL-VM;PL-VM;052.- XSB Prolog;XSB Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-052.json;Prolog / afines;pendiente_validacion
+PL-053;053;ECLiPSe;PL-VM;PL-VM;PL-VM;053.- ECLiPSe;ECLiPSe.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-053.json;Prolog / afines;pendiente_validacion
+PL-054;054;Amzi! Prolog;PL-VM;PL-VM;PL-VM;054.- Amzi! Prolog;Amzi! Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-054.json;Prolog / afines;pendiente_validacion
+PL-055;055;tuProlog;PL-VM;PL-VM;PL-VM;055.- tuProlog;tuProlog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-055.json;Prolog / afines;pendiente_validacion
+PL-056;056;Jekejeke Prolog;PL-VM;PL-VM;PL-VM;056.- Jekejeke Prolog;Jekejeke Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-056.json;Prolog / afines;pendiente_validacion
+PL-057;057;Scryer Prolog;PL-VM;PL-VM;PL-VM;057.- Scryer Prolog;Scryer Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-057.json;Prolog / afines;pendiente_validacion
+PL-058;058;Trealla Prolog;PL-VM;PL-VM;PL-VM;058.- Trealla Prolog;Trealla Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-058.json;Prolog / afines;pendiente_validacion
+PL-059;059;Tau Prolog;PL-VM;PL-VM;PL-VM;059.- Tau Prolog;Tau Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-059.json;Prolog / afines;pendiente_validacion
+PL-060;060;P#;PL-VM;PL-VM;PL-VM;060.- P#;P#.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-060.json;Prolog / afines;pendiente_validacion
+PL-061;061;JLog;PL-VM;PL-VM;PL-VM;061.- JLog;JLog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-061.json;Prolog / afines;pendiente_validacion
+PL-062;062;JIProlog;PL-VM;PL-VM;PL-VM;062.- JIProlog;JIProlog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-062.json;Prolog / afines;pendiente_validacion
+PL-063;063;Strawberry Prolog;PL-VM;PL-VM;PL-VM;063.- Strawberry Prolog;Strawberry Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-063.json;Prolog / afines;pendiente_validacion
+PL-064;064;LPA Prolog;PL-VM;PL-VM;PL-VM;064.- LPA Prolog;LPA Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-064.json;Prolog / afines;pendiente_validacion
+PL-065;065;ALS Prolog;PL-VM;PL-VM;PL-VM;065.- ALS Prolog;ALS Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-065.json;Prolog / afines;pendiente_validacion
+PL-066;066;Open Prolog;PL-VM;PL-VM;PL-VM;066.- Open Prolog;Open Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-066.json;Prolog / afines;pendiente_validacion
+PL-067;067;Prolog Cafe;PL-VM;PL-VM;PL-VM;067.- Prolog Cafe;Prolog Cafe.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-067.json;Prolog / afines;pendiente_validacion
+PL-068;068;Prolog.NET;PL-VM;PL-VM;PL-VM;068.- Prolog.NET;Prolog.NET.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-068.json;Prolog / afines;pendiente_validacion
+PL-069;069;Prolog 0;PL-VM;PL-VM;PL-VM;069.- Prolog 0;Prolog 0.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-069.json;Prolog / afines;pendiente_validacion
+PL-070;070;Turbo Prolog;PL-VM;PL-VM;PL-VM;070.- Turbo Prolog;Turbo Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-070.json;Prolog / afines;pendiente_validacion
+PL-071;071;Soufflé;PL-VM;PL-VM;PL-VM;071.- Soufflé;Soufflé.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-071.json;Prolog / afines;pendiente_validacion
+PL-072;072;Datafrog;PL-VM;PL-VM;PL-VM;072.- Datafrog;Datafrog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-072.json;Prolog / afines;pendiente_validacion
+PL-073;073;Datomic Datalog;PL-VM;PL-VM;PL-VM;073.- Datomic Datalog;Datomic Datalog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-073.json;Prolog / afines;pendiente_validacion
+PL-074;074;miniKanren;PL-VM;PL-VM;PL-VM;074.- miniKanren;miniKanren.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-074.json;Prolog / afines;pendiente_validacion
+PL-075;075;core.logic;PL-VM;PL-VM;PL-VM;075.- core.logic;core.logic.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-075.json;Prolog / afines;pendiente_validacion
+PL-076;076;Flix;PL-VM;PL-VM;PL-VM;076.- Flix;Flix.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-076.json;Prolog / afines;pendiente_validacion
+PL-077;077;Dyna;PL-VM;PL-VM;PL-VM;077.- Dyna;Dyna.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-077.json;Prolog / afines;pendiente_validacion
+PL-078;078;DES Datalog;PL-VM;PL-VM;PL-VM;078.- DES Datalog;DES Datalog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-078.json;Prolog / afines;pendiente_validacion
+PL-079;079;IRIS Datalog;PL-VM;PL-VM;PL-VM;079.- IRIS Datalog;IRIS Datalog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-079.json;Prolog / afines;pendiente_validacion
+PL-080;080;XSB;PL-VM;PL-VM;PL-VM;080.- XSB;XSB.png;creada_desde_inventario;Motor/Datos/Configuraciones/PL-080.json;Prolog / afines;pendiente_validacion

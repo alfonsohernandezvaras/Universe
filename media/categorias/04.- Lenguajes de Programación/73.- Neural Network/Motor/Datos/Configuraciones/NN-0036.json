@@ -1,0 +1,12 @@
+{
+  "id": "NN-0036",
+  "categoria_id": "73",
+  "motor": "NN-01",
+  "entorno": "NN-01",
+  "renderizador": "NN-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Dialecto IR",
+  "parametros": {},
+  "soporte": "VM tensorial",
+  "dependencias_candidatas": []
+}

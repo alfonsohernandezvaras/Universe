@@ -1,0 +1,5 @@
+﻿Motor;Editor propuesto;Salida;Estado
+VIS-BLOCK;Editor drag-and-drop original y visor de sprites;Proyecto / fuente generada;Propuesto
+VIS-DATA;Editor de nodos, conexiones y monitor de valores;Grafo / ejecución virtual;Propuesto
+VIS-FLOW;Editor de diagramas, depurador paso a paso;IR / traza;Propuesto
+VIS-RULE;Editor de reglas y mundo virtual;Proyecto / simulación;Propuesto

@@ -1,0 +1,12 @@
+{
+  "id": "VIS-082",
+  "categoria_id": "57",
+  "motor": "VIS-DATA",
+  "entorno": "VIS-DATA",
+  "renderizador": "VIS-DATA",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Visual Programming",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

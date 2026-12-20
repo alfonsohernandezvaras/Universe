@@ -1,0 +1,5 @@
+﻿Motor;Editor propuesto;Salida;Estado
+FUNGE-2D;Editor de rejilla y pila;Terminal / recorrido;Propuesto
+FUNGE-ND;Vista nD y depuración;Traza multidimensional;Propuesto
+FUNGE-FP;Selector de fingerprints;Traza de instrucciones;Propuesto
+FUNGE-TOOLS;Editor y pruebas;Resultado de pruebas;Propuesto

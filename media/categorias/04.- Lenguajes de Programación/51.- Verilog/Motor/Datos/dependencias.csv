@@ -1,0 +1,71 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+VLG-001;HDL-V;Lenguaje base;;;;;sin_vinculo_propuesto
+VLG-002;HDL-SV;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VLG-003;HDL-AMS;Dialecto;;;;;sin_vinculo_propuesto
+VLG-004;HDL-AMS;Extensión;;;;;sin_vinculo_propuesto
+VLG-005;HDL-GEN;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VLG-006;HDL-GEN;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VLG-007;HDL-GEN;Dialecto;;;;;sin_vinculo_propuesto
+VLG-008;HDL-GEN;Dialecto;;;;;sin_vinculo_propuesto
+VLG-009;HDL-GEN;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VLG-010;HDL-VERIFY;Biblioteca/metodología;;;;;sin_vinculo_propuesto
+VLG-011;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-012;HDL-SV;Implementación;;;;;sin_vinculo_propuesto
+VLG-013;HDL-SYN;Implementación;;;;;sin_vinculo_propuesto
+VLG-014;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-015;HDL-VERIFY;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-016;HDL-V;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-017;HDL-V;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-018;HDL-V;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-019;HDL-SV;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-020;HDL-SV;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-021;HDL-SV;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-022;HDL-SV;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-023;HDL-SV;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-024;HDL-AMS;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-025;HDL-AMS;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-026;HDL-AMS;Perfil normativo;;;;;sin_vinculo_propuesto
+VLG-027;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-028;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-029;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-030;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-031;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-032;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-033;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-034;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-035;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-036;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-037;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-038;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-039;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-040;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-041;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-042;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-043;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-044;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-045;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-046;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-047;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-048;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-049;HDL-V;Implementación;;;;;sin_vinculo_propuesto
+VLG-050;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-051;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-052;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-053;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-054;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-055;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-056;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-057;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-058;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-059;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-060;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-061;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-062;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-063;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-064;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-065;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-066;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-067;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-068;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-069;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VLG-070;HDL-GEN;Afinidad / revisar;;;;;sin_vinculo_propuesto

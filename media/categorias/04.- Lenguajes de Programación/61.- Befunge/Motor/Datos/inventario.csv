@@ -1,0 +1,114 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+FNG-0001;1993;Befunge-93;Befunge Based;Lenguaje base;FUNGE-2D;MASTER;Documentado;"Estimado!2068; Estimado!5176; Estimado!5177; https://esolangs.org/wiki/Befunge";Befunge original. Rejilla de 80 × 25 y pila. | Año(s) master: 1990, 1993
+FNG-0002;1996;Befunge-96;Befunge Based;Versión histórica;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Befunge;Antecedente de Funge-97.
+FNG-0003;1997;Funge-97;Befunge Based;Versión histórica;FUNGE-ND;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;Predecesor de Funge-98.
+FNG-0004;1998;Funge-98;Befunge Based;Familia / especificación;FUNGE-ND;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;Especificación multidimensional.
+FNG-0005;1998;Unefunge-98;Befunge Based;Dialecto 1D;FUNGE-ND;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;Una dimensión.
+FNG-0006;1998;Befunge-98;Befunge Based;Dialecto 2D;FUNGE-ND;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;Dos dimensiones.
+FNG-0007;1998;Trefunge-98;Befunge Based;Dialecto 3D;FUNGE-ND;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;Tres dimensiones.
+FNG-0008;;Nefunge;Befunge Based;Generalización nD;FUNGE-ND;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;Generalización multidimensional.
+FNG-0009;2015;Nopfunge;Befunge Based;Derivado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Nopfunge;Reducción a movimiento del puntero en geometría repetitiva.
+FNG-0010;2009;Fish (><>);Befunge Based;Lenguaje inspirado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Fish;Pila y ejecución bidimensional. No confundir con el shell fish.
+FNG-0011;;Befreak;Befunge Based;Lenguaje inspirado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Befreak;Ejecución reversible.
+FNG-0012;;Bifunge;Befunge Based;Lenguaje inspirado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Bifunge;Pila de bits.
+FNG-0013;2022;OW-1;Befunge Based;Lenguaje inspirado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/OW-1;Inspiración de Befunge y ensamblador.
+FNG-0014;;Leocode;Befunge Based;Lenguaje inspirado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Leocode;Punteros múltiples y reglas redefinibles.
+FNG-0015;;Enema;Befunge Based;Lenguaje inspirado;FUNGE-ND;Nuevo candidato;Documentado;https://esolangs.org/wiki/Enema;Inspiración de Unefunge.
+FNG-0016;;befunge-with-graphics;Befunge Based;Derivado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Befunge-with-graphics;Operaciones gráficas.
+FNG-0017;;Wierd;Befunge Based;Lenguaje inspirado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Befunge;"Afinidad explícita; confirmar detalles de ejecución."
+FNG-0018;;PATH;Befunge Based;Lenguaje inspirado;FUNGE-2D;MASTER;Documentado;"Estimado!3894; Estimado!3895; https://esolangs.org/wiki/Befunge";"Afinidad explícita; confirmar detalles de ejecución. | Año(s) master: 1990"
+FNG-0019;;Flobnar;Befunge Based;Lenguaje inspirado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Befunge;"Afinidad explícita; confirmar detalles de ejecución."
+FNG-0020;;Ndim;Befunge Based;Lenguaje inspirado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Befunge;"Afinidad explícita; confirmar detalles de ejecución."
+FNG-0021;;Biota;Befunge Based;Lenguaje afín independiente;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Befunge;No descendiente directo de Befunge.
+FNG-0022;;Orthagonal;Befunge Based;Lenguaje afín independiente;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Befunge;No descendiente directo de Befunge.
+FNG-0023;;FBBI;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0024;;CCBI;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0025;;cfunge;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0026;;efunge;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0027;;Rc/Funge-98;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0028;;PyFunge;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0029;;Fungi;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0030;;BefungeSharp;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0031;;Fungus;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0032;;BeQunge;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0033;;Befunge83p;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0034;;Hardfunge;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0035;;MTFI;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0036;;Closidrium;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0037;;Multilang;Befunge Based;Implementación / entorno;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;Implementación o IDE, no lenguaje independiente.
+FNG-0038;;Mycology;Befunge Based;Pruebas / compilador / aplicación;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;No contar como lenguaje independiente.
+FNG-0039;;Sponge;Befunge Based;Pruebas / compilador / aplicación;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;No contar como lenguaje independiente.
+FNG-0040;;BefunGen;Befunge Based;Pruebas / compilador / aplicación;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;No contar como lenguaje independiente.
+FNG-0041;;Fungewars;Befunge Based;Pruebas / compilador / aplicación;FUNGE-TOOLS;Nuevo candidato;Pendiente;https://esolangs.org/wiki/Befunge;No contar como lenguaje independiente.
+FNG-0042;;Funge-98 3DSP;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0043;;Funge-98 ARRY;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0044;;Funge-98 BASE;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0045;;Funge-98 BOOL;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0046;;Funge-98 CFFI;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0047;;Funge-98 CPLI;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0048;;Funge-98 DATE;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0049;;Funge-98 DIRF;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0050;;Funge-98 EMEM;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0051;;Funge-98 EVAR;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0052;;Funge-98 EXEC;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0053;;Funge-98 FILE;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0054;;Funge-98 FING;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0055;;Funge-98 FIXP;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0056;;Funge-98 FNGR;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0057;;Funge-98 FOBJ;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0058;;Funge-98 FORK;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0059;;Funge-98 FPDP;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0060;;Funge-98 FPRT;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0061;;Funge-98 FPSP;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0062;;Funge-98 FRTH;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0063;;Funge-98 HRTI;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0064;;Funge-98 ICAL;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0065;;Funge-98 IFFI;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0066;;Funge-98 IIPC;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0067;;Funge-98 IMAP;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0068;;Funge-98 IMTH;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0069;;Funge-98 INDV;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0070;;Funge-98 IPMD;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0071;;Funge-98 JSTR;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0072;;Funge-98 LONG;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0073;;Funge-98 MACR;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0074;;Funge-98 MODE;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0075;;Funge-98 MODU;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0076;;Funge-98 MSGQ;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0077;;Funge-98 MVRS;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0078;;Funge-98 NCRS;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0079;;Funge-98 NULL;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0080;;Funge-98 ORTH;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0081;;Funge-98 PERL;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0082;;Funge-98 RAND;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0083;;Funge-98 REFC;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0084;;Funge-98 REXP;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0085;;Funge-98 ROMA;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0086;;Funge-98 SCKE;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0087;;Funge-98 SETS;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0088;;Funge-98 SGNE;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0089;;Funge-98 SGNL;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0090;;Funge-98 SMEM;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0091;;Funge-98 SMPH;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0092;;Funge-98 SOCK;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0093;;Funge-98 SORT;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0094;;Funge-98 STCK;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0095;;Funge-98 STRN;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0096;;Funge-98 SUBR;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0097;;Funge-98 TERM;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0098;;Funge-98 TIME;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0099;;Funge-98 TOYS;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0100;;Funge-98 TRDS;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0101;;Funge-98 TRGR;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0102;;Funge-98 TURT;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0103;;Funge-98 UNIX;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0104;;Funge-98 WIND;Befunge Based;Extensión cargable (fingerprint);FUNGE-FP;Nuevo candidato;Documentado;https://esolangs.org/wiki/Funge-98;"Extensión de semántica; no lenguaje independiente."
+FNG-0105;2003;SNUSP;Befunge Based;Híbrido / derivado de PATH;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/SNUSP;"Afinidad con Brainfuck; asignación primaria provisional a Befunge."
+FNG-0106;;Befinde;Befunge Based;Afinidad / revisar;FUNGE-ND;Nuevo candidato;Pendiente;;Confirmar existencia y relación antes de considerar independiente.
+FNG-0107;;Beforge;Befunge Based;Afinidad / revisar;FUNGE-ND;Nuevo candidato;Pendiente;;Confirmar existencia y relación antes de considerar independiente.
+FNG-0108;;Hexagony;Befunge Based;Lenguaje afín;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Hexagony;"Rejilla hexagonal; afinidad geométrica, no descendencia."
+FNG-0109;;Hexafunge;Befunge Based;Lenguaje inspirado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Hexafunge;Rejilla hexagonal.
+FNG-0110;2005;Befalse;Befunge Based;Lenguaje inspirado;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/Befalse;Combina SNUSP, False y Befunge.
+FNG-0111;;Core SNUSP;Befunge Based;Perfil de SNUSP;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/SNUSP;"Perfil de instrucciones; no lenguaje independiente."
+FNG-0112;;Modular SNUSP;Befunge Based;Perfil de SNUSP;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/SNUSP;"Perfil de instrucciones; no lenguaje independiente."
+FNG-0113;;Bloated SNUSP;Befunge Based;Perfil de SNUSP;FUNGE-2D;Nuevo candidato;Documentado;https://esolangs.org/wiki/SNUSP;"Perfil de instrucciones; no lenguaje independiente."

@@ -1,0 +1,6 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+LD-006;Siemens STEP 7 / TIA Portal LD;Siemens STEP 7 - TIA Portal LD;;;revisar;Adaptación para ruta Windows
+LD-008;Schneider Unity Pro / Control Expert LD;Schneider Unity Pro - Control Expert LD;;;revisar;Adaptación para ruta Windows
+LD-020;Eaton easySoft / easyE4 LD;Eaton easySoft - easyE4 LD;;;revisar;Adaptación para ruta Windows
+LD-029;Mitsubishi FBD/LD (perfil LD);Mitsubishi FBD-LD (perfil LD);;;revisar;Adaptación para ruta Windows
+LD-034;Allen-Bradley SLC / MicroLogix RSLogix 500 Ladder;Allen-Bradley SLC - MicroLogix RSLogix 500 Ladder;;;revisar;Adaptación para ruta Windows

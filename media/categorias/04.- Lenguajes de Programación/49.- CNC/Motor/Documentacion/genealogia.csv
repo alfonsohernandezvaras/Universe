@@ -1,0 +1,71 @@
+﻿Origen;Destino;Relación;Fuente
+G-code;APT;"Influencia / compatibilidad; no descendencia necesaria";https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf
+APT;EXAPT;"Influencia / compatibilidad; no descendencia necesaria";https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf
+EXAPT;EXAPT 1;Extensión / variante;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf
+EXAPT;EXAPT 2;Extensión / variante;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf
+EXAPT;EXAPT 3;Extensión / variante;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf
+G-code;COMPACT II;"Influencia / compatibilidad; no descendencia necesaria";https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf
+G-code;RS-274;"Edición/estándar; no lenguaje separado";https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3
+G-code;RS274/NGC;Extensión / variante;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-1
+RS274/NGC;NIST RS274/NGC Interpreter V1;Adaptador / compilador;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-1
+RS274/NGC;NIST RS274/NGC Interpreter V2;Adaptador / compilador;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-2
+RS274/NGC;NIST RS274/NGC Interpreter V3;Adaptador / compilador;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3
+G-code;LinuxCNC G-code;Extensión / variante;https://linuxcnc.org/docs/html/gcode/rs274ngc.html
+G-code;LinuxCNC O-code;Extiende comandos/sintaxis;https://www.linuxcnc.org/docs/master/html/es/gcode/o-code.html
+G-code;FANUC G-code;Extensión / variante;https://www.fanucamerica.com/training/courses/custom-macro-programming-trcnc40-391
+G-code;FANUC Custom Macro B;Extiende comandos/sintaxis;https://www.fanucamerica.com/training/courses/custom-macro-programming-trcnc40-391
+G-code;Haas G-code macros;Extiende comandos/sintaxis;https://www.haascnc.com/productivity/control/macro.html
+G-code;Haas G-code;Extensión / variante;https://g54.app/es/reference/
+G-code;HEIDENHAIN Klartext;"Influencia / compatibilidad; no descendencia necesaria";https://www.heidenhain.com/es-es/producto/controles-numericos-y-visualizadores-de-cotas/controles-numericos-cnc/tnc-320
+G-code;HEIDENHAIN DIN/ISO;Extensión / variante;https://www.heidenhain.com/es-es/producto/controles-numericos-y-visualizadores-de-cotas/controles-numericos-cnc/tnc-320
+G-code;HEIDENHAIN Q parameter programming;Extiende comandos/sintaxis;https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming
+G-code;SINUMERIK ISO dialect M;Extensión / variante;https://cache.industry.siemens.com/dl/files/964/57184964/att_8381/v1/siemense_cnc_shopmill_15sp4hf2.pdf
+G-code;SINUMERIK ISO dialect T;Extensión / variante;https://cache.industry.siemens.com/dl/files/964/57184964/att_8381/v1/siemense_cnc_shopmill_15sp4hf2.pdf
+G-code;SINUMERIK NC high-level language;Extensión / variante;https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming
+G-code;SINUMERIK ShopMill;Entorno/representación de operaciones;https://cache.industry.siemens.com/dl/files/964/57184964/att_8381/v1/siemense_cnc_shopmill_15sp4hf2.pdf
+G-code;MAZATROL;"Influencia / compatibilidad; no descendencia necesaria";https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming
+G-code;Mazak EIA/ISO;Extensión / variante;https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming
+G-code;GRBL G-code;Extensión / variante;https://g54.app/es/reference/
+G-code;Mach3 G-code;Extensión / variante;https://g54.app/es/reference/
+G-code;Mach4 G-code;Extensión / variante;https://g54.app/es/reference/
+G-code;Centroid CNC12 G-code;Extensión / variante;https://g54.app/es/reference/
+G-code;Centroid CNC12 macro language;Extiende comandos/sintaxis;https://g54.app/es/reference/
+G-code;Smoothieware CNC G-code;Extensión / variante;https://smoothieware.org/software.html
+G-code;RepRap G-code;Extensión / variante;https://reprap.org/wiki/GCodes
+RepRap G-code;Marlin G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;RepRapFirmware G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;Klipper G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;Prusa Buddy G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;Repetier G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;Smoothieware G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;MK4duo G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;Sprinter G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;BFB G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;FiveD G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;Machinekit G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;Redeem G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;Teacup G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+RepRap G-code;MakerBot G-code;"Perfil del runtime; no lenguaje separado";https://reprap.org/wiki/GCodes
+G-code;ADAPT;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+G-code;AUTOSPOT;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+G-code;UNIAPT;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+G-code;NCL (Numerical Control Language);"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+G-code;FAPT;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+G-code;FANUC Custom Macro A;Extiende comandos/sintaxis;Pendiente
+G-code;SINUMERIK ShopTurn;Entorno/representación de operaciones;Pendiente
+G-code;Okuma OSP G-code;Extensión / variante;Pendiente
+G-code;Okuma User Task;Extiende comandos/sintaxis;Pendiente
+G-code;Fagor CNC G-code;Extensión / variante;Pendiente
+G-code;Fagor CNC conversational;Entorno/representación de operaciones;Pendiente
+G-code;Mitsubishi MELDAS G-code;Extensión / variante;Pendiente
+G-code;Brother CNC G-code;Extensión / variante;Pendiente
+G-code;Hurco WinMax conversational;Entorno/representación de operaciones;Pendiente
+G-code;Hurco WinMax NC;Extensión / variante;Pendiente
+G-code;PathPilot G-code;Extensión / variante;Pendiente
+G-code;Syntec G-code;Extensión / variante;Pendiente
+G-code;EdingCNC G-code;Extensión / variante;Pendiente
+G-code;STEP-NC (ISO 14649);Formato asociado;Pendiente
+G-code;STEP-NC AP238;"Serialización/transferencia; no descendencia";Pendiente
+G-code;CLDATA;"Serialización/transferencia; no descendencia";Pendiente
+G-code;G-code ISO 6983;"Edición/estándar; no lenguaje separado";Pendiente
+G-code;EIA RS-274-D;"Edición/estándar; no lenguaje separado";Pendiente

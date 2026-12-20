@@ -1,0 +1,4 @@
+﻿ID;Alcance;Estado
+S-R-EVAL;Intérprete S/R: vectores, listas, matrices, evaluación perezosa, closures y scoping por perfil;Propuesto
+S-R-JVM;"Motor JVM para Renjin/FastR; adaptadores específicos";Propuesto
+S-R-WASM;"WebR en navegador / WebAssembly; aislamiento de E/S";Propuesto

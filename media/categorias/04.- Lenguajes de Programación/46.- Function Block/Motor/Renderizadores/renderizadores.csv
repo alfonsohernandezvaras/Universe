@@ -1,0 +1,7 @@
+﻿ID;Motor;Alcance propuesto;Estado
+PLC-RUNTIME;PLC-RUNTIME;;Propuesto
+PLC-FBD;PLC-FBD;Editor de bloques y conexiones, monitor de señales / Proyecto / PLCopen XML / simulación;Propuesto
+PLC-CFC;PLC-CFC;Editor gráfico libre y orden de ejecución / Chart / simulación;Propuesto
+PLC-DCS;PLC-DCS;Editor genérico de módulos y panel de tendencias / Proyecto de simulación, sin compatibilidad nativa garantizada;Propuesto
+PLC-61499;PLC-61499;Editor de redes por eventos y datos / Red FB / simulación;Propuesto
+PLC-XML;PLC-XML;;Propuesto

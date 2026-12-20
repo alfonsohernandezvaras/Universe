@@ -1,0 +1,12 @@
+{
+  "id": "QNT-0001",
+  "categoria_id": "59",
+  "motor": "Q-GATE",
+  "entorno": "Q-GATE",
+  "renderizador": "Q-GATE",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Quantum Programming",
+  "parametros": {},
+  "soporte": "Lenguaje base",
+  "dependencias_candidatas": []
+}

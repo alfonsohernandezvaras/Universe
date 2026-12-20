@@ -1,0 +1,12 @@
+{
+  "id": "MUS-071",
+  "categoria_id": "56",
+  "motor": "MUS-EVT",
+  "entorno": "MUS-EVT",
+  "renderizador": "MUS-EVT",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Music Programming",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

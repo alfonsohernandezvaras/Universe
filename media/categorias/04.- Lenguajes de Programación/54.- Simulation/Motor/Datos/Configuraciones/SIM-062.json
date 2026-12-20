@@ -1,0 +1,12 @@
+{
+  "id": "SIM-062",
+  "categoria_id": "54",
+  "motor": "SIM-DES",
+  "entorno": "SIM-DES",
+  "renderizador": "SIM-DES",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Simulation Languages",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "LD-020",
+  "categoria_id": "44",
+  "motor": "PLC-LD",
+  "entorno": "PLC-LD",
+  "renderizador": "PLC-LD",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Ladder Diagram (LD)",
+  "parametros": {},
+  "soporte": "Perfil de implementación",
+  "dependencias_candidatas": []
+}

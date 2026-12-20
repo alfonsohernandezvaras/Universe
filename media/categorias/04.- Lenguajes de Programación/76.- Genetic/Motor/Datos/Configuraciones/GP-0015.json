@@ -1,0 +1,12 @@
+{
+  "id": "GP-0015",
+  "categoria_id": "76",
+  "motor": "GP-03",
+  "entorno": "GP-03",
+  "renderizador": "GP-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Variante",
+  "parametros": {},
+  "soporte": "Mapeador de programas",
+  "dependencias_candidatas": []
+}

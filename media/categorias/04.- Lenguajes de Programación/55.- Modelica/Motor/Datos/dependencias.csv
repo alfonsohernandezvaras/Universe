@@ -1,0 +1,110 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+MOD-001;MOD-EQ;Lenguaje base;;;;;sin_vinculo_propuesto
+MOD-002;MOD-EQ;Precursor;;;;;sin_vinculo_propuesto
+MOD-003;MOD-EQ;Precursor;;;;;sin_vinculo_propuesto
+MOD-004;MOD-EQ;Precursor;;;;;sin_vinculo_propuesto
+MOD-005;MOD-EQ;Precursor;;;;;sin_vinculo_propuesto
+MOD-006;MOD-EQ;Precursor;;;;;sin_vinculo_propuesto
+MOD-007;MOD-EQ;Precursor;;;;;sin_vinculo_propuesto
+MOD-008;MOD-EQ;Precursor;;;;;sin_vinculo_propuesto
+MOD-009;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-010;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-011;MOD-SCRIPT;Extensión;;;;;sin_vinculo_propuesto
+MOD-012;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-013;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-014;MOD-SCRIPT;Implementación;;;;;sin_vinculo_propuesto
+MOD-015;MOD-FMI;Implementación;;;;;sin_vinculo_propuesto
+MOD-016;MOD-FMI;Implementación;;;;;sin_vinculo_propuesto
+MOD-017;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-018;MOD-SCRIPT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MOD-019;MOD-OPT;Extensión;;;;;sin_vinculo_propuesto
+MOD-020;MOD-FMI;Formato de intercambio;;;;;sin_vinculo_propuesto
+MOD-021;MOD-FMI;Formato de intercambio;;;;;sin_vinculo_propuesto
+MOD-022;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-023;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-024;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-025;MOD-FMI;Formato de intercambio;;;;;sin_vinculo_propuesto
+MOD-026;MOD-EQ;Biblioteca;;;;;sin_vinculo_propuesto
+MOD-027;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-028;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-029;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-030;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-031;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-032;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-033;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-034;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-035;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-036;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-037;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-038;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-039;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-040;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-041;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-042;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-043;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-044;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-045;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-046;MOD-EQ;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-047;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-048;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-049;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-050;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-051;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-052;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-053;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-054;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-055;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-056;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-057;MOD-FMI;Perfil normativo;;;;;sin_vinculo_propuesto
+MOD-058;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-059;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-060;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-061;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-062;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-063;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-064;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-065;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-066;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-067;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-068;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-069;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-070;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-071;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-072;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-073;MOD-EQ;Implementación;;;;;sin_vinculo_propuesto
+MOD-074;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-075;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-076;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-077;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-078;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-079;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-080;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-081;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-082;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-083;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-084;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-085;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-086;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-087;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-088;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-089;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-090;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-091;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-092;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-093;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-094;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-095;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-096;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-097;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-098;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-099;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-100;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-101;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-102;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-103;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-104;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-105;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-106;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-107;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-108;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MOD-109;MOD-EQ;Afinidad / revisar;;;;;sin_vinculo_propuesto

@@ -1,0 +1,6 @@
+﻿ID;Alcance;Estado
+SR-01;Motor de reglas de reescritura, coincidencias y política de selección configurable;Propuesto
+SR-02;Reglas ordenadas Markov, izquierda más temprana, terminación;Propuesto
+SR-03;Cola y producciones tag/cíclicas;Propuesto
+SR-04;Patrones, variables de expresión, llamadas recursivas;Propuesto
+SR-05;Coincidencias regex y sustituciones, flujo, E/S;Propuesto

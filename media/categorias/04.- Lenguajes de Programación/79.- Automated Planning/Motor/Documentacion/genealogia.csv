@@ -1,0 +1,57 @@
+﻿Origen;Destino;Relación;Fuente
+Automated Planning Languages;STRIPS;"Afinidad técnica; no implica descendencia directa";https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+Automated Planning Languages;ADL;"Afinidad técnica; no implica descendencia directa";https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+Automated Planning Languages;PDDL;"Afinidad técnica; no implica descendencia directa";https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+PDDL;PDDL 1.2;Relación técnica documentada;https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+PDDL;PDDL 2.1;Relación técnica documentada;https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+PDDL;PDDL 2.2;Relación propuesta;
+PDDL;PDDL 3.0;Relación técnica documentada;https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+PDDL;PDDL 3.1;Relación propuesta;
+PDDL;PDDL+;Relación propuesta;
+PDDL;PPDDL;Relación técnica documentada;https://users.cecs.anu.edu.au/~ssanner/Papers/RDDL_Tutorial_ICAPS_2014.pdf
+Automated Planning Languages;PSTRIPS;"Afinidad técnica; no implica descendencia directa";https://users.cecs.anu.edu.au/~ssanner/Papers/RDDL_Tutorial_ICAPS_2014.pdf
+Automated Planning Languages;RDDL;"Afinidad técnica; no implica descendencia directa";https://users.cecs.anu.edu.au/~ssanner/IPPC_2011/RDDL.pdf
+RDDL;RDDL2;Relación técnica documentada;https://icaps14.icaps-conference.org/workshops_tutorials/rddl.html
+PDDL;HDDL;Relación técnica documentada;https://arxiv.org/abs/1911.05499
+HDDL;HDDL 2.1;Relación técnica documentada;https://arxiv.org/abs/2306.07353
+Automated Planning Languages;ANML;"Afinidad técnica; no implica descendencia directa";https://ntrs.nasa.gov/api/citations/20230003874/downloads/Bresina_APRES_Demo_Submission.pdf
+Automated Planning Languages;NDDL;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;DDL (planning);"Afinidad técnica; no implica descendencia directa";
+PDDL;MA-PDDL;Relación propuesta;
+Automated Planning Languages;MAPL;"Afinidad técnica; no implica descendencia directa";
+PDDL;PDDLStream;Relación técnica documentada;https://github.com/caelan/pddlstream
+Automated Planning Languages;STRIPStream;"Afinidad técnica; no implica descendencia directa";https://github.com/caelan/pddlstream
+Automated Planning Languages;SAS+;"Afinidad técnica; no implica descendencia directa";https://www.fast-downward.org/latest/documentation/planner-usage/
+Automated Planning Languages;Fast Downward SAS format;"Afinidad técnica; no implica descendencia directa";https://www.fast-downward.org/latest/documentation/planner-usage/
+Automated Planning Languages;SHOP;"Afinidad técnica; no implica descendencia directa";https://www.cs.umd.edu/projects/shop/description.html
+Automated Planning Languages;SHOP2;"Afinidad técnica; no implica descendencia directa";https://www.cs.umd.edu/projects/shop/description.html
+SHOP;JSHOP;Relación técnica documentada;https://www.cs.umd.edu/projects/shop/description.html
+SHOP2;JSHOP2;Relación técnica documentada;https://www.ida.liu.se/~TDDD48/labs/2020/lab4/
+Automated Planning Languages;PANDA;"Afinidad técnica; no implica descendencia directa";https://arxiv.org/abs/1911.05499
+Automated Planning Languages;PyHOP;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;GTpyhop;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;Unified Planning;"Afinidad técnica; no implica descendencia directa";https://github.com/aiplan4eu/unified-planning/blob/master/docs/getting_started/introduction.md
+Automated Planning Languages;Fast Downward;"Afinidad técnica; no implica descendencia directa";https://www.fast-downward.org/latest/documentation/planner-usage/
+Automated Planning Languages;rddlsim;"Afinidad técnica; no implica descendencia directa";https://icaps14.icaps-conference.org/workshops_tutorials/rddl.html
+Automated Planning Languages;EUROPA;"Afinidad técnica; no implica descendencia directa";https://ntrs.nasa.gov/api/citations/20230003874/downloads/Bresina_APRES_Demo_Submission.pdf
+Automated Planning Languages;APRES;"Afinidad técnica; no implica descendencia directa";https://ntrs.nasa.gov/api/citations/20230003874/downloads/Bresina_APRES_Demo_Submission.pdf
+Automated Planning Languages;Golog;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;ConGolog;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;IndiGolog;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;Planner;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;PLANNER-73;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;Fluent Calculus;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;Situation Calculus;"Afinidad técnica; no implica descendencia directa";https://www.ida.liu.se/~TDDD48/labs/2023/pddl.en.shtml
+Automated Planning Languages;FOND PDDL;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;NPDDL;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;HSP;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;FF;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;LPG;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;Graphplan;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;SATPlan;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;Optic;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;POPF;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;TFD;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;UPPAAL TIGA;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;MiniZinc planning model;"Afinidad técnica; no implica descendencia directa";
+Automated Planning Languages;ASP planning;"Afinidad técnica; no implica descendencia directa";

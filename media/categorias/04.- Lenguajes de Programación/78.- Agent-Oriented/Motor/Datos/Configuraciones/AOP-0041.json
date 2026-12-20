@@ -1,0 +1,12 @@
+{
+  "id": "AOP-0041",
+  "categoria_id": "78",
+  "motor": "AOP-03",
+  "entorno": "AOP-03",
+  "renderizador": "AOP-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Framework",
+  "parametros": {},
+  "soporte": "Escenario multiagente",
+  "dependencias_candidatas": []
+}

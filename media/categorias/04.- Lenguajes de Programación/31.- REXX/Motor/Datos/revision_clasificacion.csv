@@ -1,0 +1,6 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+REX-009;Rexx/imc;Rexx-imc;;;revisar;Adaptación para ruta Windows
+REX-010;REXX/VM;REXX-VM;;;revisar;Adaptación para ruta Windows
+REX-011;TSO/E REXX;TSO-E REXX;;;revisar;Adaptación para ruta Windows
+REX-012;OS/2 REXX;OS-2 REXX;;;revisar;Adaptación para ruta Windows
+REX-017;REXX for z/OS UNIX;REXX for z-OS UNIX;;;revisar;Adaptación para ruta Windows

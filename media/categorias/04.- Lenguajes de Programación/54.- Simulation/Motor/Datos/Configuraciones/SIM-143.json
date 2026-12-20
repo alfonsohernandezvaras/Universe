@@ -1,0 +1,12 @@
+{
+  "id": "SIM-143",
+  "categoria_id": "54",
+  "motor": "SIM-ABM",
+  "entorno": "SIM-ABM",
+  "renderizador": "SIM-ABM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Simulation Languages",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

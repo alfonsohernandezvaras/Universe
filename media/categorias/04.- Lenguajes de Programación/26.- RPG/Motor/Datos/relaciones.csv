@@ -1,0 +1,14 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+RPG-001;001;RPG II;RPG-VM;RPG-VM;RPG-VM;001.- RPG II;RPG II.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-001.json;RPG;pendiente_validacion
+RPG-002;002;RPG III;RPG-VM;RPG-VM;RPG-VM;002.- RPG III;RPG III.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-002.json;RPG;pendiente_validacion
+RPG-003;003;RPG/400;RPG-VM;RPG-VM;RPG-VM;003.- RPG-400;RPG-400.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-003.json;RPG;pendiente_validacion
+RPG-004;004;RPG;RPG-VM;RPG-VM;RPG-VM;004.- RPG;RPG.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-004.json;RPG;pendiente_validacion
+RPG-005;005;RPG IV;RPG-VM;RPG-VM;RPG-VM;005.- RPG IV;RPG IV.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-005.json;RPG;pendiente_validacion
+RPG-006;006;ILE RPG;RPG-VM;RPG-VM;RPG-VM;006.- ILE RPG;ILE RPG.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-006.json;RPG;pendiente_validacion
+RPG-007;007;RPG/36;RPG-VM;RPG-VM;RPG-VM;007.- RPG-36;RPG-36.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-007.json;RPG;pendiente_validacion
+RPG-008;008;RPG/38;RPG-VM;RPG-VM;RPG-VM;008.- RPG-38;RPG-38.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-008.json;RPG;pendiente_validacion
+RPG-009;009;RPG/Free;RPG-VM;RPG-VM;RPG-VM;009.- RPG-Free;RPG-Free.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-009.json;RPG;pendiente_validacion
+RPG-010;010;Fully free-form RPG;RPG-VM;RPG-VM;RPG-VM;010.- Fully free-form RPG;Fully free-form RPG.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-010.json;RPG;pendiente_validacion
+RPG-011;011;Visual RPG;RPG-VM;RPG-VM;RPG-VM;011.- Visual RPG;Visual RPG.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-011.json;RPG;pendiente_validacion
+RPG-012;012;ASNA Visual RPG;RPG-VM;RPG-VM;RPG-VM;012.- ASNA Visual RPG;ASNA Visual RPG.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-012.json;RPG;pendiente_validacion
+RPG-013;013;IBM Rational Development Studio for i;RPG-VM;RPG-VM;RPG-VM;013.- IBM Rational Development Studio for i;IBM Rational Development Studio for i.png;creada_desde_inventario;Motor/Datos/Configuraciones/RPG-013.json;RPG;pendiente_validacion

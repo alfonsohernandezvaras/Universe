@@ -1,0 +1,158 @@
+﻿Origen;Destino;Relación;Fuente
+Music Programming;MUSIC-N;"Pertenencia temática; no implica descendencia";https://www.frontiersin.org/journals/digital-humanities/articles/10.3389/fdigh.2018.00026/full
+MUSIC I;MUSIC-N;"Antecedente; comprobar filiación específica";https://academic.oup.com/book/27042/chapter-abstract/196332784
+MUSIC-N;MUSIC II;"Versión o componente relacionado; ver soporte";https://academic.oup.com/book/27042/chapter-abstract/196332784
+MUSIC-N;MUSIC III;"Versión o componente relacionado; ver soporte";https://ocw.mit.edu/ans7870/21m/21m.380/s16/MIT21M_380S16_lec_slides.pdf
+MUSIC-N;MUSIC IV;"Versión o componente relacionado; ver soporte";https://www.cs.princeton.edu/techreports/2008/824.pdf
+MUSIC-N;MUSIC V;"Versión o componente relacionado; ver soporte";https://www.cs.princeton.edu/techreports/2008/824.pdf
+MUSIC IV;MUSIC IV-B;Variante relacionada;https://ocw.mit.edu/ans7870/21m/21m.380/s16/MIT21M_380S16_lec_slides.pdf
+MUSIC IV;MUSIC 4BF;Variante relacionada;https://www.frontiersin.org/journals/digital-humanities/articles/10.3389/fdigh.2018.00026/full
+MUSIC V;MUSIC 360;Variante relacionada;https://www.cs.princeton.edu/techreports/2008/824.pdf
+MUSIC V;MUSIC 11;Variante relacionada;https://www.cs.princeton.edu/techreports/2008/824.pdf
+MUSIC V;cmusic;"Versión o componente relacionado; ver soporte";https://www.cs.princeton.edu/techreports/2008/824.pdf
+MUSIC-N;Csound;"Versión o componente relacionado; ver soporte";https://csound.com/docs/manual/Using.html
+Csound;Csound orchestra;"Versión o componente relacionado; ver soporte";https://csound.com/docs/manual/Using.html
+Csound;Csound Score;"Versión o componente relacionado; ver soporte";https://csound.com/docs/manual/Using.html
+Csound;Csound Document;"Versión o componente relacionado; ver soporte";https://csound.com/docs/manual/Using.html
+Music Programming;SuperCollider (sclang);"Pertenencia temática; no implica descendencia";https://supercollider.github.io/
+SuperCollider (sclang);scsynth;"Versión o componente relacionado; ver soporte";https://supercollider.github.io/
+SuperCollider (sclang);supernova;"Versión o componente relacionado; ver soporte";https://supercollider.github.io/
+SuperCollider (sclang);scide;"Versión o componente relacionado; ver soporte";https://supercollider.github.io/
+Music Programming;ChucK;"Pertenencia temática; no implica descendencia";https://chuck.stanford.edu/
+ChucK;WebChucK;"Versión o componente relacionado; ver soporte";https://chuck.stanford.edu/
+ChucK;FaucK;"Versión o componente relacionado; ver soporte";https://chuck.stanford.edu/
+Music Programming;Faust;"Pertenencia temática; no implica descendencia";https://faust.grame.fr/
+Music Programming;Pure Data;"Pertenencia temática; no implica descendencia";https://plork.princeton.edu/tabs/resources.html
+Music Programming;Max (audio programming);"Pertenencia temática; no implica descendencia";https://plork.princeton.edu/tabs/resources.html
+Max (audio programming);Max/MSP;"Versión o componente relacionado; ver soporte";https://plork.princeton.edu/tabs/resources.html
+Music Programming;TidalCycles;"Pertenencia temática; no implica descendencia";https://tidalcycles.org/docs/reference/patterns/
+TidalCycles;Strudel;"Versión o componente relacionado; ver soporte";https://plork.princeton.edu/tabs/resources.html
+Music Programming;Sonic Pi;"Pertenencia temática; no implica descendencia";https://plork.princeton.edu/tabs/resources.html
+Music Programming;MusicXML;"Pertenencia temática; no implica descendencia";https://www.musicxml.com/publications/makemusic-recordare/notation-and-analysis/
+Music Programming;LilyPond;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Nyquist;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Common Lisp Music;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Hierarchical Music Specification Language (HMSL);"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Structured Audio Orchestra Language (SAOL);"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Music Macro Language (MML);"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Music Markup Language;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Basic Sound Extension;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSIC IVBF;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSIC 10;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSIC 15;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSIC 7;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSIC 1000;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSIC 4C;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;CHANT;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;RTSKED;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;RTcmix;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;CMIX;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;M4C;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSIC 4BE;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;SCORE (music notation);"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Siren;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;CLM-2;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Common Music;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;CMN;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;OpenMusic;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;PatchWork;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;PWGL;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Elody;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Mosaic (music);"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;FORMES;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSICOL;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSIGOL;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;GROOVE;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;SAWDUST;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Moxie;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSICOMP;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUS10;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSYS;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSICAL;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSCRIPT;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;ABC notation;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MML BASIC dialect;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MML MCK;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MML PMD;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MML FMP;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MML N106;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MML PPMCK;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MML Mabinogi;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MML SiON;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MML Z-MUSIC;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Humdrum **kern;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MuseData;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Guido Music Notation;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MEI;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;NIFF;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;SMDL;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;LilyPond Scheme;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Music Encoding Initiative;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MusicXML 4.0;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;KernScores;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Lomse;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;SASL (Structured Audio Score Language);"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Extempore;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Impromptu;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Overtone;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;FoxDot;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Dirt;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;SuperDirt;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Gibber;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Gibberwocky;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Hydra live coding;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Sardine;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Topos;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Tana;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Orca (live coding);"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Ixi Lang;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MiniTidal;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Tidal mini-notation;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Punctual;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Klang;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;JythonMusic;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;JFugue;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;JMusic;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;JSyn;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Euterpea;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Haskore;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MUSIC21;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;pyo;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Soundpipe;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Sporth;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;SoundFont SF2;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MIDI SMF;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;MIDI 2.0 UMP;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;OSC;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;VST;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;LV2;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;LADSPA;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Max GenExpr;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Max gen~;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Max RNBO;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;PlugData;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Purr Data;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Pd Vanilla;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Pd Extended;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Pure Data GEM;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Reaktor Core;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Reaktor Primary;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;AudioMulch;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Bela;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;VCV Rack;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;SynthEdit;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;SynthMaker;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;FlowStone;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;SOUL;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Cmajor;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Kronos DSP;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;FAUST Web IDE;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;CsoundQt;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Blue (Csound);"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Cabbage;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Csound 6;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Csound 7;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;ChucK miniAudicle;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;SuperCollider 2;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;SuperCollider 3;"Pertenencia temática; no implica descendencia";Pendiente
+Music Programming;Elementary Audio;"Pertenencia temática; no implica descendencia";Pendiente

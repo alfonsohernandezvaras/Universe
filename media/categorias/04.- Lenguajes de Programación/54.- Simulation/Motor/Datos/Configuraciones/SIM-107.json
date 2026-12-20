@@ -1,0 +1,12 @@
+{
+  "id": "SIM-107",
+  "categoria_id": "54",
+  "motor": "SIM-NET",
+  "entorno": "SIM-NET",
+  "renderizador": "SIM-NET",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Simulation Languages",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

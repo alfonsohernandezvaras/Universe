@@ -1,0 +1,59 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+DIF-0001;001;DiffTaichi;DIF-04;DIF-04;DIF-04;001.- DiffTaichi;DiffTaichi.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0001.json;Lenguaje DSL;pendiente_validacion
+DIF-0002;002;Dex;DIF-02;DIF-02;DIF-02;002.- Dex;Dex.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0002.json;Lenguaje;pendiente_validacion
+DIF-0003;003;Differentiable Swift;DIF-03;DIF-03;DIF-03;003.- Differentiable Swift;Differentiable Swift.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0003.json;Extensión;pendiente_validacion
+DIF-0004;004;Slang differentiable;DIF-04;DIF-04;DIF-04;004.- Slang differentiable;Slang differentiable.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0004.json;Extensión;pendiente_validacion
+DIF-0005;005;Enzyme;DIF-03;DIF-03;DIF-03;005.- Enzyme;Enzyme.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0005.json;Compilador AD;pendiente_validacion
+DIF-0006;006;Enzyme.jl;DIF-01;DIF-01;DIF-01;006.- Enzyme.jl;Enzyme.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0006.json;Biblioteca;pendiente_validacion
+DIF-0007;007;DiffSharp;DIF-02;DIF-02;DIF-02;007.- DiffSharp;DiffSharp.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0007.json;Biblioteca;pendiente_validacion
+DIF-0008;008;Zygote.jl;DIF-01;DIF-01;DIF-01;008.- Zygote.jl;Zygote.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0008.json;Biblioteca;pendiente_validacion
+DIF-0009;009;Tangent;DIF-03;DIF-03;DIF-03;009.- Tangent;Tangent.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0009.json;Biblioteca AD;pendiente_validacion
+DIF-0010;010;ADOL-C;DIF-01;DIF-01;DIF-01;010.- ADOL-C;ADOL-C.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0010.json;Biblioteca AD;pendiente_validacion
+DIF-0011;011;CoDiPack;DIF-01;DIF-01;DIF-01;011.- CoDiPack;CoDiPack.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0011.json;Biblioteca AD;pendiente_validacion
+DIF-0012;012;JAX;DIF-02;DIF-02;DIF-02;012.- JAX;JAX.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0012.json;Biblioteca DSL;pendiente_validacion
+DIF-0013;013;Autograd (Python);DIF-01;DIF-01;DIF-01;013.- Autograd (Python);Autograd (Python).png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0013.json;Biblioteca AD;pendiente_validacion
+DIF-0014;014;PyTorch autograd;DIF-01;DIF-01;DIF-01;014.- PyTorch autograd;PyTorch autograd.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0014.json;Biblioteca AD;pendiente_validacion
+DIF-0015;015;TensorFlow GradientTape;DIF-02;DIF-02;DIF-02;015.- TensorFlow GradientTape;TensorFlow GradientTape.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0015.json;Biblioteca AD;pendiente_validacion
+DIF-0016;016;ForwardDiff.jl;DIF-01;DIF-01;DIF-01;016.- ForwardDiff.jl;ForwardDiff.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0016.json;Biblioteca AD;pendiente_validacion
+DIF-0017;017;ReverseDiff.jl;DIF-01;DIF-01;DIF-01;017.- ReverseDiff.jl;ReverseDiff.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0017.json;Biblioteca AD;pendiente_validacion
+DIF-0018;018;Tracker.jl;DIF-02;DIF-02;DIF-02;018.- Tracker.jl;Tracker.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0018.json;Biblioteca AD;pendiente_validacion
+DIF-0019;019;Diffractor.jl;DIF-03;DIF-03;DIF-03;019.- Diffractor.jl;Diffractor.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0019.json;Compilador AD;pendiente_validacion
+DIF-0020;020;ChainRules.jl;DIF-01;DIF-01;DIF-01;020.- ChainRules.jl;ChainRules.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0020.json;Biblioteca;pendiente_validacion
+DIF-0021;021;Flux.jl;DIF-03;DIF-03;DIF-03;021.- Flux.jl;Flux.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0021.json;Framework;pendiente_validacion
+DIF-0022;022;Lux.jl;DIF-03;DIF-03;DIF-03;022.- Lux.jl;Lux.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0022.json;Framework;pendiente_validacion
+DIF-0023;023;Tapenade;DIF-03;DIF-03;DIF-03;023.- Tapenade;Tapenade.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0023.json;Compilador AD;pendiente_validacion
+DIF-0024;024;ADIFOR;DIF-03;DIF-03;DIF-03;024.- ADIFOR;ADIFOR.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0024.json;Compilador AD;pendiente_validacion
+DIF-0025;025;ADIC;DIF-03;DIF-03;DIF-03;025.- ADIC;ADIC.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0025.json;Compilador AD;pendiente_validacion
+DIF-0026;026;TAF;DIF-03;DIF-03;DIF-03;026.- TAF;TAF.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0026.json;Compilador AD;pendiente_validacion
+DIF-0027;027;OpenAD;DIF-03;DIF-03;DIF-03;027.- OpenAD;OpenAD.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0027.json;Compilador AD;pendiente_validacion
+DIF-0028;028;Mooncake.jl;DIF-03;DIF-03;DIF-03;028.- Mooncake.jl;Mooncake.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0028.json;Compilador AD;pendiente_validacion
+DIF-0029;029;CppAD;DIF-01;DIF-01;DIF-01;029.- CppAD;CppAD.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0029.json;Biblioteca AD;pendiente_validacion
+DIF-0030;030;Adept;DIF-02;DIF-02;DIF-02;030.- Adept;Adept.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0030.json;Biblioteca AD;pendiente_validacion
+DIF-0031;031;Sacado;DIF-01;DIF-01;DIF-01;031.- Sacado;Sacado.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0031.json;Biblioteca AD;pendiente_validacion
+DIF-0032;032;Stan Math;DIF-01;DIF-01;DIF-01;032.- Stan Math;Stan Math.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0032.json;Biblioteca AD;pendiente_validacion
+DIF-0033;033;FADBAD++;DIF-01;DIF-01;DIF-01;033.- FADBAD++;FADBAD++.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0033.json;Biblioteca AD;pendiente_validacion
+DIF-0034;034;dco/c++;DIF-01;DIF-01;DIF-01;034.- dco-c++;dco-c++.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0034.json;Biblioteca AD;pendiente_validacion
+DIF-0035;035;ADMB;DIF-03;DIF-03;DIF-03;035.- ADMB;ADMB.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0035.json;Lenguaje y entorno;pendiente_validacion
+DIF-0036;036;TMB;DIF-03;DIF-03;DIF-03;036.- TMB;TMB.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0036.json;Framework;pendiente_validacion
+DIF-0037;037;Myia;DIF-03;DIF-03;DIF-03;037.- Myia;Myia.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0037.json;Compilador AD;pendiente_validacion
+DIF-0038;038;Lantern;DIF-03;DIF-03;DIF-03;038.- Lantern;Lantern.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0038.json;DSL / framework;pendiente_validacion
+DIF-0039;039;VLAD;DIF-01;DIF-01;DIF-01;039.- VLAD;VLAD.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0039.json;Lenguaje de investigación;pendiente_validacion
+DIF-0040;040;Stalin∇;DIF-03;DIF-03;DIF-03;040.- Stalin∇;Stalin∇.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0040.json;Compilador AD;pendiente_validacion
+DIF-0041;041;Futhark AD;DIF-03;DIF-03;DIF-03;041.- Futhark AD;Futhark AD.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0041.json;Extensión;pendiente_validacion
+DIF-0042;042;Dr.Jit;DIF-04;DIF-04;DIF-04;042.- Dr.Jit;Dr.Jit.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0042.json;Biblioteca DSL;pendiente_validacion
+DIF-0043;043;Mitsuba 3;DIF-04;DIF-04;DIF-04;043.- Mitsuba 3;Mitsuba 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0043.json;Framework;pendiente_validacion
+DIF-0044;044;Halide AD;DIF-03;DIF-03;DIF-03;044.- Halide AD;Halide AD.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0044.json;Extensión;pendiente_validacion
+DIF-0045;045;Warp;DIF-04;DIF-04;DIF-04;045.- Warp;Warp.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0045.json;Biblioteca DSL;pendiente_validacion
+DIF-0046;046;Brax;DIF-04;DIF-04;DIF-04;046.- Brax;Brax.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0046.json;Framework;pendiente_validacion
+DIF-0047;047;JAX MD;DIF-04;DIF-04;DIF-04;047.- JAX MD;JAX MD.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0047.json;Biblioteca DSL;pendiente_validacion
+DIF-0048;048;Diffrax;DIF-04;DIF-04;DIF-04;048.- Diffrax;Diffrax.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0048.json;Biblioteca;pendiente_validacion
+DIF-0049;049;torchdiffeq;DIF-04;DIF-04;DIF-04;049.- torchdiffeq;torchdiffeq.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0049.json;Biblioteca;pendiente_validacion
+DIF-0050;050;DiffEqFlux.jl;DIF-04;DIF-04;DIF-04;050.- DiffEqFlux.jl;DiffEqFlux.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0050.json;Biblioteca;pendiente_validacion
+DIF-0051;051;CasADi;DIF-01;DIF-01;DIF-01;051.- CasADi;CasADi.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0051.json;Biblioteca DSL;pendiente_validacion
+DIF-0052;052;Ceres Jet;DIF-01;DIF-01;DIF-01;052.- Ceres Jet;Ceres Jet.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0052.json;Biblioteca AD;pendiente_validacion
+DIF-0053;053;Aesara;DIF-03;DIF-03;DIF-03;053.- Aesara;Aesara.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0053.json;Compilador AD;pendiente_validacion
+DIF-0054;054;Theano;DIF-03;DIF-03;DIF-03;054.- Theano;Theano.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0054.json;Compilador AD;pendiente_validacion
+DIF-0055;055;PyTensor;DIF-03;DIF-03;DIF-03;055.- PyTensor;PyTensor.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0055.json;Compilador AD;pendiente_validacion
+DIF-0056;056;Relay;DIF-03;DIF-03;DIF-03;056.- Relay;Relay.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0056.json;Lenguaje IR;pendiente_validacion
+DIF-0057;057;tinygrad;DIF-03;DIF-03;DIF-03;057.- tinygrad;tinygrad.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0057.json;Framework;pendiente_validacion
+DIF-0058;058;micrograd;DIF-01;DIF-01;DIF-01;058.- micrograd;micrograd.png;creada_desde_inventario;Motor/Datos/Configuraciones/DIF-0058.json;Biblioteca AD;pendiente_validacion

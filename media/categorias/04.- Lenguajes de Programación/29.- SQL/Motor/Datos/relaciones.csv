@@ -1,0 +1,58 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+SQL-001;001;SQL;SQL-VM;SQL-VM;SQL-VM;001.- SQL;SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-001.json;SQL;pendiente_validacion
+SQL-002;002;SEQUEL 2;SQL-VM;SQL-VM;SQL-VM;002.- SEQUEL 2;SEQUEL 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-002.json;SQL;pendiente_validacion
+SQL-003;003;GSQL;SQL-VM;SQL-VM;SQL-VM;003.- GSQL;GSQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-003.json;SQL;pendiente_validacion
+SQL-004;004;Object-PL/SQL;SQL-VM;SQL-VM;SQL-VM;004.- Object-PL-SQL;Object-PL-SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-004.json;SQL;pendiente_validacion
+SQL-005;005;PL/SQL;SQL-VM;SQL-VM;SQL-VM;005.- PL-SQL;PL-SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-005.json;SQL;pendiente_validacion
+SQL-006;006;PL/pgSQL;SQL-VM;SQL-VM;SQL-VM;006.- PL-pgSQL;PL-pgSQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-006.json;SQL;pendiente_validacion
+SQL-007;007;SQLPL;SQL-VM;SQL-VM;SQL-VM;007.- SQLPL;SQLPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-007.json;SQL;pendiente_validacion
+SQL-008;008;Transact-SQL;SQL-VM;SQL-VM;SQL-VM;008.- Transact-SQL;Transact-SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-008.json;SQL;pendiente_validacion
+SQL-009;009;ZetaSQL;SQL-VM;SQL-VM;SQL-VM;009.- ZetaSQL;ZetaSQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-009.json;SQL;pendiente_validacion
+SQL-010;010;SQLMP;SQL-VM;SQL-VM;SQL-VM;010.- SQLMP;SQLMP.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-010.json;SQL;pendiente_validacion
+SQL-011;011;SQL-92;SQL-VM;SQL-VM;SQL-VM;011.- SQL-92;SQL-92.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-011.json;SQL;pendiente_validacion
+SQL-012;012;SQL/PSM;SQL-VM;SQL-VM;SQL-VM;012.- SQL-PSM;SQL-PSM.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-012.json;SQL;pendiente_validacion
+SQL-013;013;TSQL2;SQL-VM;SQL-VM;SQL-VM;013.- TSQL2;TSQL2.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-013.json;SQL;pendiente_validacion
+SQL-014;014;SEQUEL;SQL-VM;SQL-VM;SQL-VM;014.- SEQUEL;SEQUEL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-014.json;SQL;pendiente_validacion
+SQL-015;015;SQL-86;SQL-VM;SQL-VM;SQL-VM;015.- SQL-86;SQL-86.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-015.json;SQL;pendiente_validacion
+SQL-016;016;SQL-89;SQL-VM;SQL-VM;SQL-VM;016.- SQL-89;SQL-89.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-016.json;SQL;pendiente_validacion
+SQL-017;017;SQL:1999;SQL-VM;SQL-VM;SQL-VM;017.- SQL-1999;SQL-1999.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-017.json;SQL;pendiente_validacion
+SQL-018;018;SQL:2003;SQL-VM;SQL-VM;SQL-VM;018.- SQL-2003;SQL-2003.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-018.json;SQL;pendiente_validacion
+SQL-019;019;SQL:2006;SQL-VM;SQL-VM;SQL-VM;019.- SQL-2006;SQL-2006.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-019.json;SQL;pendiente_validacion
+SQL-020;020;SQL:2008;SQL-VM;SQL-VM;SQL-VM;020.- SQL-2008;SQL-2008.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-020.json;SQL;pendiente_validacion
+SQL-021;021;SQL:2011;SQL-VM;SQL-VM;SQL-VM;021.- SQL-2011;SQL-2011.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-021.json;SQL;pendiente_validacion
+SQL-022;022;SQL:2016;SQL-VM;SQL-VM;SQL-VM;022.- SQL-2016;SQL-2016.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-022.json;SQL;pendiente_validacion
+SQL-023;023;SQL:2019;SQL-VM;SQL-VM;SQL-VM;023.- SQL-2019;SQL-2019.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-023.json;SQL;pendiente_validacion
+SQL-024;024;SQL:2023;SQL-VM;SQL-VM;SQL-VM;024.- SQL-2023;SQL-2023.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-024.json;SQL;pendiente_validacion
+SQL-025;025;Oracle SQL;SQL-VM;SQL-VM;SQL-VM;025.- Oracle SQL;Oracle SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-025.json;SQL;pendiente_validacion
+SQL-026;026;SQLite SQL;SQL-VM;SQL-VM;SQL-VM;026.- SQLite SQL;SQLite SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-026.json;SQL;pendiente_validacion
+SQL-027;027;PostgreSQL SQL;SQL-VM;SQL-VM;SQL-VM;027.- PostgreSQL SQL;PostgreSQL SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-027.json;SQL;pendiente_validacion
+SQL-028;028;MySQL SQL;SQL-VM;SQL-VM;SQL-VM;028.- MySQL SQL;MySQL SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-028.json;SQL;pendiente_validacion
+SQL-029;029;MariaDB SQL;SQL-VM;SQL-VM;SQL-VM;029.- MariaDB SQL;MariaDB SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-029.json;SQL;pendiente_validacion
+SQL-030;030;Db2 SQL;SQL-VM;SQL-VM;SQL-VM;030.- Db2 SQL;Db2 SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-030.json;SQL;pendiente_validacion
+SQL-031;031;Snowflake SQL;SQL-VM;SQL-VM;SQL-VM;031.- Snowflake SQL;Snowflake SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-031.json;SQL;pendiente_validacion
+SQL-032;032;GoogleSQL;SQL-VM;SQL-VM;SQL-VM;032.- GoogleSQL;GoogleSQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-032.json;SQL;pendiente_validacion
+SQL-033;033;Spark SQL;SQL-VM;SQL-VM;SQL-VM;033.- Spark SQL;Spark SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-033.json;SQL;pendiente_validacion
+SQL-034;034;HiveQL;SQL-VM;SQL-VM;SQL-VM;034.- HiveQL;HiveQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-034.json;SQL;pendiente_validacion
+SQL-035;035;Impala SQL;SQL-VM;SQL-VM;SQL-VM;035.- Impala SQL;Impala SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-035.json;SQL;pendiente_validacion
+SQL-036;036;Trino SQL;SQL-VM;SQL-VM;SQL-VM;036.- Trino SQL;Trino SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-036.json;SQL;pendiente_validacion
+SQL-037;037;Presto SQL;SQL-VM;SQL-VM;SQL-VM;037.- Presto SQL;Presto SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-037.json;SQL;pendiente_validacion
+SQL-038;038;DuckDB SQL;SQL-VM;SQL-VM;SQL-VM;038.- DuckDB SQL;DuckDB SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-038.json;SQL;pendiente_validacion
+SQL-039;039;ClickHouse SQL;SQL-VM;SQL-VM;SQL-VM;039.- ClickHouse SQL;ClickHouse SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-039.json;SQL;pendiente_validacion
+SQL-040;040;Teradata SQL;SQL-VM;SQL-VM;SQL-VM;040.- Teradata SQL;Teradata SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-040.json;SQL;pendiente_validacion
+SQL-041;041;Informix SPL;SQL-VM;SQL-VM;SQL-VM;041.- Informix SPL;Informix SPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-041.json;SQL;pendiente_validacion
+SQL-042;042;Firebird PSQL;SQL-VM;SQL-VM;SQL-VM;042.- Firebird PSQL;Firebird PSQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-042.json;SQL;pendiente_validacion
+SQL-043;043;SAP HANA SQLScript;SQL-VM;SQL-VM;SQL-VM;043.- SAP HANA SQLScript;SAP HANA SQLScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-043.json;SQL;pendiente_validacion
+SQL-044;044;BigQuery procedural language;SQL-VM;SQL-VM;SQL-VM;044.- BigQuery procedural language;BigQuery procedural language.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-044.json;SQL;pendiente_validacion
+SQL-045;045;SQLJ;SQL-VM;SQL-VM;SQL-VM;045.- SQLJ;SQLJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-045.json;SQL;pendiente_validacion
+SQL-046;046;ECPG;SQL-VM;SQL-VM;SQL-VM;046.- ECPG;ECPG.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-046.json;SQL;pendiente_validacion
+SQL-047;047;CQL (Cassandra);SQL-VM;SQL-VM;SQL-VM;047.- CQL (Cassandra);CQL (Cassandra).png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-047.json;SQL;pendiente_validacion
+SQL-048;048;N1QL;SQL-VM;SQL-VM;SQL-VM;048.- N1QL;N1QL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-048.json;SQL;pendiente_validacion
+SQL-049;049;PartiQL;SQL-VM;SQL-VM;SQL-VM;049.- PartiQL;PartiQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-049.json;SQL;pendiente_validacion
+SQL-050;050;SOQL;SQL-VM;SQL-VM;SQL-VM;050.- SOQL;SOQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-050.json;SQL;pendiente_validacion
+SQL-051;051;SAQL;SQL-VM;SQL-VM;SQL-VM;051.- SAQL;SAQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-051.json;SQL;pendiente_validacion
+SQL-052;052;Dremio SQL;SQL-VM;SQL-VM;SQL-VM;052.- Dremio SQL;Dremio SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-052.json;SQL;pendiente_validacion
+SQL-053;053;Flink SQL;SQL-VM;SQL-VM;SQL-VM;053.- Flink SQL;Flink SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-053.json;SQL;pendiente_validacion
+SQL-054;054;HSQLDB SQL;SQL-VM;SQL-VM;SQL-VM;054.- HSQLDB SQL;HSQLDB SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-054.json;SQL;pendiente_validacion
+SQL-055;055;H2 SQL;SQL-VM;SQL-VM;SQL-VM;055.- H2 SQL;H2 SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-055.json;SQL;pendiente_validacion
+SQL-056;056;Vertica SQL;SQL-VM;SQL-VM;SQL-VM;056.- Vertica SQL;Vertica SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-056.json;SQL;pendiente_validacion
+SQL-057;057;Redshift SQL;SQL-VM;SQL-VM;SQL-VM;057.- Redshift SQL;Redshift SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SQL-057.json;SQL;pendiente_validacion

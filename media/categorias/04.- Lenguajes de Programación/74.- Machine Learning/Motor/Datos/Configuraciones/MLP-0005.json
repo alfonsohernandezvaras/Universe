@@ -1,0 +1,12 @@
+{
+  "id": "MLP-0005",
+  "categoria_id": "74",
+  "motor": "MLP-01",
+  "entorno": "MLP-01",
+  "renderizador": "MLP-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "API / DSL candidata",
+  "parametros": {},
+  "soporte": "Cálculo local",
+  "dependencias_candidatas": []
+}

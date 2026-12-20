@@ -1,0 +1,8 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+SIM-014;DSL/90;DSL-90;;;revisar;Adaptación para ruta Windows
+SIM-027;GPSS/NORDEN;GPSS-NORDEN;;;revisar;Adaptación para ruta Windows
+SIM-032;GPSS/H;GPSS-H;;;revisar;Adaptación para ruta Windows
+SIM-037;GASP PL/I;GASP PL-I;;;revisar;Adaptación para ruta Windows
+SIM-052;GPSS/360;GPSS-360;;;revisar;Adaptación para ruta Windows
+SIM-054;GPSS/85;GPSS-85;;;revisar;Adaptación para ruta Windows
+SIM-068;OSL/2;OSL-2;;;revisar;Adaptación para ruta Windows

@@ -1,0 +1,107 @@
+﻿Origen;Destino;Relación;Fuente
+Shader Languages;GLSL;Lenguaje base;https://registry.khronos.org/OpenGL-Refpages/
+Shader Languages;HLSL;Lenguaje base;https://learn.microsoft.com/en-us/windows/desktop/direct3dhlsl/dx-graphics-hlsl
+Shader Languages;Cg;Lenguaje base;https://developer.nvidia.com/cg-faq
+Shader Languages;CgFX;"Influencia / compatibilidad; no descendencia necesaria";https://developer.nvidia.com/cg-toolkit
+Shader Languages;WGSL;Lenguaje base;https://www.w3.org/TR/WGSL/
+Metal Shading Language (MSL);Metal Shading Language (MSL);Lenguaje base;https://developer.apple.com/metal/Metal-Shading-Language-Specification.pdf
+Shader Languages;RenderMan Shading Language;Lenguaje base;Pendiente
+Shader Languages;Open Shading Language (OSL);Lenguaje base;https://github.com/AcademySoftwareFoundation/OpenShadingLanguage
+Shader Languages;SPIR-V;Representación de ejecución;https://registry.khronos.org/SPIR-V/
+SPIR-V;SPIR-V Assembly;Representación de ejecución;https://registry.khronos.org/SPIR-V/
+Shader Languages;SPIR;Representación de ejecución;https://registry.khronos.org/SPIR-V/
+Shader Languages;SPIRV-Cross;Adaptador / compilador;https://github.com/KhronosGroup/SPIRV-Cross
+Cg;Cg Toolkit 3.1;Adaptador / compilador;https://developer.nvidia.com/cg-toolkit
+Cg;Cg Toolkit 3.0;Adaptador / compilador;https://developer.nvidia.com/cg-toolkit
+Open Shading Language (OSL);OSL 1.15.7;Perfil histórico de compatibilidad;https://github.com/AcademySoftwareFoundation/OpenShadingLanguage/releases
+Open Shading Language (OSL);OSL 1.14.12;Perfil histórico de compatibilidad;https://github.com/AcademySoftwareFoundation/OpenShadingLanguage/releases
+GLSL;GLSL 1.10;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 1.20;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 1.30;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 1.40;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 1.50;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 3.30;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 4.00;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 4.10;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 4.20;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 4.30;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 4.40;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 4.50;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL 4.60;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL ES 1.00;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL ES 3.00;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL ES 3.10;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+GLSL;GLSL ES 3.20;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/OpenGL-Refpages/
+HLSL;HLSL Shader Model 1;"Perfil de destino; no lenguaje separado";https://learn.microsoft.com/en-us/windows/desktop/direct3dhlsl/dx-graphics-hlsl
+HLSL;HLSL Shader Model 2;"Perfil de destino; no lenguaje separado";https://learn.microsoft.com/en-us/windows/desktop/direct3dhlsl/dx-graphics-hlsl
+HLSL;HLSL Shader Model 3;"Perfil de destino; no lenguaje separado";https://learn.microsoft.com/en-us/windows/desktop/direct3dhlsl/dx-graphics-hlsl
+HLSL;HLSL Shader Model 4;"Perfil de destino; no lenguaje separado";https://learn.microsoft.com/en-us/windows/desktop/direct3dhlsl/dx-graphics-hlsl
+HLSL;HLSL Shader Model 5;"Perfil de destino; no lenguaje separado";https://learn.microsoft.com/en-us/windows/desktop/direct3dhlsl/dx-graphics-hlsl
+HLSL;HLSL Shader Model 6;"Perfil de destino; no lenguaje separado";https://learn.microsoft.com/en-us/windows/desktop/direct3dhlsl/dx-graphics-hlsl
+SPIR-V;SPIR-V 1.0;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/SPIR-V/
+SPIR-V;SPIR-V 1.1;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/SPIR-V/
+SPIR-V;SPIR-V 1.2;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/SPIR-V/
+SPIR-V;SPIR-V 1.3;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/SPIR-V/
+SPIR-V;SPIR-V 1.4;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/SPIR-V/
+SPIR-V;SPIR-V 1.5;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/SPIR-V/
+SPIR-V;SPIR-V 1.6;"Edición/estándar; no lenguaje separado";https://registry.khronos.org/SPIR-V/
+Shader Languages;ARB vertex program;"Perfil de destino; no lenguaje separado";Pendiente
+Shader Languages;ARB fragment program;"Perfil de destino; no lenguaje separado";Pendiente
+Shader Languages;NV vertex program;"Perfil de destino; no lenguaje separado";Pendiente
+Shader Languages;NV fragment program;"Perfil de destino; no lenguaje separado";Pendiente
+Shader Languages;Direct3D vertex shader assembly;"Perfil de destino; no lenguaje separado";Pendiente
+Shader Languages;Direct3D pixel shader assembly;"Perfil de destino; no lenguaje separado";Pendiente
+Shader Languages;DXBC;"Perfil de destino; no lenguaje separado";Pendiente
+Shader Languages;DXIL;"Perfil de destino; no lenguaje separado";Pendiente
+Cg;Cg fp20;"Perfil de destino; no lenguaje separado";Pendiente
+Cg;Cg vp20;"Perfil de destino; no lenguaje separado";Pendiente
+Cg;Cg arbvp1;"Perfil de destino; no lenguaje separado";Pendiente
+Cg;Cg arbfp1;"Perfil de destino; no lenguaje separado";Pendiente
+Cg;Cg gp4vp;"Perfil de destino; no lenguaje separado";Pendiente
+Cg;Cg gp5fp;"Perfil de destino; no lenguaje separado";Pendiente
+HLSL;HLSL Effects (FX);"Perfil de destino; no lenguaje separado";Pendiente
+Metal Shading Language (MSL);Metal Shading Language 1.x;"Perfil de destino; no lenguaje separado";Pendiente
+Metal Shading Language (MSL);Metal Shading Language 2.x;"Perfil de destino; no lenguaje separado";Pendiente
+Metal Shading Language (MSL);Metal Shading Language 3.x;"Perfil de destino; no lenguaje separado";Pendiente
+Metal Shading Language (MSL);Metal Shading Language 4.1;"Perfil de destino; no lenguaje separado";Pendiente
+Shader Languages;Godot shading language;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;Unity ShaderLab;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;Slang (shader language);"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;NVIDIA MDL;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;MaterialX;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;Houdini VEX;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;Mantra VFL;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;ISPC;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;OpenCL C;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;CUDA C++;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;Shadertoy GLSL;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;AGSL (Android Graphics Shading Language);"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;SkSL;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;PSSL (PlayStation Shader Language);"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;PICA200 shader assembly;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;PICA200 shader language;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;GLSLFX;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;HLSLcc;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;Lygia;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;SHADERed;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;RenderMan RIB;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;RSL 2.0;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;OpenFX shader format;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;Cinder GLSL;"Afinidad; familia principal por revisar";Pendiente
+GLSL;GLSL for Vulkan;"Afinidad; familia principal por revisar";Pendiente
+Shader Languages;glslang;Adaptador / compilador;Pendiente
+Shader Languages;Shaderc;Adaptador / compilador;Pendiente
+Shader Languages;SPIRV-Tools;Adaptador / compilador;Pendiente
+Shader Languages;Tint;Adaptador / compilador;Pendiente
+Shader Languages;Naga;Adaptador / compilador;Pendiente
+Shader Languages;DXC;Adaptador / compilador;Pendiente
+Shader Languages;FXC;Adaptador / compilador;Pendiente
+Shader Languages;ANGLE shader translator;Adaptador / compilador;Pendiente
+Shader Languages;Mesa NIR;Adaptador / compilador;Pendiente
+Shader Languages;Mesa TGSI;Adaptador / compilador;Pendiente
+Shader Languages;LLVM shader backend;Adaptador / compilador;Pendiente
+Open Shading Language (OSL);OSL oslc;Adaptador / compilador;Pendiente
+Open Shading Language (OSL);OSL testshade;Adaptador / compilador;Pendiente
+Shader Languages;Metal compiler;Adaptador / compilador;Pendiente
+Shader Languages;Shadermaker;Adaptador / compilador;Pendiente
+Shader Languages;nvFX;Adaptador / compilador;Pendiente

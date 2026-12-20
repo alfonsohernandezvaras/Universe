@@ -1,0 +1,12 @@
+{
+  "id": "CSP-0007",
+  "categoria_id": "81",
+  "motor": "CSP-02",
+  "entorno": "CSP-02",
+  "renderizador": "CSP-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Dialecto",
+  "parametros": {},
+  "soporte": "Motor CLP",
+  "dependencias_candidatas": []
+}

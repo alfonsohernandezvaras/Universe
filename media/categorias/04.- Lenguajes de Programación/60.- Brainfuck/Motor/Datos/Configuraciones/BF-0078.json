@@ -1,0 +1,12 @@
+{
+  "id": "BF-0078",
+  "categoria_id": "60",
+  "motor": "BF-TOOLS",
+  "entorno": "BF-TOOLS",
+  "renderizador": "BF-TOOLS",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Brainfuck Based",
+  "parametros": {},
+  "soporte": "Compilador / herramienta",
+  "dependencias_candidatas": []
+}

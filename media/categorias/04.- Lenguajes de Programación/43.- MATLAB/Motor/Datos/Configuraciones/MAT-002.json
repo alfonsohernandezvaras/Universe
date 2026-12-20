@@ -1,0 +1,12 @@
+{
+  "id": "MAT-002",
+  "categoria_id": "43",
+  "motor": "MAT-CORE",
+  "entorno": "MAT-CORE",
+  "renderizador": "MAT-CORE",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "MATLAB",
+  "parametros": {},
+  "soporte": "Precursor",
+  "dependencias_candidatas": []
+}

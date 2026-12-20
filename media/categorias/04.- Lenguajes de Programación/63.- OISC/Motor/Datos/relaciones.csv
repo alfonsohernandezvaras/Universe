@@ -1,0 +1,144 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+OISC-0001;001;OISC;OISC-01;OISC-01;OISC-01;001.- OISC;OISC.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0001.json;Modelo computacional;pendiente_validacion
+OISC-0002;002;++===;OISC-03;OISC-03;OISC-03;002.- ++===;++===.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0002.json;Lenguaje / variante;pendiente_validacion
+OISC-0003;003;2025!;OISC-03;OISC-03;OISC-03;003.- 2025!;2025!.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0003.json;Lenguaje / variante;pendiente_validacion
+OISC-0004;004;3Byte2Jump;OISC-03;OISC-03;OISC-03;004.- 3Byte2Jump;3Byte2Jump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0004.json;Lenguaje / variante;pendiente_validacion
+OISC-0005;005;3ME;OISC-03;OISC-03;OISC-03;005.- 3ME;3ME.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0005.json;Lenguaje / variante;pendiente_validacion
+OISC-0006;006;4ByteJump;OISC-03;OISC-03;OISC-03;006.- 4ByteJump;4ByteJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0006.json;Lenguaje / variante;pendiente_validacion
+OISC-0007;007;90deg;OISC-03;OISC-03;OISC-03;007.- 90deg;90deg.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0007.json;Lenguaje / variante;pendiente_validacion
+OISC-0008;008;Abacus Computer;OISC-03;OISC-03;OISC-03;008.- Abacus Computer;Abacus Computer.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0008.json;Modelo / arquitectura;pendiente_validacion
+OISC-0009;009;Abcout;OISC-03;OISC-03;OISC-03;009.- Abcout;Abcout.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0009.json;Lenguaje / variante;pendiente_validacion
+OISC-0010;010;Addbig;OISC-03;OISC-03;OISC-03;010.- Addbig;Addbig.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0010.json;Lenguaje / variante;pendiente_validacion
+OISC-0011;011;AddByteNegJump;OISC-03;OISC-03;OISC-03;011.- AddByteNegJump;AddByteNegJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0011.json;Lenguaje / variante;pendiente_validacion
+OISC-0012;012;AddJump;OISC-03;OISC-03;OISC-03;012.- AddJump;AddJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0012.json;Lenguaje / variante;pendiente_validacion
+OISC-0013;013;Addleq;OISC-01;OISC-01;OISC-01;013.- Addleq;Addleq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0013.json;Lenguaje / variante;pendiente_validacion
+OISC-0014;014;Addo;OISC-03;OISC-03;OISC-03;014.- Addo;Addo.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0014.json;Lenguaje / variante;pendiente_validacion
+OISC-0015;015;AddSubJump;OISC-03;OISC-03;OISC-03;015.- AddSubJump;AddSubJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0015.json;Lenguaje / variante;pendiente_validacion
+OISC-0016;016;Amtu;OISC-03;OISC-03;OISC-03;016.- Amtu;Amtu.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0016.json;Lenguaje / variante;pendiente_validacion
+OISC-0017;017;BitBitIfJump;OISC-03;OISC-03;OISC-03;017.- BitBitIfJump;BitBitIfJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0017.json;Lenguaje / variante;pendiente_validacion
+OISC-0018;018;BitBitJump;OISC-03;OISC-03;OISC-03;018.- BitBitJump;BitBitJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0018.json;Lenguaje / variante;pendiente_validacion
+OISC-0019;019;Bitxtreme;OISC-03;OISC-03;OISC-03;019.- Bitxtreme;Bitxtreme.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0019.json;Lenguaje / variante;pendiente_validacion
+OISC-0020;020;Blues machine;OISC-03;OISC-03;OISC-03;020.- Blues machine;Blues machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0020.json;Lenguaje / variante;pendiente_validacion
+OISC-0021;021;ByteByteIfJump;OISC-03;OISC-03;OISC-03;021.- ByteByteIfJump;ByteByteIfJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0021.json;Lenguaje / variante;pendiente_validacion
+OISC-0022;022;ByteByteJump;OISC-03;OISC-03;OISC-03;022.- ByteByteJump;ByteByteJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0022.json;Lenguaje / variante;pendiente_validacion
+OISC-0023;023;Codesick;OISC-03;OISC-03;OISC-03;023.- Codesick;Codesick.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0023.json;Lenguaje / variante;pendiente_validacion
+OISC-0024;024;Collatz Multiverse;OISC-03;OISC-03;OISC-03;024.- Collatz Multiverse;Collatz Multiverse.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0024.json;Lenguaje / variante;pendiente_validacion
+OISC-0025;025;Cryptoleq;OISC-01;OISC-01;OISC-01;025.- Cryptoleq;Cryptoleq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0025.json;Lenguaje / variante;pendiente_validacion
+OISC-0026;026;Daffodil;OISC-03;OISC-03;OISC-03;026.- Daffodil;Daffodil.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0026.json;Lenguaje / variante;pendiente_validacion
+OISC-0027;027;DCI;OISC-03;OISC-03;OISC-03;027.- DCI;DCI.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0027.json;Lenguaje / variante;pendiente_validacion
+OISC-0028;028;Decleq;OISC-03;OISC-03;OISC-03;028.- Decleq;Decleq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0028.json;Lenguaje / variante;pendiente_validacion
+OISC-0029;029;Deskin;OISC-03;OISC-03;OISC-03;029.- Deskin;Deskin.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0029.json;Lenguaje / variante;pendiente_validacion
+OISC-0030;030;DigitDigitJump;OISC-03;OISC-03;OISC-03;030.- DigitDigitJump;DigitDigitJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0030.json;Lenguaje / variante;pendiente_validacion
+OISC-0031;031;Divmeq;OISC-03;OISC-03;OISC-03;031.- Divmeq;Divmeq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0031.json;Lenguaje / variante;pendiente_validacion
+OISC-0032;032;Divrac;OISC-03;OISC-03;OISC-03;032.- Divrac;Divrac.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0032.json;Lenguaje / variante;pendiente_validacion
+OISC-0033;033;DJN OISC;OISC-03;OISC-03;OISC-03;033.- DJN OISC;DJN OISC.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0033.json;Lenguaje / variante;pendiente_validacion
+OISC-0034;034;Doreq;OISC-03;OISC-03;OISC-03;034.- Doreq;Doreq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0034.json;Lenguaje / variante;pendiente_validacion
+OISC-0035;035;DVector;OISC-03;OISC-03;OISC-03;035.- DVector;DVector.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0035.json;Lenguaje / variante;pendiente_validacion
+OISC-0036;036;Emblia;OISC-03;OISC-03;OISC-03;036.- Emblia;Emblia.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0036.json;Lenguaje / variante;pendiente_validacion
+OISC-0037;037;Emit;OISC-03;OISC-03;OISC-03;037.- Emit;Emit.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0037.json;Lenguaje / variante;pendiente_validacion
+OISC-0038;038;Five;OISC-03;OISC-03;OISC-03;038.- Five;Five.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0038.json;Lenguaje / variante;pendiente_validacion
+OISC-0039;039;FJZ;OISC-03;OISC-03;OISC-03;039.- FJZ;FJZ.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0039.json;Lenguaje / variante;pendiente_validacion
+OISC-0040;040;Flij;OISC-03;OISC-03;OISC-03;040.- Flij;Flij.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0040.json;Lenguaje / variante;pendiente_validacion
+OISC-0041;041;FlipJump;OISC-03;OISC-03;OISC-03;041.- FlipJump;FlipJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0041.json;Lenguaje / variante;pendiente_validacion
+OISC-0042;042;FROM HERE TO THERE;OISC-03;OISC-03;OISC-03;042.- FROM HERE TO THERE;FROM HERE TO THERE.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0042.json;Lenguaje / variante;pendiente_validacion
+OISC-0043;043;Goto machine;OISC-03;OISC-03;OISC-03;043.- Goto machine;Goto machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0043.json;Lenguaje / variante;pendiente_validacion
+OISC-0044;044;Gstvnts;OISC-03;OISC-03;OISC-03;044.- Gstvnts;Gstvnts.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0044.json;Lenguaje / variante;pendiente_validacion
+OISC-0045;045;H;OISC-03;OISC-03;OISC-03;045.- H;H.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0045.json;Lenguaje / variante;pendiente_validacion
+OISC-0046;046;Hexagon says jump to line a if cell b is n and increment cell b by c if cell b equals d and output cell b is cell b equals e.;OISC-03;OISC-03;OISC-03;046.- Hexagon says jump to line a if cell b is n and i - OISC-0046;Hexagon says jump to line a if cell b is n and i - OISC-0046.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0046.json;Lenguaje / variante;pendiente_validacion
+OISC-0047;047;Hito;OISC-03;OISC-03;OISC-03;047.- Hito;Hito.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0047.json;Lenguaje / variante;pendiente_validacion
+OISC-0048;048;I/D machine;OISC-03;OISC-03;OISC-03;048.- I-D machine;I-D machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0048.json;Lenguaje / variante;pendiente_validacion
+OISC-0049;049;I/M Machine;OISC-03;OISC-03;OISC-03;049.- I-M Machine;I-M Machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0049.json;Lenguaje / variante;pendiente_validacion
+OISC-0050;050;Ichi;OISC-03;OISC-03;OISC-03;050.- Ichi;Ichi.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0050.json;Lenguaje / variante;pendiente_validacion
+OISC-0051;051;Idego;OISC-03;OISC-03;OISC-03;051.- Idego;Idego.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0051.json;Lenguaje / variante;pendiente_validacion
+OISC-0052;052;IDIJ;OISC-03;OISC-03;OISC-03;052.- IDIJ;IDIJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0052.json;Lenguaje / variante;pendiente_validacion
+OISC-0053;053;Idvac;OISC-03;OISC-03;OISC-03;053.- Idvac;Idvac.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0053.json;Lenguaje / variante;pendiente_validacion
+OISC-0054;054;IncCa;OISC-03;OISC-03;OISC-03;054.- IncCa;IncCa.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0054.json;Lenguaje / variante;pendiente_validacion
+OISC-0055;055;INCJ;OISC-03;OISC-03;OISC-03;055.- INCJ;INCJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0055.json;Lenguaje / variante;pendiente_validacion
+OISC-0056;056;Incrementing machine;OISC-03;OISC-03;OISC-03;056.- Incrementing machine;Incrementing machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0056.json;Lenguaje / variante;pendiente_validacion
+OISC-0057;057;Indivisible;OISC-03;OISC-03;OISC-03;057.- Indivisible;Indivisible.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0057.json;Lenguaje / variante;pendiente_validacion
+OISC-0058;058;INJUQ;OISC-03;OISC-03;OISC-03;058.- INJUQ;INJUQ.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0058.json;Lenguaje / variante;pendiente_validacion
+OISC-0059;059;It's Just Perl!;OISC-03;OISC-03;OISC-03;059.- It's Just Perl!;It's Just Perl!.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0059.json;Lenguaje / variante;pendiente_validacion
+OISC-0060;060;Izhora;OISC-03;OISC-03;OISC-03;060.- Izhora;Izhora.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0060.json;Lenguaje / variante;pendiente_validacion
+OISC-0061;061;JCLN;OISC-03;OISC-03;OISC-03;061.- JCLN;JCLN.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0061.json;Lenguaje / variante;pendiente_validacion
+OISC-0062;062;JIT;OISC-03;OISC-03;OISC-03;062.- JIT;JIT.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0062.json;Lenguaje / variante;pendiente_validacion
+OISC-0063;063;Lag;OISC-03;OISC-03;OISC-03;063.- Lag;Lag.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0063.json;Lenguaje / variante;pendiente_validacion
+OISC-0064;064;LRONETWO;OISC-03;OISC-03;OISC-03;064.- LRONETWO;LRONETWO.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0064.json;Lenguaje / variante;pendiente_validacion
+OISC-0065;065;LZ∞;OISC-03;OISC-03;OISC-03;065.- LZ∞;LZ∞.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0065.json;Lenguaje / variante;pendiente_validacion
+OISC-0066;066;M;OISC-03;OISC-03;OISC-03;066.- M;M.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0066.json;Lenguaje / variante;pendiente_validacion
+OISC-0067;067;MinISCule;OISC-03;OISC-03;OISC-03;067.- MinISCule;MinISCule.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0067.json;Lenguaje / variante;pendiente_validacion
+OISC-0068;068;MISC;OISC-03;OISC-03;OISC-03;068.- MISC;MISC.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0068.json;Modelo / arquitectura;pendiente_validacion
+OISC-0069;069;Mov;OISC-03;OISC-03;OISC-03;069.- Mov;Mov.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0069.json;Lenguaje / variante;pendiente_validacion
+OISC-0070;070;Movi;OISC-03;OISC-03;OISC-03;070.- Movi;Movi.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0070.json;Lenguaje / variante;pendiente_validacion
+OISC-0071;071;Multeq;OISC-03;OISC-03;OISC-03;071.- Multeq;Multeq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0071.json;Lenguaje / variante;pendiente_validacion
+OISC-0072;072;Multleq;OISC-03;OISC-03;OISC-03;072.- Multleq;Multleq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0072.json;Lenguaje / variante;pendiente_validacion
+OISC-0073;073;N Refine;OISC-03;OISC-03;OISC-03;073.- N Refine;N Refine.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0073.json;Lenguaje / variante;pendiente_validacion
+OISC-0074;074;NANDNZ;OISC-03;OISC-03;OISC-03;074.- NANDNZ;NANDNZ.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0074.json;Lenguaje / variante;pendiente_validacion
+OISC-0075;075;Natyre;OISC-03;OISC-03;OISC-03;075.- Natyre;Natyre.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0075.json;Lenguaje / variante;pendiente_validacion
+OISC-0076;076;Nndstojmp;OISC-03;OISC-03;OISC-03;076.- Nndstojmp;Nndstojmp.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0076.json;Lenguaje / variante;pendiente_validacion
+OISC-0077;077;Nutes;OISC-03;OISC-03;OISC-03;077.- Nutes;Nutes.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0077.json;Lenguaje / variante;pendiente_validacion
+OISC-0078;078;Octo;OISC-03;OISC-03;OISC-03;078.- Octo;Octo.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0078.json;Lenguaje / variante;pendiente_validacion
+OISC-0079;079;Oddjump;OISC-03;OISC-03;OISC-03;079.- Oddjump;Oddjump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0079.json;Lenguaje / variante;pendiente_validacion
+OISC-0080;080;OISC:2;OISC-03;OISC-03;OISC-03;080.- OISC-2;OISC-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0080.json;Lenguaje / variante;pendiente_validacion
+OISC-0081;081;OISC:2bis;OISC-03;OISC-03;OISC-03;081.- OISC-2bis;OISC-2bis.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0081.json;Lenguaje / variante;pendiente_validacion
+OISC-0082;082;OISC:3;OISC-03;OISC-03;OISC-03;082.- OISC-3;OISC-3.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0082.json;Lenguaje / variante;pendiente_validacion
+OISC-0083;083;OISCalypse;OISC-03;OISC-03;OISC-03;083.- OISCalypse;OISCalypse.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0083.json;Lenguaje / variante;pendiente_validacion
+OISC-0084;084;OISCalypse with I/O;OISC-03;OISC-03;OISC-03;084.- OISCalypse with I-O;OISCalypse with I-O.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0084.json;Lenguaje / variante;pendiente_validacion
+OISC-0085;085;One-Instruction Cyclic Tag;OISC-03;OISC-03;OISC-03;085.- One-Instruction Cyclic Tag;One-Instruction Cyclic Tag.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0085.json;Lenguaje / variante;pendiente_validacion
+OISC-0086;086;Optimism;OISC-03;OISC-03;OISC-03;086.- Optimism;Optimism.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0086.json;Lenguaje / variante;pendiente_validacion
+OISC-0087;087;P1eq;OISC-03;OISC-03;OISC-03;087.- P1eq;P1eq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0087.json;Lenguaje / variante;pendiente_validacion
+OISC-0088;088;PAC-PI;OISC-03;OISC-03;OISC-03;088.- PAC-PI;PAC-PI.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0088.json;Lenguaje / variante;pendiente_validacion
+OISC-0089;089;Poke;OISC-03;OISC-03;OISC-03;089.- Poke;Poke.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0089.json;Lenguaje / variante;pendiente_validacion
+OISC-0090;090;Random3ByteJump;OISC-03;OISC-03;OISC-03;090.- Random3ByteJump;Random3ByteJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0090.json;Lenguaje / variante;pendiente_validacion
+OISC-0091;091;Register Automaton;OISC-03;OISC-03;OISC-03;091.- Register Automaton;Register Automaton.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0091.json;Modelo / arquitectura;pendiente_validacion
+OISC-0092;092;Relative Subleq;OISC-01;OISC-01;OISC-01;092.- Relative Subleq;Relative Subleq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0092.json;Lenguaje / variante;pendiente_validacion
+OISC-0093;093;Relative TOGA;OISC-03;OISC-03;OISC-03;093.- Relative TOGA;Relative TOGA.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0093.json;Lenguaje / variante;pendiente_validacion
+OISC-0094;094;RSSB;OISC-02;OISC-02;OISC-02;094.- RSSB;RSSB.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0094.json;Lenguaje / variante;pendiente_validacion
+OISC-0095;095;S*bleq;OISC-03;OISC-03;OISC-03;095.- S-bleq;S-bleq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0095.json;Lenguaje / variante;pendiente_validacion
+OISC-0096;096;SBN;OISC-01;OISC-01;OISC-01;096.- SBN;SBN.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0096.json;Lenguaje / variante;pendiente_validacion
+OISC-0097;097;SECIAEQBNJMPDIFZR;OISC-03;OISC-03;OISC-03;097.- SECIAEQBNJMPDIFZR;SECIAEQBNJMPDIFZR.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0097.json;Lenguaje / variante;pendiente_validacion
+OISC-0098;098;SetGoto;OISC-03;OISC-03;OISC-03;098.- SetGoto;SetGoto.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0098.json;Lenguaje / variante;pendiente_validacion
+OISC-0099;099;SICO;OISC-03;OISC-03;OISC-03;099.- SICO;SICO.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0099.json;Lenguaje / variante;pendiente_validacion
+OISC-0100;100;Simpler Subskin;OISC-03;OISC-03;OISC-03;100.- Simpler Subskin;Simpler Subskin.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0100.json;Lenguaje / variante;pendiente_validacion
+OISC-0101;101;SimpliVode;OISC-03;OISC-03;OISC-03;101.- SimpliVode;SimpliVode.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0101.json;Lenguaje / variante;pendiente_validacion
+OISC-0102;102;Slingshot;OISC-03;OISC-03;OISC-03;102.- Slingshot;Slingshot.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0102.json;Lenguaje / variante;pendiente_validacion
+OISC-0103;103;Smaller;OISC-03;OISC-03;OISC-03;103.- Smaller;Smaller.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0103.json;Lenguaje / variante;pendiente_validacion
+OISC-0104;104;SPoCE;OISC-03;OISC-03;OISC-03;104.- SPoCE;SPoCE.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0104.json;Lenguaje / variante;pendiente_validacion
+OISC-0105;105;SUBBIG;OISC-03;OISC-03;OISC-03;105.- SUBBIG;SUBBIG.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0105.json;Lenguaje / variante;pendiente_validacion
+OISC-0106;106;Subleq;OISC-01;OISC-01;OISC-01;106.- Subleq;Subleq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0106.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0107;107;Subleq+;OISC-01;OISC-01;OISC-01;107.- Subleq+;Subleq+.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0107.json;Lenguaje / variante;pendiente_validacion
+OISC-0108;108;Subscratch;OISC-03;OISC-03;OISC-03;108.- Subscratch;Subscratch.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0108.json;Lenguaje / variante;pendiente_validacion
+OISC-0109;109;Subskin;OISC-03;OISC-03;OISC-03;109.- Subskin;Subskin.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0109.json;Lenguaje / variante;pendiente_validacion
+OISC-0110;110;SUTRAGNEZOl;OISC-03;OISC-03;OISC-03;110.- SUTRAGNEZOl;SUTRAGNEZOl.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0110.json;Lenguaje / variante;pendiente_validacion
+OISC-0111;111;SwapLoad;OISC-03;OISC-03;OISC-03;111.- SwapLoad;SwapLoad.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0111.json;Lenguaje / variante;pendiente_validacion
+OISC-0112;112;Techno;OISC-03;OISC-03;OISC-03;112.- Techno;Techno.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0112.json;Lenguaje / variante;pendiente_validacion
+OISC-0113;113;Textual SUBLEQ;OISC-01;OISC-01;OISC-01;113.- Textual SUBLEQ;Textual SUBLEQ.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0113.json;Lenguaje / variante;pendiente_validacion
+OISC-0114;114;Therefuck;OISC-03;OISC-03;OISC-03;114.- Therefuck;Therefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0114.json;Lenguaje / variante;pendiente_validacion
+OISC-0115;115;Three Star Programmer;OISC-03;OISC-03;OISC-03;115.- Three Star Programmer;Three Star Programmer.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0115.json;Lenguaje / variante;pendiente_validacion
+OISC-0116;116;THROW THIS TO THAT;OISC-03;OISC-03;OISC-03;116.- THROW THIS TO THAT;THROW THIS TO THAT.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0116.json;Lenguaje / variante;pendiente_validacion
+OISC-0117;117;TOGA computer;OISC-03;OISC-03;OISC-03;117.- TOGA computer;TOGA computer.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0117.json;Modelo / arquitectura;pendiente_validacion
+OISC-0118;118;TrackSpan;OISC-03;OISC-03;OISC-03;118.- TrackSpan;TrackSpan.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0118.json;Lenguaje / variante;pendiente_validacion
+OISC-0119;119;Trichotomy;OISC-03;OISC-03;OISC-03;119.- Trichotomy;Trichotomy.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0119.json;Lenguaje / variante;pendiente_validacion
+OISC-0120;120;Ulioisc;OISC-03;OISC-03;OISC-03;120.- Ulioisc;Ulioisc.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0120.json;Lenguaje / variante;pendiente_validacion
+OISC-0121;121;VD3;OISC-03;OISC-03;OISC-03;121.- VD3;VD3.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0121.json;Lenguaje / variante;pendiente_validacion
+OISC-0122;122;Vector;OISC-03;OISC-03;OISC-03;122.- Vector;Vector.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0122.json;Lenguaje / variante;pendiente_validacion
+OISC-0123;123;Warp;OISC-03;OISC-03;OISC-03;123.- Warp;Warp.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0123.json;Lenguaje / variante;pendiente_validacion
+OISC-0124;124;When the Imposter is Sus;OISC-03;OISC-03;OISC-03;124.- When the Imposter is Sus;When the Imposter is Sus.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0124.json;Lenguaje / variante;pendiente_validacion
+OISC-0125;125;WISC;OISC-03;OISC-03;OISC-03;125.- WISC;WISC.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0125.json;Modelo / arquitectura;pendiente_validacion
+OISC-0126;126;Xand;OISC-03;OISC-03;OISC-03;126.- Xand;Xand.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0126.json;Lenguaje / variante;pendiente_validacion
+OISC-0127;127;Xeroxer;OISC-03;OISC-03;OISC-03;127.- Xeroxer;Xeroxer.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0127.json;Lenguaje / variante;pendiente_validacion
+OISC-0128;128;XOṘ Mạchịne;OISC-03;OISC-03;OISC-03;128.- XOṘ Mạchịne;XOṘ Mạchịne.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0128.json;Lenguaje / variante;pendiente_validacion
+OISC-0129;129;XVector;OISC-03;OISC-03;OISC-03;129.- XVector;XVector.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0129.json;Lenguaje / variante;pendiente_validacion
+OISC-0130;130;```;OISC-03;OISC-03;OISC-03;130.- ```;```.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0130.json;Lenguaje / variante;pendiente_validacion
+OISC-0131;131;NAND Machine;OISC-03;OISC-03;OISC-03;131.- NAND Machine;NAND Machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0131.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0132;132;ChooseMatrix;OISC-03;OISC-03;OISC-03;132.- ChooseMatrix;ChooseMatrix.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0132.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0133;133;ChooseNumber;OISC-03;OISC-03;OISC-03;133.- ChooseNumber;ChooseNumber.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0133.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0134;134;Flump;OISC-03;OISC-03;OISC-03;134.- Flump;Flump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0134.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0135;135;SBN2;OISC-03;OISC-03;OISC-03;135.- SBN2;SBN2.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0135.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0136;136;SBN3 (subneg);OISC-03;OISC-03;OISC-03;136.- SBN3 (subneg);SBN3 (subneg).png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0136.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0137;137;SBN4 (subneg4);OISC-03;OISC-03;OISC-03;137.- SBN4 (subneg4);SBN4 (subneg4).png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0137.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0138;138;sranbsleq;OISC-03;OISC-03;OISC-03;138.- sranbsleq;sranbsleq.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0138.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0139;139;str;OISC-03;OISC-03;OISC-03;139.- str;str.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0139.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0140;140;Tip;OISC-03;OISC-03;OISC-03;140.- Tip;Tip.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0140.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0141;141;Unthree star programmer;OISC-03;OISC-03;OISC-03;141.- Unthree star programmer;Unthree star programmer.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0141.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0142;142;WordWordJump;OISC-03;OISC-03;OISC-03;142.- WordWordJump;WordWordJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0142.json;Lenguaje / arquitectura;pendiente_validacion
+OISC-0143;143;MOVE;OISC-03;OISC-03;OISC-03;143.- MOVE;MOVE.png;creada_desde_inventario;Motor/Datos/Configuraciones/OISC-0143.json;Lenguaje / arquitectura;pendiente_validacion

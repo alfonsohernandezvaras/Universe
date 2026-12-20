@@ -1,0 +1,127 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+SS-001;SS-CELL;Lenguaje base;;;;;sin_vinculo_propuesto
+SS-002;SS-CELL;Dialecto;;;;;sin_vinculo_propuesto
+SS-003;SS-CELL;Dialecto;;;;;sin_vinculo_propuesto
+SS-004;SS-CELL;Dialecto;;;;;sin_vinculo_propuesto
+SS-005;SS-CELL;Dialecto;;;;;sin_vinculo_propuesto
+SS-006;SS-CELL;Lenguaje base;;;;;sin_vinculo_propuesto
+SS-007;SS-CELL;Extensión;;;;;sin_vinculo_propuesto
+SS-008;SS-CELL;Dialecto;;;;;sin_vinculo_propuesto
+SS-009;SS-CELL;Extensión;;;;;sin_vinculo_propuesto
+SS-010;SS-CELL;Lenguaje base;;;;;sin_vinculo_propuesto
+SS-011;SS-CELL;Perfil normativo;;;;;sin_vinculo_propuesto
+SS-012;SS-CELL;Dialecto;;;;;sin_vinculo_propuesto
+SS-013;SS-CELL;Dialecto;;;;;sin_vinculo_propuesto
+SS-014;SS-ETL;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SS-015;SS-TAB;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SS-016;SS-MACRO;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SS-017;SS-MACRO;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SS-018;SS-MACRO;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SS-019;SS-CELL;Dialecto;;;;;sin_vinculo_propuesto
+SS-020;SS-MACRO;Perfil de implementación;;;;;sin_vinculo_propuesto
+SS-021;SS-MACRO;Perfil de implementación;;;;;sin_vinculo_propuesto
+SS-022;SS-MACRO;Perfil de implementación;;;;;sin_vinculo_propuesto
+SS-023;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-024;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-025;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-026;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-027;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-028;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-029;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-030;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-031;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-032;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-033;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-034;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-035;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-036;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-037;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-038;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-039;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-040;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-041;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-042;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-043;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-044;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-045;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-046;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-047;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-048;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-049;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-050;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-051;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-052;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-053;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-054;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-055;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-056;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-057;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-058;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-059;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-060;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-061;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-062;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-063;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-064;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-065;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-066;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-067;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-068;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-069;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-070;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-071;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-072;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-073;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-074;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-075;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-076;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-077;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-078;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-079;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-080;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-081;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-082;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-083;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-084;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-085;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-086;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-087;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-088;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-089;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-090;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-091;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-092;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-093;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-094;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-095;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-096;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-097;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-098;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-099;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-100;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-101;SS-CELL;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-102;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-103;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-104;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-105;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-106;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-107;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-108;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-109;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-110;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-111;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-112;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-113;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-114;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-115;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-116;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-117;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-118;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-119;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-120;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-121;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-122;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-123;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-124;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-125;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SS-126;SS-TAB;Afinidad / revisar;;;;;sin_vinculo_propuesto

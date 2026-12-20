@@ -1,0 +1,12 @@
+{
+  "id": "VLG-005",
+  "categoria_id": "51",
+  "motor": "HDL-GEN",
+  "entorno": "HDL-GEN",
+  "renderizador": "HDL-GEN",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Verilog",
+  "parametros": {},
+  "soporte": "Lenguaje relacionado",
+  "dependencias_candidatas": []
+}

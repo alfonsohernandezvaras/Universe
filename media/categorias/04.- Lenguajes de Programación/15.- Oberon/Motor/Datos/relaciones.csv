@@ -1,0 +1,27 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+OBR-001;001;Oberon;M15-01;M15-01;M15-01;001.- Oberon;Oberon.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-001.json;Oberon;pendiente_validacion
+OBR-002;002;Object Oberon;M15-01;M15-01;M15-01;002.- Object Oberon;Object Oberon.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-002.json;Oberon;pendiente_validacion
+OBR-003;003;Oberon-2;M15-02;M15-02;M15-02;003.- Oberon-2;Oberon-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-003.json;Oberon-2;pendiente_validacion
+OBR-004;004;Active Oberon;M15-03;M15-03;M15-03;004.- Active Oberon;Active Oberon.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-004.json;Active Oberon;pendiente_validacion
+OBR-005;005;Component Pascal;M15-04;M15-04;M15-04;005.- Component Pascal;Component Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-005.json;Component Pascal;pendiente_validacion
+OBR-006;006;Zonnon;M15-05;M15-05;M15-05;006.- Zonnon;Zonnon.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-006.json;Zonnon;pendiente_validacion
+OBR-007;007;Oberon-07;M15-01;M15-01;M15-01;007.- Oberon-07;Oberon-07.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-007.json;Oberon;pendiente_validacion
+OBR-008;008;Oberon-90;M15-01;M15-01;M15-01;008.- Oberon-90;Oberon-90.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-008.json;Oberon;pendiente_validacion
+OBR-009;009;Oberon-V;M15-01;M15-01;M15-01;009.- Oberon-V;Oberon-V.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-009.json;Oberon;pendiente_validacion
+OBR-010;010;Oberon-X;M15-01;M15-01;M15-01;010.- Oberon-X;Oberon-X.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-010.json;Oberon;pendiente_validacion
+OBR-011;011;Oberon-SA;M15-01;M15-01;M15-01;011.- Oberon-SA;Oberon-SA.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-011.json;Oberon;pendiente_validacion
+OBR-012;012;Oberon System 3;M15-01;M15-01;M15-01;012.- Oberon System 3;Oberon System 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-012.json;Oberon;pendiente_validacion
+OBR-013;013;Project Oberon;M15-01;M15-01;M15-01;013.- Project Oberon;Project Oberon.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-013.json;Oberon;pendiente_validacion
+OBR-014;014;ETH Oberon;M15-01;M15-01;M15-01;014.- ETH Oberon;ETH Oberon.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-014.json;Oberon;pendiente_validacion
+OBR-015;015;BlackBox Component Builder;M15-04;M15-04;M15-04;015.- BlackBox Component Builder;BlackBox Component Builder.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-015.json;Component Pascal;pendiente_validacion
+OBR-016;016;Gardens Point Component Pascal;M15-04;M15-04;M15-04;016.- Gardens Point Component Pascal;Gardens Point Component Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-016.json;Component Pascal;pendiente_validacion
+OBR-017;017;Oxford Oberon-2;M15-02;M15-02;M15-02;017.- Oxford Oberon-2;Oxford Oberon-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-017.json;Oberon-2;pendiente_validacion
+OBR-018;018;oo2c;M15-02;M15-02;M15-02;018.- oo2c;oo2c.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-018.json;Oberon-2;pendiente_validacion
+OBR-019;019;Ofront;M15-02;M15-02;M15-02;019.- Ofront;Ofront.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-019.json;Oberon-2;pendiente_validacion
+OBR-020;020;Ofront+;M15-01;M15-01;M15-01;020.- Ofront+;Ofront+.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-020.json;Oberon;pendiente_validacion
+OBR-021;021;Vishap Oberon Compiler;M15-02;M15-02;M15-02;021.- Vishap Oberon Compiler;Vishap Oberon Compiler.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-021.json;Oberon-2;pendiente_validacion
+OBR-022;022;Astrobe;M15-01;M15-01;M15-01;022.- Astrobe;Astrobe.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-022.json;Oberon;pendiente_validacion
+OBR-023;023;Oberon-07 compiler (obnc);M15-01;M15-01;M15-01;023.- Oberon-07 compiler (obnc);Oberon-07 compiler (obnc).png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-023.json;Oberon;pendiente_validacion
+OBR-024;024;OberonScript;M15-01;M15-01;M15-01;024.- OberonScript;OberonScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-024.json;Oberon;pendiente_validacion
+OBR-025;025;Oberon-2 (XDS);M15-02;M15-02;M15-02;025.- Oberon-2 (XDS);Oberon-2 (XDS).png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-025.json;Oberon-2;pendiente_validacion
+OBR-026;026;A2;M15-03;M15-03;M15-03;026.- A2;A2.png;creada_desde_inventario;Motor/Datos/Configuraciones/OBR-026.json;Active Oberon;pendiente_validacion

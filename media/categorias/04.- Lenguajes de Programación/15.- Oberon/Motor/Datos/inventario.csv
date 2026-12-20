@@ -1,0 +1,27 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+OBR-001;1986;Oberon;Oberon;Por verificar;M15-01;MASTER;Pendiente de verificación;MASTER / Estimado!1408, Estimado!3760;Lenguaje
+OBR-002;1989;Object Oberon;Oberon;Por verificar;M15-01;MASTER;Pendiente de verificación;MASTER / Estimado!1711, Estimado!3774;Extensión experimental
+OBR-003;1991;Oberon-2;Oberon-2;Por verificar;M15-02;MASTER;Pendiente de verificación;MASTER / Estimado!3761, Estimado!5036;Lenguaje
+OBR-004;1994;Active Oberon;Active Oberon;Por verificar;M15-03;MASTER;Pendiente de verificación;MASTER / Estimado!5264, Estimado!5678, Estimado!5679;"Lenguaje; fecha pendiente"
+OBR-005;1997;Component Pascal;Component Pascal;Por verificar;M15-04;MASTER;Pendiente de verificación;MASTER / Estimado!2346, Estimado!5699, Estimado!5792;Lenguaje
+OBR-006;2003;Zonnon;Zonnon;Por verificar;M15-05;MASTER;Pendiente de verificación;MASTER / Estimado!4979, Estimado!6501;Lenguaje afín
+OBR-007;2007;Oberon-07;Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Revisión
+OBR-008;1990;Oberon-90;Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";"Revisión; confirmar denominación"
+OBR-009;;Oberon-V;Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Variante vectorial
+OBR-010;;Oberon-X;Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Variante experimental
+OBR-011;;Oberon-SA;Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Variante para sistemas embebidos
+OBR-012;;Oberon System 3;Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Entorno
+OBR-013;;Project Oberon;Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Entorno
+OBR-014;;ETH Oberon;Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Entorno
+OBR-015;;BlackBox Component Builder;Component Pascal;Por verificar;M15-04;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Entorno
+OBR-016;;Gardens Point Component Pascal;Component Pascal;Por verificar;M15-04;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Compilador
+OBR-017;;Oxford Oberon-2;Oberon-2;Por verificar;M15-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Compilador
+OBR-018;;oo2c;Oberon-2;Por verificar;M15-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Compilador
+OBR-019;;Ofront;Oberon-2;Por verificar;M15-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Traductor a C
+OBR-020;;Ofront+;Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Traductor a C
+OBR-021;;Vishap Oberon Compiler;Oberon-2;Por verificar;M15-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Compilador
+OBR-022;;Astrobe;Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Entorno embebido
+OBR-023;;Oberon-07 compiler (obnc);Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Compilador
+OBR-024;;OberonScript;Oberon;Por verificar;M15-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";"Variante/implementación; confirmar"
+OBR-025;;Oberon-2 (XDS);Oberon-2;Por verificar;M15-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Compilador
+OBR-026;;A2;Active Oberon;Por verificar;M15-03;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Entorno/sistema operativo

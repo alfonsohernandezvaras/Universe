@@ -1,0 +1,14 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+APL-002;APL/Z80;APL-Z80;;;revisar;Adaptación para ruta Windows
+APL-005;APL/HP;APL-HP;;;revisar;Adaptación para ruta Windows
+APL-020;APL\360;APL-360;;;revisar;Adaptación para ruta Windows
+APL-021;APL\1130;APL-1130;;;revisar;Adaptación para ruta Windows
+APL-022;APL\SV;APL-SV;;;revisar;Adaptación para ruta Windows
+APL-028;APL*PLUS;APL-PLUS;;;revisar;Adaptación para ruta Windows
+APL-029;APL*PLUS II;APL-PLUS II;;;revisar;Adaptación para ruta Windows
+APL-030;APL*PLUS III;APL-PLUS III;;;revisar;Adaptación para ruta Windows
+APL-031;APL/700;APL-700;;;revisar;Adaptación para ruta Windows
+APL-032;APL/11;APL-11;;;revisar;Adaptación para ruta Windows
+APL-033;APL/PC;APL-PC;;;revisar;Adaptación para ruta Windows
+APL-049;ngn/k;ngn-k;;;revisar;Adaptación para ruta Windows
+APL-052;dzaima/BQN;dzaima-BQN;;;revisar;Adaptación para ruta Windows

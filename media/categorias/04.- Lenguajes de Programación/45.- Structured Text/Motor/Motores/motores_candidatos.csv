@@ -1,0 +1,8 @@
+﻿ID;Motor candidato original;Carpeta;Cards;Estado
+PLC-RUNTIME;PLC-RUNTIME;PLC-RUNTIME;0;Propuesto
+PLC-ST;PLC-ST;PLC-ST;32;Propuesto
+PLC-ST-SCL;PLC-ST-SCL;PLC-ST-SCL;2;Propuesto
+PLC-ST-EXT;PLC-ST-EXT;PLC-ST-EXT;2;Propuesto
+PLC-ST-C;PLC-ST-C;PLC-ST-C;1;Propuesto
+PLC-ST-LLVM;PLC-ST-LLVM;PLC-ST-LLVM;1;Propuesto
+PLC-XML;PLC-XML;PLC-XML;1;Propuesto

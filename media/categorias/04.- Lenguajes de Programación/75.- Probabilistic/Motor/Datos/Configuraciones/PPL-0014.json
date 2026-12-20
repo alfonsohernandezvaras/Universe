@@ -1,0 +1,12 @@
+{
+  "id": "PPL-0014",
+  "categoria_id": "75",
+  "motor": "PPL-02",
+  "entorno": "PPL-02",
+  "renderizador": "PPL-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Framework / extensión",
+  "parametros": {},
+  "soporte": "Inferencia lógica",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ICO-001",
+  "categoria_id": "28",
+  "motor": "ICO-VM",
+  "entorno": "ICO-VM",
+  "renderizador": "ICO-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Icon",
+  "parametros": {},
+  "soporte": "Lenguaje",
+  "dependencias_candidatas": []
+}

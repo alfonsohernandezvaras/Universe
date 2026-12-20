@@ -1,0 +1,4 @@
+﻿ID;Alcance;Estado
+CS-CLR;"Compilación C# y ejecución CLI/CLR/Mono; perfiles por versión";Propuesto
+CS-NATIVE;"Adaptador Vala a C; ABI y GObject";Propuesto
+CS-WEB;Compilación de plantillas Razor y servidor simulado;Propuesto

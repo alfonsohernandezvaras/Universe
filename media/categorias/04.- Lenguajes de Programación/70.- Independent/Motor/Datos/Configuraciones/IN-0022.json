@@ -1,0 +1,12 @@
+{
+  "id": "IN-0022",
+  "categoria_id": "70",
+  "motor": "IN-07",
+  "entorno": "IN-07",
+  "renderizador": "IN-07",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje histórico",
+  "parametros": {},
+  "soporte": "Por perfil / motor específico",
+  "dependencias_candidatas": []
+}

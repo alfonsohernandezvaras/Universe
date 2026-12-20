@@ -1,0 +1,12 @@
+{
+  "id": "PPL-0022",
+  "categoria_id": "75",
+  "motor": "PPL-01",
+  "entorno": "PPL-01",
+  "renderizador": "PPL-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "DSL embebido",
+  "parametros": {},
+  "soporte": "Muestreador probabilístico",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ST-036",
+  "categoria_id": "45",
+  "motor": "PLC-ST-C",
+  "entorno": "PLC-ST-C",
+  "renderizador": "PLC-ST-C",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Structured Text (ST)",
+  "parametros": {},
+  "soporte": "Implementación",
+  "dependencias_candidatas": []
+}

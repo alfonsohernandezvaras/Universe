@@ -1,0 +1,12 @@
+{
+  "id": "PL-002",
+  "categoria_id": "20",
+  "motor": "PL-VM",
+  "entorno": "PL-VM",
+  "renderizador": "PL-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Prolog / afines",
+  "parametros": {},
+  "soporte": "Tipo por verificar",
+  "dependencias_candidatas": []
+}

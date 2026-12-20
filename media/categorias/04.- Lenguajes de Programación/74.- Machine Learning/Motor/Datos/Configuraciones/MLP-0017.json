@@ -1,0 +1,12 @@
+{
+  "id": "MLP-0017",
+  "categoria_id": "74",
+  "motor": "MLP-03",
+  "entorno": "MLP-03",
+  "renderizador": "MLP-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Formato de modelos",
+  "parametros": {},
+  "soporte": "Importador de modelos",
+  "dependencias_candidatas": []
+}

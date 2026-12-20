@@ -1,0 +1,33 @@
+﻿Origen;Destino;Relación;Fuente
+Instruction List (IL);Siemens Statement List (AWL/STL);Extensión / variante;https://cache.industry.siemens.com/dl/files/814/109751814/att_933093/v1/STEP_7_-_Statement_List_for_S7-300_and_S7-400.pdf
+Instruction List (IL);Siemens STEP 5 AWL;"Perfil del runtime; no lenguaje separado";https://support.industry.siemens.com/cs/attachments/download/1118413/S5S7_e.pdf
+Instruction List (IL);Siemens STEP 7 Classic STL;"Perfil del runtime; no lenguaje separado";https://cache.industry.siemens.com/dl/files/814/109751814/att_933093/v1/STEP_7_-_Statement_List_for_S7-300_and_S7-400.pdf
+Instruction List (IL);Siemens TIA Portal S7-1500 STL;"Perfil del runtime; no lenguaje separado";https://plccode.ai/which-plcs-still-support-instruction-list
+Instruction List (IL);Mitsubishi FX mnemonic list;"Influencia / compatibilidad; no descendencia necesaria";https://dl.mitsubishielectric.com/dl/fa/document/manual/plc_fx/jy997d16601/jy997d16601r.pdf
+Instruction List (IL);Omron mnemonic list;"Influencia / compatibilidad; no descendencia necesaria";https://gacbe.ac.in/images/E%20books/Bolton%20-%20Programmable%20Logic%20Controllers%204th%20ed.pdf
+Instruction List (IL);Telemecanique instruction list;"Perfil del runtime; no lenguaje separado";https://gacbe.ac.in/images/E%20books/Bolton%20-%20Programmable%20Logic%20Controllers%204th%20ed.pdf
+Instruction List (IL);Schneider Control Expert IL;"Perfil del runtime; no lenguaje separado";https://www.se.com/co/es/download/document/33003104K01000/
+Instruction List (IL);CODESYS IL;"Perfil del runtime; no lenguaje separado";https://content.helpme-codesys.com/es/CODESYS%20LD%20FBD/_cds_programming_in_il.html
+Instruction List (IL);Beckhoff TwinCAT 3 IL;"Perfil del runtime; no lenguaje separado";https://plccode.ai/which-plcs-still-support-instruction-list
+Instruction List (IL);Beckhoff TwinCAT 2 IL;"Perfil del runtime; no lenguaje separado";https://plccode.ai/which-plcs-still-support-instruction-list
+Instruction List (IL);Delta ISPSoft IL;"Perfil del runtime; no lenguaje separado";https://plccode.ai/which-plcs-still-support-instruction-list
+Instruction List (IL);PLCopen XML (IL histórico);"Serialización/transferencia; no descendencia";https://www.plcopen.org/standards/logic/iec-61131-10/
+Instruction List (IL);IL IEC 61131-3 Ed. 1;"Edición/estándar; no lenguaje separado";https://webstore.iec.ch/en/publication/68533
+Instruction List (IL);IL IEC 61131-3 Ed. 2;"Edición/estándar; no lenguaje separado";https://webstore.iec.ch/en/publication/68533
+Instruction List (IL);IL IEC 61131-3 Ed. 3;"Edición/estándar; no lenguaje separado";https://webstore.iec.ch/en/publication/68533
+Instruction List (IL);Schneider PL7 IL;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);Schneider TwidoSoft IL;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);Schneider Machine Expert IL;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);ABB AC500 IL;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);WAGO CODESYS IL;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);B&R Automation Studio IL;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);Panasonic FPWIN Pro IL;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);Mitsubishi GX Developer list;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);Mitsubishi GX Works2 list;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);Omron CX-Programmer mnemonic view;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);KEYENCE KV mnemonic list;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);FATEK mnemonic list;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);AutomationDirect DirectLOGIC mnemonic list;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);LS Electric XG5000 IL;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);IDEC WindLDR mnemonic list;"Perfil del runtime; no lenguaje separado";Pendiente
+Instruction List (IL);Beremiz MatIEC IL;"Perfil del runtime; no lenguaje separado";Pendiente

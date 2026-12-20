@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+ST-01;VM LIFO, instrucciones parametrizables, pila de datos/retorno, flujo, memoria y E/S;Propuesto
+ST-02;Motor concatenativo, citas, ejecución de bloques y efectos de pila;Propuesto
+ST-03;Diccionarios, contexto de ejecución y adaptador de gráficos para PostScript;Propuesto
+ST-04;Múltiples pilas y colas, selección de estructura y control 2D por perfil;Propuesto

@@ -1,0 +1,7 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+ST-007;Smalltalk/V;Smalltalk-V;;;revisar;Adaptación para ruta Windows
+ST-027;GemStone/S;GemStone-S;;;revisar;Adaptación para ruta Windows
+ST-031;Smalltalk/X;Smalltalk-X;;;revisar;Adaptación para ruta Windows
+ST-034;Smalltalk/V DOS;Smalltalk-V DOS;;;revisar;Adaptación para ruta Windows
+ST-035;Smalltalk/V Windows;Smalltalk-V Windows;;;revisar;Adaptación para ruta Windows
+ST-036;Smalltalk/V Mac;Smalltalk-V Mac;;;revisar;Adaptación para ruta Windows

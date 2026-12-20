@@ -1,0 +1,12 @@
+{
+  "id": "APL-0015",
+  "categoria_id": "79",
+  "motor": "APL-02",
+  "entorno": "APL-02",
+  "renderizador": "APL-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Propuesta",
+  "parametros": {},
+  "soporte": "Motor HTN",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,60 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+RV-0001;001;Janus (reversible);RV-01;RV-01;RV-01;001.- Janus (reversible);Janus (reversible).png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0001.json;Lenguaje base;pendiente_validacion
+RV-0002;002;Janus86;RV-01;RV-01;RV-01;002.- Janus86;Janus86.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0002.json;Versión / dialecto;pendiente_validacion
+RV-0003;003;Janus extendido;RV-01;RV-01;RV-01;003.- Janus extendido;Janus extendido.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0003.json;Dialecto;pendiente_validacion
+RV-0004;004;rFun;RV-02;RV-02;RV-02;004.- rFun;rFun.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0004.json;Lenguaje funcional;pendiente_validacion
+RV-0005;005;rFun tipado;RV-02;RV-02;RV-02;005.- rFun tipado;rFun tipado.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0005.json;Variante en desarrollo;pendiente_validacion
+RV-0006;006;RL;RV-03;RV-03;RV-03;006.- RL;RL.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0006.json;Lenguaje formal;pendiente_validacion
+RV-0007;007;SRL;RV-03;RV-03;RV-03;007.- SRL;SRL.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0007.json;Lenguaje formal;pendiente_validacion
+RV-0008;008;PISA (Pendulum Instruction Set Architecture);RV-04;RV-04;RV-04;008.- PISA (Pendulum Instruction Set Architecture);PISA (Pendulum Instruction Set Architecture).png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0008.json;Arquitectura / ensamblador;pendiente_validacion
+RV-0009;009;PyJanus2PISA;RV-04;RV-04;RV-04;009.- PyJanus2PISA;PyJanus2PISA.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0009.json;Herramienta;pendiente_validacion
+RV-0010;010;Theseus;RV-02;RV-02;RV-02;010.- Theseus;Theseus.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0010.json;Lenguaje funcional;pendiente_validacion
+RV-0011;011;Π (Pi family);RV-02;RV-02;RV-02;011.- Π (Pi family);Π (Pi family).png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0011.json;Modelo / familia;pendiente_validacion
+RV-0012;012;Jeopardy;RV-02;RV-02;RV-02;012.- Jeopardy;Jeopardy.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0012.json;Lenguaje invertible;pendiente_validacion
+RV-0013;013;Billiard ball machine;RV-05;RV-05;RV-05;013.- Billiard ball machine;Billiard ball machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0013.json;Modelo computacional;pendiente_validacion
+RV-0014;014;ABCDXYZ;RV-01;RV-01;RV-01;014.- ABCDXYZ;ABCDXYZ.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0014.json;Lenguaje / candidato;pendiente_validacion
+RV-0015;015;Apsw;RV-01;RV-01;RV-01;015.- Apsw;Apsw.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0015.json;Lenguaje / candidato;pendiente_validacion
+RV-0016;016;Around and around, sleeping sound;RV-01;RV-01;RV-01;016.- Around and around, sleeping sound;Around and around, sleeping sound.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0016.json;Lenguaje / candidato;pendiente_validacion
+RV-0017;017;ASM;RV-01;RV-01;RV-01;017.- ASM;ASM.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0017.json;Lenguaje / candidato;pendiente_validacion
+RV-0018;018;BackFlip;RV-05;RV-05;RV-05;018.- BackFlip;BackFlip.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0018.json;Lenguaje / candidato;pendiente_validacion
+RV-0019;019;BackTurn;RV-05;RV-05;RV-05;019.- BackTurn;BackTurn.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0019.json;Lenguaje / candidato;pendiente_validacion
+RV-0020;020;Befreak;RV-01;RV-01;RV-01;020.- Befreak;Befreak.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0020.json;Lenguaje / candidato;pendiente_validacion
+RV-0021;021;Bouncy Counters;RV-01;RV-01;RV-01;021.- Bouncy Counters;Bouncy Counters.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0021.json;Lenguaje / candidato;pendiente_validacion
+RV-0022;022;Bunnicula;RV-01;RV-01;RV-01;022.- Bunnicula;Bunnicula.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0022.json;Lenguaje / candidato;pendiente_validacion
+RV-0023;023;Categorial;RV-01;RV-01;RV-01;023.- Categorial;Categorial.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0023.json;Lenguaje / candidato;pendiente_validacion
+RV-0024;024;Chaingate;RV-01;RV-01;RV-01;024.- Chaingate;Chaingate.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0024.json;Lenguaje / candidato;pendiente_validacion
+RV-0025;025;Channels-N;RV-01;RV-01;RV-01;025.- Channels-N;Channels-N.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0025.json;Lenguaje / candidato;pendiente_validacion
+RV-0026;026;Conditional Bee;RV-01;RV-01;RV-01;026.- Conditional Bee;Conditional Bee.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0026.json;Lenguaje / candidato;pendiente_validacion
+RV-0027;027;Delta Relay;RV-01;RV-01;RV-01;027.- Delta Relay;Delta Relay.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0027.json;Lenguaje / candidato;pendiente_validacion
+RV-0028;028;DIVCON;RV-01;RV-01;RV-01;028.- DIVCON;DIVCON.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0028.json;Lenguaje / candidato;pendiente_validacion
+RV-0029;029;Finites at Fredy's;RV-01;RV-01;RV-01;029.- Finites at Fredy's;Finites at Fredy's.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0029.json;Lenguaje / candidato;pendiente_validacion
+RV-0030;030;Flow of Holes;RV-01;RV-01;RV-01;030.- Flow of Holes;Flow of Holes.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0030.json;Lenguaje / candidato;pendiente_validacion
+RV-0031;031;FrontFlip;RV-01;RV-01;RV-01;031.- FrontFlip;FrontFlip.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0031.json;Lenguaje / candidato;pendiente_validacion
+RV-0032;032;Gearbox;RV-01;RV-01;RV-01;032.- Gearbox;Gearbox.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0032.json;Lenguaje / candidato;pendiente_validacion
+RV-0033;033;Hanoi;RV-01;RV-01;RV-01;033.- Hanoi;Hanoi.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0033.json;Lenguaje / candidato;pendiente_validacion
+RV-0034;034;Kayak;RV-01;RV-01;RV-01;034.- Kayak;Kayak.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0034.json;Lenguaje / candidato;pendiente_validacion
+RV-0035;035;LRL;RV-01;RV-01;RV-01;035.- LRL;LRL.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0035.json;Lenguaje / candidato;pendiente_validacion
+RV-0036;036;Memfractal;RV-01;RV-01;RV-01;036.- Memfractal;Memfractal.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0036.json;Lenguaje / candidato;pendiente_validacion
+RV-0037;037;Nanofuck;RV-01;RV-01;RV-01;037.- Nanofuck;Nanofuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0037.json;Lenguaje / candidato;pendiente_validacion
+RV-0038;038;Ora;RV-01;RV-01;RV-01;038.- Ora;Ora.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0038.json;Lenguaje / candidato;pendiente_validacion
+RV-0039;039;Picofuck;RV-01;RV-01;RV-01;039.- Picofuck;Picofuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0039.json;Lenguaje / candidato;pendiente_validacion
+RV-0040;040;Posset;RV-01;RV-01;RV-01;040.- Posset;Posset.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0040.json;Lenguaje / candidato;pendiente_validacion
+RV-0041;041;R + S;RV-01;RV-01;RV-01;041.- R + S;R + S.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0041.json;Lenguaje / candidato;pendiente_validacion
+RV-0042;042;Revaver;RV-01;RV-01;RV-01;042.- Revaver;Revaver.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0042.json;Lenguaje / candidato;pendiente_validacion
+RV-0043;043;Revaver2pi;RV-01;RV-01;RV-01;043.- Revaver2pi;Revaver2pi.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0043.json;Lenguaje / candidato;pendiente_validacion
+RV-0044;044;REVER;RV-01;RV-01;RV-01;044.- REVER;REVER.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0044.json;Lenguaje / candidato;pendiente_validacion
+RV-0045;045;Reversible-2D;RV-05;RV-05;RV-05;045.- Reversible-2D;Reversible-2D.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0045.json;Lenguaje / candidato;pendiente_validacion
+RV-0046;046;Semordnilap;RV-01;RV-01;RV-01;046.- Semordnilap;Semordnilap.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0046.json;Lenguaje / candidato;pendiente_validacion
+RV-0047;047;SMATINY;RV-01;RV-01;RV-01;047.- SMATINY;SMATINY.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0047.json;Lenguaje / candidato;pendiente_validacion
+RV-0048;048;Snowflake;RV-01;RV-01;RV-01;048.- Snowflake;Snowflake.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0048.json;Lenguaje / candidato;pendiente_validacion
+RV-0049;049;Snowflake (Orisphera's edition);RV-01;RV-01;RV-01;049.- Snowflake (Orisphera's edition);Snowflake (Orisphera's edition).png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0049.json;Lenguaje / candidato;pendiente_validacion
+RV-0050;050;Stack Cats;RV-05;RV-05;RV-05;050.- Stack Cats;Stack Cats.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0050.json;Lenguaje / candidato;pendiente_validacion
+RV-0051;051;StateFlip;RV-01;RV-01;RV-01;051.- StateFlip;StateFlip.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0051.json;Lenguaje / candidato;pendiente_validacion
+RV-0052;052;Stun Step;RV-01;RV-01;RV-01;052.- Stun Step;Stun Step.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0052.json;Lenguaje / candidato;pendiente_validacion
+RV-0053;053;Swapper;RV-01;RV-01;RV-01;053.- Swapper;Swapper.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0053.json;Lenguaje / candidato;pendiente_validacion
+RV-0054;054;T+Riangle;RV-01;RV-01;RV-01;054.- T+Riangle;T+Riangle.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0054.json;Lenguaje / candidato;pendiente_validacion
+RV-0055;055;The Past;RV-01;RV-01;RV-01;055.- The Past;The Past.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0055.json;Lenguaje / candidato;pendiente_validacion
+RV-0056;056;Turn Left;RV-01;RV-01;RV-01;056.- Turn Left;Turn Left.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0056.json;Lenguaje / candidato;pendiente_validacion
+RV-0057;057;Unassignable;RV-01;RV-01;RV-01;057.- Unassignable;Unassignable.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0057.json;Lenguaje / candidato;pendiente_validacion
+RV-0058;058;ZZT-Flip;RV-01;RV-01;RV-01;058.- ZZT-Flip;ZZT-Flip.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0058.json;Lenguaje / candidato;pendiente_validacion
+RV-0059;059;Ψ;RV-01;RV-01;RV-01;059.- Ψ;Ψ.png;creada_desde_inventario;Motor/Datos/Configuraciones/RV-0059.json;Lenguaje / candidato;pendiente_validacion

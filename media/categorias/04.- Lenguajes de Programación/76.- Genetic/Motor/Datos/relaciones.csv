@@ -1,0 +1,47 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+GP-0001;001;Push;GP-01;GP-01;GP-01;001.- Push;Push.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0001.json;Lenguaje base;pendiente_validacion
+GP-0002;002;Push 2.0;GP-01;GP-01;GP-01;002.- Push 2.0;Push 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0002.json;Versión;pendiente_validacion
+GP-0003;003;Push 3.0;GP-01;GP-01;GP-01;003.- Push 3.0;Push 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0003.json;Versión;pendiente_validacion
+GP-0004;004;Push 4;GP-01;GP-01;GP-01;004.- Push 4;Push 4.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0004.json;Versión candidata;pendiente_validacion
+GP-0005;005;Clojush;GP-01;GP-01;GP-01;005.- Clojush;Clojush.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0005.json;Implementación;pendiente_validacion
+GP-0006;006;PyshGP;GP-01;GP-01;GP-01;006.- PyshGP;PyshGP.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0006.json;Implementación;pendiente_validacion
+GP-0007;007;PushGP;GP-01;GP-01;GP-01;007.- PushGP;PushGP.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0007.json;Sistema;pendiente_validacion
+GP-0008;008;Pushpop;GP-01;GP-01;GP-01;008.- Pushpop;Pushpop.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0008.json;Sistema;pendiente_validacion
+GP-0009;009;Plush;GP-01;GP-01;GP-01;009.- Plush;Plush.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0009.json;Representación;pendiente_validacion
+GP-0010;010;Plushy;GP-01;GP-01;GP-01;010.- Plushy;Plushy.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0010.json;Representación;pendiente_validacion
+GP-0011;011;Karva;GP-02;GP-02;GP-02;011.- Karva;Karva.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0011.json;Lenguaje / notación;pendiente_validacion
+GP-0012;012;Gene Expression Programming;GP-02;GP-02;GP-02;012.- Gene Expression Programming;Gene Expression Programming.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0012.json;Algoritmo;pendiente_validacion
+GP-0013;013;Cartesian Genetic Programming;GP-03;GP-03;GP-03;013.- Cartesian Genetic Programming;Cartesian Genetic Programming.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0013.json;Representación / algoritmo;pendiente_validacion
+GP-0014;014;Modular CGP;GP-03;GP-03;GP-03;014.- Modular CGP;Modular CGP.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0014.json;Variante;pendiente_validacion
+GP-0015;015;Self-modifying CGP;GP-03;GP-03;GP-03;015.- Self-modifying CGP;Self-modifying CGP.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0015.json;Variante;pendiente_validacion
+GP-0016;016;Embedded CGP;GP-03;GP-03;GP-03;016.- Embedded CGP;Embedded CGP.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0016.json;Variante;pendiente_validacion
+GP-0017;017;Grammatical Evolution;GP-03;GP-03;GP-03;017.- Grammatical Evolution;Grammatical Evolution.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0017.json;Algoritmo;pendiente_validacion
+GP-0018;018;PonyGE2;GP-04;GP-04;GP-04;018.- PonyGE2;PonyGE2.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0018.json;Framework;pendiente_validacion
+GP-0019;019;GEVA;GP-04;GP-04;GP-04;019.- GEVA;GEVA.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0019.json;Entorno;pendiente_validacion
+GP-0020;020;PonyGE;GP-04;GP-04;GP-04;020.- PonyGE;PonyGE.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0020.json;Framework;pendiente_validacion
+GP-0021;021;Tree-based Genetic Programming;GP-02;GP-02;GP-02;021.- Tree-based Genetic Programming;Tree-based Genetic Programming.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0021.json;Representación;pendiente_validacion
+GP-0022;022;Strongly Typed Genetic Programming;GP-02;GP-02;GP-02;022.- Strongly Typed Genetic Programming;Strongly Typed Genetic Programming.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0022.json;Variante;pendiente_validacion
+GP-0023;023;Automatically Defined Functions;GP-02;GP-02;GP-02;023.- Automatically Defined Functions;Automatically Defined Functions.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0023.json;Técnica;pendiente_validacion
+GP-0024;024;Linear Genetic Programming;GP-02;GP-02;GP-02;024.- Linear Genetic Programming;Linear Genetic Programming.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0024.json;Representación;pendiente_validacion
+GP-0025;025;Stack-based Genetic Programming;GP-01;GP-01;GP-01;025.- Stack-based Genetic Programming;Stack-based Genetic Programming.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0025.json;Representación;pendiente_validacion
+GP-0026;026;Grammatical Genetic Programming;GP-02;GP-02;GP-02;026.- Grammatical Genetic Programming;Grammatical Genetic Programming.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0026.json;Representación;pendiente_validacion
+GP-0027;027;AIMGP;GP-02;GP-02;GP-02;027.- AIMGP;AIMGP.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0027.json;Técnica / sistema;pendiente_validacion
+GP-0028;028;Discipulus;GP-04;GP-04;GP-04;028.- Discipulus;Discipulus.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0028.json;Entorno;pendiente_validacion
+GP-0029;029;DEAP;GP-04;GP-04;GP-04;029.- DEAP;DEAP.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0029.json;Framework;pendiente_validacion
+GP-0030;030;gplearn;GP-04;GP-04;GP-04;030.- gplearn;gplearn.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0030.json;Framework;pendiente_validacion
+GP-0031;031;ECJ;GP-04;GP-04;GP-04;031.- ECJ;ECJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0031.json;Framework;pendiente_validacion
+GP-0032;032;HeuristicLab;GP-04;GP-04;GP-04;032.- HeuristicLab;HeuristicLab.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0032.json;Entorno;pendiente_validacion
+GP-0033;033;Operon;GP-04;GP-04;GP-04;033.- Operon;Operon.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0033.json;Framework;pendiente_validacion
+GP-0034;034;pyoperon;GP-02;GP-02;GP-02;034.- pyoperon;pyoperon.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0034.json;API;pendiente_validacion
+GP-0035;035;PySR;GP-04;GP-04;GP-04;035.- PySR;PySR.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0035.json;Framework;pendiente_validacion
+GP-0036;036;SymbolicRegression.jl;GP-04;GP-04;GP-04;036.- SymbolicRegression.jl;SymbolicRegression.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0036.json;Framework;pendiente_validacion
+GP-0037;037;GPlearn symbolic expressions;GP-02;GP-02;GP-02;037.- GPlearn symbolic expressions;GPlearn symbolic expressions.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0037.json;Representación;pendiente_validacion
+GP-0038;038;TinyGP;GP-02;GP-02;GP-02;038.- TinyGP;TinyGP.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0038.json;Sistema candidato;pendiente_validacion
+GP-0039;039;Lilgp;GP-02;GP-02;GP-02;039.- Lilgp;Lilgp.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0039.json;Sistema candidato;pendiente_validacion
+GP-0040;040;GPLAB;GP-04;GP-04;GP-04;040.- GPLAB;GPLAB.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0040.json;Framework;pendiente_validacion
+GP-0041;041;Open BEAGLE;GP-04;GP-04;GP-04;041.- Open BEAGLE;Open BEAGLE.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0041.json;Framework;pendiente_validacion
+GP-0042;042;Eureqa;GP-04;GP-04;GP-04;042.- Eureqa;Eureqa.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0042.json;Entorno;pendiente_validacion
+GP-0043;043;GeneXproTools;GP-04;GP-04;GP-04;043.- GeneXproTools;GeneXproTools.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0043.json;Entorno;pendiente_validacion
+GP-0044;044;Tierra instruction set;GP-02;GP-02;GP-02;044.- Tierra instruction set;Tierra instruction set.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0044.json;ISA / representación;pendiente_validacion
+GP-0045;045;Avida instruction set;GP-02;GP-02;GP-02;045.- Avida instruction set;Avida instruction set.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0045.json;ISA / representación;pendiente_validacion
+GP-0046;046;Brainfuck evolved programs;GP-02;GP-02;GP-02;046.- Brainfuck evolved programs;Brainfuck evolved programs.png;creada_desde_inventario;Motor/Datos/Configuraciones/GP-0046.json;Aplicación de lenguaje;pendiente_validacion

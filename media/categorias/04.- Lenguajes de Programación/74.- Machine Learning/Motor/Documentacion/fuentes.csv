@@ -1,0 +1,14 @@
+﻿Fuente;URL o archivo;Estado
+Apache SystemDS, arquitectura DML y PyDML;https://systemds.apache.org/docs/3.0.0/api/java/;Consultada
+scikit-learn, documentación;https://scikit-learn.org/stable/;Consultada
+Stanford, OptiML;https://stanford-ppl.github.io/Delite/optiml/index.html;Consultada
+Berkeley, MLbase;https://amplab.cs.berkeley.edu/publication/mlbase-a-distributed-machine-learning-system/;Consultada
+Apache SystemDS, evolución de SystemML;https://systemds.apache.org/;Consultada
+SQLFlow, guía del lenguaje;https://sql-machine-learning.github.io/sqlflow/doc/language_guide/;Consultada
+Google, creación de modelo BigQuery ML;https://docs.cloud.google.com/bigquery/docs/create-machine-learning-model?hl=en;Consultada
+Data Mining Group, PMML y PFA;https://dmg.org/;Consultada
+Microsoft, ML.NET y modelos ONNX;https://learn.microsoft.com/dotnet/machine-learning/how-does-mldotnet-work;Consultada
+Apache Spark, MLlib;https://spark.apache.org/mllib/;Consultada
+MASTER original, hoja Estimado;LENGUAJES_MASTER_FINAL_V2(2).xlsx;Inspeccionada
+Inventarios anteriores, 73 archivos;01–73;"Cruce nominal; identidad por validar"
+Candidatos sin URL individual;Pendiente de localizar documentación;"No verificados; no contar como nuevos lenguajes confirmados"

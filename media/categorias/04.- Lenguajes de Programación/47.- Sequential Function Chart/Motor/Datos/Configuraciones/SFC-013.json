@@ -1,0 +1,12 @@
+{
+  "id": "SFC-013",
+  "categoria_id": "47",
+  "motor": "PLC-SFC-IO",
+  "entorno": "PLC-SFC-IO",
+  "renderizador": "PLC-SFC-IO",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Sequential Function Chart (SFC)",
+  "parametros": {},
+  "soporte": "Formato de intercambio",
+  "dependencias_candidatas": []
+}

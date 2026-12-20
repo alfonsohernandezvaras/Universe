@@ -1,0 +1,9 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+SIM-001;1965;Simula I;Simula;Por verificar;M18-01;MASTER;Pendiente de verificación;"Estimado!138; Estimado!4415; milenio 1.87!136";"Simula genérico asociado provisionalmente a Simula I; año del MASTER"
+SIM-002;1967;Simula 67;Simula;Por verificar;M18-02;MASTER;Pendiente de verificación;"Estimado!213; milenio 1.87!211";Lenguaje orientado a objetos
+SIM-003;1986;Simula Standard (1986);Simula 67;Por verificar;M18-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";"Estándar; Revisión normalizada de Simula 67"
+SIM-004;;CIM Simula;Simula 67;Por verificar;M18-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";"Compilador; Implementación con traducción a C"
+SIM-005;;Portable Simula;Simula 67;Por verificar;M18-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";"Compilador; Implementación portable; identidad por verificar"
+SIM-006;;Simula for Java;Simula 67;Por verificar;M18-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";"Compilador; Implementación sobre JVM; denominación por verificar"
+SIM-007;;DECsystem-10 Simula;Simula 67;Por verificar;M18-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";"Implementación; Simula para DECsystem-10"
+SIM-008;;Lund Simula;Simula 67;Por verificar;M18-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";"Implementación; Implementación histórica de Lund; denominación por verificar"

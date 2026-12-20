@@ -1,0 +1,121 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+PASCAL-001;1970;Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A366:B366;Fecha y clasificación por verificar
+PASCAL-002;1970;Sequential Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A378:B378;Fecha y clasificación por verificar
+PASCAL-003;1972;Concurrent Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A440:B440;Fecha y clasificación por verificar
+PASCAL-004;1975;Pascal-S;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A602:B602;Fecha y clasificación por verificar
+PASCAL-005;1978;Path Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A780:B780;Fecha y clasificación por verificar
+PASCAL-006;1978;UCSD Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A796:B796;Fecha y clasificación por verificar
+PASCAL-007;1979;Pascal Plus;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A835:B835;Fecha y clasificación por verificar
+PASCAL-008;1980;Atari Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A874:B874;Fecha y clasificación por verificar
+PASCAL-009;1980;PASCAL-I;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A935:B935;Fecha y clasificación por verificar
+PASCAL-010;1982;Clascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A1028:B1028;Fecha y clasificación por verificar
+PASCAL-011;1982;Pascal-SC;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A1054:B1054;Fecha y clasificación por verificar
+PASCAL-012;1983;MATRIX PASCAL;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A1119:B1119;Fecha y clasificación por verificar
+PASCAL-013;1983;Turbo Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A1147:B1147;Fecha y clasificación por verificar
+PASCAL-014;1984;HP-PASCAL;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A1171:B1171;Fecha y clasificación por verificar
+PASCAL-015;1984;Parallel Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A1201:B1201;Fecha y clasificación por verificar
+PASCAL-016;1986;Object Pascal;Object Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A1410:B1410;Fecha y clasificación por verificar
+PASCAL-017;1987;Extended Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A1480:B1480;Fecha y clasificación por verificar
+PASCAL-018;1988;PASCAL/MT+;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A1589:B1589;Fecha y clasificación por verificar
+PASCAL-019;1988;Turbo Pascal OOP;Object Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A1629:B1629;Fecha y clasificación por verificar
+PASCAL-020;1990;Delphi;Object Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A2475:B2475;Fecha y clasificación por verificar
+PASCAL-021;1990;Delphi Prism;Object Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A2477:B2477;Fecha y clasificación por verificar
+PASCAL-022;1990;IP Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A3103:B3103;Fecha y clasificación por verificar
+PASCAL-023;1990;Microsoft Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A3549:B3549;Fecha y clasificación por verificar
+PASCAL-024;1990;Pascal Script;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A3890:B3890;Fecha y clasificación por verificar
+PASCAL-025;1990;Pascal-FC;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A3891:B3891;Fecha y clasificación por verificar
+PASCAL-026;1990;Pic Micro Pascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A3926:B3926;Fecha y clasificación por verificar
+PASCAL-027;1990;QuickPascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A4174:B4174;Fecha y clasificación por verificar
+PASCAL-028;1990;Smart Pascal;Object Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A4441:B4441;Fecha y clasificación por verificar
+PASCAL-029;1991;Pascal-XSC;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A5041:B5041;Fecha y clasificación por verificar
+PASCAL-030;1992;SuperPascal;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A5155:B5155;Fecha y clasificación por verificar
+PASCAL-031;1997;Free Pascal;Object Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A5809:B5809;Fecha y clasificación por verificar
+PASCAL-032;1998;Vector PASCAL;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A5968:B5968;Fecha y clasificación por verificar
+PASCAL-033;2000;Kylix;Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A6138:B6138;Fecha y clasificación por verificar
+PASCAL-034;2002;PascalABC.NET;Object Pascal;Lenguaje / dialecto por verificar;PASCAL-CORE;MASTER;Pendiente verificación;Estimado!A6389:B6389;Fecha y clasificación por verificar
+PASCAL-035;;ISO 7185 Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-036;;ISO 10206 Extended Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-037;;Pascal-P;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-038;;Pascal-P2;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-039;;Pascal-P4;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-040;;Pascal-P5;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-041;;Pascal-P6;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-042;;Pascal/8000;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-043;;Pascal/VS;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-044;;VS Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-045;;IBM Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-046;;VAX Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-047;;DEC Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-048;;HP Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-049;;Apollo Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-050;;Sun Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-051;;Oregon Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-052;;JRT Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-053;;MT+ Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-054;;Poly Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-055;;Compas Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-056;;Blue Label Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-057;;Hisoft Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-058;;Oxford Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-059;;Pure Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-060;;ST Pascal Plus;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-061;;OSS Personal Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-062;;Alice Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-063;;Lisa Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-064;;Macintosh Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-065;;THINK Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-066;;Lightspeed Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-067;;MPW Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-068;;Metrowerks Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-069;;Borland Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-070;;Turbo Pascal for Windows;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-071;;Delphi 1;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-072;;Delphi 2;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-073;;Delphi 3;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-074;;Delphi 4;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-075;;Delphi 5;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-076;;Delphi 6;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-077;;Delphi 7;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-078;;Delphi 8;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-079;;Delphi 2005;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-080;;Delphi 2006;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-081;;Delphi 2007;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-082;;Delphi 2009;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-083;;Delphi 2010;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-084;;Delphi XE;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-085;;Delphi XE2;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-086;;Delphi XE3;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-087;;Delphi XE4;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-088;;Delphi XE5;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-089;;Delphi XE6;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-090;;Delphi XE7;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-091;;Delphi XE8;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-092;;Delphi 10 Seattle;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-093;;Delphi 10.1 Berlin;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-094;;Delphi 10.2 Tokyo;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-095;;Delphi 10.3 Rio;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-096;;Delphi 10.4 Sydney;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-097;;Delphi 11 Alexandria;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-098;;Delphi 12 Athens;Object Pascal;Versión / implementación;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-099;;GNU Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-100;;Virtual Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-101;;TMT Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-102;;Speed Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-103;;PaxCompiler;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-104;;DWScript;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-105;;RemObjects Oxygene;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-106;;MIDletPascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-107;;mikroPascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-108;;mikroPascal PRO;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-109;;Pro Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-110;;Pocket Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-111;;Pascal N-IDE;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-112;;Pascal Script (RemObjects);Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-113;;Pas2JS;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-114;;InstantFPC;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-115;;Ultibo;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-116;;Pascaline;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-117;;Pascal++;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-118;;P4 Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-119;;P5 Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+PASCAL-120;;P6 Pascal;Pascal;Lenguaje / implementación por verificar;PASCAL-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar

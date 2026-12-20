@@ -1,0 +1,6 @@
+﻿ID;Alcance;Estado
+RV-01;AST de instrucciones invertibles, asignaciones reversibles, call/uncall y condiciones;Propuesto
+RV-02;"Evaluación funcional reversible, tipos y patrones; inversión global por perfil";Propuesto
+RV-03;Grafo de flujo reversible con pre/postcondiciones;Propuesto
+RV-04;"CPU reversible, instrucción y su inversa; compilación Janus/PISA";Propuesto
+RV-05;"Simulación espacial reversible y modelos de colisión; validar conservación de estado";Propuesto

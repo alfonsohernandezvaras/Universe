@@ -1,0 +1,12 @@
+{
+  "id": "NN-0017",
+  "categoria_id": "73",
+  "motor": "NN-02",
+  "entorno": "NN-02",
+  "renderizador": "NN-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "API / entorno",
+  "parametros": {},
+  "soporte": "Simulador neuronal",
+  "dependencias_candidatas": []
+}

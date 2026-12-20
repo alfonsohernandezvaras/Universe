@@ -1,0 +1,3 @@
+﻿ID;Alcance;Estado
+JAVA-JVM;"Parser/adaptadores Java y bytecode JVM; carga de .class y .jar";Propuesto
+JAVA-CLR;"Adaptador J# hacia CLR; interoperabilidad con .NET";Propuesto

@@ -1,0 +1,63 @@
+﻿Origen;Destino;Relación;Fuente
+Agent-Oriented Programming;Agent-0;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-0;PLACA;Relación técnica documentada;https://journals.sagepub.com/doi/10.3233/WEB-170357
+MetateM;Concurrent MetateM;Relación técnica documentada;https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;MetateM;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-0;Agent-K;Relación técnica documentada;https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;AgentSpeak(L);"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+AgentSpeak(L);Jason;Relación técnica documentada;https://jason-lang.github.io/
+Agent-Oriented Programming;3APL;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;ConGolog;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;GOAL;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;JAL;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;DALI;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;CLAIM;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;Dribble;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;Go!;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;AF-APL;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;FLUX;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;SLABSp;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;AGTGolog;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;CAOPLE;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+3APL;2APL;Relación técnica documentada;https://doi.org/10.1007/s10458-008-9036-y
+Agent-Oriented Programming;2OPL;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;NOPL;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;Meta-APL;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;simpAL;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+2APL;N-2APL;Relación técnica documentada;https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;OragentL;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;SARL;"Afinidad técnica; no implica descendencia directa";https://www.sarl.io/about/
+Agent-Oriented Programming;PLACE;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+AgentSpeak(L);ASTRA;Relación técnica documentada;https://guide.astralanguage.com/en/latest/
+2APL;Net2APL;Relación técnica documentada;https://www.projects.science.uu.nl/Net2APL/index.html
+Agent-Oriented Programming;Teleo-Reactive Programming;"Afinidad técnica; no implica descendencia directa";https://guide.astralanguage.com/en/latest/
+Agent-Oriented Programming;Golog;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/topics/computer-science/agent-oriented
+Agent-Oriented Programming;IndiGolog;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;Gwendolen;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;AIL;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;MCAPL;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;Jazzyk;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;JACK Agent Language;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;Jadex;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;JADE;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;LISA;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;KQML;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;FIPA ACL;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;FIPA SL;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;FIPA CCL;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;AUML;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/topics/computer-science/agent-oriented
+Agent-Oriented Programming;AgentFactory;"Afinidad técnica; no implica descendencia directa";https://journals.sagepub.com/doi/10.3233/WEB-170357
+Agent-Oriented Programming;ASPECS;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/topics/computer-science/agent-oriented
+Agent-Oriented Programming;Gaia;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/topics/computer-science/agent-oriented
+Agent-Oriented Programming;MaSE;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/topics/computer-science/agent-oriented
+Agent-Oriented Programming;Tropos;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/topics/computer-science/agent-oriented
+Agent-Oriented Programming;Prometheus;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/topics/computer-science/agent-oriented
+Agent-Oriented Programming;CArtAgO;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;JaCaMo;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;Moise;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;SPADE;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;Repast Simphony;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;NetLogo;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;GAMA GAML;"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;MESA (Python);"Afinidad técnica; no implica descendencia directa";
+Agent-Oriented Programming;MASON;"Afinidad técnica; no implica descendencia directa";

@@ -1,0 +1,12 @@
+{
+  "id": "ST-027",
+  "categoria_id": "45",
+  "motor": "PLC-ST-EXT",
+  "entorno": "PLC-ST-EXT",
+  "renderizador": "PLC-ST-EXT",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Structured Text (ST)",
+  "parametros": {},
+  "soporte": "Lenguaje relacionado",
+  "dependencias_candidatas": []
+}

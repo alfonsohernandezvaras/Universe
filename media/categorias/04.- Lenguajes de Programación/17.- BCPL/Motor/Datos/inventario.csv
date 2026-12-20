@@ -1,0 +1,6 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+BCP-001;1967;BCPL;BCPL;Por verificar;M17-01;MASTER;Pendiente de verificación;"Estimado!152; Estimado!185; Estimado!2061; milenio 1.87!150; milenio 1.87!183";"Lenguaje; año propuesto, no verificado"
+BCP-002;1969;B;B;Por verificar;M17-02;MASTER;Pendiente de verificación;"Estimado!269; Estimado!270; Estimado!2025; milenio 1.87!267; milenio 1.87!268";"Lenguaje; año propuesto, no verificado"
+BCP-003;;Cintcode BCPL;BCPL;Por verificar;M17-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Implementación de BCPL sobre máquina virtual Cintcode
+BCP-004;;Native BCPL;BCPL;Por verificar;M17-01;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Implementación con generación de código nativo
+BCP-005;;B 2.0;B;Por verificar;M17-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";"Candidato; identidad y existencia documental por confirmar"

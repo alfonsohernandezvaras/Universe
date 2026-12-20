@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+CSP-01;Dominios finitos: propagación, búsqueda con retroceso, asignaciones y restricciones globales pequeñas;Propuesto
+CSP-02;Lógica con restricciones: unificación, almacén, propagación y ramas;Propuesto
+CSP-03;Optimización discreta acotada y restricciones lineales con visualización del objetivo;Propuesto
+CSP-04;Traductores de modelos y formatos a una representación intermedia común;Propuesto

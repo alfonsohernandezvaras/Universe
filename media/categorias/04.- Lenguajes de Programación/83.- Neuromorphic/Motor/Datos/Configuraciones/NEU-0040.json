@@ -1,0 +1,12 @@
+{
+  "id": "NEU-0040",
+  "categoria_id": "83",
+  "motor": "NEU-01",
+  "entorno": "NEU-01",
+  "renderizador": "NEU-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Biblioteca",
+  "parametros": {},
+  "soporte": "Motor de impulsos",
+  "dependencias_candidatas": []
+}

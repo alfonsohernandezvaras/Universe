@@ -1,0 +1,12 @@
+{
+  "id": "DF-0029",
+  "categoria_id": "62",
+  "motor": "DF-02",
+  "entorno": "DF-02",
+  "renderizador": "DF-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / variante",
+  "parametros": {},
+  "soporte": "Intérprete / extensión",
+  "dependencias_candidatas": []
+}

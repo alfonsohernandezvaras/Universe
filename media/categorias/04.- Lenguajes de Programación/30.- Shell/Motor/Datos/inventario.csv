@@ -1,0 +1,49 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+SHL-001;1971;sh;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;Estimado!421;Fecha original no verificada
+SHL-002;1977;Bourne shell;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;"Estimado!689; Estimado!753";Fecha original no verificada
+SHL-003;1977;C shell;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;"Estimado!690; Estimado!755; Estimado!756; Estimado!2150; Estimado!2151";Fecha original no verificada
+SHL-004;1983;Korn shell;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;Estimado!1114;Fecha original no verificada
+SHL-005;1983;tcsh;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;"Estimado!1143; Estimado!4604";Fecha original no verificada
+SHL-006;1987;4DOS;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;"Estimado!1449; Estimado!1450";Fecha original no verificada
+SHL-007;1989;Almquist shell;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;Estimado!1646;Fecha original no verificada
+SHL-008;1989;Bash;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;"Estimado!1654; Estimado!2038";Fecha original no verificada
+SHL-009;1990;fish;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;"Estimado!2707; Estimado!6616";Fecha original no verificada
+SHL-010;1990;Hamilton C shell;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;"Estimado!2957; Estimado!2958";Fecha original no verificada
+SHL-011;1990;Nushell;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;"Estimado!3754; Estimado!3755";Fecha original no verificada
+SHL-012;1990;PowerShell;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;"Estimado!4018; Estimado!6706";Fecha original no verificada
+SHL-013;1990;Zsh;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;"Estimado!4957; Estimado!4958";Fecha original no verificada
+SHL-014;1995;Rc shell;Shell;Por clasificar;SHL-VM;MASTER;Pendiente;Estimado!5603;Fecha original no verificada
+SHL-015;;PWB shell;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-016;;dash;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-017;;BusyBox ash;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-018;;mksh;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-019;;pdksh;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-020;;oksh;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-021;;yash;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-022;;posh;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-023;;Windows PowerShell;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-024;;MS-DOS batch;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-025;;Windows CMD batch;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-026;;4NT;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-027;;Take Command;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-028;;COMMAND.COM;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-029;;es;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-030;;execline;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-031;;Oil Shell;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-032;;YSH;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-033;;OSH;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-034;;Elvish;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-035;;Xonsh;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-036;;Ion shell;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-037;;Ammonite shell;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-038;;Murex;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-039;;Squirrel Shell;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-040;;Scsh;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-041;;Win-Bash;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-042;;Git Bash;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-043;;MSYS2 Bash;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-044;;U-Boot hush;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-045;;Hush shell;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-046;;Rush shell;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-047;;Zoidberg;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SHL-048;;Fizsh;Shell;Por clasificar;SHL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación

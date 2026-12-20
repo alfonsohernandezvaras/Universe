@@ -1,0 +1,12 @@
+{
+  "id": "S-019",
+  "categoria_id": "42",
+  "motor": "S-R-EVAL",
+  "entorno": "S-R-EVAL",
+  "renderizador": "S-R-EVAL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "S",
+  "parametros": {},
+  "soporte": "Versión",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,37 @@
+﻿Fuente;URL o archivo;Estado
+LMQL language overview;https://lmql.ai/docs/language/overview.html;Consultada
+PDL repository;https://github.com/IBM/prompt-declaration-language/blob/main/README.md;Consultada
+LLGuidance repository;https://github.com/guidance-ai/llguidance;Consultada
+SGLang structured outputs, mirror;https://projects.localizethedocs.org/sglang-docs-l10n/en-us/latest/advanced_features/structured_outputs.html;Consultada
+LangGraph overview;https://github.com/langchain-ai/docs/blob/main/src/oss/langgraph/overview.mdx;Consultada
+Promptfoo repo;https://github.com/promptfoo/promptfoo;Consultada
+Prompt flow repo;https://github.com/microsoft/promptflow;Consultada
+Prompt flow DAG documentation;https://github.com/microsoft/promptflow/blob/main/docs/how-to-guides/develop-a-dag-flow/index.md;Consultada
+CrewAI docs;https://github.com/crewAIInc/crewAI/blob/main/docs/v1.10.1/en/introduction.mdx;Consultada
+TypeChat repo;https://github.com/microsoft/TypeChat;Consultada
+AutoGen repo;https://github.com/microsoft/autogen;Consultada
+IBM Prompt Declaration Language;https://ibm.github.io/prompt-declaration-language/;Consultada
+LangChain repo;https://github.com/langchain-ai/langchain;Consultada
+Agents SDK repo;https://github.com/openai/openai-agents-python;Consultada
+MCP documentation;https://modelcontextprotocol.io/docs/getting-started/intro;Consultada
+smolagents repo;https://github.com/huggingface/smolagents;Consultada
+Ollama Modelfile reference;https://docs.ollama.com/modelfile;Consultada
+Ollama repo;https://github.com/ollama/ollama;Consultada
+llama.cpp repo;https://github.com/ggml-org/llama.cpp;Consultada
+vLLM repo;https://github.com/vllm-project/vllm;Consultada
+Pydantic AI repo;https://github.com/pydantic/pydantic-ai;Consultada
+Haystack repo;https://github.com/deepset-ai/haystack;Consultada
+SGLang, NeurIPS 2024;https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html;Consultada
+LlamaIndex repo;https://github.com/run-llama/llama_index;Consultada
+Semantic Kernel repo;https://github.com/microsoft/semantic-kernel;Consultada
+ADK repo;https://github.com/google/adk-python;Consultada
+Dify repo;https://github.com/langgenius/dify;Consultada
+Boundary BAML documentation;https://developer.boundaryml.com/baml;Consultada
+APPL repository;https://github.com/appl-team/appl;Consultada
+Microsoft POML;https://github.com/microsoft/POML;Consultada
+Guidance repository;https://github.com/guidance-ai/guidance/blob/main/README.md;Consultada
+DSPy documentation;https://dspy.ai/current/;Consultada
+DSPy roadmap, historical context;https://dspy.ai/roadmap/;Consultada
+MASTER original, hoja Estimado;LENGUAJES_MASTER_FINAL_V2(2).xlsx;Inspeccionada
+Inventarios anteriores, 82 archivos;01–82;"Cruce nominal; identidad por validar"
+Candidatos sin URL individual;Pendiente de localizar documentación;"No verificados; no contar como nuevos lenguajes confirmados"

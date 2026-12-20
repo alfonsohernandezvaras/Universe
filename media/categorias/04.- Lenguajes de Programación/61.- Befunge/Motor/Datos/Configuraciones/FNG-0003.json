@@ -1,0 +1,12 @@
+{
+  "id": "FNG-0003",
+  "categoria_id": "61",
+  "motor": "FUNGE-ND",
+  "entorno": "FUNGE-ND",
+  "renderizador": "FUNGE-ND",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Befunge Based",
+  "parametros": {},
+  "soporte": "Versión histórica",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,84 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+QNT-0001;Q-GATE;Lenguaje base;;;;;sin_vinculo_propuesto
+QNT-0002;Q-FORMAL;Lenguaje formal;;;;;sin_vinculo_propuesto
+QNT-0003;Q-FORMAL;Lenguaje funcional;;;;;sin_vinculo_propuesto
+QNT-0004;Q-HYBRID;Lenguaje base;;;;;sin_vinculo_propuesto
+QNT-0005;Q-HYBRID;Lenguaje base;;;;;sin_vinculo_propuesto
+QNT-0006;Q-GATE;Lenguaje ensamblador;;;;;sin_vinculo_propuesto
+QNT-0007;Q-GATE;Versión;;;;;sin_vinculo_propuesto
+QNT-0008;Q-HYBRID;Versión;;;;;sin_vinculo_propuesto
+QNT-0009;Q-GATE;Lenguaje de instrucciones;;;;;sin_vinculo_propuesto
+QNT-0010;Q-HYBRID;DSL incorporado;;;;;sin_vinculo_propuesto
+QNT-0011;Q-FORMAL;Lenguaje formal;;;;;sin_vinculo_propuesto
+QNT-0012;Q-FORMAL;Variante formal;;;;;sin_vinculo_propuesto
+QNT-0013;Q-HYBRID;DSL incorporado;;;;;sin_vinculo_propuesto
+QNT-0014;Q-GATE;SDK / biblioteca;;;;;sin_vinculo_propuesto
+QNT-0015;Q-GATE;SDK / biblioteca;;;;;sin_vinculo_propuesto
+QNT-0016;Q-HYBRID;Lenguaje DSL;;;;;sin_vinculo_propuesto
+QNT-0017;Q-GATE;SDK / biblioteca;;;;;sin_vinculo_propuesto
+QNT-0018;Q-FORMAL;Herramienta;;;;;sin_vinculo_propuesto
+QNT-0019;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0020;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0021;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0022;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0023;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0024;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0025;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0026;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0027;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0028;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0029;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0030;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0031;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0032;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0033;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0034;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0035;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0036;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0037;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0038;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0039;Q-FORMAL;Lenguaje / modelo por verificar;;;;;sin_vinculo_propuesto
+QNT-0040;Q-HYBRID;Lenguaje / herramienta por verificar;;;;;sin_vinculo_propuesto
+QNT-0041;Q-GATE;DSL / instrucciones por verificar;;;;;sin_vinculo_propuesto
+QNT-0042;Q-GATE;DSL / instrucciones por verificar;;;;;sin_vinculo_propuesto
+QNT-0043;Q-GATE;DSL / instrucciones por verificar;;;;;sin_vinculo_propuesto
+QNT-0044;Q-GATE;DSL / instrucciones por verificar;;;;;sin_vinculo_propuesto
+QNT-0045;Q-HYBRID;SDK / biblioteca por verificar;;;;;sin_vinculo_propuesto
+QNT-0046;Q-HYBRID;SDK / biblioteca por verificar;;;;;sin_vinculo_propuesto
+QNT-0047;Q-HYBRID;SDK / biblioteca por verificar;;;;;sin_vinculo_propuesto
+QNT-0048;Q-HYBRID;SDK / biblioteca por verificar;;;;;sin_vinculo_propuesto
+QNT-0049;Q-HYBRID;SDK / biblioteca;;;;;sin_vinculo_propuesto
+QNT-0050;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0051;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0052;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0053;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0054;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0055;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0056;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0057;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0058;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0059;Q-HYBRID;SDK / toolchain;;;;;sin_vinculo_propuesto
+QNT-0060;Q-HYBRID;SDK / toolchain;;;;;sin_vinculo_propuesto
+QNT-0061;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0062;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0063;Q-HYBRID;SDK / toolchain;;;;;sin_vinculo_propuesto
+QNT-0064;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0065;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0066;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0067;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0068;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0069;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0070;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0071;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0072;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0073;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0074;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0075;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0076;Q-FORMAL;Entorno de verificación;;;;;sin_vinculo_propuesto
+QNT-0077;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0078;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0079;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0080;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0081;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0082;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto
+QNT-0083;Q-HYBRID;Afinidad / revisar;;;;;sin_vinculo_propuesto

@@ -1,0 +1,12 @@
+{
+  "id": "KRP-0028",
+  "categoria_id": "80",
+  "motor": "KRP-03",
+  "entorno": "KRP-03",
+  "renderizador": "KRP-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje de reglas",
+  "parametros": {},
+  "soporte": "Inferencia lógica",
+  "dependencias_candidatas": []
+}

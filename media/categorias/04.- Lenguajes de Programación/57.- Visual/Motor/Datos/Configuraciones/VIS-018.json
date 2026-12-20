@@ -1,0 +1,12 @@
+{
+  "id": "VIS-018",
+  "categoria_id": "57",
+  "motor": "VIS-FLOW",
+  "entorno": "VIS-FLOW",
+  "renderizador": "VIS-FLOW",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Visual Programming",
+  "parametros": {},
+  "soporte": "Formato de intercambio",
+  "dependencias_candidatas": []
+}

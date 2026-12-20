@@ -1,0 +1,12 @@
+{
+  "id": "IN-0037",
+  "categoria_id": "70",
+  "motor": "IN-00",
+  "entorno": "IN-00",
+  "renderizador": "IN-00",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Candidato de familia primaria",
+  "parametros": {},
+  "soporte": "Por perfil / motor específico",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,1012 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+BF-0001;001;Brainfuck;BF-TAPE;BF-TAPE;BF-TAPE;001.- Brainfuck;Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0001.json;Brainfuck Based;pendiente_validacion
+BF-0002;002;P″ (P double prime);BF-TAPE;BF-TAPE;BF-TAPE;002.- P″ (P double prime);P″ (P double prime).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0002.json;Brainfuck Based;pendiente_validacion
+BF-0003;003;Reversed brainfuck;BF-TAPE;BF-TAPE;BF-TAPE;003.- Reversed brainfuck;Reversed brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0003.json;Brainfuck Based;pendiente_validacion
+BF-0004;004;pbrain;BF-EXT;BF-EXT;BF-EXT;004.- pbrain;pbrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0004.json;Brainfuck Based;pendiente_validacion
+BF-0005;005;cbrain;BF-EXT;BF-EXT;BF-EXT;005.- cbrain;cbrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0005.json;Brainfuck Based;pendiente_validacion
+BF-0006;006;RUM;BF-EXT;BF-EXT;BF-EXT;006.- RUM;RUM.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0006.json;Brainfuck Based;pendiente_validacion
+BF-0007;007;Toadskin;BF-EXT;BF-EXT;BF-EXT;007.- Toadskin;Toadskin.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0007.json;Brainfuck Based;pendiente_validacion
+BF-0008;008;Brainfork;BF-EXT;BF-EXT;BF-EXT;008.- Brainfork;Brainfork.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0008.json;Brainfuck Based;pendiente_validacion
+BF-0009;009;Smallfuck;BF-EXT;BF-EXT;BF-EXT;009.- Smallfuck;Smallfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0009.json;Brainfuck Based;pendiente_validacion
+BF-0010;010;Bitter;BF-EXT;BF-EXT;BF-EXT;010.- Bitter;Bitter.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0010.json;Brainfuck Based;pendiente_validacion
+BF-0011;011;Grin;BF-EXT;BF-EXT;BF-EXT;011.- Grin;Grin.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0011.json;Brainfuck Based;pendiente_validacion
+BF-0012;012;Brainbits;BF-EXT;BF-EXT;BF-EXT;012.- Brainbits;Brainbits.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0012.json;Brainfuck Based;pendiente_validacion
+BF-0013;013;Boolfuck;BF-EXT;BF-EXT;BF-EXT;013.- Boolfuck;Boolfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0013.json;Brainfuck Based;pendiente_validacion
+BF-0014;014;COW;BF-EXT;BF-EXT;BF-EXT;014.- COW;COW.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0014.json;Brainfuck Based;pendiente_validacion
+BF-0015;015;BrainDuino;BF-EXT;BF-EXT;BF-EXT;015.- BrainDuino;BrainDuino.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0015.json;Brainfuck Based;pendiente_validacion
+BF-0016;016;Grawlix;BF-EXT;BF-EXT;BF-EXT;016.- Grawlix;Grawlix.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0016.json;Brainfuck Based;pendiente_validacion
+BF-0017;017;Motherf;BF-EXT;BF-EXT;BF-EXT;017.- Motherf;Motherf.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0017.json;Brainfuck Based;pendiente_validacion
+BF-0018;018;FRAK;BF-EXT;BF-EXT;BF-EXT;018.- FRAK;FRAK.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0018.json;Brainfuck Based;pendiente_validacion
+BF-0019;019;BFBASIC;BF-EXT;BF-EXT;BF-EXT;019.- BFBASIC;BFBASIC.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0019.json;Brainfuck Based;pendiente_validacion
+BF-0020;020;BFFuck;BF-EXT;BF-EXT;BF-EXT;020.- BFFuck;BFFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0020.json;Brainfuck Based;pendiente_validacion
+BF-0021;021;Headache;BF-EXT;BF-EXT;BF-EXT;021.- Headache;Headache.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0021.json;Brainfuck Based;pendiente_validacion
+BF-0022;022;tbf;BF-EXT;BF-EXT;BF-EXT;022.- tbf;tbf.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0022.json;Brainfuck Based;pendiente_validacion
+BF-0023;023;BF Joust;BF-EXT;BF-EXT;BF-EXT;023.- BF Joust;BF Joust.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0023.json;Brainfuck Based;pendiente_validacion
+BF-0024;024;Brainlove;BF-EXT;BF-EXT;BF-EXT;024.- Brainlove;Brainlove.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0024.json;Brainfuck Based;pendiente_validacion
+BF-0025;025;Emo;BF-EXT;BF-EXT;BF-EXT;025.- Emo;Emo.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0025.json;Brainfuck Based;pendiente_validacion
+BF-0026;026;Extended Brainfuck;BF-EXT;BF-EXT;BF-EXT;026.- Extended Brainfuck;Extended Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0026.json;Brainfuck Based;pendiente_validacion
+BF-0027;027;Ragaraja;BF-EXT;BF-EXT;BF-EXT;027.- Ragaraja;Ragaraja.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0027.json;Brainfuck Based;pendiente_validacion
+BF-0028;028;LoadedFuck;BF-EXT;BF-EXT;BF-EXT;028.- LoadedFuck;LoadedFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0028.json;Brainfuck Based;pendiente_validacion
+BF-0029;029;Merucik;BF-EXT;BF-EXT;BF-EXT;029.- Merucik;Merucik.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0029.json;Brainfuck Based;pendiente_validacion
+BF-0030;030;FuckPack;BF-EXT;BF-EXT;BF-EXT;030.- FuckPack;FuckPack.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0030.json;Brainfuck Based;pendiente_validacion
+BF-0031;031;Stacked Brainfuck;BF-EXT;BF-EXT;BF-EXT;031.- Stacked Brainfuck;Stacked Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0031.json;Brainfuck Based;pendiente_validacion
+BF-0032;032;BrainCrash;BF-EXT;BF-EXT;BF-EXT;032.- BrainCrash;BrainCrash.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0032.json;Brainfuck Based;pendiente_validacion
+BF-0033;033;L00P;BF-EXT;BF-EXT;BF-EXT;033.- L00P;L00P.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0033.json;Brainfuck Based;pendiente_validacion
+BF-0034;034;Cufrab;BF-EXT;BF-EXT;BF-EXT;034.- Cufrab;Cufrab.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0034.json;Brainfuck Based;pendiente_validacion
+BF-0035;035;DoubleFuck;BF-EXT;BF-EXT;BF-EXT;035.- DoubleFuck;DoubleFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0035.json;Brainfuck Based;pendiente_validacion
+BF-0036;036;Nandypants;BF-EXT;BF-EXT;BF-EXT;036.- Nandypants;Nandypants.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0036.json;Brainfuck Based;pendiente_validacion
+BF-0037;037;Hargfak;BF-EXT;BF-EXT;BF-EXT;037.- Hargfak;Hargfak.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0037.json;Brainfuck Based;pendiente_validacion
+BF-0038;038;YABFD;BF-EXT;BF-EXT;BF-EXT;038.- YABFD;YABFD.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0038.json;Brainfuck Based;pendiente_validacion
+BF-0039;039;BrainfuckXT;BF-EXT;BF-EXT;BF-EXT;039.- BrainfuckXT;BrainfuckXT.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0039.json;Brainfuck Based;pendiente_validacion
+BF-0040;040;Brainfuck++;BF-EXT;BF-EXT;BF-EXT;040.- Brainfuck++;Brainfuck++.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0040.json;Brainfuck Based;pendiente_validacion
+BF-0041;041;Clusterfuck;BF-EXT;BF-EXT;BF-EXT;041.- Clusterfuck;Clusterfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0041.json;Brainfuck Based;pendiente_validacion
+BF-0042;042;Generic 2D Brainfuck;BF-EXT;BF-EXT;BF-EXT;042.- Generic 2D Brainfuck;Generic 2D Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0042.json;Brainfuck Based;pendiente_validacion
+BF-0043;043;Hcbf;BF-EXT;BF-EXT;BF-EXT;043.- Hcbf;Hcbf.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0043.json;Brainfuck Based;pendiente_validacion
+BF-0044;044;Paintfuck;BF-EXT;BF-EXT;BF-EXT;044.- Paintfuck;Paintfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0044.json;Brainfuck Based;pendiente_validacion
+BF-0045;045;Sansism;BF-EXT;BF-EXT;BF-EXT;045.- Sansism;Sansism.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0045.json;Brainfuck Based;pendiente_validacion
+BF-0046;046;Minimal-2D;BF-EXT;BF-EXT;BF-EXT;046.- Minimal-2D;Minimal-2D.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0046.json;Brainfuck Based;pendiente_validacion
+BF-0047;047;Pirandello;BF-EXT;BF-EXT;BF-EXT;047.- Pirandello;Pirandello.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0047.json;Brainfuck Based;pendiente_validacion
+BF-0048;048;Track;BF-EXT;BF-EXT;BF-EXT;048.- Track;Track.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0048.json;Brainfuck Based;pendiente_validacion
+BF-0049;049;YABALL;BF-EXT;BF-EXT;BF-EXT;049.- YABALL;YABALL.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0049.json;Brainfuck Based;pendiente_validacion
+BF-0050;050;Bukkake;BF-EXT;BF-EXT;BF-EXT;050.- Bukkake;Bukkake.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0050.json;Brainfuck Based;pendiente_validacion
+BF-0051;051;ThreadFuck;BF-EXT;BF-EXT;BF-EXT;051.- ThreadFuck;ThreadFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0051.json;Brainfuck Based;pendiente_validacion
+BF-0052;052;NetFuck;BF-EXT;BF-EXT;BF-EXT;052.- NetFuck;NetFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0052.json;Brainfuck Based;pendiente_validacion
+BF-0053;053;Braintwist;BF-EXT;BF-EXT;BF-EXT;053.- Braintwist;Braintwist.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0053.json;Brainfuck Based;pendiente_validacion
+BF-0054;054;circlefuck;BF-EXT;BF-EXT;BF-EXT;054.- circlefuck;circlefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0054.json;Brainfuck Based;pendiente_validacion
+BF-0055;055;Self-modifying Brainfuck;BF-EXT;BF-EXT;BF-EXT;055.- Self-modifying Brainfuck;Self-modifying Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0055.json;Brainfuck Based;pendiente_validacion
+BF-0056;056;SGMJQFuck;BF-EXT;BF-EXT;BF-EXT;056.- SGMJQFuck;SGMJQFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0056.json;Brainfuck Based;pendiente_validacion
+BF-0057;057;Brainstuck;BF-EXT;BF-EXT;BF-EXT;057.- Brainstuck;Brainstuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0057.json;Brainfuck Based;pendiente_validacion
+BF-0058;058;Brainfunc;BF-EXT;BF-EXT;BF-EXT;058.- Brainfunc;Brainfunc.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0058.json;Brainfuck Based;pendiente_validacion
+BF-0059;059;Brainfunct;BF-EXT;BF-EXT;BF-EXT;059.- Brainfunct;Brainfunct.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0059.json;Brainfuck Based;pendiente_validacion
+BF-0060;060;Brainstack;BF-EXT;BF-EXT;BF-EXT;060.- Brainstack;Brainstack.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0060.json;Brainfuck Based;pendiente_validacion
+BF-0061;061;Crainfuck;BF-EXT;BF-EXT;BF-EXT;061.- Crainfuck;Crainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0061.json;Brainfuck Based;pendiente_validacion
+BF-0062;062;mindfunc;BF-EXT;BF-EXT;BF-EXT;062.- mindfunc;mindfunc.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0062.json;Brainfuck Based;pendiente_validacion
+BF-0063;063;Mindscrew;BF-EXT;BF-EXT;BF-EXT;063.- Mindscrew;Mindscrew.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0063.json;Brainfuck Based;pendiente_validacion
+BF-0064;064;Brainfuck.NET;BF-EXT;BF-EXT;BF-EXT;064.- Brainfuck.NET;Brainfuck.NET.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0064.json;Brainfuck Based;pendiente_validacion
+BF-0065;065;Turtlefuck;BF-EXT;BF-EXT;BF-EXT;065.- Turtlefuck;Turtlefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0065.json;Brainfuck Based;pendiente_validacion
+BF-0066;066;Drawfuck;BF-EXT;BF-EXT;BF-EXT;066.- Drawfuck;Drawfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0066.json;Brainfuck Based;pendiente_validacion
+BF-0067;067;Omnifuck;BF-EXT;BF-EXT;BF-EXT;067.- Omnifuck;Omnifuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0067.json;Brainfuck Based;pendiente_validacion
+BF-0068;068;Ook!;BF-DECODE;BF-DECODE;BF-DECODE;068.- Ook!;Ook!.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0068.json;Brainfuck Based;pendiente_validacion
+BF-0069;069;Blub;BF-DECODE;BF-DECODE;BF-DECODE;069.- Blub;Blub.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0069.json;Brainfuck Based;pendiente_validacion
+BF-0070;070;Spoon;BF-DECODE;BF-DECODE;BF-DECODE;070.- Spoon;Spoon.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0070.json;Brainfuck Based;pendiente_validacion
+BF-0071;071;Brainloller;BF-DECODE;BF-DECODE;BF-DECODE;071.- Brainloller;Brainloller.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0071.json;Brainfuck Based;pendiente_validacion
+BF-0072;072;Braincopter;BF-DECODE;BF-DECODE;BF-DECODE;072.- Braincopter;Braincopter.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0072.json;Brainfuck Based;pendiente_validacion
+BF-0073;073;Pi;BF-DECODE;BF-DECODE;BF-DECODE;073.- Pi;Pi.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0073.json;Brainfuck Based;pendiente_validacion
+BF-0074;074;tinyBF;BF-DECODE;BF-DECODE;BF-DECODE;074.- tinyBF;tinyBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0074.json;Brainfuck Based;pendiente_validacion
+BF-0075;075;RISBF;BF-DECODE;BF-DECODE;BF-DECODE;075.- RISBF;RISBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0075.json;Brainfuck Based;pendiente_validacion
+BF-0076;076;Asm2bf;BF-TOOLS;BF-TOOLS;BF-TOOLS;076.- Asm2bf;Asm2bf.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0076.json;Brainfuck Based;pendiente_validacion
+BF-0077;077;Awib;BF-TOOLS;BF-TOOLS;BF-TOOLS;077.- Awib;Awib.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0077.json;Brainfuck Based;pendiente_validacion
+BF-0078;078;BFO;BF-TOOLS;BF-TOOLS;BF-TOOLS;078.- BFO;BFO.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0078.json;Brainfuck Based;pendiente_validacion
+BF-0079;079;C2BF;BF-TOOLS;BF-TOOLS;BF-TOOLS;079.- C2BF;C2BF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0079.json;Brainfuck Based;pendiente_validacion
+BF-0080;080;BFasm (discontinued);BF-TOOLS;BF-TOOLS;BF-TOOLS;080.- BFasm (discontinued);BFasm (discontinued).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0080.json;Brainfuck Based;pendiente_validacion
+BF-0081;081;!?.;BF-EXT;BF-EXT;BF-EXT;081.- !-;!-.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0081.json;Brainfuck Based;pendiente_validacion
+BF-0082;082;!?.+;BF-EXT;BF-EXT;BF-EXT;082.- !-.+;!-.+.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0082.json;Brainfuck Based;pendiente_validacion
+BF-0083;083;!brainfuck;BF-EXT;BF-EXT;BF-EXT;083.- !brainfuck;!brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0083.json;Brainfuck Based;pendiente_validacion
+BF-0084;084;&brainfuck;BF-EXT;BF-EXT;BF-EXT;084.- &brainfuck;&brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0084.json;Brainfuck Based;pendiente_validacion
+BF-0085;085;( ͡° ͜ʖ ͡°)fuck;BF-EXT;BF-EXT;BF-EXT;085.- ( ͡° ͜ʖ ͡°)fuck;( ͡° ͜ʖ ͡°)fuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0085.json;Brainfuck Based;pendiente_validacion
+BF-0086;086;(1) Grace sent you a message;BF-EXT;BF-EXT;BF-EXT;086.- (1) Grace sent you a message;(1) Grace sent you a message.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0086.json;Brainfuck Based;pendiente_validacion
+BF-0087;087;(SIASL)²;BF-EXT;BF-EXT;BF-EXT;087.- (SIASL)²;(SIASL)².png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0087.json;Brainfuck Based;pendiente_validacion
+BF-0088;088;*$@(^$)!;BF-EXT;BF-EXT;BF-EXT;088.- -$@(^$)!;-$@(^$)!.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0088.json;Brainfuck Based;pendiente_validacion
+BF-0089;089;*bfuck;BF-EXT;BF-EXT;BF-EXT;089.- -bfuck;-bfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0089.json;Brainfuck Based;pendiente_validacion
+BF-0090;090;*brainfuck;BF-EXT;BF-EXT;BF-EXT;090.- -brainfuck;-brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0090.json;Brainfuck Based;pendiente_validacion
+BF-0091;091;++Brainfuck;BF-EXT;BF-EXT;BF-EXT;091.- ++Brainfuck;++Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0091.json;Brainfuck Based;pendiente_validacion
+BF-0092;092;++brainfuck++;BF-EXT;BF-EXT;BF-EXT;092.- ++brainfuck++;++brainfuck++.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0092.json;Brainfuck Based;pendiente_validacion
+BF-0093;093;"++C+=C++ + ++C;";BF-EXT;BF-EXT;BF-EXT;"093.- ++C+=C++ + ++C;";"++C+=C++ + ++C;.png";creada_desde_inventario;Motor/Datos/Configuraciones/BF-0093.json;Brainfuck Based;pendiente_validacion
+BF-0094;094;+-.%*;BF-EXT;BF-EXT;BF-EXT;094.- +-.%-;+-.%-.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0094.json;Brainfuck Based;pendiente_validacion
+BF-0095;095;+.*;BF-EXT;BF-EXT;BF-EXT;095.- +.-;+.-.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0095.json;Brainfuck Based;pendiente_validacion
+BF-0096;096;... Bottles of beer on the wall;BF-DECODE;BF-DECODE;BF-DECODE;096.- Bottles of beer on the wall;Bottles of beer on the wall.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0096.json;Brainfuck Based;pendiente_validacion
+BF-0097;097;.:iI1l!¡;BF-EXT;BF-EXT;BF-EXT;097.- -iI1l!¡;-iI1l!¡.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0097.json;Brainfuck Based;pendiente_validacion
+BF-0098;098;10 1;BF-DECODE;BF-DECODE;BF-DECODE;098.- 10 1;10 1.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0098.json;Brainfuck Based;pendiente_validacion
+BF-0099;099;100BF;BF-DECODE;BF-DECODE;BF-DECODE;099.- 100BF;100BF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0099.json;Brainfuck Based;pendiente_validacion
+BF-0100;100;10Brainfuck;BF-DECODE;BF-DECODE;BF-DECODE;100.- 10Brainfuck;10Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0100.json;Brainfuck Based;pendiente_validacion
+BF-0101;101;123;BF-EXT;BF-EXT;BF-EXT;101.- 123;123.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0101.json;Brainfuck Based;pendiente_validacion
+BF-0102;102;1234;BF-EXT;BF-EXT;BF-EXT;102.- 1234;1234.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0102.json;Brainfuck Based;pendiente_validacion
+BF-0103;103;1BNWL;BF-EXT;BF-EXT;BF-EXT;103.- 1BNWL;1BNWL.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0103.json;Brainfuck Based;pendiente_validacion
+BF-0104;104;2001: An Esolang Odyssey;BF-EXT;BF-EXT;BF-EXT;104.- 2001- An Esolang Odyssey;2001- An Esolang Odyssey.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0104.json;Brainfuck Based;pendiente_validacion
+BF-0105;105;2484345508;BF-EXT;BF-EXT;BF-EXT;105.- 2484345508;2484345508.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0105.json;Brainfuck Based;pendiente_validacion
+BF-0106;106;257-wrap brainfuck;BF-EXT;BF-EXT;BF-EXT;106.- 257-wrap brainfuck;257-wrap brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0106.json;Brainfuck Based;pendiente_validacion
+BF-0107;107;2b;BF-EXT;BF-EXT;BF-EXT;107.- 2b;2b.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0107.json;Brainfuck Based;pendiente_validacion
+BF-0108;108;2DBFIPM;BF-EXT;BF-EXT;BF-EXT;108.- 2DBFIPM;2DBFIPM.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0108.json;Brainfuck Based;pendiente_validacion
+BF-0109;109;2DChanger;BF-EXT;BF-EXT;BF-EXT;109.- 2DChanger;2DChanger.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0109.json;Brainfuck Based;pendiente_validacion
+BF-0110;110;2DFuck;BF-EXT;BF-EXT;BF-EXT;110.- 2DFuck;2DFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0110.json;Brainfuck Based;pendiente_validacion
+BF-0111;111;2L;BF-EXT;BF-EXT;BF-EXT;111.- 2L;2L.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0111.json;Brainfuck Based;pendiente_validacion
+BF-0112;112;2th;BF-EXT;BF-EXT;BF-EXT;112.- 2th;2th.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0112.json;Brainfuck Based;pendiente_validacion
+BF-0113;113;3D Brainfuck;BF-EXT;BF-EXT;BF-EXT;113.- 3D Brainfuck;3D Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0113.json;Brainfuck Based;pendiente_validacion
+BF-0114;114;3switchBF;BF-EXT;BF-EXT;BF-EXT;114.- 3switchBF;3switchBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0114.json;Brainfuck Based;pendiente_validacion
+BF-0115;115;4DChess;BF-EXT;BF-EXT;BF-EXT;115.- 4DChess;4DChess.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0115.json;Brainfuck Based;pendiente_validacion
+BF-0116;116;4Head;BF-EXT;BF-EXT;BF-EXT;116.- 4Head;4Head.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0116.json;Brainfuck Based;pendiente_validacion
+BF-0117;117;4RL;BF-EXT;BF-EXT;BF-EXT;117.- 4RL;4RL.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0117.json;Brainfuck Based;pendiente_validacion
+BF-0118;118;5code;BF-EXT;BF-EXT;BF-EXT;118.- 5code;5code.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0118.json;Brainfuck Based;pendiente_validacion
+BF-0119;119;5D Brainfuck With Multiverse Time Travel;BF-EXT;BF-EXT;BF-EXT;119.- 5D Brainfuck With Multiverse Time Travel;5D Brainfuck With Multiverse Time Travel.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0119.json;Brainfuck Based;pendiente_validacion
+BF-0120;120;91v;BF-EXT;BF-EXT;BF-EXT;120.- 91v;91v.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0120.json;Brainfuck Based;pendiente_validacion
+BF-0121;121;?!;BF-EXT;BF-EXT;BF-EXT;121.- -!;-!.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0121.json;Brainfuck Based;pendiente_validacion
+BF-0122;122;?brainfuck;BF-EXT;BF-EXT;BF-EXT;122.- -brainfuck;-brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0122.json;Brainfuck Based;pendiente_validacion
+BF-0123;123;"A ""real"" esolang";BF-DECODE;BF-DECODE;BF-DECODE;123.- A -real- esolang;A -real- esolang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0123.json;Brainfuck Based;pendiente_validacion
+BF-0124;124;ABFC (Another BrainFuck Clone);BF-EXT;BF-EXT;BF-EXT;124.- ABFC (Another BrainFuck Clone);ABFC (Another BrainFuck Clone).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0124.json;Brainfuck Based;pendiente_validacion
+BF-0125;125;ABrainloller;BF-EXT;BF-EXT;BF-EXT;125.- ABrainloller;ABrainloller.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0125.json;Brainfuck Based;pendiente_validacion
+BF-0126;126;Absurd Brainfuck;BF-EXT;BF-EXT;BF-EXT;126.- Absurd Brainfuck;Absurd Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0126.json;Brainfuck Based;pendiente_validacion
+BF-0127;127;Advanced Brainfuck;BF-EXT;BF-EXT;BF-EXT;127.- Advanced Brainfuck;Advanced Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0127.json;Brainfuck Based;pendiente_validacion
+BF-0128;128;Aeon;BF-EXT;BF-EXT;BF-EXT;128.- Aeon;Aeon.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0128.json;Brainfuck Based;pendiente_validacion
+BF-0129;129;Agony;BF-EXT;BF-EXT;BF-EXT;129.- Agony;Agony.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0129.json;Brainfuck Based;pendiente_validacion
+BF-0130;130;AHHH;BF-EXT;BF-EXT;BF-EXT;130.- AHHH;AHHH.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0130.json;Brainfuck Based;pendiente_validacion
+BF-0131;131;AI-Generated Esolang;BF-EXT;BF-EXT;BF-EXT;131.- AI-Generated Esolang;AI-Generated Esolang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0131.json;Brainfuck Based;pendiente_validacion
+BF-0132;132;Aj;BF-EXT;BF-EXT;BF-EXT;132.- Aj;Aj.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0132.json;Brainfuck Based;pendiente_validacion
+BF-0133;133;Alarm Clock Radio;BF-EXT;BF-EXT;BF-EXT;133.- Alarm Clock Radio;Alarm Clock Radio.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0133.json;Brainfuck Based;pendiente_validacion
+BF-0134;134;Alphabet Stew;BF-EXT;BF-EXT;BF-EXT;134.- Alphabet Stew;Alphabet Stew.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0134.json;Brainfuck Based;pendiente_validacion
+BF-0135;135;Alphabrain;BF-EXT;BF-EXT;BF-EXT;135.- Alphabrain;Alphabrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0135.json;Brainfuck Based;pendiente_validacion
+BF-0136;136;ALWCIDFEC;BF-EXT;BF-EXT;BF-EXT;136.- ALWCIDFEC;ALWCIDFEC.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0136.json;Brainfuck Based;pendiente_validacion
+BF-0137;137;/ˈæmbiːɛf/;BF-EXT;BF-EXT;BF-EXT;137.- -ˈæmbiːɛf-;-ˈæmbiːɛf-.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0137.json;Brainfuck Based;pendiente_validacion
+BF-0138;138;AmBored;BF-EXT;BF-EXT;BF-EXT;138.- AmBored;AmBored.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0138.json;Brainfuck Based;pendiente_validacion
+BF-0139;139;AmBored++;BF-EXT;BF-EXT;BF-EXT;139.- AmBored++;AmBored++.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0139.json;Brainfuck Based;pendiente_validacion
+BF-0140;140;AmBored--;BF-EXT;BF-EXT;BF-EXT;140.- AmBored--;AmBored--.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0140.json;Brainfuck Based;pendiente_validacion
+BF-0141;141;Another Finite State Brainfuck;BF-EXT;BF-EXT;BF-EXT;141.- Another Finite State Brainfuck;Another Finite State Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0141.json;Brainfuck Based;pendiente_validacion
+BF-0142;142;Anti-Machine language;BF-EXT;BF-EXT;BF-EXT;142.- Anti-Machine language;Anti-Machine language.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0142.json;Brainfuck Based;pendiente_validacion
+BF-0143;143;Apollo (PSTF);BF-EXT;BF-EXT;BF-EXT;143.- Apollo (PSTF);Apollo (PSTF).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0143.json;Brainfuck Based;pendiente_validacion
+BF-0144;144;Aq Qoyunlu;BF-EXT;BF-EXT;BF-EXT;144.- Aq Qoyunlu;Aq Qoyunlu.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0144.json;Brainfuck Based;pendiente_validacion
+BF-0145;145;Arborealis;BF-EXT;BF-EXT;BF-EXT;145.- Arborealis;Arborealis.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0145.json;Brainfuck Based;pendiente_validacion
+BF-0146;146;Archway;BF-EXT;BF-EXT;BF-EXT;146.- Archway;Archway.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0146.json;Brainfuck Based;pendiente_validacion
+BF-0147;147;Around and around, sleeping sound;BF-EXT;BF-EXT;BF-EXT;147.- Around and around, sleeping sound;Around and around, sleeping sound.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0147.json;Brainfuck Based;pendiente_validacion
+BF-0148;148;Arrow;BF-EXT;BF-EXT;BF-EXT;148.- Arrow;Arrow.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0148.json;Brainfuck Based;pendiente_validacion
+BF-0149;149;ArrowFuck;BF-EXT;BF-EXT;BF-EXT;149.- ArrowFuck;ArrowFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0149.json;Brainfuck Based;pendiente_validacion
+BF-0150;150;Artemis;BF-EXT;BF-EXT;BF-EXT;150.- Artemis;Artemis.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0150.json;Brainfuck Based;pendiente_validacion
+BF-0151;151;ASCII art-;BF-DECODE;BF-DECODE;BF-DECODE;151.- ASCII art-;ASCII art-.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0151.json;Brainfuck Based;pendiente_validacion
+BF-0152;152;ASCIIfuck;BF-DECODE;BF-DECODE;BF-DECODE;152.- ASCIIfuck;ASCIIfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0152.json;Brainfuck Based;pendiente_validacion
+BF-0153;153;Asd;BF-EXT;BF-EXT;BF-EXT;153.- Asd;Asd.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0153.json;Brainfuck Based;pendiente_validacion
+BF-0154;154;Asdf;BF-EXT;BF-EXT;BF-EXT;154.- Asdf;Asdf.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0154.json;Brainfuck Based;pendiente_validacion
+BF-0155;155;"Asdfjkl;";BF-EXT;BF-EXT;BF-EXT;"155.- Asdfjkl;";"Asdfjkl;.png";creada_desde_inventario;Motor/Datos/Configuraciones/BF-0155.json;Brainfuck Based;pendiente_validacion
+BF-0156;156;AssemblerFuck;BF-EXT;BF-EXT;BF-EXT;156.- AssemblerFuck;AssemblerFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0156.json;Brainfuck Based;pendiente_validacion
+BF-0157;157;AssemblerFuck++;BF-EXT;BF-EXT;BF-EXT;157.- AssemblerFuck++;AssemblerFuck++.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0157.json;Brainfuck Based;pendiente_validacion
+BF-0158;158;Autism (Unary);BF-EXT;BF-EXT;BF-EXT;158.- Autism (Unary);Autism (Unary).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0158.json;Brainfuck Based;pendiente_validacion
+BF-0159;159;B (None1);BF-EXT;BF-EXT;BF-EXT;159.- B (None1);B (None1).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0159.json;Brainfuck Based;pendiente_validacion
+BF-0160;160;B2C;BF-EXT;BF-EXT;BF-EXT;160.- B2C;B2C.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0160.json;Brainfuck Based;pendiente_validacion
+BF-0161;161;Babylang;BF-EXT;BF-EXT;BF-EXT;161.- Babylang;Babylang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0161.json;Brainfuck Based;pendiente_validacion
+BF-0162;162;BaguaFuck;BF-DECODE;BF-DECODE;BF-DECODE;162.- BaguaFuck;BaguaFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0162.json;Brainfuck Based;pendiente_validacion
+BF-0163;163;BALAE;BF-EXT;BF-EXT;BF-EXT;163.- BALAE;BALAE.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0163.json;Brainfuck Based;pendiente_validacion
+BF-0164;164;BCDFuck;BF-EXT;BF-EXT;BF-EXT;164.- BCDFuck;BCDFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0164.json;Brainfuck Based;pendiente_validacion
+BF-0165;165;Benedictum;BF-EXT;BF-EXT;BF-EXT;165.- Benedictum;Benedictum.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0165.json;Brainfuck Based;pendiente_validacion
+BF-0166;166;BF Lite;BF-EXT;BF-EXT;BF-EXT;166.- BF Lite;BF Lite.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0166.json;Brainfuck Based;pendiente_validacion
+BF-0167;167;BF machine;BF-EXT;BF-EXT;BF-EXT;167.- BF machine;BF machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0167.json;Brainfuck Based;pendiente_validacion
+BF-0168;168;BF+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++;BF-EXT;BF-EXT;BF-EXT;168.- BF++++++++++++++++++++++++++++++++++++++++++++++ - BF-0168;BF++++++++++++++++++++++++++++++++++++++++++++++ - BF-0168.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0168.json;Brainfuck Based;pendiente_validacion
+BF-0169;169;BF+BF;BF-EXT;BF-EXT;BF-EXT;169.- BF+BF;BF+BF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0169.json;Brainfuck Based;pendiente_validacion
+BF-0170;170;BF-M;BF-EXT;BF-EXT;BF-EXT;170.- BF-M;BF-M.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0170.json;Brainfuck Based;pendiente_validacion
+BF-0171;171;BF-PDA;BF-EXT;BF-EXT;BF-EXT;171.- BF-PDA;BF-PDA.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0171.json;Brainfuck Based;pendiente_validacion
+BF-0172;172;BF-SC;BF-EXT;BF-EXT;BF-EXT;172.- BF-SC;BF-SC.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0172.json;Brainfuck Based;pendiente_validacion
+BF-0173;173;BFBWW;BF-EXT;BF-EXT;BF-EXT;173.- BFBWW;BFBWW.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0173.json;Brainfuck Based;pendiente_validacion
+BF-0174;174;BFC;BF-EXT;BF-EXT;BF-EXT;174.- BFC;BFC.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0174.json;Brainfuck Based;pendiente_validacion
+BF-0175;175;BFEnet;BF-EXT;BF-EXT;BF-EXT;175.- BFEnet;BFEnet.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0175.json;Brainfuck Based;pendiente_validacion
+BF-0176;176;BFFB;BF-DECODE;BF-DECODE;BF-DECODE;176.- BFFB;BFFB.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0176.json;Brainfuck Based;pendiente_validacion
+BF-0177;177;BFI;BF-EXT;BF-EXT;BF-EXT;177.- BFI;BFI.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0177.json;Brainfuck Based;pendiente_validacion
+BF-0178;178;BFInfinity;BF-EXT;BF-EXT;BF-EXT;178.- BFInfinity;BFInfinity.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0178.json;Brainfuck Based;pendiente_validacion
+BF-0179;179;Bfk&&;BF-EXT;BF-EXT;BF-EXT;179.- Bfk&&;Bfk&&.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0179.json;Brainfuck Based;pendiente_validacion
+BF-0180;180;BFM;BF-EXT;BF-EXT;BF-EXT;180.- BFM;BFM.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0180.json;Brainfuck Based;pendiente_validacion
+BF-0181;181;BFMacros;BF-EXT;BF-EXT;BF-EXT;181.- BFMacros;BFMacros.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0181.json;Brainfuck Based;pendiente_validacion
+BF-0182;182;BFP;BF-EXT;BF-EXT;BF-EXT;182.- BFP;BFP.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0182.json;Brainfuck Based;pendiente_validacion
+BF-0183;183;BFQ;BF-EXT;BF-EXT;BF-EXT;183.- BFQ;BFQ.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0183.json;Brainfuck Based;pendiente_validacion
+BF-0184;184;BFshort;BF-DECODE;BF-DECODE;BF-DECODE;184.- BFshort;BFshort.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0184.json;Brainfuck Based;pendiente_validacion
+BF-0185;185;BFStack;BF-EXT;BF-EXT;BF-EXT;185.- BFStack;BFStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0185.json;Brainfuck Based;pendiente_validacion
+BF-0186;186;Bftree;BF-EXT;BF-EXT;BF-EXT;186.- Bftree;Bftree.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0186.json;Brainfuck Based;pendiente_validacion
+BF-0187;187;BFX;BF-EXT;BF-EXT;BF-EXT;187.- BFX;BFX.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0187.json;Brainfuck Based;pendiente_validacion
+BF-0188;188;BF²ᵈ;BF-EXT;BF-EXT;BF-EXT;188.- BF²ᵈ;BF²ᵈ.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0188.json;Brainfuck Based;pendiente_validacion
+BF-0189;189;Bifuck;BF-EXT;BF-EXT;BF-EXT;189.- Bifuck;Bifuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0189.json;Brainfuck Based;pendiente_validacion
+BF-0190;190;Bifus;BF-DECODE;BF-DECODE;BF-DECODE;190.- Bifus;Bifus.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0190.json;Brainfuck Based;pendiente_validacion
+BF-0191;191;BigBrain;BF-EXT;BF-EXT;BF-EXT;191.- BigBrain;BigBrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0191.json;Brainfuck Based;pendiente_validacion
+BF-0192;192;BigBrain Discord;BF-EXT;BF-EXT;BF-EXT;192.- BigBrain Discord;BigBrain Discord.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0192.json;Brainfuck Based;pendiente_validacion
+BF-0193;193;Binary Brainfuck;BF-DECODE;BF-DECODE;BF-DECODE;193.- Binary Brainfuck;Binary Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0193.json;Brainfuck Based;pendiente_validacion
+BF-0194;194;BitChanger;BF-EXT;BF-EXT;BF-EXT;194.- BitChanger;BitChanger.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0194.json;Brainfuck Based;pendiente_validacion
+BF-0195;195;Bitcoin;BF-EXT;BF-EXT;BF-EXT;195.- Bitcoin;Bitcoin.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0195.json;Brainfuck Based;pendiente_validacion
+BF-0196;196;Bitfuck;BF-EXT;BF-EXT;BF-EXT;196.- Bitfuck;Bitfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0196.json;Brainfuck Based;pendiente_validacion
+BF-0197;197;BittyLang;BF-EXT;BF-EXT;BF-EXT;197.- BittyLang;BittyLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0197.json;Brainfuck Based;pendiente_validacion
+BF-0198;198;BitZ;BF-EXT;BF-EXT;BF-EXT;198.- BitZ;BitZ.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0198.json;Brainfuck Based;pendiente_validacion
+BF-0199;199;Blablafuck;BF-EXT;BF-EXT;BF-EXT;199.- Blablafuck;Blablafuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0199.json;Brainfuck Based;pendiente_validacion
+BF-0200;200;Bobotw;BF-DECODE;BF-DECODE;BF-DECODE;200.- Bobotw;Bobotw.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0200.json;Brainfuck Based;pendiente_validacion
+BF-0201;201;Bodyfuck;BF-EXT;BF-EXT;BF-EXT;201.- Bodyfuck;Bodyfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0201.json;Brainfuck Based;pendiente_validacion
+BF-0202;202;Bolgefuck;BF-EXT;BF-EXT;BF-EXT;202.- Bolgefuck;Bolgefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0202.json;Brainfuck Based;pendiente_validacion
+BF-0203;203;Boring and Idiotic milk supper;BF-EXT;BF-EXT;BF-EXT;203.- Boring and Idiotic milk supper;Boring and Idiotic milk supper.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0203.json;Brainfuck Based;pendiente_validacion
+BF-0204;204;Bottles of beer on the wall;BF-DECODE;BF-DECODE;BF-DECODE;204.- Bottles of beer on the wall;Bottles of beer on the wall.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0204.json;Brainfuck Based;pendiente_validacion
+BF-0205;205;Braimproved;BF-EXT;BF-EXT;BF-EXT;205.- Braimproved;Braimproved.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0205.json;Brainfuck Based;pendiente_validacion
+BF-0206;206;Brain;BF-EXT;BF-EXT;BF-EXT;206.- Brain;Brain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0206.json;Brainfuck Based;pendiente_validacion
+BF-0207;207;Brain Ah Fuck;BF-EXT;BF-EXT;BF-EXT;207.- Brain Ah Fuck;Brain Ah Fuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0207.json;Brainfuck Based;pendiente_validacion
+BF-0208;208;Brain--;BF-EXT;BF-EXT;BF-EXT;208.- Brain--;Brain--.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0208.json;Brainfuck Based;pendiente_validacion
+BF-0209;209;Brain-accumulator;BF-EXT;BF-EXT;BF-EXT;209.- Brain-accumulator;Brain-accumulator.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0209.json;Brainfuck Based;pendiente_validacion
+BF-0210;210;Brain4Ever;BF-EXT;BF-EXT;BF-EXT;210.- Brain4Ever;Brain4Ever.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0210.json;Brainfuck Based;pendiente_validacion
+BF-0211;211;Brain:D;BF-EXT;BF-EXT;BF-EXT;211.- Brain-D;Brain-D.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0211.json;Brainfuck Based;pendiente_validacion
+BF-0212;212;Brainappend;BF-EXT;BF-EXT;BF-EXT;212.- Brainappend;Brainappend.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0212.json;Brainfuck Based;pendiente_validacion
+BF-0213;213;Brainball;BF-EXT;BF-EXT;BF-EXT;213.- Brainball;Brainball.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0213.json;Brainfuck Based;pendiente_validacion
+BF-0214;214;Brainbits+;BF-EXT;BF-EXT;BF-EXT;214.- Brainbits+;Brainbits+.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0214.json;Brainfuck Based;pendiente_validacion
+BF-0215;215;BrainBlend;BF-EXT;BF-EXT;BF-EXT;215.- BrainBlend;BrainBlend.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0215.json;Brainfuck Based;pendiente_validacion
+BF-0216;216;Brainbool;BF-EXT;BF-EXT;BF-EXT;216.- Brainbool;Brainbool.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0216.json;Brainfuck Based;pendiente_validacion
+BF-0217;217;BrainC;BF-EXT;BF-EXT;BF-EXT;217.- BrainC;BrainC.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0217.json;Brainfuck Based;pendiente_validacion
+BF-0218;218;Braincells;BF-EXT;BF-EXT;BF-EXT;218.- Braincells;Braincells.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0218.json;Brainfuck Based;pendiente_validacion
+BF-0219;219;Brainchicken;BF-DECODE;BF-DECODE;BF-DECODE;219.- Brainchicken;Brainchicken.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0219.json;Brainfuck Based;pendiente_validacion
+BF-0220;220;BrainClub;BF-EXT;BF-EXT;BF-EXT;220.- BrainClub;BrainClub.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0220.json;Brainfuck Based;pendiente_validacion
+BF-0221;221;Braincraft;BF-EXT;BF-EXT;BF-EXT;221.- Braincraft;Braincraft.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0221.json;Brainfuck Based;pendiente_validacion
+BF-0222;222;BrainCube;BF-EXT;BF-EXT;BF-EXT;222.- BrainCube;BrainCube.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0222.json;Brainfuck Based;pendiente_validacion
+BF-0223;223;BrainCurry;BF-EXT;BF-EXT;BF-EXT;223.- BrainCurry;BrainCurry.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0223.json;Brainfuck Based;pendiente_validacion
+BF-0224;224;BrainCurses;BF-EXT;BF-EXT;BF-EXT;224.- BrainCurses;BrainCurses.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0224.json;Brainfuck Based;pendiente_validacion
+BF-0225;225;BrainCursion;BF-EXT;BF-EXT;BF-EXT;225.- BrainCursion;BrainCursion.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0225.json;Brainfuck Based;pendiente_validacion
+BF-0226;226;Braindamage;BF-EXT;BF-EXT;BF-EXT;226.- Braindamage;Braindamage.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0226.json;Brainfuck Based;pendiente_validacion
+BF-0227;227;Braindead;BF-EXT;BF-EXT;BF-EXT;227.- Braindead;Braindead.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0227.json;Brainfuck Based;pendiente_validacion
+BF-0228;228;Braindeadcpu;BF-EXT;BF-EXT;BF-EXT;228.- Braindeadcpu;Braindeadcpu.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0228.json;Brainfuck Based;pendiente_validacion
+BF-0229;229;BrainEmoji;BF-DECODE;BF-DECODE;BF-DECODE;229.- BrainEmoji;BrainEmoji.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0229.json;Brainfuck Based;pendiente_validacion
+BF-0230;230;Brainf ck;BF-EXT;BF-EXT;BF-EXT;230.- Brainf ck;Brainf ck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0230.json;Brainfuck Based;pendiente_validacion
+BF-0231;231;Brainf with functions;BF-EXT;BF-EXT;BF-EXT;231.- Brainf with functions;Brainf with functions.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0231.json;Brainfuck Based;pendiente_validacion
+BF-0232;232;Brainf***-;BF-EXT;BF-EXT;BF-EXT;232.- Brainf----;Brainf----.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0232.json;Brainfuck Based;pendiente_validacion
+BF-0233;233;Brainfact;BF-EXT;BF-EXT;BF-EXT;233.- Brainfact;Brainfact.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0233.json;Brainfuck Based;pendiente_validacion
+BF-0234;234;Brainfault;BF-EXT;BF-EXT;BF-EXT;234.- Brainfault;Brainfault.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0234.json;Brainfuck Based;pendiente_validacion
+BF-0235;235;BrainfisHQ9+;BF-EXT;BF-EXT;BF-EXT;235.- BrainfisHQ9+;BrainfisHQ9+.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0235.json;Brainfuck Based;pendiente_validacion
+BF-0236;236;Brainflick;BF-EXT;BF-EXT;BF-EXT;236.- Brainflick;Brainflick.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0236.json;Brainfuck Based;pendiente_validacion
+BF-0237;237;BrainFlow;BF-EXT;BF-EXT;BF-EXT;237.- BrainFlow;BrainFlow.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0237.json;Brainfuck Based;pendiente_validacion
+BF-0238;238;BrainFn;BF-EXT;BF-EXT;BF-EXT;238.- BrainFn;BrainFn.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0238.json;Brainfuck Based;pendiente_validacion
+BF-0239;239;BrainFNORD;BF-DECODE;BF-DECODE;BF-DECODE;239.- BrainFNORD;BrainFNORD.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0239.json;Brainfuck Based;pendiente_validacion
+BF-0240;240;Brainfoop;BF-EXT;BF-EXT;BF-EXT;240.- Brainfoop;Brainfoop.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0240.json;Brainfuck Based;pendiente_validacion
+BF-0241;241;Brainforever;BF-EXT;BF-EXT;BF-EXT;241.- Brainforever;Brainforever.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0241.json;Brainfuck Based;pendiente_validacion
+BF-0242;242;BrainForth;BF-EXT;BF-EXT;BF-EXT;242.- BrainForth;BrainForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0242.json;Brainfuck Based;pendiente_validacion
+BF-0243;243;BrainFreeze;BF-EXT;BF-EXT;BF-EXT;243.- BrainFreeze;BrainFreeze.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0243.json;Brainfuck Based;pendiente_validacion
+BF-0244;244;Brainfry;BF-EXT;BF-EXT;BF-EXT;244.- Brainfry;Brainfry.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0244.json;Brainfuck Based;pendiente_validacion
+BF-0245;245;Brainfuck 2.0;BF-EXT;BF-EXT;BF-EXT;245.- Brainfuck 2.0;Brainfuck 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0245.json;Brainfuck Based;pendiente_validacion
+BF-0246;246;Brainfuck 2D;BF-EXT;BF-EXT;BF-EXT;246.- Brainfuck 2D;Brainfuck 2D.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0246.json;Brainfuck Based;pendiente_validacion
+BF-0247;247;Brainfuck Assembly Language;BF-EXT;BF-EXT;BF-EXT;247.- Brainfuck Assembly Language;Brainfuck Assembly Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0247.json;Brainfuck Based;pendiente_validacion
+BF-0248;248;Brainfuck But With Buffer;BF-EXT;BF-EXT;BF-EXT;248.- Brainfuck But With Buffer;Brainfuck But With Buffer.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0248.json;Brainfuck Based;pendiente_validacion
+BF-0249;249;Brainfuck but you get to jump back to first;BF-EXT;BF-EXT;BF-EXT;249.- Brainfuck but you get to jump back to first;Brainfuck but you get to jump back to first.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0249.json;Brainfuck Based;pendiente_validacion
+BF-0250;250;Brainfuck basic edition;BF-EXT;BF-EXT;BF-EXT;250.- Brainfuck basic edition;Brainfuck basic edition.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0250.json;Brainfuck Based;pendiente_validacion
+BF-0251;251;Brainfuck extended;BF-EXT;BF-EXT;BF-EXT;251.- Brainfuck extended;Brainfuck extended.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0251.json;Brainfuck Based;pendiente_validacion
+BF-0252;252;Brainfuck for humans;BF-EXT;BF-EXT;BF-EXT;252.- Brainfuck for humans;Brainfuck for humans.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0252.json;Brainfuck Based;pendiente_validacion
+BF-0253;253;Brainfuck is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.;BF-DECODE;BF-DECODE;BF-DECODE;253.- Brainfuck is not recognized as the name of a cmd - BF-0253;Brainfuck is not recognized as the name of a cmd - BF-0253.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0253.json;Brainfuck Based;pendiente_validacion
+BF-0254;254;Brainfuck Markup Language;BF-EXT;BF-EXT;BF-EXT;254.- Brainfuck Markup Language;Brainfuck Markup Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0254.json;Brainfuck Based;pendiente_validacion
+BF-0255;255;Brainfuck with three input and three output;BF-EXT;BF-EXT;BF-EXT;255.- Brainfuck with three input and three output;Brainfuck with three input and three output.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0255.json;Brainfuck Based;pendiente_validacion
+BF-0256;256;Brainfuck$;BF-EXT;BF-EXT;BF-EXT;256.- Brainfuck$;Brainfuck$.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0256.json;Brainfuck Based;pendiente_validacion
+BF-0257;257;Brainfuck(B,R,A,I,N,F,U,C,K);BF-DECODE;BF-DECODE;BF-DECODE;257.- Brainfuck(B,R,A,I,N,F,U,C,K);Brainfuck(B,R,A,I,N,F,U,C,K).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0257.json;Brainfuck Based;pendiente_validacion
+BF-0258;258;BrainFuck+;BF-EXT;BF-EXT;BF-EXT;258.- BrainFuck+;BrainFuck+.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0258.json;Brainfuck Based;pendiente_validacion
+BF-0259;259;Brainfuck++++++++++++++++++++;BF-EXT;BF-EXT;BF-EXT;259.- Brainfuck++++++++++++++++++++;Brainfuck++++++++++++++++++++.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0259.json;Brainfuck Based;pendiente_validacion
+BF-0260;260;Brainfuck+10;BF-EXT;BF-EXT;BF-EXT;260.- Brainfuck+10;Brainfuck+10.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0260.json;Brainfuck Based;pendiente_validacion
+BF-0261;261;Brainfuck+2;BF-EXT;BF-EXT;BF-EXT;261.- Brainfuck+2;Brainfuck+2.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0261.json;Brainfuck Based;pendiente_validacion
+BF-0262;262;Brainfuck+3;BF-EXT;BF-EXT;BF-EXT;262.- Brainfuck+3;Brainfuck+3.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0262.json;Brainfuck Based;pendiente_validacion
+BF-0263;263;Brainfuck--;BF-EXT;BF-EXT;BF-EXT;263.- Brainfuck--;Brainfuck--.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0263.json;Brainfuck Based;pendiente_validacion
+BF-0264;264;Brainfuck---;BF-EXT;BF-EXT;BF-EXT;264.- Brainfuck---;Brainfuck---.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0264.json;Brainfuck Based;pendiente_validacion
+BF-0265;265;Brainfuck-ng;BF-EXT;BF-EXT;BF-EXT;265.- Brainfuck-ng;Brainfuck-ng.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0265.json;Brainfuck Based;pendiente_validacion
+BF-0266;266;Brainfuck/w/index.php?title=Talk:Brainfuck/index.php;BF-EXT;BF-EXT;BF-EXT;266.- Brainfuck-w-index.php-title=Talk-Brainfuck-index.php;Brainfuck-w-index.php-title=Talk-Brainfuck-index.php.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0266.json;Brainfuck Based;pendiente_validacion
+BF-0267;267;Brainfuck2;BF-EXT;BF-EXT;BF-EXT;267.- Brainfuck2;Brainfuck2.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0267.json;Brainfuck Based;pendiente_validacion
+BF-0268;268;Brainfuck: Free Version;BF-EXT;BF-EXT;BF-EXT;268.- Brainfuck- Free Version;Brainfuck- Free Version.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0268.json;Brainfuck Based;pendiente_validacion
+BF-0269;269;Brainfucker v1.1;BF-EXT;BF-EXT;BF-EXT;269.- Brainfucker v1.1;Brainfucker v1.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0269.json;Brainfuck Based;pendiente_validacion
+BF-0270;270;Brainfuckest;BF-EXT;BF-EXT;BF-EXT;270.- Brainfuckest;Brainfuckest.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0270.json;Brainfuck Based;pendiente_validacion
+BF-0271;271;BrainFuckFart;BF-EXT;BF-EXT;BF-EXT;271.- BrainFuckFart;BrainFuckFart.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0271.json;Brainfuck Based;pendiente_validacion
+BF-0272;272;Brainfucking;BF-EXT;BF-EXT;BF-EXT;272.- Brainfucking;Brainfucking.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0272.json;Brainfuck Based;pendiente_validacion
+BF-0273;273;BrainFuckmore;BF-EXT;BF-EXT;BF-EXT;273.- BrainFuckmore;BrainFuckmore.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0273.json;Brainfuck Based;pendiente_validacion
+BF-0274;274;BrainfuckX;BF-EXT;BF-EXT;BF-EXT;274.- BrainfuckX;BrainfuckX.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0274.json;Brainfuck Based;pendiente_validacion
+BF-0275;275;Brainfuck^;BF-EXT;BF-EXT;BF-EXT;275.- Brainfuck^;Brainfuck^.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0275.json;Brainfuck Based;pendiente_validacion
+BF-0276;276;Brainfuck⁂;BF-EXT;BF-EXT;BF-EXT;276.- Brainfuck⁂;Brainfuck⁂.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0276.json;Brainfuck Based;pendiente_validacion
+BF-0277;277;Brainfudge;BF-DECODE;BF-DECODE;BF-DECODE;277.- Brainfudge;Brainfudge.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0277.json;Brainfuck Based;pendiente_validacion
+BF-0278;278;Brainfun;BF-EXT;BF-EXT;BF-EXT;278.- Brainfun;Brainfun.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0278.json;Brainfuck Based;pendiente_validacion
+BF-0279;279;Brainfunk;BF-EXT;BF-EXT;BF-EXT;279.- Brainfunk;Brainfunk.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0279.json;Brainfuck Based;pendiente_validacion
+BF-0280;280;Brainfusck;BF-EXT;BF-EXT;BF-EXT;280.- Brainfusck;Brainfusck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0280.json;Brainfuck Based;pendiente_validacion
+BF-0281;281;BrainfXX;BF-EXT;BF-EXT;BF-EXT;281.- BrainfXX;BrainfXX.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0281.json;Brainfuck Based;pendiente_validacion
+BF-0282;282;Brainf̶u̶c̶k̶;BF-EXT;BF-EXT;BF-EXT;282.- Brainf̶u̶c̶k̶;Brainf̶u̶c̶k̶.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0282.json;Brainfuck Based;pendiente_validacion
+BF-0283;283;Braingrate;BF-EXT;BF-EXT;BF-EXT;283.- Braingrate;Braingrate.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0283.json;Brainfuck Based;pendiente_validacion
+BF-0284;284;BrainGuck;BF-EXT;BF-EXT;BF-EXT;284.- BrainGuck;BrainGuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0284.json;Brainfuck Based;pendiente_validacion
+BF-0285;285;BrainHalt;BF-EXT;BF-EXT;BF-EXT;285.- BrainHalt;BrainHalt.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0285.json;Brainfuck Based;pendiente_validacion
+BF-0286;286;Brainhash;BF-EXT;BF-EXT;BF-EXT;286.- Brainhash;Brainhash.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0286.json;Brainfuck Based;pendiente_validacion
+BF-0287;287;Brainhook;BF-EXT;BF-EXT;BF-EXT;287.- Brainhook;Brainhook.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0287.json;Brainfuck Based;pendiente_validacion
+BF-0288;288;Brainhooking;BF-EXT;BF-EXT;BF-EXT;288.- Brainhooking;Brainhooking.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0288.json;Brainfuck Based;pendiente_validacion
+BF-0289;289;Brainhype;BF-EXT;BF-EXT;BF-EXT;289.- Brainhype;Brainhype.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0289.json;Brainfuck Based;pendiente_validacion
+BF-0290;290;BrainIf;BF-EXT;BF-EXT;BF-EXT;290.- BrainIf;BrainIf.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0290.json;Brainfuck Based;pendiente_validacion
+BF-0291;291;BrainInt;BF-EXT;BF-EXT;BF-EXT;291.- BrainInt;BrainInt.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0291.json;Brainfuck Based;pendiente_validacion
+BF-0292;292;BrainJuice;BF-EXT;BF-EXT;BF-EXT;292.- BrainJuice;BrainJuice.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0292.json;Brainfuck Based;pendiente_validacion
+BF-0293;293;Brainknot;BF-EXT;BF-EXT;BF-EXT;293.- Brainknot;Brainknot.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0293.json;Brainfuck Based;pendiente_validacion
+BF-0294;294;Brainless;BF-EXT;BF-EXT;BF-EXT;294.- Brainless;Brainless.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0294.json;Brainfuck Based;pendiente_validacion
+BF-0295;295;Brainlessfuck;BF-EXT;BF-EXT;BF-EXT;295.- Brainlessfuck;Brainlessfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0295.json;Brainfuck Based;pendiente_validacion
+BF-0296;296;Brainmaker;BF-EXT;BF-EXT;BF-EXT;296.- Brainmaker;Brainmaker.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0296.json;Brainfuck Based;pendiente_validacion
+BF-0297;297;Brainmaze;BF-EXT;BF-EXT;BF-EXT;297.- Brainmaze;Brainmaze.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0297.json;Brainfuck Based;pendiente_validacion
+BF-0298;298;Brainmulti;BF-EXT;BF-EXT;BF-EXT;298.- Brainmulti;Brainmulti.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0298.json;Brainfuck Based;pendiente_validacion
+BF-0299;299;BrainPi;BF-DECODE;BF-DECODE;BF-DECODE;299.- BrainPi;BrainPi.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0299.json;Brainfuck Based;pendiente_validacion
+BF-0300;300;Brainpocalypse;BF-EXT;BF-EXT;BF-EXT;300.- Brainpocalypse;Brainpocalypse.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0300.json;Brainfuck Based;pendiente_validacion
+BF-0301;301;BrainQuantum;BF-EXT;BF-EXT;BF-EXT;301.- BrainQuantum;BrainQuantum.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0301.json;Brainfuck Based;pendiente_validacion
+BF-0302;302;Brains;BF-EXT;BF-EXT;BF-EXT;302.- Brains;Brains.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0302.json;Brainfuck Based;pendiente_validacion
+BF-0303;303;Brainscrambler;BF-EXT;BF-EXT;BF-EXT;303.- Brainscrambler;Brainscrambler.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0303.json;Brainfuck Based;pendiente_validacion
+BF-0304;304;Brainshit;BF-EXT;BF-EXT;BF-EXT;304.- Brainshit;Brainshit.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0304.json;Brainfuck Based;pendiente_validacion
+BF-0305;305;Brainspin;BF-EXT;BF-EXT;BF-EXT;305.- Brainspin;Brainspin.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0305.json;Brainfuck Based;pendiente_validacion
+BF-0306;306;BrainSplited;BF-DECODE;BF-DECODE;BF-DECODE;306.- BrainSplited;BrainSplited.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0306.json;Brainfuck Based;pendiente_validacion
+BF-0307;307;BrainSwitch;BF-EXT;BF-EXT;BF-EXT;307.- BrainSwitch;BrainSwitch.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0307.json;Brainfuck Based;pendiente_validacion
+BF-0308;308;Brainsymbol;BF-DECODE;BF-DECODE;BF-DECODE;308.- Brainsymbol;Brainsymbol.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0308.json;Brainfuck Based;pendiente_validacion
+BF-0309;309;Brainterpart;BF-DECODE;BF-DECODE;BF-DECODE;309.- Brainterpart;Brainterpart.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0309.json;Brainfuck Based;pendiente_validacion
+BF-0310;310;Braintrust;BF-EXT;BF-EXT;BF-EXT;310.- Braintrust;Braintrust.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0310.json;Brainfuck Based;pendiente_validacion
+BF-0311;311;Braintuck;BF-EXT;BF-EXT;BF-EXT;311.- Braintuck;Braintuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0311.json;Brainfuck Based;pendiente_validacion
+BF-0312;312;Brainturn;BF-EXT;BF-EXT;BF-EXT;312.- Brainturn;Brainturn.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0312.json;Brainfuck Based;pendiente_validacion
+BF-0313;313;Brainwang;BF-EXT;BF-EXT;BF-EXT;313.- Brainwang;Brainwang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0313.json;Brainfuck Based;pendiente_validacion
+BF-0314;314;Brainwhirl;BF-EXT;BF-EXT;BF-EXT;314.- Brainwhirl;Brainwhirl.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0314.json;Brainfuck Based;pendiente_validacion
+BF-0315;315;BrainXXXXXXXXXXx;BF-EXT;BF-EXT;BF-EXT;315.- BrainXXXXXXXXXXx;BrainXXXXXXXXXXx.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0315.json;Brainfuck Based;pendiente_validacion
+BF-0316;316;Brainyay;BF-EXT;BF-EXT;BF-EXT;316.- Brainyay;Brainyay.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0316.json;Brainfuck Based;pendiente_validacion
+BF-0317;317;Brain思密达;BF-DECODE;BF-DECODE;BF-DECODE;317.- Brain思密达;Brain思密达.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0317.json;Brainfuck Based;pendiente_validacion
+BF-0318;318;Braisnack;BF-EXT;BF-EXT;BF-EXT;318.- Braisnack;Braisnack.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0318.json;Brainfuck Based;pendiente_validacion
+BF-0319;319;Braktif;BF-EXT;BF-EXT;BF-EXT;319.- Braktif;Braktif.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0319.json;Brainfuck Based;pendiente_validacion
+BF-0320;320;Branjunk;BF-EXT;BF-EXT;BF-EXT;320.- Branjunk;Branjunk.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0320.json;Brainfuck Based;pendiente_validacion
+BF-0321;321;BraXYZZYuck;BF-EXT;BF-EXT;BF-EXT;321.- BraXYZZYuck;BraXYZZYuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0321.json;Brainfuck Based;pendiente_validacion
+BF-0322;322;Bra㏌fuck;BF-DECODE;BF-DECODE;BF-DECODE;322.- Bra㏌fuck;Bra㏌fuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0322.json;Brainfuck Based;pendiente_validacion
+BF-0323;323;Brian & Chuck;BF-EXT;BF-EXT;BF-EXT;323.- Brian & Chuck;Brian & Chuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0323.json;Brainfuck Based;pendiente_validacion
+BF-0324;324;Brianfuck;BF-EXT;BF-EXT;BF-EXT;324.- Brianfuck;Brianfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0324.json;Brainfuck Based;pendiente_validacion
+BF-0325;325;Broken Gdy Brainfuck;BF-EXT;BF-EXT;BF-EXT;325.- Broken Gdy Brainfuck;Broken Gdy Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0325.json;Brainfuck Based;pendiente_validacion
+BF-0326;326;Bruh@;BF-EXT;BF-EXT;BF-EXT;326.- Bruh@;Bruh@.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0326.json;Brainfuck Based;pendiente_validacion
+BF-0327;327;Brutefock;BF-EXT;BF-EXT;BF-EXT;327.- Brutefock;Brutefock.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0327.json;Brainfuck Based;pendiente_validacion
+BF-0328;328;Brаinfuck;BF-EXT;BF-EXT;BF-EXT;328.- Brаinfuck;Brаinfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0328.json;Brainfuck Based;pendiente_validacion
+BF-0329;329;Btjzxgquartfrqifjlv;BF-DECODE;BF-DECODE;BF-DECODE;329.- Btjzxgquartfrqifjlv;Btjzxgquartfrqifjlv.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0329.json;Brainfuck Based;pendiente_validacion
+BF-0330;330;Bub;BF-EXT;BF-EXT;BF-EXT;330.- Bub;Bub.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0330.json;Brainfuck Based;pendiente_validacion
+BF-0331;331;BubbleSort言語;BF-EXT;BF-EXT;BF-EXT;331.- BubbleSort言語;BubbleSort言語.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0331.json;Brainfuck Based;pendiente_validacion
+BF-0332;332;BurainfisHow to learn this langQ9+ with functions;BF-EXT;BF-EXT;BF-EXT;332.- BurainfisHow to learn this langQ9+ with functions;BurainfisHow to learn this langQ9+ with functions.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0332.json;Brainfuck Based;pendiente_validacion
+BF-0333;333;BurgerFlipper;BF-EXT;BF-EXT;BF-EXT;333.- BurgerFlipper;BurgerFlipper.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0333.json;Brainfuck Based;pendiente_validacion
+BF-0334;334;Burro;BF-EXT;BF-EXT;BF-EXT;334.- Burro;Burro.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0334.json;Brainfuck Based;pendiente_validacion
+BF-0335;335;BytFuck;BF-EXT;BF-EXT;BF-EXT;335.- BytFuck;BytFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0335.json;Brainfuck Based;pendiente_validacion
+BF-0336;336;B̶r̶a̶i̶n̶fuck;BF-EXT;BF-EXT;BF-EXT;336.- B̶r̶a̶i̶n̶fuck;B̶r̶a̶i̶n̶fuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0336.json;Brainfuck Based;pendiente_validacion
+BF-0337;337;Cane Code;BF-EXT;BF-EXT;BF-EXT;337.- Cane Code;Cane Code.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0337.json;Brainfuck Based;pendiente_validacion
+BF-0338;338;Casino;BF-EXT;BF-EXT;BF-EXT;338.- Casino;Casino.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0338.json;Brainfuck Based;pendiente_validacion
+BF-0339;339;Categorial;BF-EXT;BF-EXT;BF-EXT;339.- Categorial;Categorial.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0339.json;Brainfuck Based;pendiente_validacion
+BF-0340;340;Cats;BF-EXT;BF-EXT;BF-EXT;340.- Cats;Cats.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0340.json;Brainfuck Based;pendiente_validacion
+BF-0341;341;CFuck;BF-EXT;BF-EXT;BF-EXT;341.- CFuck;CFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0341.json;Brainfuck Based;pendiente_validacion
+BF-0342;342;ChaitinFuck;BF-EXT;BF-EXT;BF-EXT;342.- ChaitinFuck;ChaitinFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0342.json;Brainfuck Based;pendiente_validacion
+BF-0343;343;ChangeFuck;BF-EXT;BF-EXT;BF-EXT;343.- ChangeFuck;ChangeFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0343.json;Brainfuck Based;pendiente_validacion
+BF-0344;344;Chatlog;BF-DECODE;BF-DECODE;BF-DECODE;344.- Chatlog;Chatlog.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0344.json;Brainfuck Based;pendiente_validacion
+BF-0345;345;Cheat;BF-EXT;BF-EXT;BF-EXT;345.- Cheat;Cheat.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0345.json;Brainfuck Based;pendiente_validacion
+BF-0346;346;Chespirito;BF-EXT;BF-EXT;BF-EXT;346.- Chespirito;Chespirito.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0346.json;Brainfuck Based;pendiente_validacion
+BF-0347;347;Chicken you too beautiful;BF-DECODE;BF-DECODE;BF-DECODE;347.- Chicken you too beautiful;Chicken you too beautiful.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0347.json;Brainfuck Based;pendiente_validacion
+BF-0348;348;Child;BF-EXT;BF-EXT;BF-EXT;348.- Child;Child.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0348.json;Brainfuck Based;pendiente_validacion
+BF-0349;349;Chinese;BF-EXT;BF-EXT;BF-EXT;349.- Chinese;Chinese.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0349.json;Brainfuck Based;pendiente_validacion
+BF-0350;350;Chordfuck;BF-DECODE;BF-DECODE;BF-DECODE;350.- Chordfuck;Chordfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0350.json;Brainfuck Based;pendiente_validacion
+BF-0351;351;Chronofuck;BF-EXT;BF-EXT;BF-EXT;351.- Chronofuck;Chronofuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0351.json;Brainfuck Based;pendiente_validacion
+BF-0352;352;CIOL;BF-EXT;BF-EXT;BF-EXT;352.- CIOL;CIOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0352.json;Brainfuck Based;pendiente_validacion
+BF-0353;353;CLAG;BF-EXT;BF-EXT;BF-EXT;353.- CLAG;CLAG.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0353.json;Brainfuck Based;pendiente_validacion
+BF-0354;354;ClearBF;BF-EXT;BF-EXT;BF-EXT;354.- ClearBF;ClearBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0354.json;Brainfuck Based;pendiente_validacion
+BF-0355;355;CLEB;BF-EXT;BF-EXT;BF-EXT;355.- CLEB;CLEB.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0355.json;Brainfuck Based;pendiente_validacion
+BF-0356;356;CodeFuck;BF-EXT;BF-EXT;BF-EXT;356.- CodeFuck;CodeFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0356.json;Brainfuck Based;pendiente_validacion
+BF-0357;357;Collabi;BF-EXT;BF-EXT;BF-EXT;357.- Collabi;Collabi.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0357.json;Brainfuck Based;pendiente_validacion
+BF-0358;358;Collern;BF-EXT;BF-EXT;BF-EXT;358.- Collern;Collern.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0358.json;Brainfuck Based;pendiente_validacion
+BF-0359;359;Colonoscopy;BF-DECODE;BF-DECODE;BF-DECODE;359.- Colonoscopy;Colonoscopy.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0359.json;Brainfuck Based;pendiente_validacion
+BF-0360;360;Commitlang;BF-EXT;BF-EXT;BF-EXT;360.- Commitlang;Commitlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0360.json;Brainfuck Based;pendiente_validacion
+BF-0361;361;CompressedBF;BF-EXT;BF-EXT;BF-EXT;361.- CompressedBF;CompressedBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0361.json;Brainfuck Based;pendiente_validacion
+BF-0362;362;CompressedFuck;BF-DECODE;BF-DECODE;BF-DECODE;362.- CompressedFuck;CompressedFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0362.json;Brainfuck Based;pendiente_validacion
+BF-0363;363;Conditional Bee;BF-EXT;BF-EXT;BF-EXT;363.- Conditional Bee;Conditional Bee.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0363.json;Brainfuck Based;pendiente_validacion
+BF-0364;364;Conditional brainfuck;BF-EXT;BF-EXT;BF-EXT;364.- Conditional brainfuck;Conditional brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0364.json;Brainfuck Based;pendiente_validacion
+BF-0365;365;Consequential;BF-EXT;BF-EXT;BF-EXT;365.- Consequential;Consequential.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0365.json;Brainfuck Based;pendiente_validacion
+BF-0366;366;Cork;BF-EXT;BF-EXT;BF-EXT;366.- Cork;Cork.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0366.json;Brainfuck Based;pendiente_validacion
+BF-0367;367;CQfuck;BF-EXT;BF-EXT;BF-EXT;367.- CQfuck;CQfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0367.json;Brainfuck Based;pendiente_validacion
+BF-0368;368;Crabrave;BF-DECODE;BF-DECODE;BF-DECODE;368.- Crabrave;Crabrave.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0368.json;Brainfuck Based;pendiente_validacion
+BF-0369;369;Cratefuck;BF-EXT;BF-EXT;BF-EXT;369.- Cratefuck;Cratefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0369.json;Brainfuck Based;pendiente_validacion
+BF-0370;370;CubeCode;BF-EXT;BF-EXT;BF-EXT;370.- CubeCode;CubeCode.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0370.json;Brainfuck Based;pendiente_validacion
+BF-0371;371;Cupid;BF-EXT;BF-EXT;BF-EXT;371.- Cupid;Cupid.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0371.json;Brainfuck Based;pendiente_validacion
+BF-0372;372;CXESO;BF-EXT;BF-EXT;BF-EXT;372.- CXESO;CXESO.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0372.json;Brainfuck Based;pendiente_validacion
+BF-0373;373;Cyclohexane;BF-EXT;BF-EXT;BF-EXT;373.- Cyclohexane;Cyclohexane.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0373.json;Brainfuck Based;pendiente_validacion
+BF-0374;374;D;BF-EXT;BF-EXT;BF-EXT;374.- D;D.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0374.json;Brainfuck Based;pendiente_validacion
+BF-0375;375;D1ffe7e45e;BF-EXT;BF-EXT;BF-EXT;375.- D1ffe7e45e;D1ffe7e45e.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0375.json;Brainfuck Based;pendiente_validacion
+BF-0376;376;DDR;BF-EXT;BF-EXT;BF-EXT;376.- DDR;DDR.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0376.json;Brainfuck Based;pendiente_validacion
+BF-0377;377;De67: I shitted on a telephone post in Pyongyang and almost got arrested for public indecency and vandalism (i-in m-minecwaft nya~ :3);BF-EXT;BF-EXT;BF-EXT;377.- De67- I shitted on a telephone post in Pyongyang - BF-0377;De67- I shitted on a telephone post in Pyongyang - BF-0377.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0377.json;Brainfuck Based;pendiente_validacion
+BF-0378;378;Deadfuck;BF-DECODE;BF-DECODE;BF-DECODE;378.- Deadfuck;Deadfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0378.json;Brainfuck Based;pendiente_validacion
+BF-0379;379;DefLang;BF-EXT;BF-EXT;BF-EXT;379.- DefLang;DefLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0379.json;Brainfuck Based;pendiente_validacion
+BF-0380;380;Degration;BF-EXT;BF-EXT;BF-EXT;380.- Degration;Degration.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0380.json;Brainfuck Based;pendiente_validacion
+BF-0381;381;Delvs;BF-EXT;BF-EXT;BF-EXT;381.- Delvs;Delvs.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0381.json;Brainfuck Based;pendiente_validacion
+BF-0382;382;Derpcode;BF-EXT;BF-EXT;BF-EXT;382.- Derpcode;Derpcode.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0382.json;Brainfuck Based;pendiente_validacion
+BF-0383;383;Derpodce;BF-EXT;BF-EXT;BF-EXT;383.- Derpodce;Derpodce.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0383.json;Brainfuck Based;pendiente_validacion
+BF-0384;384;Developers;BF-EXT;BF-EXT;BF-EXT;384.- Developers;Developers.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0384.json;Brainfuck Based;pendiente_validacion
+BF-0385;385;Dimensifuck;BF-EXT;BF-EXT;BF-EXT;385.- Dimensifuck;Dimensifuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0385.json;Brainfuck Based;pendiente_validacion
+BF-0386;386;Dimensions;BF-EXT;BF-EXT;BF-EXT;386.- Dimensions;Dimensions.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0386.json;Brainfuck Based;pendiente_validacion
+BF-0387;387;Dionysus;BF-EXT;BF-EXT;BF-EXT;387.- Dionysus;Dionysus.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0387.json;Brainfuck Based;pendiente_validacion
+BF-0388;388;DirectBrainFUCK;BF-EXT;BF-EXT;BF-EXT;388.- DirectBrainFUCK;DirectBrainFUCK.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0388.json;Brainfuck Based;pendiente_validacion
+BF-0389;389;DisFuck;BF-EXT;BF-EXT;BF-EXT;389.- DisFuck;DisFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0389.json;Brainfuck Based;pendiente_validacion
+BF-0390;390;DNA-Sharp;BF-EXT;BF-EXT;BF-EXT;390.- DNA-Sharp;DNA-Sharp.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0390.json;Brainfuck Based;pendiente_validacion
+BF-0391;391;Dotfuck;BF-DECODE;BF-DECODE;BF-DECODE;391.- Dotfuck;Dotfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0391.json;Brainfuck Based;pendiente_validacion
+BF-0392;392;DoWhileFuck;BF-EXT;BF-EXT;BF-EXT;392.- DoWhileFuck;DoWhileFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0392.json;Brainfuck Based;pendiente_validacion
+BF-0393;393;Drainfuck;BF-EXT;BF-EXT;BF-EXT;393.- Drainfuck;Drainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0393.json;Brainfuck Based;pendiente_validacion
+BF-0394;394;DubDubMachine;BF-EXT;BF-EXT;BF-EXT;394.- DubDubMachine;DubDubMachine.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0394.json;Brainfuck Based;pendiente_validacion
+BF-0395;395;Duckwise Northward;BF-EXT;BF-EXT;BF-EXT;395.- Duckwise Northward;Duckwise Northward.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0395.json;Brainfuck Based;pendiente_validacion
+BF-0396;396;Dumb self-modifying language;BF-EXT;BF-EXT;BF-EXT;396.- Dumb self-modifying language;Dumb self-modifying language.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0396.json;Brainfuck Based;pendiente_validacion
+BF-0397;397;Dumbf*ck;BF-EXT;BF-EXT;BF-EXT;397.- Dumbf-ck;Dumbf-ck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0397.json;Brainfuck Based;pendiente_validacion
+BF-0398;398;Duocentehexaquinquagesimal;BF-DECODE;BF-DECODE;BF-DECODE;398.- Duocentehexaquinquagesimal;Duocentehexaquinquagesimal.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0398.json;Brainfuck Based;pendiente_validacion
+BF-0399;399;Earfuck;BF-EXT;BF-EXT;BF-EXT;399.- Earfuck;Earfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0399.json;Brainfuck Based;pendiente_validacion
+BF-0400;400;Easy;BF-EXT;BF-EXT;BF-EXT;400.- Easy;Easy.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0400.json;Brainfuck Based;pendiente_validacion
+BF-0401;401;Easyfuck;BF-EXT;BF-EXT;BF-EXT;401.- Easyfuck;Easyfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0401.json;Brainfuck Based;pendiente_validacion
+BF-0402;402;EchoLang (None1);BF-EXT;BF-EXT;BF-EXT;402.- EchoLang (None1);EchoLang (None1).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0402.json;Brainfuck Based;pendiente_validacion
+BF-0403;403;Ecliptica;BF-EXT;BF-EXT;BF-EXT;403.- Ecliptica;Ecliptica.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0403.json;Brainfuck Based;pendiente_validacion
+BF-0404;404;Edge;BF-EXT;BF-EXT;BF-EXT;404.- Edge;Edge.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0404.json;Brainfuck Based;pendiente_validacion
+BF-0405;405;EE;BF-EXT;BF-EXT;BF-EXT;405.- EE;EE.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0405.json;Brainfuck Based;pendiente_validacion
+BF-0406;406;Eitherf*ck;BF-EXT;BF-EXT;BF-EXT;406.- Eitherf-ck;Eitherf-ck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0406.json;Brainfuck Based;pendiente_validacion
+BF-0407;407;Ekativ;BF-EXT;BF-EXT;BF-EXT;407.- Ekativ;Ekativ.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0407.json;Brainfuck Based;pendiente_validacion
+BF-0408;408;Electric BitFunk;BF-EXT;BF-EXT;BF-EXT;408.- Electric BitFunk;Electric BitFunk.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0408.json;Brainfuck Based;pendiente_validacion
+BF-0409;409;Emoticode;BF-EXT;BF-EXT;BF-EXT;409.- Emoticode;Emoticode.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0409.json;Brainfuck Based;pendiente_validacion
+BF-0410;410;EmptyFuck;BF-EXT;BF-EXT;BF-EXT;410.- EmptyFuck;EmptyFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0410.json;Brainfuck Based;pendiente_validacion
+BF-0411;411;EncryptedFuck;BF-DECODE;BF-DECODE;BF-DECODE;411.- EncryptedFuck;EncryptedFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0411.json;Brainfuck Based;pendiente_validacion
+BF-0412;412;EncryptFuck;BF-EXT;BF-EXT;BF-EXT;412.- EncryptFuck;EncryptFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0412.json;Brainfuck Based;pendiente_validacion
+BF-0413;413;Endfield;BF-EXT;BF-EXT;BF-EXT;413.- Endfield;Endfield.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0413.json;Brainfuck Based;pendiente_validacion
+BF-0414;414;Envy;BF-EXT;BF-EXT;BF-EXT;414.- Envy;Envy.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0414.json;Brainfuck Based;pendiente_validacion
+BF-0415;415;ErrorFuck;BF-EXT;BF-EXT;BF-EXT;415.- ErrorFuck;ErrorFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0415.json;Brainfuck Based;pendiente_validacion
+BF-0416;416;Esofuck;BF-EXT;BF-EXT;BF-EXT;416.- Esofuck;Esofuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0416.json;Brainfuck Based;pendiente_validacion
+BF-0417;417;Esowar;BF-EXT;BF-EXT;BF-EXT;417.- Esowar;Esowar.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0417.json;Brainfuck Based;pendiente_validacion
+BF-0418;418;Etcha;BF-EXT;BF-EXT;BF-EXT;418.- Etcha;Etcha.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0418.json;Brainfuck Based;pendiente_validacion
+BF-0419;419;ExampleFuck;BF-DECODE;BF-DECODE;BF-DECODE;419.- ExampleFuck;ExampleFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0419.json;Brainfuck Based;pendiente_validacion
+BF-0420;420;Expandable Quantum Brainfuck;BF-EXT;BF-EXT;BF-EXT;420.- Expandable Quantum Brainfuck;Expandable Quantum Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0420.json;Brainfuck Based;pendiente_validacion
+BF-0421;421;Expensive;BF-EXT;BF-EXT;BF-EXT;421.- Expensive;Expensive.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0421.json;Brainfuck Based;pendiente_validacion
+BF-0422;422;ExtendedFuck;BF-EXT;BF-EXT;BF-EXT;422.- ExtendedFuck;ExtendedFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0422.json;Brainfuck Based;pendiente_validacion
+BF-0423;423;Extrapalot;BF-EXT;BF-EXT;BF-EXT;423.- Extrapalot;Extrapalot.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0423.json;Brainfuck Based;pendiente_validacion
+BF-0424;424;Extrapolated brainfuck;BF-EXT;BF-EXT;BF-EXT;424.- Extrapolated brainfuck;Extrapolated brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0424.json;Brainfuck Based;pendiente_validacion
+BF-0425;425;Eyefuck;BF-EXT;BF-EXT;BF-EXT;425.- Eyefuck;Eyefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0425.json;Brainfuck Based;pendiente_validacion
+BF-0426;426;F (None1);BF-EXT;BF-EXT;BF-EXT;426.- F (None1);F (None1).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0426.json;Brainfuck Based;pendiente_validacion
+BF-0427;427;F! U! C! K! What do we appreciate!;BF-DECODE;BF-DECODE;BF-DECODE;427.- F! U! C! K! What do we appreciate!;F! U! C! K! What do we appreciate!.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0427.json;Brainfuck Based;pendiente_validacion
+BF-0428;428;F-PULSE;BF-EXT;BF-EXT;BF-EXT;428.- F-PULSE;F-PULSE.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0428.json;Brainfuck Based;pendiente_validacion
+BF-0429;429;FakeC;BF-DECODE;BF-DECODE;BF-DECODE;429.- FakeC;FakeC.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0429.json;Brainfuck Based;pendiente_validacion
+BF-0430;430;Farm;BF-EXT;BF-EXT;BF-EXT;430.- Farm;Farm.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0430.json;Brainfuck Based;pendiente_validacion
+BF-0431;431;FastBrain;BF-EXT;BF-EXT;BF-EXT;431.- FastBrain;FastBrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0431.json;Brainfuck Based;pendiente_validacion
+BF-0432;432;Fb;BF-EXT;BF-EXT;BF-EXT;432.- Fb;Fb.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0432.json;Brainfuck Based;pendiente_validacion
+BF-0433;433;FFS;BF-EXT;BF-EXT;BF-EXT;433.- FFS;FFS.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0433.json;Brainfuck Based;pendiente_validacion
+BF-0434;434;Fibofuck;BF-EXT;BF-EXT;BF-EXT;434.- Fibofuck;Fibofuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0434.json;Brainfuck Based;pendiente_validacion
+BF-0435;435;Finite State Brainfuck;BF-EXT;BF-EXT;BF-EXT;435.- Finite State Brainfuck;Finite State Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0435.json;Brainfuck Based;pendiente_validacion
+BF-0436;436;Finite-state mach... wait, WHAT!?;BF-EXT;BF-EXT;BF-EXT;436.- Finite-state mach... wait, WHAT!-;Finite-state mach... wait, WHAT!-.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0436.json;Brainfuck Based;pendiente_validacion
+BF-0437;437;Fishfuck;BF-EXT;BF-EXT;BF-EXT;437.- Fishfuck;Fishfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0437.json;Brainfuck Based;pendiente_validacion
+BF-0438;438;FJ;BF-DECODE;BF-DECODE;BF-DECODE;438.- FJ;FJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0438.json;Brainfuck Based;pendiente_validacion
+BF-0439;439;Flag;BF-EXT;BF-EXT;BF-EXT;439.- Flag;Flag.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0439.json;Brainfuck Based;pendiente_validacion
+BF-0440;440;Flatline;BF-EXT;BF-EXT;BF-EXT;440.- Flatline;Flatline.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0440.json;Brainfuck Based;pendiente_validacion
+BF-0441;441;Fm;BF-EXT;BF-EXT;BF-EXT;441.- Fm;Fm.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0441.json;Brainfuck Based;pendiente_validacion
+BF-0442;442;FoolFuck;BF-EXT;BF-EXT;BF-EXT;442.- FoolFuck;FoolFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0442.json;Brainfuck Based;pendiente_validacion
+BF-0443;443;Fortuna;BF-EXT;BF-EXT;BF-EXT;443.- Fortuna;Fortuna.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0443.json;Brainfuck Based;pendiente_validacion
+BF-0444;444;Fourfuck;BF-EXT;BF-EXT;BF-EXT;444.- Fourfuck;Fourfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0444.json;Brainfuck Based;pendiente_validacion
+BF-0445;445;FrainBuck--;BF-EXT;BF-EXT;BF-EXT;445.- FrainBuck--;FrainBuck--.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0445.json;Brainfuck Based;pendiente_validacion
+BF-0446;446;Free2Edit;BF-EXT;BF-EXT;BF-EXT;446.- Free2Edit;Free2Edit.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0446.json;Brainfuck Based;pendiente_validacion
+BF-0447;447;SpoilerFuck;BF-DECODE;BF-DECODE;BF-DECODE;447.- SpoilerFuck;SpoilerFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0447.json;Brainfuck Based;pendiente_validacion
+BF-0448;448;Fuck4;BF-EXT;BF-EXT;BF-EXT;448.- Fuck4;Fuck4.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0448.json;Brainfuck Based;pendiente_validacion
+BF-0449;449;Fuckbrain;BF-EXT;BF-EXT;BF-EXT;449.- Fuckbrain;Fuckbrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0449.json;Brainfuck Based;pendiente_validacion
+BF-0450;450;Fuckhard;BF-EXT;BF-EXT;BF-EXT;450.- Fuckhard;Fuckhard.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0450.json;Brainfuck Based;pendiente_validacion
+BF-0451;451;Fucking;BF-EXT;BF-EXT;BF-EXT;451.- Fucking;Fucking.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0451.json;Brainfuck Based;pendiente_validacion
+BF-0452;452;Fucking Assembly Geniusness;BF-EXT;BF-EXT;BF-EXT;452.- Fucking Assembly Geniusness;Fucking Assembly Geniusness.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0452.json;Brainfuck Based;pendiente_validacion
+BF-0453;453;FuckingMinsky;BF-EXT;BF-EXT;BF-EXT;453.- FuckingMinsky;FuckingMinsky.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0453.json;Brainfuck Based;pendiente_validacion
+BF-0454;454;Fuckscript;BF-EXT;BF-EXT;BF-EXT;454.- Fuckscript;Fuckscript.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0454.json;Brainfuck Based;pendiente_validacion
+BF-0455;455;FukYorBrane;BF-EXT;BF-EXT;BF-EXT;455.- FukYorBrane;FukYorBrane.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0455.json;Brainfuck Based;pendiente_validacion
+BF-0456;456;Fumber;BF-EXT;BF-EXT;BF-EXT;456.- Fumber;Fumber.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0456.json;Brainfuck Based;pendiente_validacion
+BF-0457;457;Fuzzy Brainfuck;BF-EXT;BF-EXT;BF-EXT;457.- Fuzzy Brainfuck;Fuzzy Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0457.json;Brainfuck Based;pendiente_validacion
+BF-0458;458;Gdy Brainfuck;BF-EXT;BF-EXT;BF-EXT;458.- Gdy Brainfuck;Gdy Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0458.json;Brainfuck Based;pendiente_validacion
+BF-0459;459;Gen Alpha Brainrot;BF-DECODE;BF-DECODE;BF-DECODE;459.- Gen Alpha Brainrot;Gen Alpha Brainrot.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0459.json;Brainfuck Based;pendiente_validacion
+BF-0460;460;GeoFuck;BF-EXT;BF-EXT;BF-EXT;460.- GeoFuck;GeoFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0460.json;Brainfuck Based;pendiente_validacion
+BF-0461;461;Geometryjunp;BF-EXT;BF-EXT;BF-EXT;461.- Geometryjunp;Geometryjunp.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0461.json;Brainfuck Based;pendiente_validacion
+BF-0462;462;GERMAN;BF-DECODE;BF-DECODE;BF-DECODE;462.- GERMAN;GERMAN.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0462.json;Brainfuck Based;pendiente_validacion
+BF-0463;463;GIMME CODE;BF-EXT;BF-EXT;BF-EXT;463.- GIMME CODE;GIMME CODE.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0463.json;Brainfuck Based;pendiente_validacion
+BF-0464;464;Glassman;BF-EXT;BF-EXT;BF-EXT;464.- Glassman;Glassman.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0464.json;Brainfuck Based;pendiente_validacion
+BF-0465;465;Goldfuck;BF-DECODE;BF-DECODE;BF-DECODE;465.- Goldfuck;Goldfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0465.json;Brainfuck Based;pendiente_validacion
+BF-0466;466;Golfuck;BF-EXT;BF-EXT;BF-EXT;466.- Golfuck;Golfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0466.json;Brainfuck Based;pendiente_validacion
+BF-0467;467;Golunar;BF-DECODE;BF-DECODE;BF-DECODE;467.- Golunar;Golunar.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0467.json;Brainfuck Based;pendiente_validacion
+BF-0468;468;GotoFuck;BF-EXT;BF-EXT;BF-EXT;468.- GotoFuck;GotoFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0468.json;Brainfuck Based;pendiente_validacion
+BF-0469;469;Graphical Brainfuck;BF-EXT;BF-EXT;BF-EXT;469.- Graphical Brainfuck;Graphical Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0469.json;Brainfuck Based;pendiente_validacion
+BF-0470;470;Greed;BF-EXT;BF-EXT;BF-EXT;470.- Greed;Greed.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0470.json;Brainfuck Based;pendiente_validacion
+BF-0471;471;GUI4BF;BF-EXT;BF-EXT;BF-EXT;471.- GUI4BF;GUI4BF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0471.json;Brainfuck Based;pendiente_validacion
+BF-0472;472;Gödelang;BF-EXT;BF-EXT;BF-EXT;472.- Gödelang;Gödelang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0472.json;Brainfuck Based;pendiente_validacion
+BF-0473;473;Halt halt halt;BF-EXT;BF-EXT;BF-EXT;473.- Halt halt halt;Halt halt halt.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0473.json;Brainfuck Based;pendiente_validacion
+BF-0474;474;Haltingfuck;BF-EXT;BF-EXT;BF-EXT;474.- Haltingfuck;Haltingfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0474.json;Brainfuck Based;pendiente_validacion
+BF-0475;475;Hanzifuck;BF-DECODE;BF-DECODE;BF-DECODE;475.- Hanzifuck;Hanzifuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0475.json;Brainfuck Based;pendiente_validacion
+BF-0476;476;Harder;BF-EXT;BF-EXT;BF-EXT;476.- Harder;Harder.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0476.json;Brainfuck Based;pendiente_validacion
+BF-0477;477;Hardfuck;BF-EXT;BF-EXT;BF-EXT;477.- Hardfuck;Hardfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0477.json;Brainfuck Based;pendiente_validacion
+BF-0478;478;Harmful Brainfuck;BF-EXT;BF-EXT;BF-EXT;478.- Harmful Brainfuck;Harmful Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0478.json;Brainfuck Based;pendiente_validacion
+BF-0479;479;Headache (brainfuck derivative);BF-EXT;BF-EXT;BF-EXT;479.- Headache (brainfuck derivative);Headache (brainfuck derivative).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0479.json;Brainfuck Based;pendiente_validacion
+BF-0480;480;Headsecks;BF-DECODE;BF-DECODE;BF-DECODE;480.- Headsecks;Headsecks.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0480.json;Brainfuck Based;pendiente_validacion
+BF-0481;481;Heapfuck;BF-EXT;BF-EXT;BF-EXT;481.- Heapfuck;Heapfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0481.json;Brainfuck Based;pendiente_validacion
+BF-0482;482;Heartfuck;BF-EXT;BF-EXT;BF-EXT;482.- Heartfuck;Heartfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0482.json;Brainfuck Based;pendiente_validacion
+BF-0483;483;HighFive;BF-EXT;BF-EXT;BF-EXT;483.- HighFive;HighFive.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0483.json;Brainfuck Based;pendiente_validacion
+BF-0484;484;How dare you fuck the brain;BF-EXT;BF-EXT;BF-EXT;484.- How dare you fuck the brain;How dare you fuck the brain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0484.json;Brainfuck Based;pendiente_validacion
+BF-0485;485;HQ9Cfuckfish;BF-EXT;BF-EXT;BF-EXT;485.- HQ9Cfuckfish;HQ9Cfuckfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0485.json;Brainfuck Based;pendiente_validacion
+BF-0486;486;Hq9eFuck;BF-EXT;BF-EXT;BF-EXT;486.- Hq9eFuck;Hq9eFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0486.json;Brainfuck Based;pendiente_validacion
+BF-0487;487;HTPF;BF-DECODE;BF-DECODE;BF-DECODE;487.- HTPF;HTPF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0487.json;Brainfuck Based;pendiente_validacion
+BF-0488;488;HuffPuff;BF-EXT;BF-EXT;BF-EXT;488.- HuffPuff;HuffPuff.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0488.json;Brainfuck Based;pendiente_validacion
+BF-0489;489;Human's mind have sex with someone;BF-DECODE;BF-DECODE;BF-DECODE;489.- Human's mind have sex with someone;Human's mind have sex with someone.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0489.json;Brainfuck Based;pendiente_validacion
+BF-0490;490;Hyperbrain;BF-EXT;BF-EXT;BF-EXT;490.- Hyperbrain;Hyperbrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0490.json;Brainfuck Based;pendiente_validacion
+BF-0491;491;Hyperon;BF-EXT;BF-EXT;BF-EXT;491.- Hyperon;Hyperon.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0491.json;Brainfuck Based;pendiente_validacion
+BF-0492;492;Härdfïsh;BF-EXT;BF-EXT;BF-EXT;492.- Härdfïsh;Härdfïsh.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0492.json;Brainfuck Based;pendiente_validacion
+BF-0493;493;I'm Blue;BF-EXT;BF-EXT;BF-EXT;493.- I'm Blue;I'm Blue.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0493.json;Brainfuck Based;pendiente_validacion
+BF-0494;494;ICBINB;BF-EXT;BF-EXT;BF-EXT;494.- ICBINB;ICBINB.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0494.json;Brainfuck Based;pendiente_validacion
+BF-0495;495;IceBox/Archive;BF-EXT;BF-EXT;BF-EXT;495.- IceBox-Archive;IceBox-Archive.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0495.json;Brainfuck Based;pendiente_validacion
+BF-0496;496;ImageFuck;BF-EXT;BF-EXT;BF-EXT;496.- ImageFuck;ImageFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0496.json;Brainfuck Based;pendiente_validacion
+BF-0497;497;Immutable Brainfuck;BF-EXT;BF-EXT;BF-EXT;497.- Immutable Brainfuck;Immutable Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0497.json;Brainfuck Based;pendiente_validacion
+BF-0498;498;Implicit loop brainfuck;BF-EXT;BF-EXT;BF-EXT;498.- Implicit loop brainfuck;Implicit loop brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0498.json;Brainfuck Based;pendiente_validacion
+BF-0499;499;Impossible.bf;BF-EXT;BF-EXT;BF-EXT;499.- Impossible.bf;Impossible.bf.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0499.json;Brainfuck Based;pendiente_validacion
+BF-0500;500;Imput;BF-EXT;BF-EXT;BF-EXT;500.- Imput;Imput.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0500.json;Brainfuck Based;pendiente_validacion
+BF-0501;501;Incomplete BrainFuck;BF-EXT;BF-EXT;BF-EXT;501.- Incomplete BrainFuck;Incomplete BrainFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0501.json;Brainfuck Based;pendiente_validacion
+BF-0502;502;Indirect;BF-EXT;BF-EXT;BF-EXT;502.- Indirect;Indirect.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0502.json;Brainfuck Based;pendiente_validacion
+BF-0503;503;Infbf;BF-EXT;BF-EXT;BF-EXT;503.- Infbf;Infbf.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0503.json;Brainfuck Based;pendiente_validacion
+BF-0504;504;InfuckBra;BF-EXT;BF-EXT;BF-EXT;504.- InfuckBra;InfuckBra.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0504.json;Brainfuck Based;pendiente_validacion
+BF-0505;505;InPro;BF-EXT;BF-EXT;BF-EXT;505.- InPro;InPro.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0505.json;Brainfuck Based;pendiente_validacion
+BF-0506;506;Insomnia;BF-EXT;BF-EXT;BF-EXT;506.- Insomnia;Insomnia.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0506.json;Brainfuck Based;pendiente_validacion
+BF-0507;507;Insomnia 2.0;BF-EXT;BF-EXT;BF-EXT;507.- Insomnia 2.0;Insomnia 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0507.json;Brainfuck Based;pendiente_validacion
+BF-0508;508;InstructionPointerBF;BF-DECODE;BF-DECODE;BF-DECODE;508.- InstructionPointerBF;InstructionPointerBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0508.json;Brainfuck Based;pendiente_validacion
+BF-0509;509;Instructistuctisurcticitstucrit;BF-EXT;BF-EXT;BF-EXT;509.- Instructistuctisurcticitstucrit;Instructistuctisurcticitstucrit.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0509.json;Brainfuck Based;pendiente_validacion
+BF-0510;510;Interbflang;BF-EXT;BF-EXT;BF-EXT;510.- Interbflang;Interbflang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0510.json;Brainfuck Based;pendiente_validacion
+BF-0511;511;InternationalFuck;BF-DECODE;BF-DECODE;BF-DECODE;511.- InternationalFuck;InternationalFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0511.json;Brainfuck Based;pendiente_validacion
+BF-0512;512;Inuck;BF-EXT;BF-EXT;BF-EXT;512.- Inuck;Inuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0512.json;Brainfuck Based;pendiente_validacion
+BF-0513;513;Inverted;BF-EXT;BF-EXT;BF-EXT;513.- Inverted;Inverted.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0513.json;Brainfuck Based;pendiente_validacion
+BF-0514;514;ITMR;BF-EXT;BF-EXT;BF-EXT;514.- ITMR;ITMR.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0514.json;Brainfuck Based;pendiente_validacion
+BF-0515;515;Ivory;BF-EXT;BF-EXT;BF-EXT;515.- Ivory;Ivory.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0515.json;Brainfuck Based;pendiente_validacion
+BF-0516;516;Ja;BF-EXT;BF-EXT;BF-EXT;516.- Ja;Ja.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0516.json;Brainfuck Based;pendiente_validacion
+BF-0517;517;Jormungandr;BF-EXT;BF-EXT;BF-EXT;517.- Jormungandr;Jormungandr.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0517.json;Brainfuck Based;pendiente_validacion
+BF-0518;518;JSMeth;BF-DECODE;BF-DECODE;BF-DECODE;518.- JSMeth;JSMeth.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0518.json;Brainfuck Based;pendiente_validacion
+BF-0519;519;JumpFuck;BF-EXT;BF-EXT;BF-EXT;519.- JumpFuck;JumpFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0519.json;Brainfuck Based;pendiente_validacion
+BF-0520;520;Jumplang;BF-EXT;BF-EXT;BF-EXT;520.- Jumplang;Jumplang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0520.json;Brainfuck Based;pendiente_validacion
+BF-0521;521;Jumpmin;BF-EXT;BF-EXT;BF-EXT;521.- Jumpmin;Jumpmin.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0521.json;Brainfuck Based;pendiente_validacion
+BF-0522;522;KaoLang (👉ﾟヮﾟ)👉;BF-EXT;BF-EXT;BF-EXT;522.- KaoLang (👉ﾟヮﾟ)👉;KaoLang (👉ﾟヮﾟ)👉.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0522.json;Brainfuck Based;pendiente_validacion
+BF-0523;523;Kardz;BF-EXT;BF-EXT;BF-EXT;523.- Kardz;Kardz.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0523.json;Brainfuck Based;pendiente_validacion
+BF-0524;524;Kcufniarb (ais523);BF-EXT;BF-EXT;BF-EXT;524.- Kcufniarb (ais523);Kcufniarb (ais523).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0524.json;Brainfuck Based;pendiente_validacion
+BF-0525;525;Kcufniarb (Spira.);BF-EXT;BF-EXT;BF-EXT;525.- Kcufniarb (Spira.);Kcufniarb (Spira.).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0525.json;Brainfuck Based;pendiente_validacion
+BF-0526;526;Keya;BF-EXT;BF-EXT;BF-EXT;526.- Keya;Keya.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0526.json;Brainfuck Based;pendiente_validacion
+BF-0527;527;King Ethan;BF-EXT;BF-EXT;BF-EXT;527.- King Ethan;King Ethan.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0527.json;Brainfuck Based;pendiente_validacion
+BF-0528;528;KonamiCode;BF-EXT;BF-EXT;BF-EXT;528.- KonamiCode;KonamiCode.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0528.json;Brainfuck Based;pendiente_validacion
+BF-0529;529;L33t;BF-EXT;BF-EXT;BF-EXT;529.- L33t;L33t.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0529.json;Brainfuck Based;pendiente_validacion
+BF-0530;530;Language of Laughing;BF-EXT;BF-EXT;BF-EXT;530.- Language of Laughing;Language of Laughing.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0530.json;Brainfuck Based;pendiente_validacion
+BF-0531;531;LaserFuck;BF-EXT;BF-EXT;BF-EXT;531.- LaserFuck;LaserFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0531.json;Brainfuck Based;pendiente_validacion
+BF-0532;532;LCCBED;BF-EXT;BF-EXT;BF-EXT;532.- LCCBED;LCCBED.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0532.json;Brainfuck Based;pendiente_validacion
+BF-0533;533;Lete;BF-DECODE;BF-DECODE;BF-DECODE;533.- Lete;Lete.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0533.json;Brainfuck Based;pendiente_validacion
+BF-0534;534;LETTER;BF-EXT;BF-EXT;BF-EXT;534.- LETTER;LETTER.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0534.json;Brainfuck Based;pendiente_validacion
+BF-0535;535;LibFuck;BF-EXT;BF-EXT;BF-EXT;535.- LibFuck;LibFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0535.json;Brainfuck Based;pendiente_validacion
+BF-0536;536;Libraryfuck;BF-EXT;BF-EXT;BF-EXT;536.- Libraryfuck;Libraryfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0536.json;Brainfuck Based;pendiente_validacion
+BF-0537;537;Lightlang;BF-EXT;BF-EXT;BF-EXT;537.- Lightlang;Lightlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0537.json;Brainfuck Based;pendiente_validacion
+BF-0538;538;Linear bounded brainfuck;BF-EXT;BF-EXT;BF-EXT;538.- Linear bounded brainfuck;Linear bounded brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0538.json;Brainfuck Based;pendiente_validacion
+BF-0539;539;Linefuck6;BF-EXT;BF-EXT;BF-EXT;539.- Linefuck6;Linefuck6.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0539.json;Brainfuck Based;pendiente_validacion
+BF-0540;540;LogicF---;BF-EXT;BF-EXT;BF-EXT;540.- LogicF---;LogicF---.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0540.json;Brainfuck Based;pendiente_validacion
+BF-0541;541;LogicGates;BF-EXT;BF-EXT;BF-EXT;541.- LogicGates;LogicGates.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0541.json;Brainfuck Based;pendiente_validacion
+BF-0542;542;LogicGates/exGates;BF-EXT;BF-EXT;BF-EXT;542.- LogicGates-exGates;LogicGates-exGates.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0542.json;Brainfuck Based;pendiente_validacion
+BF-0543;543;LolKek;BF-EXT;BF-EXT;BF-EXT;543.- LolKek;LolKek.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0543.json;Brainfuck Based;pendiente_validacion
+BF-0544;544;Look!;BF-DECODE;BF-DECODE;BF-DECODE;544.- Look!;Look!.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0544.json;Brainfuck Based;pendiente_validacion
+BF-0545;545;Loop preventing brainfuck;BF-EXT;BF-EXT;BF-EXT;545.- Loop preventing brainfuck;Loop preventing brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0545.json;Brainfuck Based;pendiente_validacion
+BF-0546;546;Loose Circular Brainfuck (LCBF);BF-EXT;BF-EXT;BF-EXT;546.- Loose Circular Brainfuck (LCBF);Loose Circular Brainfuck (LCBF).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0546.json;Brainfuck Based;pendiente_validacion
+BF-0547;547;Lorry;BF-EXT;BF-EXT;BF-EXT;547.- Lorry;Lorry.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0547.json;Brainfuck Based;pendiente_validacion
+BF-0548;548;LstackG;BF-EXT;BF-EXT;BF-EXT;548.- LstackG;LstackG.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0548.json;Brainfuck Based;pendiente_validacion
+BF-0549;549;LstackG+;BF-EXT;BF-EXT;BF-EXT;549.- LstackG+;LstackG+.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0549.json;Brainfuck Based;pendiente_validacion
+BF-0550;550;Machine-language;BF-EXT;BF-EXT;BF-EXT;550.- Machine-language;Machine-language.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0550.json;Brainfuck Based;pendiente_validacion
+BF-0551;551;Macron;BF-EXT;BF-EXT;BF-EXT;551.- Macron;Macron.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0551.json;Brainfuck Based;pendiente_validacion
+BF-0552;552;Make me blush;BF-EXT;BF-EXT;BF-EXT;552.- Make me blush;Make me blush.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0552.json;Brainfuck Based;pendiente_validacion
+BF-0553;553;Malbrain;BF-EXT;BF-EXT;BF-EXT;553.- Malbrain;Malbrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0553.json;Brainfuck Based;pendiente_validacion
+BF-0554;554;MalTape;BF-EXT;BF-EXT;BF-EXT;554.- MalTape;MalTape.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0554.json;Brainfuck Based;pendiente_validacion
+BF-0555;555;Mariofuck;BF-DECODE;BF-DECODE;BF-DECODE;555.- Mariofuck;Mariofuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0555.json;Brainfuck Based;pendiente_validacion
+BF-0556;556;Masqualia;BF-EXT;BF-EXT;BF-EXT;556.- Masqualia;Masqualia.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0556.json;Brainfuck Based;pendiente_validacion
+BF-0557;557;Masturbation;BF-EXT;BF-EXT;BF-EXT;557.- Masturbation;Masturbation.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0557.json;Brainfuck Based;pendiente_validacion
+BF-0558;558;Mathfuck;BF-EXT;BF-EXT;BF-EXT;558.- Mathfuck;Mathfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0558.json;Brainfuck Based;pendiente_validacion
+BF-0559;559;Mathmatician;BF-EXT;BF-EXT;BF-EXT;559.- Mathmatician;Mathmatician.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0559.json;Brainfuck Based;pendiente_validacion
+BF-0560;560;Matrixfuck;BF-EXT;BF-EXT;BF-EXT;560.- Matrixfuck;Matrixfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0560.json;Brainfuck Based;pendiente_validacion
+BF-0561;561;Mazefuck;BF-EXT;BF-EXT;BF-EXT;561.- Mazefuck;Mazefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0561.json;Brainfuck Based;pendiente_validacion
+BF-0562;562;Md5sha1fuck;BF-EXT;BF-EXT;BF-EXT;562.- Md5sha1fuck;Md5sha1fuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0562.json;Brainfuck Based;pendiente_validacion
+BF-0563;563;Memfuck;BF-EXT;BF-EXT;BF-EXT;563.- Memfuck;Memfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0563.json;Brainfuck Based;pendiente_validacion
+BF-0564;564;Metafuck;BF-EXT;BF-EXT;BF-EXT;564.- Metafuck;Metafuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0564.json;Brainfuck Based;pendiente_validacion
+BF-0565;565;Mice in a maze;BF-EXT;BF-EXT;BF-EXT;565.- Mice in a maze;Mice in a maze.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0565.json;Brainfuck Based;pendiente_validacion
+BF-0566;566;Microjump;BF-EXT;BF-EXT;BF-EXT;566.- Microjump;Microjump.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0566.json;Brainfuck Based;pendiente_validacion
+BF-0567;567;Microwave;BF-EXT;BF-EXT;BF-EXT;567.- Microwave;Microwave.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0567.json;Brainfuck Based;pendiente_validacion
+BF-0568;568;Mierda;BF-DECODE;BF-DECODE;BF-DECODE;568.- Mierda;Mierda.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0568.json;Brainfuck Based;pendiente_validacion
+BF-0569;569;Mindcrush;BF-EXT;BF-EXT;BF-EXT;569.- Mindcrush;Mindcrush.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0569.json;Brainfuck Based;pendiente_validacion
+BF-0570;570;MindFuck;BF-EXT;BF-EXT;BF-EXT;570.- MindFuck;MindFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0570.json;Brainfuck Based;pendiente_validacion
+BF-0571;571;MindReadingFuck;BF-EXT;BF-EXT;BF-EXT;571.- MindReadingFuck;MindReadingFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0571.json;Brainfuck Based;pendiente_validacion
+BF-0572;572;MindScuffed;BF-EXT;BF-EXT;BF-EXT;572.- MindScuffed;MindScuffed.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0572.json;Brainfuck Based;pendiente_validacion
+BF-0573;573;Mindshit;BF-EXT;BF-EXT;BF-EXT;573.- Mindshit;Mindshit.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0573.json;Brainfuck Based;pendiente_validacion
+BF-0574;574;MindVomit;BF-EXT;BF-EXT;BF-EXT;574.- MindVomit;MindVomit.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0574.json;Brainfuck Based;pendiente_validacion
+BF-0575;575;Minifuck;BF-EXT;BF-EXT;BF-EXT;575.- Minifuck;Minifuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0575.json;Brainfuck Based;pendiente_validacion
+BF-0576;576;Minifuck-2D;BF-EXT;BF-EXT;BF-EXT;576.- Minifuck-2D;Minifuck-2D.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0576.json;Brainfuck Based;pendiente_validacion
+BF-0577;577;MiniFuckingMinsky;BF-EXT;BF-EXT;BF-EXT;577.- MiniFuckingMinsky;MiniFuckingMinsky.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0577.json;Brainfuck Based;pendiente_validacion
+BF-0578;578;Minimal;BF-EXT;BF-EXT;BF-EXT;578.- Minimal;Minimal.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0578.json;Brainfuck Based;pendiente_validacion
+BF-0579;579;Minimized BF;BF-EXT;BF-EXT;BF-EXT;579.- Minimized BF;Minimized BF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0579.json;Brainfuck Based;pendiente_validacion
+BF-0580;580;MiniStringFuck;BF-EXT;BF-EXT;BF-EXT;580.- MiniStringFuck;MiniStringFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0580.json;Brainfuck Based;pendiente_validacion
+BF-0581;581;Mira;BF-EXT;BF-EXT;BF-EXT;581.- Mira;Mira.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0581.json;Brainfuck Based;pendiente_validacion
+BF-0582;582;MNNBFSL;BF-EXT;BF-EXT;BF-EXT;582.- MNNBFSL;MNNBFSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0582.json;Brainfuck Based;pendiente_validacion
+BF-0583;583;Moanfuck;BF-DECODE;BF-DECODE;BF-DECODE;583.- Moanfuck;Moanfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0583.json;Brainfuck Based;pendiente_validacion
+BF-0584;584;Mobius brainfuck;BF-EXT;BF-EXT;BF-EXT;584.- Mobius brainfuck;Mobius brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0584.json;Brainfuck Based;pendiente_validacion
+BF-0585;585;Moditape;BF-EXT;BF-EXT;BF-EXT;585.- Moditape;Moditape.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0585.json;Brainfuck Based;pendiente_validacion
+BF-0586;586;Monofuck;BF-EXT;BF-EXT;BF-EXT;586.- Monofuck;Monofuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0586.json;Brainfuck Based;pendiente_validacion
+BF-0587;587;Monotonic Boolfuck;BF-EXT;BF-EXT;BF-EXT;587.- Monotonic Boolfuck;Monotonic Boolfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0587.json;Brainfuck Based;pendiente_validacion
+BF-0588;588;MSFE++;BF-EXT;BF-EXT;BF-EXT;588.- MSFE++;MSFE++.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0588.json;Brainfuck Based;pendiente_validacion
+BF-0589;589;MultiBrain;BF-EXT;BF-EXT;BF-EXT;589.- MultiBrain;MultiBrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0589.json;Brainfuck Based;pendiente_validacion
+BF-0590;590;Musical notes;BF-EXT;BF-EXT;BF-EXT;590.- Musical notes;Musical notes.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0590.json;Brainfuck Based;pendiente_validacion
+BF-0591;591;Mutual Modification Machine;BF-EXT;BF-EXT;BF-EXT;591.- Mutual Modification Machine;Mutual Modification Machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0591.json;Brainfuck Based;pendiente_validacion
+BF-0592;592;My Whole Life;BF-EXT;BF-EXT;BF-EXT;592.- My Whole Life;My Whole Life.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0592.json;Brainfuck Based;pendiente_validacion
+BF-0593;593;M×N-Dimensional Brainfuck;BF-EXT;BF-EXT;BF-EXT;593.- M×N-Dimensional Brainfuck;M×N-Dimensional Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0593.json;Brainfuck Based;pendiente_validacion
+BF-0594;594;N3STS;BF-EXT;BF-EXT;BF-EXT;594.- N3STS;N3STS.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0594.json;Brainfuck Based;pendiente_validacion
+BF-0595;595;Nairb;BF-EXT;BF-EXT;BF-EXT;595.- Nairb;Nairb.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0595.json;Brainfuck Based;pendiente_validacion
+BF-0596;596;Nameless language;BF-EXT;BF-EXT;BF-EXT;596.- Nameless language;Nameless language.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0596.json;Brainfuck Based;pendiente_validacion
+BF-0597;597;Nanofuck;BF-EXT;BF-EXT;BF-EXT;597.- Nanofuck;Nanofuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0597.json;Brainfuck Based;pendiente_validacion
+BF-0598;598;Navrytl;BF-EXT;BF-EXT;BF-EXT;598.- Navrytl;Navrytl.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0598.json;Brainfuck Based;pendiente_validacion
+BF-0599;599;NDBF;BF-EXT;BF-EXT;BF-EXT;599.- NDBF;NDBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0599.json;Brainfuck Based;pendiente_validacion
+BF-0600;600;Near-Brainfuck;BF-EXT;BF-EXT;BF-EXT;600.- Near-Brainfuck;Near-Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0600.json;Brainfuck Based;pendiente_validacion
+BF-0601;601;NestFuck;BF-EXT;BF-EXT;BF-EXT;601.- NestFuck;NestFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0601.json;Brainfuck Based;pendiente_validacion
+BF-0602;602;Neural Brainfuck;BF-EXT;BF-EXT;BF-EXT;602.- Neural Brainfuck;Neural Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0602.json;Brainfuck Based;pendiente_validacion
+BF-0603;603;Nevermore;BF-EXT;BF-EXT;BF-EXT;603.- Nevermore;Nevermore.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0603.json;Brainfuck Based;pendiente_validacion
+BF-0604;604;Newbiefuck;BF-EXT;BF-EXT;BF-EXT;604.- Newbiefuck;Newbiefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0604.json;Brainfuck Based;pendiente_validacion
+BF-0605;605;NewFuck;BF-EXT;BF-EXT;BF-EXT;605.- NewFuck;NewFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0605.json;Brainfuck Based;pendiente_validacion
+BF-0606;606;NFuck;BF-EXT;BF-EXT;BF-EXT;606.- NFuck;NFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0606.json;Brainfuck Based;pendiente_validacion
+BF-0607;607;Ni;BF-EXT;BF-EXT;BF-EXT;607.- Ni;Ni.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0607.json;Brainfuck Based;pendiente_validacion
+BF-0608;608;Nine-hundred-eleven;BF-EXT;BF-EXT;BF-EXT;608.- Nine-hundred-eleven;Nine-hundred-eleven.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0608.json;Brainfuck Based;pendiente_validacion
+BF-0609;609;No fuck...;BF-EXT;BF-EXT;BF-EXT;609.- No fuck;No fuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0609.json;Brainfuck Based;pendiente_validacion
+BF-0610;610;NOB;BF-EXT;BF-EXT;BF-EXT;610.- NOB;NOB.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0610.json;Brainfuck Based;pendiente_validacion
+BF-0611;611;Non;BF-EXT;BF-EXT;BF-EXT;611.- Non;Non.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0611.json;Brainfuck Based;pendiente_validacion
+BF-0612;612;Non-golfing-brainfuck;BF-EXT;BF-EXT;BF-EXT;612.- Non-golfing-brainfuck;Non-golfing-brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0612.json;Brainfuck Based;pendiente_validacion
+BF-0613;613;Nonce;BF-EXT;BF-EXT;BF-EXT;613.- Nonce;Nonce.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0613.json;Brainfuck Based;pendiente_validacion
+BF-0614;614;Noodle Soup;BF-EXT;BF-EXT;BF-EXT;614.- Noodle Soup;Noodle Soup.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0614.json;Brainfuck Based;pendiente_validacion
+BF-0615;615;Nope!;BF-DECODE;BF-DECODE;BF-DECODE;615.- Nope!;Nope!.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0615.json;Brainfuck Based;pendiente_validacion
+BF-0616;616;Normal;BF-EXT;BF-EXT;BF-EXT;616.- Normal;Normal.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0616.json;Brainfuck Based;pendiente_validacion
+BF-0617;617;Normalized Fumber;BF-EXT;BF-EXT;BF-EXT;617.- Normalized Fumber;Normalized Fumber.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0617.json;Brainfuck Based;pendiente_validacion
+BF-0618;618;NucleotideBF (nBF);BF-EXT;BF-EXT;BF-EXT;618.- NucleotideBF (nBF);NucleotideBF (nBF).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0618.json;Brainfuck Based;pendiente_validacion
+BF-0619;619;NULL-NONE NOTHING;BF-EXT;BF-EXT;BF-EXT;619.- NULL-NONE NOTHING;NULL-NONE NOTHING.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0619.json;Brainfuck Based;pendiente_validacion
+BF-0620;620;Numberfuck;BF-DECODE;BF-DECODE;BF-DECODE;620.- Numberfuck;Numberfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0620.json;Brainfuck Based;pendiente_validacion
+BF-0621;621;Numberwang (brainfuck derivative);BF-EXT;BF-EXT;BF-EXT;621.- Numberwang (brainfuck derivative);Numberwang (brainfuck derivative).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0621.json;Brainfuck Based;pendiente_validacion
+BF-0622;622;Numeralfuck;BF-EXT;BF-EXT;BF-EXT;622.- Numeralfuck;Numeralfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0622.json;Brainfuck Based;pendiente_validacion
+BF-0623;623;Nyank;BF-DECODE;BF-DECODE;BF-DECODE;623.- Nyank;Nyank.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0623.json;Brainfuck Based;pendiente_validacion
+BF-0624;624;NyaScript;BF-EXT;BF-EXT;BF-EXT;624.- NyaScript;NyaScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0624.json;Brainfuck Based;pendiente_validacion
+BF-0625;625;O o;BF-EXT;BF-EXT;BF-EXT;625.- O o;O o.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0625.json;Brainfuck Based;pendiente_validacion
+BF-0626;626;Obfuck;BF-EXT;BF-EXT;BF-EXT;626.- Obfuck;Obfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0626.json;Brainfuck Based;pendiente_validacion
+BF-0627;627;Object-Oriented Brainfuck;BF-EXT;BF-EXT;BF-EXT;627.- Object-Oriented Brainfuck;Object-Oriented Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0627.json;Brainfuck Based;pendiente_validacion
+BF-0628;628;OBrainfuck;BF-EXT;BF-EXT;BF-EXT;628.- OBrainfuck;OBrainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0628.json;Brainfuck Based;pendiente_validacion
+BF-0629;629;Ogham++;BF-EXT;BF-EXT;BF-EXT;629.- Ogham++;Ogham++.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0629.json;Brainfuck Based;pendiente_validacion
+BF-0630;630;Oh, fuck!;BF-EXT;BF-EXT;BF-EXT;630.- Oh, fuck!;Oh, fuck!.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0630.json;Brainfuck Based;pendiente_validacion
+BF-0631;631;OIIAOIIA;BF-EXT;BF-EXT;BF-EXT;631.- OIIAOIIA;OIIAOIIA.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0631.json;Brainfuck Based;pendiente_validacion
+BF-0632;632;Omam;BF-DECODE;BF-DECODE;BF-DECODE;632.- Omam;Omam.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0632.json;Brainfuck Based;pendiente_validacion
+BF-0633;633;Omnis Clocha Clochabilis in Clocherio Clochando Clochans Clochativo Clochare facit Clochabiliter Clochantes;BF-DECODE;BF-DECODE;BF-DECODE;633.- Omnis Clocha Clochabilis in Clocherio Clochando - BF-0633;Omnis Clocha Clochabilis in Clocherio Clochando - BF-0633.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0633.json;Brainfuck Based;pendiente_validacion
+BF-0634;634;One (Tailcalled);BF-EXT;BF-EXT;BF-EXT;634.- One (Tailcalled);One (Tailcalled).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0634.json;Brainfuck Based;pendiente_validacion
+BF-0635;635;Onoz;BF-EXT;BF-EXT;BF-EXT;635.- Onoz;Onoz.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0635.json;Brainfuck Based;pendiente_validacion
+BF-0636;636;Oof;BF-DECODE;BF-DECODE;BF-DECODE;636.- Oof;Oof.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0636.json;Brainfuck Based;pendiente_validacion
+BF-0637;637;Ook!+;BF-EXT;BF-EXT;BF-EXT;637.- Ook!+;Ook!+.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0637.json;Brainfuck Based;pendiente_validacion
+BF-0638;638;Opcode;BF-EXT;BF-EXT;BF-EXT;638.- Opcode;Opcode.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0638.json;Brainfuck Based;pendiente_validacion
+BF-0639;639;OrdinalFuck;BF-EXT;BF-EXT;BF-EXT;639.- OrdinalFuck;OrdinalFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0639.json;Brainfuck Based;pendiente_validacion
+BF-0640;640;OTOH;BF-EXT;BF-EXT;BF-EXT;640.- OTOH;OTOH.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0640.json;Brainfuck Based;pendiente_validacion
+BF-0641;641;OutputF;BF-EXT;BF-EXT;BF-EXT;641.- OutputF;OutputF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0641.json;Brainfuck Based;pendiente_validacion
+BF-0642;642;O⟴o+vFuck;BF-EXT;BF-EXT;BF-EXT;642.- O⟴o+vFuck;O⟴o+vFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0642.json;Brainfuck Based;pendiente_validacion
+BF-0643;643;PaidFuck;BF-EXT;BF-EXT;BF-EXT;643.- PaidFuck;PaidFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0643.json;Brainfuck Based;pendiente_validacion
+BF-0644;644;Painfuck;BF-EXT;BF-EXT;BF-EXT;644.- Painfuck;Painfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0644.json;Brainfuck Based;pendiente_validacion
+BF-0645;645;PainLang;BF-EXT;BF-EXT;BF-EXT;645.- PainLang;PainLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0645.json;Brainfuck Based;pendiente_validacion
+BF-0646;646;Paint;BF-EXT;BF-EXT;BF-EXT;646.- Paint;Paint.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0646.json;Brainfuck Based;pendiente_validacion
+BF-0647;647;Paintfuck+;BF-EXT;BF-EXT;BF-EXT;647.- Paintfuck+;Paintfuck+.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0647.json;Brainfuck Based;pendiente_validacion
+BF-0648;648;Pd.NA;BF-EXT;BF-EXT;BF-EXT;648.- Pd.NA;Pd.NA.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0648.json;Brainfuck Based;pendiente_validacion
+BF-0649;649;PenisScript;BF-DECODE;BF-DECODE;BF-DECODE;649.- PenisScript;PenisScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0649.json;Brainfuck Based;pendiente_validacion
+BF-0650;650;Pep & Chz;BF-DECODE;BF-DECODE;BF-DECODE;650.- Pep & Chz;Pep & Chz.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0650.json;Brainfuck Based;pendiente_validacion
+BF-0651;651;Permufuck;BF-EXT;BF-EXT;BF-EXT;651.- Permufuck;Permufuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0651.json;Brainfuck Based;pendiente_validacion
+BF-0652;652;Persistent brainfuck;BF-EXT;BF-EXT;BF-EXT;652.- Persistent brainfuck;Persistent brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0652.json;Brainfuck Based;pendiente_validacion
+BF-0653;653;Pewlang;BF-DECODE;BF-DECODE;BF-DECODE;653.- Pewlang;Pewlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0653.json;Brainfuck Based;pendiente_validacion
+BF-0654;654;Phi;BF-DECODE;BF-DECODE;BF-DECODE;654.- Phi;Phi.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0654.json;Brainfuck Based;pendiente_validacion
+BF-0655;655;Phitrafunck;BF-EXT;BF-EXT;BF-EXT;655.- Phitrafunck;Phitrafunck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0655.json;Brainfuck Based;pendiente_validacion
+BF-0656;656;Pico;BF-EXT;BF-EXT;BF-EXT;656.- Pico;Pico.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0656.json;Brainfuck Based;pendiente_validacion
+BF-0657;657;Picofuck;BF-EXT;BF-EXT;BF-EXT;657.- Picofuck;Picofuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0657.json;Brainfuck Based;pendiente_validacion
+BF-0658;658;Pieces;BF-EXT;BF-EXT;BF-EXT;658.- Pieces;Pieces.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0658.json;Brainfuck Based;pendiente_validacion
+BF-0659;659;Pipefuck;BF-EXT;BF-EXT;BF-EXT;659.- Pipefuck;Pipefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0659.json;Brainfuck Based;pendiente_validacion
+BF-0660;660;PixelCode;BF-EXT;BF-EXT;BF-EXT;660.- PixelCode;PixelCode.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0660.json;Brainfuck Based;pendiente_validacion
+BF-0661;661;Placement;BF-DECODE;BF-DECODE;BF-DECODE;661.- Placement;Placement.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0661.json;Brainfuck Based;pendiente_validacion
+BF-0662;662;Plane crash;BF-EXT;BF-EXT;BF-EXT;662.- Plane crash;Plane crash.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0662.json;Brainfuck Based;pendiente_validacion
+BF-0663;663;PocketBF;BF-DECODE;BF-DECODE;BF-DECODE;663.- PocketBF;PocketBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0663.json;Brainfuck Based;pendiente_validacion
+BF-0664;664;PocketFuck;BF-DECODE;BF-DECODE;BF-DECODE;664.- PocketFuck;PocketFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0664.json;Brainfuck Based;pendiente_validacion
+BF-0665;665;PocketFuck+;BF-DECODE;BF-DECODE;BF-DECODE;665.- PocketFuck+;PocketFuck+.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0665.json;Brainfuck Based;pendiente_validacion
+BF-0666;666;Poetic (esolang);BF-EXT;BF-EXT;BF-EXT;666.- Poetic (esolang);Poetic (esolang).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0666.json;Brainfuck Based;pendiente_validacion
+BF-0667;667;Poetic (Mihai Popa);BF-EXT;BF-EXT;BF-EXT;667.- Poetic (Mihai Popa);Poetic (Mihai Popa).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0667.json;Brainfuck Based;pendiente_validacion
+BF-0668;668;PoeticFuck;BF-EXT;BF-EXT;BF-EXT;668.- PoeticFuck;PoeticFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0668.json;Brainfuck Based;pendiente_validacion
+BF-0669;669;Pointer-ng;BF-EXT;BF-EXT;BF-EXT;669.- Pointer-ng;Pointer-ng.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0669.json;Brainfuck Based;pendiente_validacion
+BF-0670;670;Polydeuces;BF-EXT;BF-EXT;BF-EXT;670.- Polydeuces;Polydeuces.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0670.json;Brainfuck Based;pendiente_validacion
+BF-0671;671;PopFuck;BF-EXT;BF-EXT;BF-EXT;671.- PopFuck;PopFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0671.json;Brainfuck Based;pendiente_validacion
+BF-0672;672;Portal;BF-EXT;BF-EXT;BF-EXT;672.- Portal;Portal.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0672.json;Brainfuck Based;pendiente_validacion
+BF-0673;673;Portal 2;BF-EXT;BF-EXT;BF-EXT;673.- Portal 2;Portal 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0673.json;Brainfuck Based;pendiente_validacion
+BF-0674;674;Posthumousfuck;BF-DECODE;BF-DECODE;BF-DECODE;674.- Posthumousfuck;Posthumousfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0674.json;Brainfuck Based;pendiente_validacion
+BF-0675;675;Primal;BF-EXT;BF-EXT;BF-EXT;675.- Primal;Primal.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0675.json;Brainfuck Based;pendiente_validacion
+BF-0676;676;Primes;BF-EXT;BF-EXT;BF-EXT;676.- Primes;Primes.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0676.json;Brainfuck Based;pendiente_validacion
+BF-0677;677;Probablyfuck;BF-EXT;BF-EXT;BF-EXT;677.- Probablyfuck;Probablyfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0677.json;Brainfuck Based;pendiente_validacion
+BF-0678;678;Pure BF;BF-EXT;BF-EXT;BF-EXT;678.- Pure BF;Pure BF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0678.json;Brainfuck Based;pendiente_validacion
+BF-0679;679;PureBrainz;BF-EXT;BF-EXT;BF-EXT;679.- PureBrainz;PureBrainz.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0679.json;Brainfuck Based;pendiente_validacion
+BF-0680;680;Puzzlang;BF-EXT;BF-EXT;BF-EXT;680.- Puzzlang;Puzzlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0680.json;Brainfuck Based;pendiente_validacion
+BF-0681;681;QoLfuck;BF-EXT;BF-EXT;BF-EXT;681.- QoLfuck;QoLfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0681.json;Brainfuck Based;pendiente_validacion
+BF-0682;682;Qrain;BF-EXT;BF-EXT;BF-EXT;682.- Qrain;Qrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0682.json;Brainfuck Based;pendiente_validacion
+BF-0683;683;Quantum brainfuck;BF-EXT;BF-EXT;BF-EXT;683.- Quantum brainfuck;Quantum brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0683.json;Brainfuck Based;pendiente_validacion
+BF-0684;684;Quantum Nothing;BF-EXT;BF-EXT;BF-EXT;684.- Quantum Nothing;Quantum Nothing.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0684.json;Brainfuck Based;pendiente_validacion
+BF-0685;685;QuineFuck;BF-EXT;BF-EXT;BF-EXT;685.- QuineFuck;QuineFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0685.json;Brainfuck Based;pendiente_validacion
+BF-0686;686;"Qwertyuiopasdfghjkl;vb";BF-EXT;BF-EXT;BF-EXT;"686.- Qwertyuiopasdfghjkl;vb";"Qwertyuiopasdfghjkl;vb.png";creada_desde_inventario;Motor/Datos/Configuraciones/BF-0686.json;Brainfuck Based;pendiente_validacion
+BF-0687;687;"Qweruiopasdfghjkl;";BF-EXT;BF-EXT;BF-EXT;"687.- Qweruiopasdfghjkl;";"Qweruiopasdfghjkl;.png";creada_desde_inventario;Motor/Datos/Configuraciones/BF-0687.json;Brainfuck Based;pendiente_validacion
+BF-0688;688;Rand.Next();BF-EXT;BF-EXT;BF-EXT;688.- Rand.Next();Rand.Next().png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0688.json;Brainfuck Based;pendiente_validacion
+BF-0689;689;Random Brainfuck;BF-EXT;BF-EXT;BF-EXT;689.- Random Brainfuck;Random Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0689.json;Brainfuck Based;pendiente_validacion
+BF-0690;690;Rasputin;BF-EXT;BF-EXT;BF-EXT;690.- Rasputin;Rasputin.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0690.json;Brainfuck Based;pendiente_validacion
+BF-0691;691;Raylang;BF-EXT;BF-EXT;BF-EXT;691.- Raylang;Raylang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0691.json;Brainfuck Based;pendiente_validacion
+BF-0692;692;Rayofuck;BF-EXT;BF-EXT;BF-EXT;692.- Rayofuck;Rayofuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0692.json;Brainfuck Based;pendiente_validacion
+BF-0693;693;Readable Brainfuck;BF-EXT;BF-EXT;BF-EXT;693.- Readable Brainfuck;Readable Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0693.json;Brainfuck Based;pendiente_validacion
+BF-0694;694;Real Brainfuck;BF-EXT;BF-EXT;BF-EXT;694.- Real Brainfuck;Real Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0694.json;Brainfuck Based;pendiente_validacion
+BF-0695;695;Reciprocal Lenguage;BF-DECODE;BF-DECODE;BF-DECODE;695.- Reciprocal Lenguage;Reciprocal Lenguage.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0695.json;Brainfuck Based;pendiente_validacion
+BF-0696;696;RedefineFuck;BF-EXT;BF-EXT;BF-EXT;696.- RedefineFuck;RedefineFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0696.json;Brainfuck Based;pendiente_validacion
+BF-0697;697;Redo;BF-EXT;BF-EXT;BF-EXT;697.- Redo;Redo.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0697.json;Brainfuck Based;pendiente_validacion
+BF-0698;698;Redundant;BF-DECODE;BF-DECODE;BF-DECODE;698.- Redundant;Redundant.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0698.json;Brainfuck Based;pendiente_validacion
+BF-0699;699;Replacefuck;BF-EXT;BF-EXT;BF-EXT;699.- Replacefuck;Replacefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0699.json;Brainfuck Based;pendiente_validacion
+BF-0700;700;Retrograde;BF-EXT;BF-EXT;BF-EXT;700.- Retrograde;Retrograde.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0700.json;Brainfuck Based;pendiente_validacion
+BF-0701;701;ReverseFuck;BF-DECODE;BF-DECODE;BF-DECODE;701.- ReverseFuck;ReverseFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0701.json;Brainfuck Based;pendiente_validacion
+BF-0702;702;Reversible Bitfuck;BF-EXT;BF-EXT;BF-EXT;702.- Reversible Bitfuck;Reversible Bitfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0702.json;Brainfuck Based;pendiente_validacion
+BF-0703;703;Reversible Brainfuck;BF-EXT;BF-EXT;BF-EXT;703.- Reversible Brainfuck;Reversible Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0703.json;Brainfuck Based;pendiente_validacion
+BF-0704;704;Revolution 9;BF-EXT;BF-EXT;BF-EXT;704.- Revolution 9;Revolution 9.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0704.json;Brainfuck Based;pendiente_validacion
+BF-0705;705;Rhapsody;BF-EXT;BF-EXT;BF-EXT;705.- Rhapsody;Rhapsody.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0705.json;Brainfuck Based;pendiente_validacion
+BF-0706;706;Ringfuck;BF-EXT;BF-EXT;BF-EXT;706.- Ringfuck;Ringfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0706.json;Brainfuck Based;pendiente_validacion
+BF-0707;707;RLEflakes;BF-DECODE;BF-DECODE;BF-DECODE;707.- RLEflakes;RLEflakes.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0707.json;Brainfuck Based;pendiente_validacion
+BF-0708;708;RomanF;BF-EXT;BF-EXT;BF-EXT;708.- RomanF;RomanF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0708.json;Brainfuck Based;pendiente_validacion
+BF-0709;709;Rotary;BF-EXT;BF-EXT;BF-EXT;709.- Rotary;Rotary.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0709.json;Brainfuck Based;pendiente_validacion
+BF-0710;710;Rotary phone;BF-EXT;BF-EXT;BF-EXT;710.- Rotary phone;Rotary phone.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0710.json;Brainfuck Based;pendiente_validacion
+BF-0711;711;ROTfuck;BF-EXT;BF-EXT;BF-EXT;711.- ROTfuck;ROTfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0711.json;Brainfuck Based;pendiente_validacion
+BF-0712;712;RubE On Conveyor Belts;BF-EXT;BF-EXT;BF-EXT;712.- RubE On Conveyor Belts;RubE On Conveyor Belts.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0712.json;Brainfuck Based;pendiente_validacion
+BF-0713;713;Rubik's Cube;BF-DECODE;BF-DECODE;BF-DECODE;713.- Rubik's Cube;Rubik's Cube.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0713.json;Brainfuck Based;pendiente_validacion
+BF-0714;714;Ruck;BF-EXT;BF-EXT;BF-EXT;714.- Ruck;Ruck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0714.json;Brainfuck Based;pendiente_validacion
+BF-0715;715;Ruckfish;BF-EXT;BF-EXT;BF-EXT;715.- Ruckfish;Ruckfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0715.json;Brainfuck Based;pendiente_validacion
+BF-0716;716;S.B.M.F.B;BF-EXT;BF-EXT;BF-EXT;716.- S.B.M.F.B;S.B.M.F.B.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0716.json;Brainfuck Based;pendiente_validacion
+BF-0717;717;Sashleyfuck;BF-EXT;BF-EXT;BF-EXT;717.- Sashleyfuck;Sashleyfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0717.json;Brainfuck Based;pendiente_validacion
+BF-0718;718;SBFM;BF-EXT;BF-EXT;BF-EXT;718.- SBFM;SBFM.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0718.json;Brainfuck Based;pendiente_validacion
+BF-0719;719;Schoenberg;BF-DECODE;BF-DECODE;BF-DECODE;719.- Schoenberg;Schoenberg.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0719.json;Brainfuck Based;pendiente_validacion
+BF-0720;720;Scratch is dumb;BF-DECODE;BF-DECODE;BF-DECODE;720.- Scratch is dumb;Scratch is dumb.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0720.json;Brainfuck Based;pendiente_validacion
+BF-0721;721;Scratcholang;BF-EXT;BF-EXT;BF-EXT;721.- Scratcholang;Scratcholang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0721.json;Brainfuck Based;pendiente_validacion
+BF-0722;722;SCREAMCODE;BF-DECODE;BF-DECODE;BF-DECODE;722.- SCREAMCODE;SCREAMCODE.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0722.json;Brainfuck Based;pendiente_validacion
+BF-0723;723;Screw;BF-EXT;BF-EXT;BF-EXT;723.- Screw;Screw.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0723.json;Brainfuck Based;pendiente_validacion
+BF-0724;724;Sculptlang;BF-DECODE;BF-DECODE;BF-DECODE;724.- Sculptlang;Sculptlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0724.json;Brainfuck Based;pendiente_validacion
+BF-0725;725;Searchfuck;BF-DECODE;BF-DECODE;BF-DECODE;725.- Searchfuck;Searchfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0725.json;Brainfuck Based;pendiente_validacion
+BF-0726;726;SeedFuck;BF-EXT;BF-EXT;BF-EXT;726.- SeedFuck;SeedFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0726.json;Brainfuck Based;pendiente_validacion
+BF-0727;727;SeedFuck Improved;BF-EXT;BF-EXT;BF-EXT;727.- SeedFuck Improved;SeedFuck Improved.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0727.json;Brainfuck Based;pendiente_validacion
+BF-0728;728;Segfuck;BF-EXT;BF-EXT;BF-EXT;728.- Segfuck;Segfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0728.json;Brainfuck Based;pendiente_validacion
+BF-0729;729;SELECT.;BF-EXT;BF-EXT;BF-EXT;729.- SELECT;SELECT.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0729.json;Brainfuck Based;pendiente_validacion
+BF-0730;730;Self-modifying Brainfuck Sharp;BF-EXT;BF-EXT;BF-EXT;730.- Self-modifying Brainfuck Sharp;Self-modifying Brainfuck Sharp.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0730.json;Brainfuck Based;pendiente_validacion
+BF-0731;731;Self-Recursive Brainfuck;BF-EXT;BF-EXT;BF-EXT;731.- Self-Recursive Brainfuck;Self-Recursive Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0731.json;Brainfuck Based;pendiente_validacion
+BF-0732;732;Semantic Brain;BF-EXT;BF-EXT;BF-EXT;732.- Semantic Brain;Semantic Brain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0732.json;Brainfuck Based;pendiente_validacion
+BF-0733;733;Sembly;BF-EXT;BF-EXT;BF-EXT;733.- Sembly;Sembly.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0733.json;Brainfuck Based;pendiente_validacion
+BF-0734;734;Semiconkéfalos;BF-DECODE;BF-DECODE;BF-DECODE;734.- Semiconkéfalos;Semiconkéfalos.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0734.json;Brainfuck Based;pendiente_validacion
+BF-0735;735;Semordnilap;BF-EXT;BF-EXT;BF-EXT;735.- Semordnilap;Semordnilap.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0735.json;Brainfuck Based;pendiente_validacion
+BF-0736;736;Sesos;BF-EXT;BF-EXT;BF-EXT;736.- Sesos;Sesos.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0736.json;Brainfuck Based;pendiente_validacion
+BF-0737;737;SHA256;BF-EXT;BF-EXT;BF-EXT;737.- SHA256;SHA256.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0737.json;Brainfuck Based;pendiente_validacion
+BF-0738;738;ShadyAsFuck;BF-EXT;BF-EXT;BF-EXT;738.- ShadyAsFuck;ShadyAsFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0738.json;Brainfuck Based;pendiente_validacion
+BF-0739;739;ShaFuck;BF-DECODE;BF-DECODE;BF-DECODE;739.- ShaFuck;ShaFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0739.json;Brainfuck Based;pendiente_validacion
+BF-0740;740;Shifted brainfuck;BF-EXT;BF-EXT;BF-EXT;740.- Shifted brainfuck;Shifted brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0740.json;Brainfuck Based;pendiente_validacion
+BF-0741;741;Shut up;BF-EXT;BF-EXT;BF-EXT;741.- Shut up;Shut up.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0741.json;Brainfuck Based;pendiente_validacion
+BF-0742;742;Silberjoder;BF-EXT;BF-EXT;BF-EXT;742.- Silberjoder;Silberjoder.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0742.json;Brainfuck Based;pendiente_validacion
+BF-0743;743;Simon says brainfuck;BF-DECODE;BF-DECODE;BF-DECODE;743.- Simon says brainfuck;Simon says brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0743.json;Brainfuck Based;pendiente_validacion
+BF-0744;744;SimpleScript;BF-EXT;BF-EXT;BF-EXT;744.- SimpleScript;SimpleScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0744.json;Brainfuck Based;pendiente_validacion
+BF-0745;745;Simplfuck;BF-EXT;BF-EXT;BF-EXT;745.- Simplfuck;Simplfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0745.json;Brainfuck Based;pendiente_validacion
+BF-0746;746;Siterip;BF-EXT;BF-EXT;BF-EXT;746.- Siterip;Siterip.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0746.json;Brainfuck Based;pendiente_validacion
+BF-0747;747;SJBF;BF-EXT;BF-EXT;BF-EXT;747.- SJBF;SJBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0747.json;Brainfuck Based;pendiente_validacion
+BF-0748;748;Skewedbrain;BF-EXT;BF-EXT;BF-EXT;748.- Skewedbrain;Skewedbrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0748.json;Brainfuck Based;pendiente_validacion
+BF-0749;749;Skive;BF-EXT;BF-EXT;BF-EXT;749.- Skive;Skive.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0749.json;Brainfuck Based;pendiente_validacion
+BF-0750;750;Slantfuck;BF-DECODE;BF-DECODE;BF-DECODE;750.- Slantfuck;Slantfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0750.json;Brainfuck Based;pendiente_validacion
+BF-0751;751;Small s.c.r.i.p.t.;BF-EXT;BF-EXT;BF-EXT;751.- Small s.c.r.i.p.t;Small s.c.r.i.p.t.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0751.json;Brainfuck Based;pendiente_validacion
+BF-0752;752;Smile;BF-EXT;BF-EXT;BF-EXT;752.- Smile;Smile.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0752.json;Brainfuck Based;pendiente_validacion
+BF-0753;753;Son of a BitCh;BF-EXT;BF-EXT;BF-EXT;753.- Son of a BitCh;Son of a BitCh.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0753.json;Brainfuck Based;pendiente_validacion
+BF-0754;754;Sound;BF-DECODE;BF-DECODE;BF-DECODE;754.- Sound;Sound.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0754.json;Brainfuck Based;pendiente_validacion
+BF-0755;755;Spaces and tabs;BF-EXT;BF-EXT;BF-EXT;755.- Spaces and tabs;Spaces and tabs.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0755.json;Brainfuck Based;pendiente_validacion
+BF-0756;756;SpeedScript;BF-DECODE;BF-DECODE;BF-DECODE;756.- SpeedScript;SpeedScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0756.json;Brainfuck Based;pendiente_validacion
+BF-0757;757;Spider Giant;BF-DECODE;BF-DECODE;BF-DECODE;757.- Spider Giant;Spider Giant.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0757.json;Brainfuck Based;pendiente_validacion
+BF-0758;758;SPL;BF-EXT;BF-EXT;BF-EXT;758.- SPL;SPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0758.json;Brainfuck Based;pendiente_validacion
+BF-0759;759;SplitFuck;BF-EXT;BF-EXT;BF-EXT;759.- SplitFuck;SplitFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0759.json;Brainfuck Based;pendiente_validacion
+BF-0760;760;Spoiler肏;BF-EXT;BF-EXT;BF-EXT;760.- Spoiler肏;Spoiler肏.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0760.json;Brainfuck Based;pendiente_validacion
+BF-0761;761;Stackfuck;BF-EXT;BF-EXT;BF-EXT;761.- Stackfuck;Stackfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0761.json;Brainfuck Based;pendiente_validacion
+BF-0762;762;Stacklan;BF-EXT;BF-EXT;BF-EXT;762.- Stacklan;Stacklan.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0762.json;Brainfuck Based;pendiente_validacion
+BF-0763;763;STOD;BF-EXT;BF-EXT;BF-EXT;763.- STOD;STOD.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0763.json;Brainfuck Based;pendiente_validacion
+BF-0764;764;Streamix;BF-EXT;BF-EXT;BF-EXT;764.- Streamix;Streamix.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0764.json;Brainfuck Based;pendiente_validacion
+BF-0765;765;Subtract;BF-EXT;BF-EXT;BF-EXT;765.- Subtract;Subtract.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0765.json;Brainfuck Based;pendiente_validacion
+BF-0766;766;Surreal Brainfuck;BF-EXT;BF-EXT;BF-EXT;766.- Surreal Brainfuck;Surreal Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0766.json;Brainfuck Based;pendiente_validacion
+BF-0767;767;Sus;BF-EXT;BF-EXT;BF-EXT;767.- Sus;Sus.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0767.json;Brainfuck Based;pendiente_validacion
+BF-0768;768;Swapfuck;BF-EXT;BF-EXT;BF-EXT;768.- Swapfuck;Swapfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0768.json;Brainfuck Based;pendiente_validacion
+BF-0769;769;Sweat;BF-EXT;BF-EXT;BF-EXT;769.- Sweat;Sweat.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0769.json;Brainfuck Based;pendiente_validacion
+BF-0770;770;Symbolic Brainfuck;BF-EXT;BF-EXT;BF-EXT;770.- Symbolic Brainfuck;Symbolic Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0770.json;Brainfuck Based;pendiente_validacion
+BF-0771;771;Systemf;BF-EXT;BF-EXT;BF-EXT;771.- Systemf;Systemf.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0771.json;Brainfuck Based;pendiente_validacion
+BF-0772;772;Tahled;BF-EXT;BF-EXT;BF-EXT;772.- Tahled;Tahled.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0772.json;Brainfuck Based;pendiente_validacion
+BF-0773;773;TapeFuck;BF-EXT;BF-EXT;BF-EXT;773.- TapeFuck;TapeFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0773.json;Brainfuck Based;pendiente_validacion
+BF-0774;774;TBTBFS;BF-EXT;BF-EXT;BF-EXT;774.- TBTBFS;TBTBFS.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0774.json;Brainfuck Based;pendiente_validacion
+BF-0775;775;Telifuck;BF-EXT;BF-EXT;BF-EXT;775.- Telifuck;Telifuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0775.json;Brainfuck Based;pendiente_validacion
+BF-0776;776;Tellurium;BF-EXT;BF-EXT;BF-EXT;776.- Tellurium;Tellurium.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0776.json;Brainfuck Based;pendiente_validacion
+BF-0777;777;Ternary;BF-DECODE;BF-DECODE;BF-DECODE;777.- Ternary;Ternary.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0777.json;Brainfuck Based;pendiente_validacion
+BF-0778;778;TernLSB;BF-DECODE;BF-DECODE;BF-DECODE;778.- TernLSB;TernLSB.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0778.json;Brainfuck Based;pendiente_validacion
+BF-0779;779;Texthell;BF-EXT;BF-EXT;BF-EXT;779.- Texthell;Texthell.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0779.json;Brainfuck Based;pendiente_validacion
+BF-0780;780;The;BF-EXT;BF-EXT;BF-EXT;780.- The;The.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0780.json;Brainfuck Based;pendiente_validacion
+BF-0781;781;The Code of the Seven;BF-DECODE;BF-DECODE;BF-DECODE;781.- The Code of the Seven;The Code of the Seven.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0781.json;Brainfuck Based;pendiente_validacion
+BF-0782;782;TheLang;BF-DECODE;BF-DECODE;BF-DECODE;782.- TheLang;TheLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0782.json;Brainfuck Based;pendiente_validacion
+BF-0783;783;This esolang is a brainfuck derivative;BF-DECODE;BF-DECODE;BF-DECODE;783.- This esolang is a brainfuck derivative;This esolang is a brainfuck derivative.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0783.json;Brainfuck Based;pendiente_validacion
+BF-0784;784;THRAT;BF-EXT;BF-EXT;BF-EXT;784.- THRAT;THRAT.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0784.json;Brainfuck Based;pendiente_validacion
+BF-0785;785;Tic Tac Toe;BF-EXT;BF-EXT;BF-EXT;785.- Tic Tac Toe;Tic Tac Toe.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0785.json;Brainfuck Based;pendiente_validacion
+BF-0786;786;Tictactoe;BF-EXT;BF-EXT;BF-EXT;786.- Tictactoe;Tictactoe.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0786.json;Brainfuck Based;pendiente_validacion
+BF-0787;787;Timefuck;BF-EXT;BF-EXT;BF-EXT;787.- Timefuck;Timefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0787.json;Brainfuck Based;pendiente_validacion
+BF-0788;788;Timelang;BF-EXT;BF-EXT;BF-EXT;788.- Timelang;Timelang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0788.json;Brainfuck Based;pendiente_validacion
+BF-0789;789;TinyF;BF-EXT;BF-EXT;BF-EXT;789.- TinyF;TinyF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0789.json;Brainfuck Based;pendiente_validacion
+BF-0790;790;Titin;BF-EXT;BF-EXT;BF-EXT;790.- Titin;Titin.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0790.json;Brainfuck Based;pendiente_validacion
+BF-0791;791;Titled;BF-EXT;BF-EXT;BF-EXT;791.- Titled;Titled.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0791.json;Brainfuck Based;pendiente_validacion
+BF-0792;792;Tol;BF-DECODE;BF-DECODE;BF-DECODE;792.- Tol;Tol.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0792.json;Brainfuck Based;pendiente_validacion
+BF-0793;793;Tommyaweosme unary;BF-EXT;BF-EXT;BF-EXT;793.- Tommyaweosme unary;Tommyaweosme unary.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0793.json;Brainfuck Based;pendiente_validacion
+BF-0794;794;Topsy Turvy;BF-EXT;BF-EXT;BF-EXT;794.- Topsy Turvy;Topsy Turvy.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0794.json;Brainfuck Based;pendiente_validacion
+BF-0795;795;Tory;BF-EXT;BF-EXT;BF-EXT;795.- Tory;Tory.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0795.json;Brainfuck Based;pendiente_validacion
+BF-0796;796;Total BF;BF-EXT;BF-EXT;BF-EXT;796.- Total BF;Total BF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0796.json;Brainfuck Based;pendiente_validacion
+BF-0797;797;Trainhooking;BF-EXT;BF-EXT;BF-EXT;797.- Trainhooking;Trainhooking.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0797.json;Brainfuck Based;pendiente_validacion
+BF-0798;798;Treebrainfuck;BF-EXT;BF-EXT;BF-EXT;798.- Treebrainfuck;Treebrainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0798.json;Brainfuck Based;pendiente_validacion
+BF-0799;799;Treehugger;BF-EXT;BF-EXT;BF-EXT;799.- Treehugger;Treehugger.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0799.json;Brainfuck Based;pendiente_validacion
+BF-0800;800;Triforce;BF-EXT;BF-EXT;BF-EXT;800.- Triforce;Triforce.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0800.json;Brainfuck Based;pendiente_validacion
+BF-0801;801;Trigbf;BF-EXT;BF-EXT;BF-EXT;801.- Trigbf;Trigbf.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0801.json;Brainfuck Based;pendiente_validacion
+BF-0802;802;TUBSOIL;BF-EXT;BF-EXT;BF-EXT;802.- TUBSOIL;TUBSOIL.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0802.json;Brainfuck Based;pendiente_validacion
+BF-0803;803;TurtleBF;BF-EXT;BF-EXT;BF-EXT;803.- TurtleBF;TurtleBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0803.json;Brainfuck Based;pendiente_validacion
+BF-0804;804;TXt;BF-EXT;BF-EXT;BF-EXT;804.- TXt;TXt.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0804.json;Brainfuck Based;pendiente_validacion
+BF-0805;805;Tyit;BF-EXT;BF-EXT;BF-EXT;805.- Tyit;Tyit.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0805.json;Brainfuck Based;pendiente_validacion
+BF-0806;806;Typefuck;BF-DECODE;BF-DECODE;BF-DECODE;806.- Typefuck;Typefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0806.json;Brainfuck Based;pendiente_validacion
+BF-0807;807;U (Ractangle);BF-EXT;BF-EXT;BF-EXT;807.- U (Ractangle);U (Ractangle).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0807.json;Brainfuck Based;pendiente_validacion
+BF-0808;808;UBX;BF-EXT;BF-EXT;BF-EXT;808.- UBX;UBX.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0808.json;Brainfuck Based;pendiente_validacion
+BF-0809;809;UglyBF;BF-EXT;BF-EXT;BF-EXT;809.- UglyBF;UglyBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0809.json;Brainfuck Based;pendiente_validacion
+BF-0810;810;ULEX;BF-EXT;BF-EXT;BF-EXT;810.- ULEX;ULEX.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0810.json;Brainfuck Based;pendiente_validacion
+BF-0811;811;Ultimate bf instruction minimalization!;BF-EXT;BF-EXT;BF-EXT;811.- Ultimate bf instruction minimalization!;Ultimate bf instruction minimalization!.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0811.json;Brainfuck Based;pendiente_validacion
+BF-0812;812;Unary;BF-DECODE;BF-DECODE;BF-DECODE;812.- Unary;Unary.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0812.json;Brainfuck Based;pendiente_validacion
+BF-0813;813;Unary Filesystem;BF-DECODE;BF-DECODE;BF-DECODE;813.- Unary Filesystem;Unary Filesystem.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0813.json;Brainfuck Based;pendiente_validacion
+BF-0814;814;Unary++;BF-DECODE;BF-DECODE;BF-DECODE;814.- Unary++;Unary++.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0814.json;Brainfuck Based;pendiente_validacion
+BF-0815;815;UnaryBrain;BF-EXT;BF-EXT;BF-EXT;815.- UnaryBrain;UnaryBrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0815.json;Brainfuck Based;pendiente_validacion
+BF-0816;816;Undecimal;BF-DECODE;BF-DECODE;BF-DECODE;816.- Undecimal;Undecimal.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0816.json;Brainfuck Based;pendiente_validacion
+BF-0817;817;UndetailedFuck;BF-DECODE;BF-DECODE;BF-DECODE;817.- UndetailedFuck;UndetailedFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0817.json;Brainfuck Based;pendiente_validacion
+BF-0818;818;Undyne Programming Language;BF-EXT;BF-EXT;BF-EXT;818.- Undyne Programming Language;Undyne Programming Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0818.json;Brainfuck Based;pendiente_validacion
+BF-0819;819;Unfuck;BF-EXT;BF-EXT;BF-EXT;819.- Unfuck;Unfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0819.json;Brainfuck Based;pendiente_validacion
+BF-0820;820;Unhaltingfuck;BF-EXT;BF-EXT;BF-EXT;820.- Unhaltingfuck;Unhaltingfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0820.json;Brainfuck Based;pendiente_validacion
+BF-0821;821;Unicodefuck;BF-EXT;BF-EXT;BF-EXT;821.- Unicodefuck;Unicodefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0821.json;Brainfuck Based;pendiente_validacion
+BF-0822;822;Unifuck;BF-DECODE;BF-DECODE;BF-DECODE;822.- Unifuck;Unifuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0822.json;Brainfuck Based;pendiente_validacion
+BF-0823;823;Unlike;BF-EXT;BF-EXT;BF-EXT;823.- Unlike;Unlike.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0823.json;Brainfuck Based;pendiente_validacion
+BF-0824;824;Unparseable;BF-EXT;BF-EXT;BF-EXT;824.- Unparseable;Unparseable.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0824.json;Brainfuck Based;pendiente_validacion
+BF-0825;825;Unpseudorandom;BF-EXT;BF-EXT;BF-EXT;825.- Unpseudorandom;Unpseudorandom.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0825.json;Brainfuck Based;pendiente_validacion
+BF-0826;826;Unrandom;BF-EXT;BF-EXT;BF-EXT;826.- Unrandom;Unrandom.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0826.json;Brainfuck Based;pendiente_validacion
+BF-0827;827;Useful brainfuck;BF-EXT;BF-EXT;BF-EXT;827.- Useful brainfuck;Useful brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0827.json;Brainfuck Based;pendiente_validacion
+BF-0828;828;UToober;BF-EXT;BF-EXT;BF-EXT;828.- UToober;UToober.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0828.json;Brainfuck Based;pendiente_validacion
+BF-0829;829;V (FMota);BF-EXT;BF-EXT;BF-EXT;829.- V (FMota);V (FMota).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0829.json;Brainfuck Based;pendiente_validacion
+BF-0830;830;VBF;BF-EXT;BF-EXT;BF-EXT;830.- VBF;VBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0830.json;Brainfuck Based;pendiente_validacion
+BF-0831;831;Velocityfuck;BF-EXT;BF-EXT;BF-EXT;831.- Velocityfuck;Velocityfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0831.json;Brainfuck Based;pendiente_validacion
+BF-0832;832;Verifylang;BF-EXT;BF-EXT;BF-EXT;832.- Verifylang;Verifylang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0832.json;Brainfuck Based;pendiente_validacion
+BF-0833;833;Vonfuck;BF-EXT;BF-EXT;BF-EXT;833.- Vonfuck;Vonfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0833.json;Brainfuck Based;pendiente_validacion
+BF-0834;834;Vrejvax;BF-EXT;BF-EXT;BF-EXT;834.- Vrejvax;Vrejvax.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0834.json;Brainfuck Based;pendiente_validacion
+BF-0835;835;WASD;BF-EXT;BF-EXT;BF-EXT;835.- WASD;WASD.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0835.json;Brainfuck Based;pendiente_validacion
+BF-0836;836;Wasm;BF-EXT;BF-EXT;BF-EXT;836.- Wasm;Wasm.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0836.json;Brainfuck Based;pendiente_validacion
+BF-0837;837;Waterfall;BF-EXT;BF-EXT;BF-EXT;837.- Waterfall;Waterfall.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0837.json;Brainfuck Based;pendiente_validacion
+BF-0838;838;Watnoxt;BF-EXT;BF-EXT;BF-EXT;838.- Watnoxt;Watnoxt.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0838.json;Brainfuck Based;pendiente_validacion
+BF-0839;839;Weave;BF-EXT;BF-EXT;BF-EXT;839.- Weave;Weave.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0839.json;Brainfuck Based;pendiente_validacion
+BF-0840;840;Wepmlrio;BF-DECODE;BF-DECODE;BF-DECODE;840.- Wepmlrio;Wepmlrio.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0840.json;Brainfuck Based;pendiente_validacion
+BF-0841;841;What the fuck is the Internet?;BF-EXT;BF-EXT;BF-EXT;841.- What the fuck is the Internet-;What the fuck is the Internet-.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0841.json;Brainfuck Based;pendiente_validacion
+BF-0842;842;Who;BF-EXT;BF-EXT;BF-EXT;842.- Who;Who.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0842.json;Brainfuck Based;pendiente_validacion
+BF-0843;843;Whyfuck;BF-EXT;BF-EXT;BF-EXT;843.- Whyfuck;Whyfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0843.json;Brainfuck Based;pendiente_validacion
+BF-0844;844;Wigner's Fuckbuddy Is A Superposition of Top And Bottom;BF-EXT;BF-EXT;BF-EXT;844.- Wigner's Fuckbuddy Is A Superposition of Top And Bottom;Wigner's Fuckbuddy Is A Superposition of Top And Bottom.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0844.json;Brainfuck Based;pendiente_validacion
+BF-0845;845;WikiFuck;BF-EXT;BF-EXT;BF-EXT;845.- WikiFuck;WikiFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0845.json;Brainfuck Based;pendiente_validacion
+BF-0846;846;Windows 1.0;BF-DECODE;BF-DECODE;BF-DECODE;846.- Windows 1.0;Windows 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0846.json;Brainfuck Based;pendiente_validacion
+BF-0847;847;Witeal;BF-EXT;BF-EXT;BF-EXT;847.- Witeal;Witeal.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0847.json;Brainfuck Based;pendiente_validacion
+BF-0848;848;Woodchuck;BF-EXT;BF-EXT;BF-EXT;848.- Woodchuck;Woodchuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0848.json;Brainfuck Based;pendiente_validacion
+BF-0849;849;Wordfuck;BF-DECODE;BF-DECODE;BF-DECODE;849.- Wordfuck;Wordfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0849.json;Brainfuck Based;pendiente_validacion
+BF-0850;850;Wsad;BF-EXT;BF-EXT;BF-EXT;850.- Wsad;Wsad.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0850.json;Brainfuck Based;pendiente_validacion
+BF-0851;851;WsFuck;BF-DECODE;BF-DECODE;BF-DECODE;851.- WsFuck;WsFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0851.json;Brainfuck Based;pendiente_validacion
+BF-0852;852;Wutlang;BF-EXT;BF-EXT;BF-EXT;852.- Wutlang;Wutlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0852.json;Brainfuck Based;pendiente_validacion
+BF-0853;853;Wymaewyha;BF-EXT;BF-EXT;BF-EXT;853.- Wymaewyha;Wymaewyha.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0853.json;Brainfuck Based;pendiente_validacion
+BF-0854;854;X:;BF-EXT;BF-EXT;BF-EXT;854.- X-;X-.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0854.json;Brainfuck Based;pendiente_validacion
+BF-0855;855;XBF;BF-EXT;BF-EXT;BF-EXT;855.- XBF;XBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0855.json;Brainfuck Based;pendiente_validacion
+BF-0856;856;Xcf4••;BF-EXT;BF-EXT;BF-EXT;856.- Xcf4••;Xcf4••.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0856.json;Brainfuck Based;pendiente_validacion
+BF-0857;857;XD;BF-DECODE;BF-DECODE;BF-DECODE;857.- XD;XD.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0857.json;Brainfuck Based;pendiente_validacion
+BF-0858;858;XMLfuck;BF-EXT;BF-EXT;BF-EXT;858.- XMLfuck;XMLfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0858.json;Brainfuck Based;pendiente_validacion
+BF-0859;859;Xo;BF-EXT;BF-EXT;BF-EXT;859.- Xo;Xo.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0859.json;Brainfuck Based;pendiente_validacion
+BF-0860;860;Xt;BF-EXT;BF-EXT;BF-EXT;860.- Xt;Xt.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0860.json;Brainfuck Based;pendiente_validacion
+BF-0861;861;Xtrod;BF-EXT;BF-EXT;BF-EXT;861.- Xtrod;Xtrod.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0861.json;Brainfuck Based;pendiente_validacion
+BF-0862;862;YABC;BF-EXT;BF-EXT;BF-EXT;862.- YABC;YABC.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0862.json;Brainfuck Based;pendiente_validacion
+BF-0863;863;Yaren;BF-EXT;BF-EXT;BF-EXT;863.- Yaren;Yaren.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0863.json;Brainfuck Based;pendiente_validacion
+BF-0864;864;Yee;BF-EXT;BF-EXT;BF-EXT;864.- Yee;Yee.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0864.json;Brainfuck Based;pendiente_validacion
+BF-0865;865;Yet Another Musical Esolang;BF-EXT;BF-EXT;BF-EXT;865.- Yet Another Musical Esolang;Yet Another Musical Esolang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0865.json;Brainfuck Based;pendiente_validacion
+BF-0866;866;You are Reading the Name of this Esolang;BF-EXT;BF-EXT;BF-EXT;866.- You are Reading the Name of this Esolang;You are Reading the Name of this Esolang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0866.json;Brainfuck Based;pendiente_validacion
+BF-0867;867;Zed;BF-EXT;BF-EXT;BF-EXT;867.- Zed;Zed.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0867.json;Brainfuck Based;pendiente_validacion
+BF-0868;868;Zero;BF-EXT;BF-EXT;BF-EXT;868.- Zero;Zero.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0868.json;Brainfuck Based;pendiente_validacion
+BF-0869;869;Zetta;BF-EXT;BF-EXT;BF-EXT;869.- Zetta;Zetta.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0869.json;Brainfuck Based;pendiente_validacion
+BF-0870;870;Zfuck;BF-EXT;BF-EXT;BF-EXT;870.- Zfuck;Zfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0870.json;Brainfuck Based;pendiente_validacion
+BF-0871;871;Zhang Lang;BF-DECODE;BF-DECODE;BF-DECODE;871.- Zhang Lang;Zhang Lang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0871.json;Brainfuck Based;pendiente_validacion
+BF-0872;872;ZISC ultra;BF-EXT;BF-EXT;BF-EXT;872.- ZISC ultra;ZISC ultra.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0872.json;Brainfuck Based;pendiente_validacion
+BF-0873;873;Zoophilia;BF-DECODE;BF-DECODE;BF-DECODE;873.- Zoophilia;Zoophilia.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0873.json;Brainfuck Based;pendiente_validacion
+BF-0874;874;`LML;BF-EXT;BF-EXT;BF-EXT;874.- `LML;`LML.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0874.json;Brainfuck Based;pendiente_validacion
+BF-0875;875;~-Hash;BF-EXT;BF-EXT;BF-EXT;875.- ~-Hash;~-Hash.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0875.json;Brainfuck Based;pendiente_validacion
+BF-0876;876;¡Bf!;BF-EXT;BF-EXT;BF-EXT;876.- ¡Bf!;¡Bf!.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0876.json;Brainfuck Based;pendiente_validacion
+BF-0877;877;¡¡¡¡¡¡¡¡¡¡¡іііііііііііііІІІІІІІІІIIIIIIIIIIIIlllllllllll;BF-EXT;BF-EXT;BF-EXT;877.- ¡¡¡¡¡¡¡¡¡¡¡іііііііііііііІІІІІІІІІIIIIIIIIIIIIlllllllllll;¡¡¡¡¡¡¡¡¡¡¡іііііііііііііІІІІІІІІІIIIIIIIIIIIIlllllllllll.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0877.json;Brainfuck Based;pendiente_validacion
+BF-0878;878;¦;BF-EXT;BF-EXT;BF-EXT;878.- ¦;¦.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0878.json;Brainfuck Based;pendiente_validacion
+BF-0879;879;ΜFuck;BF-EXT;BF-EXT;BF-EXT;879.- ΜFuck;ΜFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0879.json;Brainfuck Based;pendiente_validacion
+BF-0880;880;Πie;BF-DECODE;BF-DECODE;BF-DECODE;880.- Πie;Πie.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0880.json;Brainfuck Based;pendiente_validacion
+BF-0881;881;Залупа;BF-EXT;BF-EXT;BF-EXT;881.- Залупа;Залупа.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0881.json;Brainfuck Based;pendiente_validacion
+BF-0882;882;అంతులేనిబైనరీలు;BF-EXT;BF-EXT;BF-EXT;882.- అంతులేనిబైనరీలు;అంతులేనిబైనరీలు.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0882.json;Brainfuck Based;pendiente_validacion
+BF-0883;883;™;BF-DECODE;BF-DECODE;BF-DECODE;883.- ™;™.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0883.json;Brainfuck Based;pendiente_validacion
+BF-0884;884;ℵ0;BF-EXT;BF-EXT;BF-EXT;884.- ℵ0;ℵ0.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0884.json;Brainfuck Based;pendiente_validacion
+BF-0885;885;↡;BF-EXT;BF-EXT;BF-EXT;885.- ↡;↡.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0885.json;Brainfuck Based;pendiente_validacion
+BF-0886;886;∆;BF-EXT;BF-EXT;BF-EXT;886.- ∆;∆.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0886.json;Brainfuck Based;pendiente_validacion
+BF-0887;887;∞^∞ RGB8 panel;BF-EXT;BF-EXT;BF-EXT;887.- ∞^∞ RGB8 panel;∞^∞ RGB8 panel.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0887.json;Brainfuck Based;pendiente_validacion
+BF-0888;888;∠fuck;BF-EXT;BF-EXT;BF-EXT;888.- ∠fuck;∠fuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0888.json;Brainfuck Based;pendiente_validacion
+BF-0889;889;⫸fuck;BF-DECODE;BF-DECODE;BF-DECODE;889.- ⫸fuck;⫸fuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0889.json;Brainfuck Based;pendiente_validacion
+BF-0890;890;ごぼうとにんじん炒めたやつ;BF-DECODE;BF-DECODE;BF-DECODE;890.- ごぼうとにんじん炒めたやつ;ごぼうとにんじん炒めたやつ.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0890.json;Brainfuck Based;pendiente_validacion
+BF-0891;891;ㄅㄆㄇㄈㄉㄊㄋㄌ;BF-DECODE;BF-DECODE;BF-DECODE;891.- ㄅㄆㄇㄈㄉㄊㄋㄌ;ㄅㄆㄇㄈㄉㄊㄋㄌ.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0891.json;Brainfuck Based;pendiente_validacion
+BF-0892;892;㎠;BF-EXT;BF-EXT;BF-EXT;892.- ㎠;㎠.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0892.json;Brainfuck Based;pendiente_validacion
+BF-0893;893;勿忘国耻;BF-EXT;BF-EXT;BF-EXT;893.- 勿忘国耻;勿忘国耻.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0893.json;Brainfuck Based;pendiente_validacion
+BF-0894;894;只因你太美;BF-DECODE;BF-DECODE;BF-DECODE;894.- 只因你太美;只因你太美.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0894.json;Brainfuck Based;pendiente_validacion
+BF-0895;895;啊！;BF-DECODE;BF-DECODE;BF-DECODE;895.- 啊！;啊！.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0895.json;Brainfuck Based;pendiente_validacion
+BF-0896;896;啊！++;BF-DECODE;BF-DECODE;BF-DECODE;896.- 啊！++;啊！++.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0896.json;Brainfuck Based;pendiente_validacion
+BF-0897;897;大香蕉;BF-EXT;BF-EXT;BF-EXT;897.- 大香蕉;大香蕉.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0897.json;Brainfuck Based;pendiente_validacion
+BF-0898;898;彁;BF-DECODE;BF-DECODE;BF-DECODE;898.- 彁;彁.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0898.json;Brainfuck Based;pendiente_validacion
+BF-0899;899;掉爆子脑;BF-DECODE;BF-DECODE;BF-DECODE;899.- 掉爆子脑;掉爆子脑.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0899.json;Brainfuck Based;pendiente_validacion
+BF-0900;900;操脑;BF-DECODE;BF-DECODE;BF-DECODE;900.- 操脑;操脑.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0900.json;Brainfuck Based;pendiente_validacion
+BF-0901;901;活鸡;BF-EXT;BF-EXT;BF-EXT;901.- 活鸡;活鸡.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0901.json;Brainfuck Based;pendiente_validacion
+BF-0902;902;綠酒千杯腸已爛;BF-DECODE;BF-DECODE;BF-DECODE;902.- 綠酒千杯腸已爛;綠酒千杯腸已爛.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0902.json;Brainfuck Based;pendiente_validacion
+BF-0903;903;脑̶子̶爆掉;BF-EXT;BF-EXT;BF-EXT;903.- 脑̶子̶爆掉;脑̶子̶爆掉.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0903.json;Brainfuck Based;pendiente_validacion
+BF-0904;904;脑子爆̶掉̶;BF-EXT;BF-EXT;BF-EXT;904.- 脑子爆̶掉̶;脑子爆̶掉̶.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0904.json;Brainfuck Based;pendiente_validacion
+BF-0905;905;脑子爆掉;BF-DECODE;BF-DECODE;BF-DECODE;905.- 脑子爆掉;脑子爆掉.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0905.json;Brainfuck Based;pendiente_validacion
+BF-0906;906;脑操;BF-DECODE;BF-DECODE;BF-DECODE;906.- 脑操;脑操.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0906.json;Brainfuck Based;pendiente_validacion
+BF-0907;907;诗(PSTF);BF-EXT;BF-EXT;BF-EXT;907.- 诗(PSTF);诗(PSTF).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0907.json;Brainfuck Based;pendiente_validacion
+BF-0908;908;这不是编程语言！;BF-DECODE;BF-DECODE;BF-DECODE;908.- 这不是编程语言！;这不是编程语言！.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0908.json;Brainfuck Based;pendiente_validacion
+BF-0909;909;锟斤拷烫烫烫fuck;BF-DECODE;BF-DECODE;BF-DECODE;909.- 锟斤拷烫烫烫fuck;锟斤拷烫烫烫fuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0909.json;Brainfuck Based;pendiente_validacion
+BF-0910;910;靈符;BF-DECODE;BF-DECODE;BF-DECODE;910.- 靈符;靈符.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0910.json;Brainfuck Based;pendiente_validacion
+BF-0911;911;驫鶭;BF-DECODE;BF-DECODE;BF-DECODE;911.- 驫鶭;驫鶭.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0911.json;Brainfuck Based;pendiente_validacion
+BF-0912;912;보라;BF-EXT;BF-EXT;BF-EXT;912.- 보라;보라.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0912.json;Brainfuck Based;pendiente_validacion
+BF-0913;913;!!Fuck;BF-DECODE;BF-DECODE;BF-DECODE;913.- !!Fuck;!!Fuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0913.json;Brainfuck Based;pendiente_validacion
+BF-0914;914;12345678;BF-DECODE;BF-DECODE;BF-DECODE;914.- 12345678;12345678.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0914.json;Brainfuck Based;pendiente_validacion
+BF-0915;915;200;BF-DECODE;BF-DECODE;BF-DECODE;915.- 200;200.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0915.json;Brainfuck Based;pendiente_validacion
+BF-0916;916;7-8;BF-DECODE;BF-DECODE;BF-DECODE;916.- 7-8;7-8.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0916.json;Brainfuck Based;pendiente_validacion
+BF-0917;917;???;BF-DECODE;BF-DECODE;BF-DECODE;917.- ---;---.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0917.json;Brainfuck Based;pendiente_validacion
+BF-0918;918;A;BF-DECODE;BF-DECODE;BF-DECODE;918.- A;A.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0918.json;Brainfuck Based;pendiente_validacion
+BF-0919;919;AAA;BF-DECODE;BF-DECODE;BF-DECODE;919.- AAA;AAA.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0919.json;Brainfuck Based;pendiente_validacion
+BF-0920;920;All Turing-complete languages are brainfuck equivalents;BF-DECODE;BF-DECODE;BF-DECODE;920.- All Turing-complete languages are brainfuck equivalents;All Turing-complete languages are brainfuck equivalents.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0920.json;Brainfuck Based;pendiente_validacion
+BF-0921;921;ALMBARC12YO;BF-DECODE;BF-DECODE;BF-DECODE;921.- ALMBARC12YO;ALMBARC12YO.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0921.json;Brainfuck Based;pendiente_validacion
+BF-0922;922;Alphuck;BF-DECODE;BF-DECODE;BF-DECODE;922.- Alphuck;Alphuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0922.json;Brainfuck Based;pendiente_validacion
+BF-0923;923;And then;BF-DECODE;BF-DECODE;BF-DECODE;923.- And then;And then.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0923.json;Brainfuck Based;pendiente_validacion
+BF-0924;924;Anguish;BF-DECODE;BF-DECODE;BF-DECODE;924.- Anguish;Anguish.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0924.json;Brainfuck Based;pendiente_validacion
+BF-0925;925;AnruBfiankc;BF-DECODE;BF-DECODE;BF-DECODE;925.- AnruBfiankc;AnruBfiankc.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0925.json;Brainfuck Based;pendiente_validacion
+BF-0926;926;ASCII art;BF-DECODE;BF-DECODE;BF-DECODE;926.- ASCII art;ASCII art.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0926.json;Brainfuck Based;pendiente_validacion
+BF-0927;927;BF (BestCoder);BF-DECODE;BF-DECODE;BF-DECODE;927.- BF (BestCoder);BF (BestCoder).png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0927.json;Brainfuck Based;pendiente_validacion
+BF-0928;928;BF-RLE;BF-DECODE;BF-DECODE;BF-DECODE;928.- BF-RLE;BF-RLE.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0928.json;Brainfuck Based;pendiente_validacion
+BF-0929;929;Binaryfuck;BF-DECODE;BF-DECODE;BF-DECODE;929.- Binaryfuck;Binaryfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0929.json;Brainfuck Based;pendiente_validacion
+BF-0930;930;Blockfuck;BF-DECODE;BF-DECODE;BF-DECODE;930.- Blockfuck;Blockfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0930.json;Brainfuck Based;pendiente_validacion
+BF-0931;931;Brainalpha;BF-DECODE;BF-DECODE;BF-DECODE;931.- Brainalpha;Brainalpha.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0931.json;Brainfuck Based;pendiente_validacion
+BF-0932;932;Brainbonk;BF-DECODE;BF-DECODE;BF-DECODE;932.- Brainbonk;Brainbonk.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0932.json;Brainfuck Based;pendiente_validacion
+BF-0933;933;BrainFc;BF-DECODE;BF-DECODE;BF-DECODE;933.- BrainFc;BrainFc.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0933.json;Brainfuck Based;pendiente_validacion
+BF-0934;934;BrainFlash;BF-DECODE;BF-DECODE;BF-DECODE;934.- BrainFlash;BrainFlash.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0934.json;Brainfuck Based;pendiente_validacion
+BF-0935;935;Brainfoctal;BF-DECODE;BF-DECODE;BF-DECODE;935.- Brainfoctal;Brainfoctal.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0935.json;Brainfuck Based;pendiente_validacion
+BF-0936;936;Brainfuck 4 humans;BF-DECODE;BF-DECODE;BF-DECODE;936.- Brainfuck 4 humans;Brainfuck 4 humans.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0936.json;Brainfuck Based;pendiente_validacion
+BF-0937;937;Brainfuck, but every + is replaced with the bee movie script;BF-DECODE;BF-DECODE;BF-DECODE;937.- Brainfuck, but every + is replaced with the bee movie script;Brainfuck, but every + is replaced with the bee movie script.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0937.json;Brainfuck Based;pendiente_validacion
+BF-0938;938;Brainfuck, but every + is replaced with the FitnessGram Pacer Test;BF-DECODE;BF-DECODE;BF-DECODE;938.- Brainfuck, but every + is replaced with the Fitn - BF-0938;Brainfuck, but every + is replaced with the Fitn - BF-0938.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0938.json;Brainfuck Based;pendiente_validacion
+BF-0939;939;Brainfuck²;BF-DECODE;BF-DECODE;BF-DECODE;939.- Brainfuck²;Brainfuck².png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0939.json;Brainfuck Based;pendiente_validacion
+BF-0940;940;BrainSoup;BF-DECODE;BF-DECODE;BF-DECODE;940.- BrainSoup;BrainSoup.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0940.json;Brainfuck Based;pendiente_validacion
+BF-0941;941;Brainstoremax;BF-DECODE;BF-DECODE;BF-DECODE;941.- Brainstoremax;Brainstoremax.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0941.json;Brainfuck Based;pendiente_validacion
+BF-0942;942;BrainZ;BF-DECODE;BF-DECODE;BF-DECODE;942.- BrainZ;BrainZ.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0942.json;Brainfuck Based;pendiente_validacion
+BF-0943;943;Broccosprout;BF-DECODE;BF-DECODE;BF-DECODE;943.- Broccosprout;Broccosprout.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0943.json;Brainfuck Based;pendiente_validacion
+BF-0944;944;C flavored BrainF*ck;BF-DECODE;BF-DECODE;BF-DECODE;944.- C flavored BrainF-ck;C flavored BrainF-ck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0944.json;Brainfuck Based;pendiente_validacion
+BF-0945;945;Cutw;BF-DECODE;BF-DECODE;BF-DECODE;945.- Cutw;Cutw.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0945.json;Brainfuck Based;pendiente_validacion
+BF-0946;946;DetailedFuck;BF-DECODE;BF-DECODE;BF-DECODE;946.- DetailedFuck;DetailedFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0946.json;Brainfuck Based;pendiente_validacion
+BF-0947;947;DOGO;BF-DECODE;BF-DECODE;BF-DECODE;947.- DOGO;DOGO.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0947.json;Brainfuck Based;pendiente_validacion
+BF-0948;948;EasyFlakes;BF-DECODE;BF-DECODE;BF-DECODE;948.- EasyFlakes;EasyFlakes.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0948.json;Brainfuck Based;pendiente_validacion
+BF-0949;949;Ecstatic;BF-DECODE;BF-DECODE;BF-DECODE;949.- Ecstatic;Ecstatic.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0949.json;Brainfuck Based;pendiente_validacion
+BF-0950;950;Ellipsis;BF-DECODE;BF-DECODE;BF-DECODE;950.- Ellipsis;Ellipsis.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0950.json;Brainfuck Based;pendiente_validacion
+BF-0951;951;Factor;BF-DECODE;BF-DECODE;BF-DECODE;951.- Factor;Factor.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0951.json;Brainfuck Based;pendiente_validacion
+BF-0952;952;Fluffle Puff;BF-DECODE;BF-DECODE;BF-DECODE;952.- Fluffle Puff;Fluffle Puff.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0952.json;Brainfuck Based;pendiente_validacion
+BF-0953;953;FuckbeEs;BF-DECODE;BF-DECODE;BF-DECODE;953.- FuckbeEs;FuckbeEs.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0953.json;Brainfuck Based;pendiente_validacion
+BF-0954;954;Fuckfuck;BF-DECODE;BF-DECODE;BF-DECODE;954.- Fuckfuck;Fuckfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0954.json;Brainfuck Based;pendiente_validacion
+BF-0955;955;Games i made up with triangle magnets that i turned into brainfuck encodings;BF-DECODE;BF-DECODE;BF-DECODE;955.- Games i made up with triangle magnets that i tur - BF-0955;Games i made up with triangle magnets that i tur - BF-0955.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0955.json;Brainfuck Based;pendiente_validacion
+BF-0956;956;GibMeRol;BF-DECODE;BF-DECODE;BF-DECODE;956.- GibMeRol;GibMeRol.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0956.json;Brainfuck Based;pendiente_validacion
+BF-0957;957;I use Arch btw;BF-DECODE;BF-DECODE;BF-DECODE;957.- I use Arch btw;I use Arch btw.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0957.json;Brainfuck Based;pendiente_validacion
+BF-0958;958;In Your JSON;BF-DECODE;BF-DECODE;BF-DECODE;958.- In Your JSON;In Your JSON.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0958.json;Brainfuck Based;pendiente_validacion
+BF-0959;959;Integral;BF-DECODE;BF-DECODE;BF-DECODE;959.- Integral;Integral.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0959.json;Brainfuck Based;pendiente_validacion
+BF-0960;960;JC-0715;BF-DECODE;BF-DECODE;BF-DECODE;960.- JC-0715;JC-0715.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0960.json;Brainfuck Based;pendiente_validacion
+BF-0961;961;Jp32;BF-DECODE;BF-DECODE;BF-DECODE;961.- Jp32;Jp32.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0961.json;Brainfuck Based;pendiente_validacion
+BF-0962;962;K-on Fuck;BF-DECODE;BF-DECODE;BF-DECODE;962.- K-on Fuck;K-on Fuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0962.json;Brainfuck Based;pendiente_validacion
+BF-0963;963;Lazyfuck;BF-DECODE;BF-DECODE;BF-DECODE;963.- Lazyfuck;Lazyfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0963.json;Brainfuck Based;pendiente_validacion
+BF-0964;964;Lenguage;BF-DECODE;BF-DECODE;BF-DECODE;964.- Lenguage;Lenguage.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0964.json;Brainfuck Based;pendiente_validacion
+BF-0965;965;LMBC;BF-DECODE;BF-DECODE;BF-DECODE;965.- LMBC;LMBC.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0965.json;Brainfuck Based;pendiente_validacion
+BF-0966;966;M?!;BF-DECODE;BF-DECODE;BF-DECODE;966.- M-!;M-!.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0966.json;Brainfuck Based;pendiente_validacion
+BF-0967;967;Messyscript;BF-DECODE;BF-DECODE;BF-DECODE;967.- Messyscript;Messyscript.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0967.json;Brainfuck Based;pendiente_validacion
+BF-0968;968;MGIFOS;BF-DECODE;BF-DECODE;BF-DECODE;968.- MGIFOS;MGIFOS.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0968.json;Brainfuck Based;pendiente_validacion
+BF-0969;969;Morsefuck;BF-DECODE;BF-DECODE;BF-DECODE;969.- Morsefuck;Morsefuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0969.json;Brainfuck Based;pendiente_validacion
+BF-0970;970;Multiplicity;BF-DECODE;BF-DECODE;BF-DECODE;970.- Multiplicity;Multiplicity.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0970.json;Brainfuck Based;pendiente_validacion
+BF-0971;971;Nagawooski;BF-DECODE;BF-DECODE;BF-DECODE;971.- Nagawooski;Nagawooski.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0971.json;Brainfuck Based;pendiente_validacion
+BF-0972;972;Never Gonna Fuck You Up;BF-DECODE;BF-DECODE;BF-DECODE;972.- Never Gonna Fuck You Up;Never Gonna Fuck You Up.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0972.json;Brainfuck Based;pendiente_validacion
+BF-0973;973;Ntsomgivl;BF-DECODE;BF-DECODE;BF-DECODE;973.- Ntsomgivl;Ntsomgivl.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0973.json;Brainfuck Based;pendiente_validacion
+BF-0974;974;ObfuscatedFuck;BF-DECODE;BF-DECODE;BF-DECODE;974.- ObfuscatedFuck;ObfuscatedFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0974.json;Brainfuck Based;pendiente_validacion
+BF-0975;975;OOo CODE;BF-DECODE;BF-DECODE;BF-DECODE;975.- OOo CODE;OOo CODE.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0975.json;Brainfuck Based;pendiente_validacion
+BF-0976;976;Palimpsest;BF-DECODE;BF-DECODE;BF-DECODE;976.- Palimpsest;Palimpsest.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0976.json;Brainfuck Based;pendiente_validacion
+BF-0977;977;Pikalang;BF-DECODE;BF-DECODE;BF-DECODE;977.- Pikalang;Pikalang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0977.json;Brainfuck Based;pendiente_validacion
+BF-0978;978;PNPL;BF-DECODE;BF-DECODE;BF-DECODE;978.- PNPL;PNPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0978.json;Brainfuck Based;pendiente_validacion
+BF-0979;979;POGAACK;BF-DECODE;BF-DECODE;BF-DECODE;979.- POGAACK;POGAACK.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0979.json;Brainfuck Based;pendiente_validacion
+BF-0980;980;PPAP++;BF-DECODE;BF-DECODE;BF-DECODE;980.- PPAP++;PPAP++.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0980.json;Brainfuck Based;pendiente_validacion
+BF-0981;981;Roadrunner;BF-DECODE;BF-DECODE;BF-DECODE;981.- Roadrunner;Roadrunner.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0981.json;Brainfuck Based;pendiente_validacion
+BF-0982;982;RRF;BF-DECODE;BF-DECODE;BF-DECODE;982.- RRF;RRF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0982.json;Brainfuck Based;pendiente_validacion
+BF-0983;983;Sharp flat;BF-DECODE;BF-DECODE;BF-DECODE;983.- Sharp flat;Sharp flat.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0983.json;Brainfuck Based;pendiente_validacion
+BF-0984;984;Smoothbrain;BF-DECODE;BF-DECODE;BF-DECODE;984.- Smoothbrain;Smoothbrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0984.json;Brainfuck Based;pendiente_validacion
+BF-0985;985;Solbofuck;BF-DECODE;BF-DECODE;BF-DECODE;985.- Solbofuck;Solbofuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0985.json;Brainfuck Based;pendiente_validacion
+BF-0986;986;Spaces;BF-DECODE;BF-DECODE;BF-DECODE;986.- Spaces;Spaces.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0986.json;Brainfuck Based;pendiente_validacion
+BF-0987;987;StegFuck;BF-DECODE;BF-DECODE;BF-DECODE;987.- StegFuck;StegFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0987.json;Brainfuck Based;pendiente_validacion
+BF-0988;988;TelegraphLang;BF-DECODE;BF-DECODE;BF-DECODE;988.- TelegraphLang;TelegraphLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0988.json;Brainfuck Based;pendiente_validacion
+BF-0989;989;There Once was a Fish Named Fred;BF-DECODE;BF-DECODE;BF-DECODE;989.- There Once was a Fish Named Fred;There Once was a Fish Named Fred.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0989.json;Brainfuck Based;pendiente_validacion
+BF-0990;990;THIS IS NOT A BRAINFUCK DERIVATIVE;BF-DECODE;BF-DECODE;BF-DECODE;990.- THIS IS NOT A BRAINFUCK DERIVATIVE;THIS IS NOT A BRAINFUCK DERIVATIVE.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0990.json;Brainfuck Based;pendiente_validacion
+BF-0991;991;Time;BF-DECODE;BF-DECODE;BF-DECODE;991.- Time;Time.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0991.json;Brainfuck Based;pendiente_validacion
+BF-0992;992;Triplet;BF-DECODE;BF-DECODE;BF-DECODE;992.- Triplet;Triplet.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0992.json;Brainfuck Based;pendiente_validacion
+BF-0993;993;Trivial brainfuck substitution;BF-DECODE;BF-DECODE;BF-DECODE;993.- Trivial brainfuck substitution;Trivial brainfuck substitution.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0993.json;Brainfuck Based;pendiente_validacion
+BF-0994;994;Trivial trivial brainfuck substitution;BF-DECODE;BF-DECODE;BF-DECODE;994.- Trivial trivial brainfuck substitution;Trivial trivial brainfuck substitution.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0994.json;Brainfuck Based;pendiente_validacion
+BF-0995;995;Unibrain;BF-DECODE;BF-DECODE;BF-DECODE;995.- Unibrain;Unibrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0995.json;Brainfuck Based;pendiente_validacion
+BF-0996;996;UwU;BF-DECODE;BF-DECODE;BF-DECODE;996.- UwU;UwU.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0996.json;Brainfuck Based;pendiente_validacion
+BF-0997;997;VerboseFuck;BF-DECODE;BF-DECODE;BF-DECODE;997.- VerboseFuck;VerboseFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0997.json;Brainfuck Based;pendiente_validacion
+BF-0998;998;Waves;BF-DECODE;BF-DECODE;BF-DECODE;998.- Waves;Waves.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0998.json;Brainfuck Based;pendiente_validacion
+BF-0999;999;WholesomeFuck;BF-DECODE;BF-DECODE;BF-DECODE;999.- WholesomeFuck;WholesomeFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-0999.json;Brainfuck Based;pendiente_validacion
+BF-1000;1000;WrongFuck;BF-DECODE;BF-DECODE;BF-DECODE;1000.- WrongFuck;WrongFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1000.json;Brainfuck Based;pendiente_validacion
+BF-1001;1001;ZeroBF;BF-DECODE;BF-DECODE;BF-DECODE;1001.- ZeroBF;ZeroBF.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1001.json;Brainfuck Based;pendiente_validacion
+BF-1002;1002;Zzz;BF-DECODE;BF-DECODE;BF-DECODE;1002.- Zzz;Zzz.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1002.json;Brainfuck Based;pendiente_validacion
+BF-1003;1003;¿;BF-DECODE;BF-DECODE;BF-DECODE;1003.- ¿;¿.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1003.json;Brainfuck Based;pendiente_validacion
+BF-1004;1004;Ο;BF-DECODE;BF-DECODE;BF-DECODE;1004.- Ο;Ο.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1004.json;Brainfuck Based;pendiente_validacion
+BF-1005;1005;Зсруська bf;BF-DECODE;BF-DECODE;BF-DECODE;1005.- Зсруська bf;Зсруська bf.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1005.json;Brainfuck Based;pendiente_validacion
+BF-1006;1006;Мозгоёбство;BF-DECODE;BF-DECODE;BF-DECODE;1006.- Мозгоёбство;Мозгоёбство.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1006.json;Brainfuck Based;pendiente_validacion
+BF-1007;1007;▀▄█▌▐░▒▓;BF-DECODE;BF-DECODE;BF-DECODE;1007.- ▀▄█▌▐░▒▓;▀▄█▌▐░▒▓.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1007.json;Brainfuck Based;pendiente_validacion
+BF-1008;1008;◾;BF-DECODE;BF-DECODE;BF-DECODE;1008.- ◾;◾.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1008.json;Brainfuck Based;pendiente_validacion
+BF-1009;1009;程式設計idioma;BF-DECODE;BF-DECODE;BF-DECODE;1009.- 程式設計idioma;程式設計idioma.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1009.json;Brainfuck Based;pendiente_validacion
+BF-1010;1010;｛｝;BF-DECODE;BF-DECODE;BF-DECODE;1010.- ｛｝;｛｝.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1010.json;Brainfuck Based;pendiente_validacion
+BF-1011;1011;𐎂𐎁𐎀〖〗ᐊᐅ;BF-DECODE;BF-DECODE;BF-DECODE;1011.- 𐎂𐎁𐎀〖〗ᐊᐅ;𐎂𐎁𐎀〖〗ᐊᐅ.png;creada_desde_inventario;Motor/Datos/Configuraciones/BF-1011.json;Brainfuck Based;pendiente_validacion

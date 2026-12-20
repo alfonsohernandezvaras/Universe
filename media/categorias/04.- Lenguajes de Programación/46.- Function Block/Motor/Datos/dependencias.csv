@@ -1,0 +1,45 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+FBD-001;PLC-FBD;Lenguaje base;;;;;sin_vinculo_propuesto
+FBD-002;PLC-FBD;Perfil normativo;;;;;sin_vinculo_propuesto
+FBD-003;PLC-FBD;Perfil normativo;;;;;sin_vinculo_propuesto
+FBD-004;PLC-FBD;Perfil normativo;;;;;sin_vinculo_propuesto
+FBD-005;PLC-FBD;Perfil normativo;;;;;sin_vinculo_propuesto
+FBD-006;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-007;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-008;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-009;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-010;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-011;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-012;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-013;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-014;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-015;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-016;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-017;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-018;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-019;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-020;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-021;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-022;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-023;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-024;PLC-FBD;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-025;PLC-CFC;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+FBD-026;PLC-CFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-027;PLC-CFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-028;PLC-CFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-029;PLC-CFC;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-030;PLC-DCS;Dialecto;;;;;sin_vinculo_propuesto
+FBD-031;PLC-DCS;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+FBD-032;PLC-DCS;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-033;PLC-DCS;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-034;PLC-DCS;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-035;PLC-DCS;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-036;PLC-DCS;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-037;PLC-DCS;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-038;PLC-DCS;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-039;PLC-DCS;Perfil de implementación;;;;;sin_vinculo_propuesto
+FBD-040;PLC-FBD;Perfil híbrido;;;;;sin_vinculo_propuesto
+FBD-041;PLC-61499;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+FBD-042;PLC-61499;Perfil de modelado;;;;;sin_vinculo_propuesto
+FBD-043;PLC-61499;Implementación;;;;;sin_vinculo_propuesto
+FBD-044;PLC-XML;Formato de intercambio;;;;;sin_vinculo_propuesto

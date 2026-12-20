@@ -1,0 +1,12 @@
+{
+  "id": "MOD-014",
+  "categoria_id": "55",
+  "motor": "MOD-SCRIPT",
+  "entorno": "MOD-SCRIPT",
+  "renderizador": "MOD-SCRIPT",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Modelica",
+  "parametros": {},
+  "soporte": "Implementación",
+  "dependencias_candidatas": []
+}

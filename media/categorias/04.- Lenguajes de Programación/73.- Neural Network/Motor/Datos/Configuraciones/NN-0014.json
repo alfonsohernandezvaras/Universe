@@ -1,0 +1,12 @@
+{
+  "id": "NN-0014",
+  "categoria_id": "73",
+  "motor": "NN-02",
+  "entorno": "NN-02",
+  "renderizador": "NN-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "DSL embebido",
+  "parametros": {},
+  "soporte": "Simulador neuronal",
+  "dependencias_candidatas": []
+}

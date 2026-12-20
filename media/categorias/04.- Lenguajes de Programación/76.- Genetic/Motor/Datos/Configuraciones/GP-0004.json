@@ -1,0 +1,12 @@
+{
+  "id": "GP-0004",
+  "categoria_id": "76",
+  "motor": "GP-01",
+  "entorno": "GP-01",
+  "renderizador": "GP-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Versión candidata",
+  "parametros": {},
+  "soporte": "VM de pilas",
+  "dependencias_candidatas": []
+}

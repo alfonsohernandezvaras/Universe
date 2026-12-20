@@ -1,0 +1,52 @@
+﻿Origen;Destino;Relación;Fuente
+Machine Learning Programming;DML (SystemML);"Afinidad técnica; no implica descendencia directa";https://systemds.apache.org/docs/3.0.0/api/java/
+DML (SystemML);PyDML;Relación técnica documentada;https://systemds.apache.org/docs/3.0.0/api/java/
+Machine Learning Programming;OptiML;"Afinidad técnica; no implica descendencia directa";https://stanford-ppl.github.io/Delite/optiml/index.html
+Machine Learning Programming;MLbase;"Afinidad técnica; no implica descendencia directa";https://amplab.cs.berkeley.edu/publication/mlbase-a-distributed-machine-learning-system/
+Machine Learning Programming;MLI;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;SystemML;"Afinidad técnica; no implica descendencia directa";https://systemds.apache.org/
+SystemML;SystemDS;Relación técnica documentada;https://systemds.apache.org/
+Machine Learning Programming;SQLFlow;"Afinidad técnica; no implica descendencia directa";https://sql-machine-learning.github.io/sqlflow/doc/language_guide/
+Machine Learning Programming;BigQuery ML SQL;"Afinidad técnica; no implica descendencia directa";https://docs.cloud.google.com/bigquery/docs/create-machine-learning-model?hl=en
+Machine Learning Programming;MindsDB SQL;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;PostgresML SQL;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;MADlib SQL;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;Redshift ML SQL;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;Snowflake ML SQL;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;PMML;"Afinidad técnica; no implica descendencia directa";https://dmg.org/
+Machine Learning Programming;PFA;"Afinidad técnica; no implica descendencia directa";https://dmg.org/
+Machine Learning Programming;ONNX;"Afinidad técnica; no implica descendencia directa";https://learn.microsoft.com/dotnet/machine-learning/how-does-mldotnet-work
+Machine Learning Programming;ML.NET;"Afinidad técnica; no implica descendencia directa";https://learn.microsoft.com/dotnet/machine-learning/how-does-mldotnet-work
+Machine Learning Programming;MLlib;"Afinidad técnica; no implica descendencia directa";https://spark.apache.org/mllib/
+Machine Learning Programming;scikit-learn;"Afinidad técnica; no implica descendencia directa";https://scikit-learn.org/stable/
+Machine Learning Programming;Weka;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;ARFF;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;Orange;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;KNIME;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;RapidMiner;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;H2O Flow;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;DAAL;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;oneDAL;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;Dask-ML;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;MLJ;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;MLJBase;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;Flux.jl;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;MLJAR;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;CatBoost;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;LightGBM;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;XGBoost;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;Vowpal Wabbit;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;VW example format;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;LIBSVM format;"Afinidad técnica; no implica descendencia directa";https://spark.apache.org/mllib/
+Machine Learning Programming;LIBSVM;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;LIBLINEAR;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;PyCaret;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;caret (R);"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;tidymodels;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;mlr3;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;Auto-sklearn;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;TPOT;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;Wolfram Language ML;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;SAS PROC HPSPLIT;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;SPSS Modeler CLEM;"Afinidad técnica; no implica descendencia directa";
+Machine Learning Programming;MLflow;"Afinidad técnica; no implica descendencia directa";

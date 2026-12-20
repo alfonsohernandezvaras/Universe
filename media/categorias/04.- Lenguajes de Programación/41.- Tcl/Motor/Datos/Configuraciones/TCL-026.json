@@ -1,0 +1,12 @@
+{
+  "id": "TCL-026",
+  "categoria_id": "41",
+  "motor": "TCL-JVM",
+  "entorno": "TCL-JVM",
+  "renderizador": "TCL-JVM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Tcl",
+  "parametros": {},
+  "soporte": "Implementación",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SAI-0057",
+  "categoria_id": "71",
+  "motor": "SAI-03",
+  "entorno": "SAI-03",
+  "renderizador": "SAI-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / candidato",
+  "parametros": {},
+  "soporte": "Motor ontológico",
+  "dependencias_candidatas": []
+}

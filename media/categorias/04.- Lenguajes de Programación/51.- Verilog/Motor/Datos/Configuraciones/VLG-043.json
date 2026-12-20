@@ -1,0 +1,12 @@
+{
+  "id": "VLG-043",
+  "categoria_id": "51",
+  "motor": "HDL-V",
+  "entorno": "HDL-V",
+  "renderizador": "HDL-V",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Verilog",
+  "parametros": {},
+  "soporte": "Implementación",
+  "dependencias_candidatas": []
+}

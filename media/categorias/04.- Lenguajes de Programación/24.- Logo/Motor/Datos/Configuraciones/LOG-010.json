@@ -1,0 +1,12 @@
+{
+  "id": "LOG-010",
+  "categoria_id": "24",
+  "motor": "LOG-VM",
+  "entorno": "LOG-VM",
+  "renderizador": "LOG-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Logo",
+  "parametros": {},
+  "soporte": "Tipo por verificar",
+  "dependencias_candidatas": []
+}

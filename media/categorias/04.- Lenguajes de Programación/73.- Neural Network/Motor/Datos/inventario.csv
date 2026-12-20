@@ -1,0 +1,52 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+NN-0001;1994;NEL;Lenguaje;VM tensorial;NN-01;Investigación;Pendiente verificación;https://cdn.aaai.org/AAAI/1994/AAAI94-134.pdf;Compila algoritmos a redes recurrentes analógicas
+NN-0002;;NSL;Lenguaje;Simulador neuronal;NN-02;Investigación;Pendiente verificación;https://mitpress.mit.edu/9780262731492/the-neural-simulation-language/;"Redes neuronales y modelos cerebrales; revisar homónimo en extracción"
+NN-0003;2008;ViNNSL;Lenguaje de especificación;VM tensorial;NN-01;Investigación;Documentado / revisar clasificación;https://doi.org/10.1109/IJCNN.2008.4634053;Redes neuronales en XML
+NN-0004;;NeuroML;Lenguaje de modelos;Simulador neuronal;NN-02;Investigación;Documentado / revisar clasificación;https://docs.neuroml.org/;Modelos neuronales interoperables
+NN-0005;;NeuroML 2;Versión;Simulador neuronal;NN-02;Investigación;Documentado / revisar clasificación;https://docs.neuroml.org/;"Versión de NeuroML; no asumir lenguaje independiente"
+NN-0006;;LEMS;Lenguaje de modelos;Simulador neuronal;NN-02;Investigación;Pendiente verificación;;Sistemas dinámicos, base de NeuroML 2
+NN-0007;;NeuroMLlite;Formato / API;Simulador neuronal;NN-02;Investigación;Documentado / revisar clasificación;https://docs.neuroml.org/Userdocs/Software/Tools/PyNN.html;"Especificaciones de modelos y redes; no asumir lenguaje independiente"
+NN-0008;;NESTML;Lenguaje de modelos;Simulador neuronal;NN-02;Investigación;Documentado / revisar clasificación;https://nestml.readthedocs.io/en/latest/nestml_language.html;Neuronas y sinapsis con eventos y ecuaciones
+NN-0009;1990;NMODL;Lenguaje de modelos;Simulador neuronal;NN-02;MASTER;Documentado / revisar clasificación;https://pmc.ncbi.nlm.nih.gov/articles/PMC7924700/;"Mecanismos biofísicos de NEURON; año del MASTER sin confirmar; MASTER: Estimado!3723, Estimado!3724"
+NN-0010;;hoc;Lenguaje de control;Simulador neuronal;NN-02;Investigación;Pendiente verificación;https://pmc.ncbi.nlm.nih.gov/articles/PMC7924700/;"Control de simulación NEURON; revisar homónimo; revisar homónimo en extracción"
+NN-0011;;GENESIS script language;Lenguaje de control;Simulador neuronal;NN-02;Investigación;Documentado / revisar clasificación;https://pmc.ncbi.nlm.nih.gov/articles/PMC7924700/;Guiones del simulador GENESIS
+NN-0012;;SLI (NEST);Lenguaje de control;Simulador neuronal;NN-02;Investigación;Documentado / revisar clasificación;https://pmc.ncbi.nlm.nih.gov/articles/PMC7924700/;"Control del simulador NEST; confirmar especificación"
+NN-0013;;PyNN;API Python;Simulador neuronal;NN-02;Investigación;Documentado / revisar clasificación;https://docs.neuroml.org/Userdocs/Software/Tools/PyNN.html;"Especificación portable de redes, no lenguaje independiente; no asumir lenguaje independiente"
+NN-0014;;Brian equations;DSL embebido;Simulador neuronal;NN-02;Investigación;Pendiente verificación;;Ecuaciones de neuronas y sinapsis
+NN-0015;;Nengo;Framework Python;Simulador neuronal;NN-02;Investigación;Pendiente verificación;;"Modelado neuronal; no lenguaje independiente; no asumir lenguaje independiente"
+NN-0016;;GeNN;Framework / DSL;Simulador neuronal;NN-02;Investigación;Pendiente verificación;;"Generación de código de simulación neuronal; no asumir lenguaje independiente"
+NN-0017;;SpiNNaker PyNN;API / entorno;Simulador neuronal;NN-02;Investigación;Pendiente verificación;;"Ejecución de redes de impulsos; variante de API; no asumir lenguaje independiente"
+NN-0018;2017;DeepDSL;DSL embebido;Motor de entrenamiento;NN-04;Investigación;Documentado / revisar clasificación;https://arxiv.org/abs/1701.02284;DSL Scala que compila redes a Java
+NN-0019;;Relax (TVM);IR de grafos;Importador grafo / IR;NN-03;Investigación;Documentado / revisar clasificación;https://tvm.apache.org/docs/deep_dive/relax/learning.html;"Representación de grafos de aprendizaje automático; no asumir lenguaje independiente"
+NN-0020;;Relay (TVM);IR de grafos;Importador grafo / IR;NN-03;Investigación;Pendiente verificación;;"Representación funcional de redes; verificar versión; no asumir lenguaje independiente"
+NN-0021;;TensorIR;IR de tensores;Importador grafo / IR;NN-03;Investigación;Pendiente verificación;;"Representación de cómputo tensorial de TVM; no asumir lenguaje independiente"
+NN-0022;;TVMScript;DSL / sintaxis;VM tensorial;NN-01;Investigación;Pendiente verificación;;"Notación Python para IR de TVM; no asumir lenguaje independiente"
+NN-0023;;NNEF;Formato de intercambio;Importador grafo / IR;NN-03;Investigación;Documentado / revisar clasificación;https://www.khronos.org/nnef/;"Descripción de redes entrenadas; no asumir lenguaje independiente"
+NN-0024;;ONNX;Formato de intercambio;Importador grafo / IR;NN-03;Investigación;Documentado / revisar clasificación;https://www.khronos.org/nnef/;"Grafo interoperable; no lenguaje general; no asumir lenguaje independiente"
+NN-0025;;Caffe prototxt;Formato / DSL;Importador grafo / IR;NN-03;Investigación;Documentado / revisar clasificación;https://www.khronos.org/nnef/;"Definición de capas mediante protobuf textual; no asumir lenguaje independiente"
+NN-0026;;Caffe2 NetDef;Formato / IR;Importador grafo / IR;NN-03;Investigación;Pendiente verificación;;"Grafo de operadores de Caffe2; no asumir lenguaje independiente"
+NN-0027;;Darknet cfg;Formato / DSL;Importador grafo / IR;NN-03;Investigación;Pendiente verificación;;"Configuración de capas y red; no asumir lenguaje independiente"
+NN-0028;;CNTK BrainScript;Lenguaje de redes;VM tensorial;NN-01;Investigación;Pendiente verificación;;Definiciones de grafos de CNTK
+NN-0029;;TensorFlow GraphDef;Formato / IR;Importador grafo / IR;NN-03;Investigación;Pendiente verificación;;"Grafo de TensorFlow; no lenguaje independiente; no asumir lenguaje independiente"
+NN-0030;;TensorFlow Lite FlatBuffer;Formato;Importador grafo / IR;NN-03;Investigación;Pendiente verificación;;"Modelo serializado; no lenguaje general; no asumir lenguaje independiente"
+NN-0031;2018;TorchScript;Lenguaje / IR;VM tensorial;NN-01;MASTER;Pendiente verificación;;"Subconjunto compilable de Python para PyTorch; año del MASTER sin confirmar; MASTER: Estimado!7848"
+NN-0032;;StableHLO;IR;VM tensorial;NN-01;Investigación;Pendiente verificación;;Operaciones tensoriales portables
+NN-0033;;MHLO;IR;VM tensorial;NN-01;Investigación;Pendiente verificación;;Dialecto MLIR para operaciones tensoriales
+NN-0034;;TOSA;IR / especificación;VM tensorial;NN-01;Investigación;Pendiente verificación;;Operadores tensoriales para inferencia
+NN-0035;;XLA HLO;IR;VM tensorial;NN-01;Investigación;Pendiente verificación;;Operaciones de álgebra de alto nivel
+NN-0036;;MLIR linalg;Dialecto IR;VM tensorial;NN-01;Investigación;Pendiente verificación;;"Operaciones de álgebra lineal; no asumir lenguaje independiente"
+NN-0037;;Triton;DSL embebido;VM tensorial;NN-01;Investigación;Pendiente verificación;;"Kernels tensoriales; revisar familia GPU; revisar homónimo en extracción"
+NN-0038;;Tensor Comprehensions;DSL;VM tensorial;NN-01;Investigación;Pendiente verificación;;Expresiones tensoriales y compilación
+NN-0039;;OptiML;DSL embebido;VM tensorial;NN-01;Investigación;Pendiente verificación;;Aprendizaje automático en Scala
+NN-0040;;Latte;DSL;Simulador neuronal;NN-02;Investigación;Pendiente verificación;;"Redes neuronales; verificar homónimo; revisar homónimo en extracción"
+NN-0041;;Tiramisu;DSL;VM tensorial;NN-01;Investigación;Pendiente verificación;;"Cómputo tensorial y optimización; cruce compiladores"
+NN-0042;1990;Halide;DSL;VM tensorial;NN-01;MASTER;Pendiente verificación;;"Procesamiento de imágenes y cómputo; cruce de familia; año del MASTER sin confirmar; MASTER: Estimado!2955, Estimado!2956, Estimado!7010, Estimado!7080"
+NN-0043;;Keras;Framework Python;Motor de entrenamiento;NN-04;Investigación;Pendiente verificación;;"API; no lenguaje independiente; no asumir lenguaje independiente"
+NN-0044;;TensorFlow;Framework;Motor de entrenamiento;NN-04;Investigación;Documentado / revisar clasificación;https://arxiv.org/abs/1701.02284;"Biblioteca de aprendizaje; no lenguaje independiente; no asumir lenguaje independiente"
+NN-0045;;PyTorch;Framework;Motor de entrenamiento;NN-04;Investigación;Pendiente verificación;;"Biblioteca de aprendizaje; no lenguaje independiente; no asumir lenguaje independiente"
+NN-0046;;Torch7;Framework;Motor de entrenamiento;NN-04;Investigación;Documentado / revisar clasificación;https://arxiv.org/abs/1701.02284;"Biblioteca Lua; no lenguaje independiente; no asumir lenguaje independiente"
+NN-0047;;Caffe;Framework;Motor de entrenamiento;NN-04;Investigación;Documentado / revisar clasificación;https://arxiv.org/abs/1701.02284;"Biblioteca; distinguir prototxt; no asumir lenguaje independiente"
+NN-0048;;CNTK;Framework;Motor de entrenamiento;NN-04;Investigación;Documentado / revisar clasificación;https://arxiv.org/abs/1701.02284;"Biblioteca; distinguir BrainScript; no asumir lenguaje independiente"
+NN-0049;;JAX;Framework Python;Motor de entrenamiento;NN-04;Investigación;Pendiente verificación;;"Transformaciones y autodiferenciación; no lenguaje independiente; no asumir lenguaje independiente"
+NN-0050;;SNNS;Entorno;Simulador neuronal;NN-02;Investigación;Pendiente verificación;;"Simulador histórico; localizar formato de redes"
+NN-0051;;SNNS batchman;Lenguaje de control;Simulador neuronal;NN-02;Investigación;Pendiente verificación;;Lenguaje batch del simulador SNNS

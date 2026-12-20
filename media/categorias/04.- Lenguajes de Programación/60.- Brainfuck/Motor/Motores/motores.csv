@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+BF-TAPE;"Cinta parametrizable; puntero, ancho de celda, I/O y saltos emparejados.";Propuesto
+BF-DECODE;"Normalizador de símbolos o códigos a opcodes; validar equivalencia antes de ejecutar.";Propuesto
+BF-EXT;"Adaptadores para pilas, funciones y cintas adicionales; máquina acotada.";Propuesto
+BF-TOOLS;"Compilación, trazas y depurador; sin acceso nativo a archivos o red.";Propuesto

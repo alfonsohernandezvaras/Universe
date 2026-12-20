@@ -1,0 +1,52 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+NN-0001;001;NEL;NN-01;NN-01;NN-01;001.- NEL;NEL.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0001.json;Lenguaje;pendiente_validacion
+NN-0002;002;NSL;NN-02;NN-02;NN-02;002.- NSL;NSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0002.json;Lenguaje;pendiente_validacion
+NN-0003;003;ViNNSL;NN-01;NN-01;NN-01;003.- ViNNSL;ViNNSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0003.json;Lenguaje de especificación;pendiente_validacion
+NN-0004;004;NeuroML;NN-02;NN-02;NN-02;004.- NeuroML;NeuroML.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0004.json;Lenguaje de modelos;pendiente_validacion
+NN-0005;005;NeuroML 2;NN-02;NN-02;NN-02;005.- NeuroML 2;NeuroML 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0005.json;Versión;pendiente_validacion
+NN-0006;006;LEMS;NN-02;NN-02;NN-02;006.- LEMS;LEMS.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0006.json;Lenguaje de modelos;pendiente_validacion
+NN-0007;007;NeuroMLlite;NN-02;NN-02;NN-02;007.- NeuroMLlite;NeuroMLlite.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0007.json;Formato / API;pendiente_validacion
+NN-0008;008;NESTML;NN-02;NN-02;NN-02;008.- NESTML;NESTML.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0008.json;Lenguaje de modelos;pendiente_validacion
+NN-0009;009;NMODL;NN-02;NN-02;NN-02;009.- NMODL;NMODL.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0009.json;Lenguaje de modelos;pendiente_validacion
+NN-0010;010;hoc;NN-02;NN-02;NN-02;010.- hoc;hoc.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0010.json;Lenguaje de control;pendiente_validacion
+NN-0011;011;GENESIS script language;NN-02;NN-02;NN-02;011.- GENESIS script language;GENESIS script language.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0011.json;Lenguaje de control;pendiente_validacion
+NN-0012;012;SLI (NEST);NN-02;NN-02;NN-02;012.- SLI (NEST);SLI (NEST).png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0012.json;Lenguaje de control;pendiente_validacion
+NN-0013;013;PyNN;NN-02;NN-02;NN-02;013.- PyNN;PyNN.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0013.json;API Python;pendiente_validacion
+NN-0014;014;Brian equations;NN-02;NN-02;NN-02;014.- Brian equations;Brian equations.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0014.json;DSL embebido;pendiente_validacion
+NN-0015;015;Nengo;NN-02;NN-02;NN-02;015.- Nengo;Nengo.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0015.json;Framework Python;pendiente_validacion
+NN-0016;016;GeNN;NN-02;NN-02;NN-02;016.- GeNN;GeNN.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0016.json;Framework / DSL;pendiente_validacion
+NN-0017;017;SpiNNaker PyNN;NN-02;NN-02;NN-02;017.- SpiNNaker PyNN;SpiNNaker PyNN.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0017.json;API / entorno;pendiente_validacion
+NN-0018;018;DeepDSL;NN-04;NN-04;NN-04;018.- DeepDSL;DeepDSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0018.json;DSL embebido;pendiente_validacion
+NN-0019;019;Relax (TVM);NN-03;NN-03;NN-03;019.- Relax (TVM);Relax (TVM).png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0019.json;IR de grafos;pendiente_validacion
+NN-0020;020;Relay (TVM);NN-03;NN-03;NN-03;020.- Relay (TVM);Relay (TVM).png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0020.json;IR de grafos;pendiente_validacion
+NN-0021;021;TensorIR;NN-03;NN-03;NN-03;021.- TensorIR;TensorIR.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0021.json;IR de tensores;pendiente_validacion
+NN-0022;022;TVMScript;NN-01;NN-01;NN-01;022.- TVMScript;TVMScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0022.json;DSL / sintaxis;pendiente_validacion
+NN-0023;023;NNEF;NN-03;NN-03;NN-03;023.- NNEF;NNEF.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0023.json;Formato de intercambio;pendiente_validacion
+NN-0024;024;ONNX;NN-03;NN-03;NN-03;024.- ONNX;ONNX.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0024.json;Formato de intercambio;pendiente_validacion
+NN-0025;025;Caffe prototxt;NN-03;NN-03;NN-03;025.- Caffe prototxt;Caffe prototxt.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0025.json;Formato / DSL;pendiente_validacion
+NN-0026;026;Caffe2 NetDef;NN-03;NN-03;NN-03;026.- Caffe2 NetDef;Caffe2 NetDef.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0026.json;Formato / IR;pendiente_validacion
+NN-0027;027;Darknet cfg;NN-03;NN-03;NN-03;027.- Darknet cfg;Darknet cfg.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0027.json;Formato / DSL;pendiente_validacion
+NN-0028;028;CNTK BrainScript;NN-01;NN-01;NN-01;028.- CNTK BrainScript;CNTK BrainScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0028.json;Lenguaje de redes;pendiente_validacion
+NN-0029;029;TensorFlow GraphDef;NN-03;NN-03;NN-03;029.- TensorFlow GraphDef;TensorFlow GraphDef.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0029.json;Formato / IR;pendiente_validacion
+NN-0030;030;TensorFlow Lite FlatBuffer;NN-03;NN-03;NN-03;030.- TensorFlow Lite FlatBuffer;TensorFlow Lite FlatBuffer.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0030.json;Formato;pendiente_validacion
+NN-0031;031;TorchScript;NN-01;NN-01;NN-01;031.- TorchScript;TorchScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0031.json;Lenguaje / IR;pendiente_validacion
+NN-0032;032;StableHLO;NN-01;NN-01;NN-01;032.- StableHLO;StableHLO.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0032.json;IR;pendiente_validacion
+NN-0033;033;MHLO;NN-01;NN-01;NN-01;033.- MHLO;MHLO.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0033.json;IR;pendiente_validacion
+NN-0034;034;TOSA;NN-01;NN-01;NN-01;034.- TOSA;TOSA.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0034.json;IR / especificación;pendiente_validacion
+NN-0035;035;XLA HLO;NN-01;NN-01;NN-01;035.- XLA HLO;XLA HLO.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0035.json;IR;pendiente_validacion
+NN-0036;036;MLIR linalg;NN-01;NN-01;NN-01;036.- MLIR linalg;MLIR linalg.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0036.json;Dialecto IR;pendiente_validacion
+NN-0037;037;Triton;NN-01;NN-01;NN-01;037.- Triton;Triton.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0037.json;DSL embebido;pendiente_validacion
+NN-0038;038;Tensor Comprehensions;NN-01;NN-01;NN-01;038.- Tensor Comprehensions;Tensor Comprehensions.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0038.json;DSL;pendiente_validacion
+NN-0039;039;OptiML;NN-01;NN-01;NN-01;039.- OptiML;OptiML.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0039.json;DSL embebido;pendiente_validacion
+NN-0040;040;Latte;NN-02;NN-02;NN-02;040.- Latte;Latte.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0040.json;DSL;pendiente_validacion
+NN-0041;041;Tiramisu;NN-01;NN-01;NN-01;041.- Tiramisu;Tiramisu.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0041.json;DSL;pendiente_validacion
+NN-0042;042;Halide;NN-01;NN-01;NN-01;042.- Halide;Halide.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0042.json;DSL;pendiente_validacion
+NN-0043;043;Keras;NN-04;NN-04;NN-04;043.- Keras;Keras.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0043.json;Framework Python;pendiente_validacion
+NN-0044;044;TensorFlow;NN-04;NN-04;NN-04;044.- TensorFlow;TensorFlow.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0044.json;Framework;pendiente_validacion
+NN-0045;045;PyTorch;NN-04;NN-04;NN-04;045.- PyTorch;PyTorch.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0045.json;Framework;pendiente_validacion
+NN-0046;046;Torch7;NN-04;NN-04;NN-04;046.- Torch7;Torch7.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0046.json;Framework;pendiente_validacion
+NN-0047;047;Caffe;NN-04;NN-04;NN-04;047.- Caffe;Caffe.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0047.json;Framework;pendiente_validacion
+NN-0048;048;CNTK;NN-04;NN-04;NN-04;048.- CNTK;CNTK.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0048.json;Framework;pendiente_validacion
+NN-0049;049;JAX;NN-04;NN-04;NN-04;049.- JAX;JAX.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0049.json;Framework Python;pendiente_validacion
+NN-0050;050;SNNS;NN-02;NN-02;NN-02;050.- SNNS;SNNS.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0050.json;Entorno;pendiente_validacion
+NN-0051;051;SNNS batchman;NN-02;NN-02;NN-02;051.- SNNS batchman;SNNS batchman.png;creada_desde_inventario;Motor/Datos/Configuraciones/NN-0051.json;Lenguaje de control;pendiente_validacion

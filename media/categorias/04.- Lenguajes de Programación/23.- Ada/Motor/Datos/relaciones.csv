@@ -1,0 +1,34 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+ADA-001;001;Ada;ADA-VM;ADA-VM;ADA-VM;001.- Ada;Ada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-001.json;Ada;pendiente_validacion
+ADA-002;002;Ada 80;ADA-VM;ADA-VM;ADA-VM;002.- Ada 80;Ada 80.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-002.json;Ada;pendiente_validacion
+ADA-003;003;Ada 83;ADA-VM;ADA-VM;ADA-VM;003.- Ada 83;Ada 83.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-003.json;Ada;pendiente_validacion
+ADA-004;004;Ada 9X;ADA-VM;ADA-VM;ADA-VM;004.- Ada 9X;Ada 9X.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-004.json;Ada;pendiente_validacion
+ADA-005;005;Ada 95;ADA-VM;ADA-VM;ADA-VM;005.- Ada 95;Ada 95.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-005.json;Ada;pendiente_validacion
+ADA-006;006;Ada 2005;ADA-VM;ADA-VM;ADA-VM;006.- Ada 2005;Ada 2005.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-006.json;Ada;pendiente_validacion
+ADA-007;007;Ada 2012;ADA-VM;ADA-VM;ADA-VM;007.- Ada 2012;Ada 2012.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-007.json;Ada;pendiente_validacion
+ADA-008;008;Ada 2022;ADA-VM;ADA-VM;ADA-VM;008.- Ada 2022;Ada 2022.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-008.json;Ada;pendiente_validacion
+ADA-009;009;SPARK;ADA-VM;ADA-VM;ADA-VM;009.- SPARK;SPARK.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-009.json;Ada;pendiente_validacion
+ADA-010;010;Charrette Ada;ADA-VM;ADA-VM;ADA-VM;010.- Charrette Ada;Charrette Ada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-010.json;Ada;pendiente_validacion
+ADA-011;011;PDL/Ada;ADA-VM;ADA-VM;ADA-VM;011.- PDL-Ada;PDL-Ada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-011.json;Ada;pendiente_validacion
+ADA-012;012;Ada/TL;ADA-VM;ADA-VM;ADA-VM;012.- Ada-TL;Ada-TL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-012.json;Ada;pendiente_validacion
+ADA-013;013;Classic-Ada;ADA-VM;ADA-VM;ADA-VM;013.- Classic-Ada;Classic-Ada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-013.json;Ada;pendiente_validacion
+ADA-014;014;Ada 95 Annex E;ADA-VM;ADA-VM;ADA-VM;014.- Ada 95 Annex E;Ada 95 Annex E.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-014.json;Ada;pendiente_validacion
+ADA-015;015;SPARK 83;ADA-VM;ADA-VM;ADA-VM;015.- SPARK 83;SPARK 83.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-015.json;Ada;pendiente_validacion
+ADA-016;016;SPARK 95;ADA-VM;ADA-VM;ADA-VM;016.- SPARK 95;SPARK 95.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-016.json;Ada;pendiente_validacion
+ADA-017;017;SPARK 2005;ADA-VM;ADA-VM;ADA-VM;017.- SPARK 2005;SPARK 2005.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-017.json;Ada;pendiente_validacion
+ADA-018;018;SPARK 2014;ADA-VM;ADA-VM;ADA-VM;018.- SPARK 2014;SPARK 2014.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-018.json;Ada;pendiente_validacion
+ADA-019;019;GNAT;ADA-VM;ADA-VM;ADA-VM;019.- GNAT;GNAT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-019.json;Ada;pendiente_validacion
+ADA-020;020;GNAT Pro;ADA-VM;ADA-VM;ADA-VM;020.- GNAT Pro;GNAT Pro.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-020.json;Ada;pendiente_validacion
+ADA-021;021;GNAT LLVM;ADA-VM;ADA-VM;ADA-VM;021.- GNAT LLVM;GNAT LLVM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-021.json;Ada;pendiente_validacion
+ADA-022;022;Janus/Ada;ADA-VM;ADA-VM;ADA-VM;022.- Janus-Ada;Janus-Ada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-022.json;Ada;pendiente_validacion
+ADA-023;023;ObjectAda;ADA-VM;ADA-VM;ADA-VM;023.- ObjectAda;ObjectAda.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-023.json;Ada;pendiente_validacion
+ADA-024;024;Apex Ada;ADA-VM;ADA-VM;ADA-VM;024.- Apex Ada;Apex Ada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-024.json;Ada;pendiente_validacion
+ADA-025;025;Green Hills Ada;ADA-VM;ADA-VM;ADA-VM;025.- Green Hills Ada;Green Hills Ada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-025.json;Ada;pendiente_validacion
+ADA-026;026;DDC-I Ada;ADA-VM;ADA-VM;ADA-VM;026.- DDC-I Ada;DDC-I Ada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-026.json;Ada;pendiente_validacion
+ADA-027;027;Alsys Ada;ADA-VM;ADA-VM;ADA-VM;027.- Alsys Ada;Alsys Ada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-027.json;Ada;pendiente_validacion
+ADA-028;028;Meridian Ada;ADA-VM;ADA-VM;ADA-VM;028.- Meridian Ada;Meridian Ada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-028.json;Ada;pendiente_validacion
+ADA-029;029;Verdix Ada;ADA-VM;ADA-VM;ADA-VM;029.- Verdix Ada;Verdix Ada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-029.json;Ada;pendiente_validacion
+ADA-030;030;AdaMagic;ADA-VM;ADA-VM;ADA-VM;030.- AdaMagic;AdaMagic.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-030.json;Ada;pendiente_validacion
+ADA-031;031;Ada/Ed;ADA-VM;ADA-VM;ADA-VM;031.- Ada-Ed;Ada-Ed.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-031.json;Ada;pendiente_validacion
+ADA-032;032;GNAT for AVR;ADA-VM;ADA-VM;ADA-VM;032.- GNAT for AVR;GNAT for AVR.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-032.json;Ada;pendiente_validacion
+ADA-033;033;Ada Web Server;ADA-VM;ADA-VM;ADA-VM;033.- Ada Web Server;Ada Web Server.png;creada_desde_inventario;Motor/Datos/Configuraciones/ADA-033.json;Ada;pendiente_validacion

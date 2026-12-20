@@ -1,0 +1,13 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+SQL-004;Object-PL/SQL;Object-PL-SQL;;;revisar;Adaptación para ruta Windows
+SQL-005;PL/SQL;PL-SQL;;;revisar;Adaptación para ruta Windows
+SQL-006;PL/pgSQL;PL-pgSQL;;;revisar;Adaptación para ruta Windows
+SQL-012;SQL/PSM;SQL-PSM;;;revisar;Adaptación para ruta Windows
+SQL-017;SQL:1999;SQL-1999;;;revisar;Adaptación para ruta Windows
+SQL-018;SQL:2003;SQL-2003;;;revisar;Adaptación para ruta Windows
+SQL-019;SQL:2006;SQL-2006;;;revisar;Adaptación para ruta Windows
+SQL-020;SQL:2008;SQL-2008;;;revisar;Adaptación para ruta Windows
+SQL-021;SQL:2011;SQL-2011;;;revisar;Adaptación para ruta Windows
+SQL-022;SQL:2016;SQL-2016;;;revisar;Adaptación para ruta Windows
+SQL-023;SQL:2019;SQL-2019;;;revisar;Adaptación para ruta Windows
+SQL-024;SQL:2023;SQL-2023;;;revisar;Adaptación para ruta Windows

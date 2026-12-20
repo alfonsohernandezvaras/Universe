@@ -1,0 +1,42 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+DF-0001;001;Deadfish;DF-01;DF-01;DF-01;001.- Deadfish;Deadfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0001.json;Lenguaje base;pendiente_validacion
+DF-0002;002;Goldfish++;DF-02;DF-02;DF-02;002.- Goldfish++;Goldfish++.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0002.json;Lenguaje / variante;pendiente_validacion
+DF-0003;003;Deadfish i;DF-02;DF-02;DF-02;003.- Deadfish i;Deadfish i.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0003.json;Lenguaje / variante;pendiente_validacion
+DF-0004;004;Deadfish~;DF-02;DF-02;DF-02;004.- Deadfish~;Deadfish~.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0004.json;Lenguaje / variante;pendiente_validacion
+DF-0005;005;FISHQ9+;DF-02;DF-02;DF-02;005.- FISHQ9+;FISHQ9+.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0005.json;Lenguaje / variante;pendiente_validacion
+DF-0006;006;Deadfish x;DF-02;DF-02;DF-02;006.- Deadfish x;Deadfish x.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0006.json;Lenguaje / variante;pendiente_validacion
+DF-0007;007;"Print ""deadfish""";DF-02;DF-02;DF-02;007.- Print -deadfish-;Print -deadfish-.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0007.json;Herramienta / afinidad;pendiente_validacion
+DF-0008;008;Deadfish 2;DF-02;DF-02;DF-02;008.- Deadfish 2;Deadfish 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0008.json;Lenguaje / variante;pendiente_validacion
+DF-0009;009;Functional deadfish;DF-02;DF-02;DF-02;009.- Functional deadfish;Functional deadfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0009.json;Lenguaje / variante;pendiente_validacion
+DF-0010;010;ΙΧΘΥΣ;DF-02;DF-02;DF-02;010.- ΙΧΘΥΣ;ΙΧΘΥΣ.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0010.json;Lenguaje / variante;pendiente_validacion
+DF-0011;011;ΙΧΘΥΣ PRIME;DF-02;DF-02;DF-02;011.- ΙΧΘΥΣ PRIME;ΙΧΘΥΣ PRIME.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0011.json;Lenguaje / variante;pendiente_validacion
+DF-0012;012;Livefish;DF-02;DF-02;DF-02;012.- Livefish;Livefish.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0012.json;Lenguaje / variante;pendiente_validacion
+DF-0013;013;CARfish;DF-02;DF-02;DF-02;013.- CARfish;CARfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0013.json;Lenguaje / variante;pendiente_validacion
+DF-0014;014;"Deadfish ""self-interpreter""";DF-02;DF-02;DF-02;014.- Deadfish -self-interpreter-;Deadfish -self-interpreter-.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0014.json;Herramienta / afinidad;pendiente_validacion
+DF-0015;015;2Deadfish;DF-02;DF-02;DF-02;015.- 2Deadfish;2Deadfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0015.json;Lenguaje / variante;pendiente_validacion
+DF-0016;016;Catshark;DF-02;DF-02;DF-02;016.- Catshark;Catshark.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0016.json;Lenguaje / variante;pendiente_validacion
+DF-0017;017;Deadsocket;DF-02;DF-02;DF-02;017.- Deadsocket;Deadsocket.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0017.json;Lenguaje / variante;pendiente_validacion
+DF-0018;018;Deadfish++;DF-02;DF-02;DF-02;018.- Deadfish++;Deadfish++.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0018.json;Lenguaje / variante;pendiente_validacion
+DF-0019;019;Feedfish;DF-02;DF-02;DF-02;019.- Feedfish;Feedfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0019.json;Lenguaje / variante;pendiente_validacion
+DF-0020;020;><x>;DF-02;DF-02;DF-02;020.- --x-;--x-.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0020.json;Lenguaje / variante;pendiente_validacion
+DF-0021;021;><x±∔>;DF-02;DF-02;DF-02;021.- --x±∔-;--x±∔-.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0021.json;Lenguaje / variante;pendiente_validacion
+DF-0022;022;Deadshark;DF-02;DF-02;DF-02;022.- Deadshark;Deadshark.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0022.json;Lenguaje / variante;pendiente_validacion
+DF-0023;023;Deadfish with gotos and input;DF-02;DF-02;DF-02;023.- Deadfish with gotos and input;Deadfish with gotos and input.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0023.json;Lenguaje / variante;pendiente_validacion
+DF-0024;024;Deadman;DF-02;DF-02;DF-02;024.- Deadman;Deadman.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0024.json;Lenguaje / variante;pendiente_validacion
+DF-0025;025;No mans fish;DF-02;DF-02;DF-02;025.- No mans fish;No mans fish.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0025.json;Lenguaje / variante;pendiente_validacion
+DF-0026;026;Robinfish;DF-02;DF-02;DF-02;026.- Robinfish;Robinfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0026.json;Lenguaje / variante;pendiente_validacion
+DF-0027;027;Livingfish;DF-02;DF-02;DF-02;027.- Livingfish;Livingfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0027.json;Lenguaje / variante;pendiente_validacion
+DF-0028;028;Deadfish but in english;DF-02;DF-02;DF-02;028.- Deadfish but in english;Deadfish but in english.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0028.json;Lenguaje / variante;pendiente_validacion
+DF-0029;029;NotDeadfish;DF-02;DF-02;DF-02;029.- NotDeadfish;NotDeadfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0029.json;Lenguaje / variante;pendiente_validacion
+DF-0030;030;Sakana;DF-03;DF-03;DF-03;030.- Sakana;Sakana.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0030.json;Codificación equivalente;pendiente_validacion
+DF-0031;031;Pește mort;DF-03;DF-03;DF-03;031.- Pește mort;Pește mort.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0031.json;Codificación equivalente;pendiente_validacion
+DF-0032;032;Numbered DeadFish;DF-03;DF-03;DF-03;032.- Numbered DeadFish;Numbered DeadFish.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0032.json;Codificación equivalente;pendiente_validacion
+DF-0033;033;XKCD variation;DF-03;DF-03;DF-03;033.- XKCD variation;XKCD variation.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0033.json;Codificación equivalente;pendiente_validacion
+DF-0034;034;f() variation;DF-03;DF-03;DF-03;034.- f() variation;f() variation.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0034.json;Codificación equivalente;pendiente_validacion
+DF-0035;035;F!--;DF-03;DF-03;DF-03;035.- F!--;F!--.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0035.json;Codificación equivalente;pendiente_validacion
+DF-0036;036;嘭！哐！叮！呲！咣！ variation;DF-03;DF-03;DF-03;036.- 嘭！哐！叮！呲！咣！ variation;嘭！哐！叮！呲！咣！ variation.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0036.json;Codificación equivalente;pendiente_validacion
+DF-0037;037;ΙΧΘΥΣ variation;DF-03;DF-03;DF-03;037.- ΙΧΘΥΣ variation;ΙΧΘΥΣ variation.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0037.json;Codificación equivalente;pendiente_validacion
+DF-0038;038;ASCII-Sakana;DF-03;DF-03;DF-03;038.- ASCII-Sakana;ASCII-Sakana.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0038.json;Codificación equivalente;pendiente_validacion
+DF-0039;039;Wa-Sakana;DF-03;DF-03;DF-03;039.- Wa-Sakana;Wa-Sakana.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0039.json;Codificación equivalente;pendiente_validacion
+DF-0040;040;Shinda Sakana;DF-03;DF-03;DF-03;040.- Shinda Sakana;Shinda Sakana.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0040.json;Codificación equivalente;pendiente_validacion
+DF-0041;041;Deadfish 3;DF-02;DF-02;DF-02;041.- Deadfish 3;Deadfish 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/DF-0041.json;Lenguaje / variante;pendiente_validacion

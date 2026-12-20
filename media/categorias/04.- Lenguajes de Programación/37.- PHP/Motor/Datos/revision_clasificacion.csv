@@ -1,0 +1,3 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+PHP-004;PHP/FI;PHP-FI;;;revisar;Adaptación para ruta Windows
+PHP-005;PHP/FI 2.0;PHP-FI 2.0;;;revisar;Adaptación para ruta Windows

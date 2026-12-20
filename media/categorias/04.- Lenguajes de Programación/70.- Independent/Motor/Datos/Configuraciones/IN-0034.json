@@ -1,0 +1,12 @@
+{
+  "id": "IN-0034",
+  "categoria_id": "70",
+  "motor": "IN-08",
+  "entorno": "IN-08",
+  "renderizador": "IN-08",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Candidato esotérico",
+  "parametros": {},
+  "soporte": "Por perfil / motor específico",
+  "dependencias_candidatas": []
+}

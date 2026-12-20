@@ -1,0 +1,5 @@
+﻿ID;Motor;Alcance propuesto;Estado
+CA-01;CA-01;Editor de reglas binarias y semilla / Animación / estado;Propuesto
+CA-02;CA-02;Editor de patrones y vecindarios / Canvas / estado;Propuesto
+CA-03;CA-03;Editor DSL y validación de reglas / Regla intermedia;Propuesto
+CA-04;CA-04;Gestor de patrones y ejecución por pasos / Patrón / traza;Propuesto

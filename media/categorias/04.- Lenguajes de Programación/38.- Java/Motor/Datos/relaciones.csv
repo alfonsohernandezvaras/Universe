@@ -1,0 +1,61 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+JAV-001;001;Java;JAVA-JVM;JAVA-JVM;JAVA-JVM;001.- Java;Java.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-001.json;Java;pendiente_validacion
+JAV-002;002;Oak;JAVA-JVM;JAVA-JVM;JAVA-JVM;002.- Oak;Oak.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-002.json;Java;pendiente_validacion
+JAV-003;003;Java 1.0;JAVA-JVM;JAVA-JVM;JAVA-JVM;003.- Java 1.0;Java 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-003.json;Java;pendiente_validacion
+JAV-004;004;Java 1.1;JAVA-JVM;JAVA-JVM;JAVA-JVM;004.- Java 1.1;Java 1.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-004.json;Java;pendiente_validacion
+JAV-005;005;Java 1.2;JAVA-JVM;JAVA-JVM;JAVA-JVM;005.- Java 1.2;Java 1.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-005.json;Java;pendiente_validacion
+JAV-006;006;Java 1.3;JAVA-JVM;JAVA-JVM;JAVA-JVM;006.- Java 1.3;Java 1.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-006.json;Java;pendiente_validacion
+JAV-007;007;Java 1.4;JAVA-JVM;JAVA-JVM;JAVA-JVM;007.- Java 1.4;Java 1.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-007.json;Java;pendiente_validacion
+JAV-008;008;Java 5;JAVA-JVM;JAVA-JVM;JAVA-JVM;008.- Java 5;Java 5.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-008.json;Java;pendiente_validacion
+JAV-009;009;Java 6;JAVA-JVM;JAVA-JVM;JAVA-JVM;009.- Java 6;Java 6.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-009.json;Java;pendiente_validacion
+JAV-010;010;Java 7;JAVA-JVM;JAVA-JVM;JAVA-JVM;010.- Java 7;Java 7.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-010.json;Java;pendiente_validacion
+JAV-011;011;Java 8;JAVA-JVM;JAVA-JVM;JAVA-JVM;011.- Java 8;Java 8.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-011.json;Java;pendiente_validacion
+JAV-012;012;Java 9;JAVA-JVM;JAVA-JVM;JAVA-JVM;012.- Java 9;Java 9.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-012.json;Java;pendiente_validacion
+JAV-013;013;Java 10;JAVA-JVM;JAVA-JVM;JAVA-JVM;013.- Java 10;Java 10.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-013.json;Java;pendiente_validacion
+JAV-014;014;Java 11;JAVA-JVM;JAVA-JVM;JAVA-JVM;014.- Java 11;Java 11.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-014.json;Java;pendiente_validacion
+JAV-015;015;Java 12;JAVA-JVM;JAVA-JVM;JAVA-JVM;015.- Java 12;Java 12.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-015.json;Java;pendiente_validacion
+JAV-016;016;Java 13;JAVA-JVM;JAVA-JVM;JAVA-JVM;016.- Java 13;Java 13.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-016.json;Java;pendiente_validacion
+JAV-017;017;Java 14;JAVA-JVM;JAVA-JVM;JAVA-JVM;017.- Java 14;Java 14.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-017.json;Java;pendiente_validacion
+JAV-018;018;Java 15;JAVA-JVM;JAVA-JVM;JAVA-JVM;018.- Java 15;Java 15.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-018.json;Java;pendiente_validacion
+JAV-019;019;Java 16;JAVA-JVM;JAVA-JVM;JAVA-JVM;019.- Java 16;Java 16.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-019.json;Java;pendiente_validacion
+JAV-020;020;Java 17;JAVA-JVM;JAVA-JVM;JAVA-JVM;020.- Java 17;Java 17.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-020.json;Java;pendiente_validacion
+JAV-021;021;Java 18;JAVA-JVM;JAVA-JVM;JAVA-JVM;021.- Java 18;Java 18.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-021.json;Java;pendiente_validacion
+JAV-022;022;Java 19;JAVA-JVM;JAVA-JVM;JAVA-JVM;022.- Java 19;Java 19.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-022.json;Java;pendiente_validacion
+JAV-023;023;Java 20;JAVA-JVM;JAVA-JVM;JAVA-JVM;023.- Java 20;Java 20.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-023.json;Java;pendiente_validacion
+JAV-024;024;Java 21;JAVA-JVM;JAVA-JVM;JAVA-JVM;024.- Java 21;Java 21.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-024.json;Java;pendiente_validacion
+JAV-025;025;Java 22;JAVA-JVM;JAVA-JVM;JAVA-JVM;025.- Java 22;Java 22.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-025.json;Java;pendiente_validacion
+JAV-026;026;Java 23;JAVA-JVM;JAVA-JVM;JAVA-JVM;026.- Java 23;Java 23.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-026.json;Java;pendiente_validacion
+JAV-027;027;Java 24;JAVA-JVM;JAVA-JVM;JAVA-JVM;027.- Java 24;Java 24.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-027.json;Java;pendiente_validacion
+JAV-028;028;Java 25;JAVA-JVM;JAVA-JVM;JAVA-JVM;028.- Java 25;Java 25.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-028.json;Java;pendiente_validacion
+JAV-029;029;Java 26;JAVA-JVM;JAVA-JVM;JAVA-JVM;029.- Java 26;Java 26.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-029.json;Java;pendiente_validacion
+JAV-030;030;Java 27;JAVA-JVM;JAVA-JVM;JAVA-JVM;030.- Java 27;Java 27.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-030.json;Java;pendiente_validacion
+JAV-031;031;Pizza;JAVA-JVM;JAVA-JVM;JAVA-JVM;031.- Pizza;Pizza.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-031.json;Java;pendiente_validacion
+JAV-032;032;GJ;JAVA-JVM;JAVA-JVM;JAVA-JVM;032.- GJ;GJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-032.json;Java;pendiente_validacion
+JAV-033;033;Jif;JAVA-JVM;JAVA-JVM;JAVA-JVM;033.- Jif;Jif.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-033.json;Java;pendiente_validacion
+JAV-034;034;MultiJava;JAVA-JVM;JAVA-JVM;JAVA-JVM;034.- MultiJava;MultiJava.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-034.json;Java;pendiente_validacion
+JAV-035;035;AspectJ;JAVA-JVM;JAVA-JVM;JAVA-JVM;035.- AspectJ;AspectJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-035.json;Java;pendiente_validacion
+JAV-036;036;Join Java;JAVA-JVM;JAVA-JVM;JAVA-JVM;036.- Join Java;Join Java.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-036.json;Java;pendiente_validacion
+JAV-037;037;Flow Java;JAVA-JVM;JAVA-JVM;JAVA-JVM;037.- Flow Java;Flow Java.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-037.json;Java;pendiente_validacion
+JAV-038;038;Deterministic Parallel Java;JAVA-JVM;JAVA-JVM;JAVA-JVM;038.- Deterministic Parallel Java;Deterministic Parallel Java.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-038.json;Java;pendiente_validacion
+JAV-039;039;OpenJava;JAVA-JVM;JAVA-JVM;JAVA-JVM;039.- OpenJava;OpenJava.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-039.json;Java;pendiente_validacion
+JAV-040;040;JavaCOP;JAVA-JVM;JAVA-JVM;JAVA-JVM;040.- JavaCOP;JavaCOP.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-040.json;Java;pendiente_validacion
+JAV-041;041;JML;JAVA-JVM;JAVA-JVM;JAVA-JVM;041.- JML;JML.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-041.json;Java;pendiente_validacion
+JAV-042;042;Nice;JAVA-JVM;JAVA-JVM;JAVA-JVM;042.- Nice;Nice.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-042.json;Java;pendiente_validacion
+JAV-043;043;X10;JAVA-JVM;JAVA-JVM;JAVA-JVM;043.- X10;X10.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-043.json;Java;pendiente_validacion
+JAV-044;044;JavaFX Script;JAVA-JVM;JAVA-JVM;JAVA-JVM;044.- JavaFX Script;JavaFX Script.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-044.json;Java;pendiente_validacion
+JAV-045;045;BeanShell;JAVA-JVM;JAVA-JVM;JAVA-JVM;045.- BeanShell;BeanShell.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-045.json;Java;pendiente_validacion
+JAV-046;046;Processing;JAVA-JVM;JAVA-JVM;JAVA-JVM;046.- Processing;Processing.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-046.json;Java;pendiente_validacion
+JAV-047;047;J++;JAVA-JVM;JAVA-JVM;JAVA-JVM;047.- J++;J++.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-047.json;Java;pendiente_validacion
+JAV-048;048;J#;JAVA-CLR;JAVA-CLR;JAVA-CLR;048.- J#;J#.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-048.json;Java;pendiente_validacion
+JAV-049;049;Groovy;JAVA-JVM;JAVA-JVM;JAVA-JVM;049.- Groovy;Groovy.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-049.json;Java;pendiente_validacion
+JAV-050;050;Gosu;JAVA-JVM;JAVA-JVM;JAVA-JVM;050.- Gosu;Gosu.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-050.json;Java;pendiente_validacion
+JAV-051;051;Ceylon;JAVA-JVM;JAVA-JVM;JAVA-JVM;051.- Ceylon;Ceylon.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-051.json;Java;pendiente_validacion
+JAV-052;052;Kotlin;JAVA-JVM;JAVA-JVM;JAVA-JVM;052.- Kotlin;Kotlin.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-052.json;Java;pendiente_validacion
+JAV-053;053;Scala;JAVA-JVM;JAVA-JVM;JAVA-JVM;053.- Scala;Scala.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-053.json;Java;pendiente_validacion
+JAV-054;054;Fantom;JAVA-JVM;JAVA-JVM;JAVA-JVM;054.- Fantom;Fantom.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-054.json;Java;pendiente_validacion
+JAV-055;055;Java Bytecode;JAVA-JVM;JAVA-JVM;JAVA-JVM;055.- Java Bytecode;Java Bytecode.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-055.json;Java;pendiente_validacion
+JAV-056;056;Java Server Pages;JAVA-JVM;JAVA-JVM;JAVA-JVM;056.- Java Server Pages;Java Server Pages.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-056.json;Java;pendiente_validacion
+JAV-057;057;Groovy Server Pages;JAVA-JVM;JAVA-JVM;JAVA-JVM;057.- Groovy Server Pages;Groovy Server Pages.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-057.json;Java;pendiente_validacion
+JAV-058;058;Java Properties;JAVA-JVM;JAVA-JVM;JAVA-JVM;058.- Java Properties;Java Properties.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-058.json;Java;pendiente_validacion
+JAV-059;059;Gradle Kotlin DSL;JAVA-JVM;JAVA-JVM;JAVA-JVM;059.- Gradle Kotlin DSL;Gradle Kotlin DSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-059.json;Java;pendiente_validacion
+JAV-060;060;PL/Java;JAVA-JVM;JAVA-JVM;JAVA-JVM;060.- PL-Java;PL-Java.png;creada_desde_inventario;Motor/Datos/Configuraciones/JAV-060.json;Java;pendiente_validacion

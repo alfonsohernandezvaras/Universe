@@ -1,0 +1,12 @@
+{
+  "id": "ROB-013",
+  "categoria_id": "50",
+  "motor": "ROB-IND",
+  "entorno": "ROB-IND",
+  "renderizador": "ROB-IND",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Robotics Languages",
+  "parametros": {},
+  "soporte": "Lenguaje base",
+  "dependencias_candidatas": []
+}

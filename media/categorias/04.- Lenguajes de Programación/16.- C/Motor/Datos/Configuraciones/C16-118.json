@@ -1,0 +1,12 @@
+{
+  "id": "C16-118",
+  "categoria_id": "16",
+  "motor": "M16-01",
+  "entorno": "M16-01",
+  "renderizador": "M16-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Objective-C",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

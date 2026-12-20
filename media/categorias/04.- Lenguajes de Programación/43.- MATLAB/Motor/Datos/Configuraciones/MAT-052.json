@@ -1,0 +1,12 @@
+{
+  "id": "MAT-052",
+  "categoria_id": "43",
+  "motor": "MAT-SCI",
+  "entorno": "MAT-SCI",
+  "renderizador": "MAT-SCI",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "MATLAB",
+  "parametros": {},
+  "soporte": "Lenguaje relacionado",
+  "dependencias_candidatas": []
+}

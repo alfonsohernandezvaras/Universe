@@ -1,0 +1,12 @@
+{
+  "id": "SH-063",
+  "categoria_id": "53",
+  "motor": "SH-IR",
+  "entorno": "SH-IR",
+  "renderizador": "SH-IR",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shader Languages",
+  "parametros": {},
+  "soporte": "Perfil de ejecución",
+  "dependencias_candidatas": []
+}

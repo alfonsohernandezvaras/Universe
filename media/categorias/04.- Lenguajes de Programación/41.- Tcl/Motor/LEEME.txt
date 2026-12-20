@@ -1,0 +1,3 @@
+DELTA 7 · 41.- Tcl
+35 cards según INVENTARIO. No sumar NUEVOS_HALLAZGOS. CSV UTF-8 BOM separados por punto y coma.
+Identidad por familia e ID. Motores, entornos y renderizadores candidatos pendientes de validación técnica. Sin código ejecutable ni imágenes. Las rutas adaptadas constan en revision_clasificacion.csv. Dependencias pendientes de investigación.

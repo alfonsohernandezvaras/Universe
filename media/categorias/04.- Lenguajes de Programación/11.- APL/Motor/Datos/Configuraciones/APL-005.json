@@ -1,0 +1,12 @@
+{
+  "id": "APL-005",
+  "categoria_id": "11",
+  "motor": "APL-APL",
+  "entorno": "APL-APL",
+  "renderizador": "APL-APL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "APL",
+  "parametros": {},
+  "soporte": "Lenguaje / implementación por precisar",
+  "dependencias_candidatas": []
+}

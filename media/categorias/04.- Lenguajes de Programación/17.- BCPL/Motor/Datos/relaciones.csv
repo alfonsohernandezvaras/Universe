@@ -1,0 +1,6 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+BCP-001;001;BCPL;M17-01;M17-01;M17-01;001.- BCPL;BCPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/BCP-001.json;BCPL;pendiente_validacion
+BCP-002;002;B;M17-02;M17-02;M17-02;002.- B;B.png;creada_desde_inventario;Motor/Datos/Configuraciones/BCP-002.json;B;pendiente_validacion
+BCP-003;003;Cintcode BCPL;M17-01;M17-01;M17-01;003.- Cintcode BCPL;Cintcode BCPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/BCP-003.json;BCPL;pendiente_validacion
+BCP-004;004;Native BCPL;M17-01;M17-01;M17-01;004.- Native BCPL;Native BCPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/BCP-004.json;BCPL;pendiente_validacion
+BCP-005;005;B 2.0;M17-02;M17-02;M17-02;005.- B 2.0;B 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/BCP-005.json;B;pendiente_validacion

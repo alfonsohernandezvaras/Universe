@@ -1,0 +1,12 @@
+{
+  "id": "LD-028",
+  "categoria_id": "44",
+  "motor": "PLC-LD-984",
+  "entorno": "PLC-LD-984",
+  "renderizador": "PLC-LD-984",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Ladder Diagram (LD)",
+  "parametros": {},
+  "soporte": "Dialecto",
+  "dependencias_candidatas": []
+}

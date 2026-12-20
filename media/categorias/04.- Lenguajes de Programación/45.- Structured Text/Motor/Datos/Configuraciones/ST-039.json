@@ -1,0 +1,12 @@
+{
+  "id": "ST-039",
+  "categoria_id": "45",
+  "motor": "PLC-XML",
+  "entorno": "PLC-XML",
+  "renderizador": "PLC-XML",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Structured Text (ST)",
+  "parametros": {},
+  "soporte": "Formato de intercambio",
+  "dependencias_candidatas": []
+}

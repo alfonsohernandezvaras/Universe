@@ -1,0 +1,12 @@
+{
+  "id": "RV-0050",
+  "categoria_id": "69",
+  "motor": "RV-05",
+  "entorno": "RV-05",
+  "renderizador": "RV-05",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / candidato",
+  "parametros": {},
+  "soporte": "VM reversible",
+  "dependencias_candidatas": []
+}

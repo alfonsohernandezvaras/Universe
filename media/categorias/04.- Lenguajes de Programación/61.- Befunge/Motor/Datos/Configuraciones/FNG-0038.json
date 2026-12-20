@@ -1,0 +1,12 @@
+{
+  "id": "FNG-0038",
+  "categoria_id": "61",
+  "motor": "FUNGE-TOOLS",
+  "entorno": "FUNGE-TOOLS",
+  "renderizador": "FUNGE-TOOLS",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Befunge Based",
+  "parametros": {},
+  "soporte": "Pruebas / compilador / aplicación",
+  "dependencias_candidatas": []
+}

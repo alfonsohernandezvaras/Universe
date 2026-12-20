@@ -1,0 +1,81 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+PL-001;1972;Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!461; Estimado!1720; Estimado!4058";Verificar identidad, fecha y genealogía
+PL-002;1977;Datalog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!696; Estimado!894; Estimado!2456";Verificar identidad, fecha y genealogía
+PL-003;1980;BNR Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!880; Estimado!1464; Estimado!1465";Verificar identidad, fecha y genealogía
+PL-004;1980;Micro-PROLOG;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!927;Verificar identidad, fecha y genealogía
+PL-005;1983;Concurrent Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!1089; Estimado!2355";Verificar identidad, fecha y genealogía
+PL-006;1983;Parlog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!1128; Estimado!3883";Verificar identidad, fecha y genealogía
+PL-007;1983;Temporal Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1144;Verificar identidad, fecha y genealogía
+PL-008;1984;Delta Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1165;Verificar identidad, fecha y genealogía
+PL-009;1984;Prolog III;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1205;Verificar identidad, fecha y genealogía
+PL-010;1984;Prolog/KR;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1206;Verificar identidad, fecha y genealogía
+PL-011;1985;N-Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1316;Verificar identidad, fecha y genealogía
+PL-012;1985;Prolog-ELF;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1324;Verificar identidad, fecha y genealogía
+PL-013;1986;B-Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!1360; Estimado!2118; Estimado!2119";Verificar identidad, fecha y genealogía
+PL-014;1986;Î›Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1385;Verificar identidad, fecha y genealogía
+PL-015;1986;P-Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1420;Verificar identidad, fecha y genealogía
+PL-016;1986;SWI-Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!1436; Estimado!1529";Verificar identidad, fecha y genealogía
+PL-017;1987;DatalogZ;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!1475; Estimado!2457; Estimado!2458";Verificar identidad, fecha y genealogía
+PL-018;1987;SICStus Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!1523; Estimado!1524";Verificar identidad, fecha y genealogía
+PL-019;1988;NU-Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1583;Verificar identidad, fecha y genealogía
+PL-020;1988;ObjVProlog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!1585; Estimado!1712";Verificar identidad, fecha y genealogía
+PL-021;1989;Aquarius Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1650;Verificar identidad, fecha y genealogía
+PL-022;1989;Complex-Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1670;Verificar identidad, fecha y genealogía
+PL-023;1989;Prolog-Linda;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!1721;Verificar identidad, fecha y genealogía
+PL-024;1990;Alma-0;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!1870; Estimado!1871; Estimado!5776";Verificar identidad, fecha y genealogía
+PL-025;1990;frontier-guarded Datalog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!2779; Estimado!2780";Verificar identidad, fecha y genealogía
+PL-026;1990;Gödel;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!2901; Estimado!2902";Verificar identidad, fecha y genealogía
+PL-027;1990;guarded Datalog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!2944; Estimado!2945";Verificar identidad, fecha y genealogía
+PL-028;1990;linear Datalog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!3362; Estimado!3363";Verificar identidad, fecha y genealogía
+PL-029;1990;Logtalk;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!3429; Estimado!5925";Verificar identidad, fecha y genealogía
+PL-030;1990;Mercury;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!3527; Estimado!5542";Verificar identidad, fecha y genealogía
+PL-031;1990;Prolog-D-Linda;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!4059;Verificar identidad, fecha y genealogía
+PL-032;1990;Shared Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!4382;Verificar identidad, fecha y genealogía
+PL-033;1990;Visual Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!4820; Estimado!5764";Verificar identidad, fecha y genealogía
+PL-034;1990;λProlog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!4984; Estimado!4985";Verificar identidad, fecha y genealogía
+PL-035;1991;NUA-Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!5034;Verificar identidad, fecha y genealogía
+PL-036;1992;Beta-Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!5084;Verificar identidad, fecha y genealogía
+PL-037;1992;Modular Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!5132;Verificar identidad, fecha y genealogía
+PL-038;1994;Prolog++;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!5310;Verificar identidad, fecha y genealogía
+PL-039;1995;GNU Prolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;"Estimado!5447; Estimado!5448";Verificar identidad, fecha y genealogía
+PL-040;1997;Active-U-Datalog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!5772;Verificar identidad, fecha y genealogía
+PL-041;1997;U-Datalog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!5867;Verificar identidad, fecha y genealogía
+PL-042;2012;Picat;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!7206;Verificar identidad, fecha y genealogía
+PL-043;2013;miniprolog;Prolog / afines;Tipo por verificar;PL-VM;MASTER;Pendiente;Estimado!7299;Verificar identidad, fecha y genealogía
+PL-044;;Prolog II;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-045;;Prolog IV;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-046;;ISO Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-047;;Edinburgh Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-048;;DEC-10 Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-049;;Quintus Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-050;;C-Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-051;;YAP Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-052;;XSB Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-053;;ECLiPSe;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-054;;Amzi! Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-055;;tuProlog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-056;;Jekejeke Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-057;;Scryer Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-058;;Trealla Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-059;;Tau Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-060;;P#;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-061;;JLog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-062;;JIProlog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-063;;Strawberry Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-064;;LPA Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-065;;ALS Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-066;;Open Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-067;;Prolog Cafe;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-068;;Prolog.NET;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-069;;Prolog 0;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-070;;Turbo Prolog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-071;;Soufflé;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-072;;Datafrog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-073;;Datomic Datalog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-074;;miniKanren;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-075;;core.logic;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-076;;Flix;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-077;;Dyna;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-078;;DES Datalog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-079;;IRIS Datalog;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+PL-080;;XSB;Prolog / afines;Tipo por verificar;PL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía

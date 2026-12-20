@@ -1,0 +1,30 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+MOD-001;1975;Modula;Modula / afines;Por verificar;M14-01;MASTER;Pendiente de verificación;MASTER / Estimado!601;
+MOD-002;1978;Modula-2;Modula-2;Por verificar;M14-02;MASTER;Pendiente de verificación;MASTER / Estimado!773;
+MOD-003;1983;Modula/R;Modula / afines;Por verificar;M14-01;MASTER;Pendiente de verificación;MASTER / Estimado!1121;
+MOD-004;1983;Modula-2+;Modula-2;Por verificar;M14-02;MASTER;Pendiente de verificación;MASTER / Estimado!1122;
+MOD-005;1986;Modula-3;Modula-3;Por verificar;M14-03;MASTER;Pendiente de verificación;MASTER / Estimado!1401;
+MOD-006;1990;Baby modula-3;Modula-3;Por verificar;M14-03;MASTER;Pendiente de verificación;MASTER / Estimado!2031;
+MOD-007;1990;ORCA/Modula-2;Modula-2;Por verificar;M14-02;MASTER;Pendiente de verificación;MASTER / Estimado!3855;
+MOD-008;1992;Modula-P;Modula / afines;Por verificar;M14-01;MASTER;Pendiente de verificación;MASTER / Estimado!5131;
+MOD-009;1993;Modula-3*;Modula-3;Por verificar;M14-03;MASTER;Pendiente de verificación;MASTER / Estimado!5223;
+MOD-010;2009;objective-modula-2;Modula-2;Por verificar;M14-02;MASTER;Pendiente de verificación;MASTER / Estimado!6949;
+MOD-011;;GNU Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Compilador GCC
+MOD-012;1996;ISO Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Estándar ISO 10514-1
+MOD-013;1998;ISO Object Oriented Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Extensión ISO 10514-3
+MOD-014;1998;ISO Generic Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Extensión ISO 10514-2
+MOD-015;;PIM Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Dialectos de Programming in Modula-2
+MOD-016;;Mocka;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Compilador Modula-2
+MOD-017;;M2F;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Compilador Modula-2
+MOD-018;;XDS Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Compilador
+MOD-019;;p1 Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Compilador Macintosh
+MOD-020;;TopSpeed Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Implementación comercial
+MOD-021;;Logitech Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Implementación comercial
+MOD-022;;FST Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Implementación DOS
+MOD-023;;Stony Brook Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Implementación comercial
+MOD-024;;Gardens Point Modula-2;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";"Compilador; posible alias GPM"
+MOD-025;;Modula-2 R10;Modula-2;Por verificar;M14-02;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Propuesta de revisión
+MOD-026;;SRC Modula-3;Modula-3;Por verificar;M14-03;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Implementación histórica
+MOD-027;;CM3;Modula-3;Por verificar;M14-03;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Critical Mass Modula-3
+MOD-028;;PM3;Modula-3;Por verificar;M14-03;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Implementación Modula-3
+MOD-029;;EzM3;Modula-3;Por verificar;M14-03;Nuevo candidato;Pendiente de verificación;"Conocimiento histórico; sin consulta externa";Implementación Modula-3

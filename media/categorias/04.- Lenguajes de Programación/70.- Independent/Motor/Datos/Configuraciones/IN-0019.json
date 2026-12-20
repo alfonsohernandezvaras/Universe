@@ -1,0 +1,12 @@
+{
+  "id": "IN-0019",
+  "categoria_id": "70",
+  "motor": "IN-05",
+  "entorno": "IN-05",
+  "renderizador": "IN-05",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje narrativo",
+  "parametros": {},
+  "soporte": "Por perfil / motor específico",
+  "dependencias_candidatas": []
+}

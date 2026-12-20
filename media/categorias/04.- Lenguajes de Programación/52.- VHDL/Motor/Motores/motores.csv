@@ -1,0 +1,6 @@
+﻿ID;Alcance;Estado
+HDL-EVENT;"Motor común con Verilog de tiempo, eventos y formas de onda; reglas VHDL independientes";Propuesto
+HDL-VHDL;Parser, análisis, elaboración, procesos concurrentes, ciclos delta, señales y resolución de tipos;Propuesto
+HDL-AMS;"Motor mixto compartido con Verilog-AMS; semántica de cantidades y ecuaciones VHDL";Propuesto
+HDL-VERIFY;Assert y testbench, resultados y cobertura;Propuesto
+HDL-SYN;"Síntesis virtual; netlist y esquemático, sin programación de dispositivo";Propuesto

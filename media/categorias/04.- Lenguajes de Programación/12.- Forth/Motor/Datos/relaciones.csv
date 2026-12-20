@@ -1,0 +1,61 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+FORTH-001;001;Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;001.- Forth;Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-001.json;Forth;pendiente_validacion
+FORTH-002;002;51forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;002.- 51forth;51forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-002.json;Forth;pendiente_validacion
+FORTH-003;003;holonforth;FORTH-CORE;FORTH-CORE;FORTH-CORE;003.- holonforth;holonforth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-003.json;Forth;pendiente_validacion
+FORTH-004;004;colorForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;004.- colorForth;colorForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-004.json;Forth;pendiente_validacion
+FORTH-005;005;Pforth;FORTH-CORE;FORTH-CORE;FORTH-CORE;005.- Pforth;Pforth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-005.json;Forth;pendiente_validacion
+FORTH-006;006;Gforth;FORTH-CORE;FORTH-CORE;FORTH-CORE;006.- Gforth;Gforth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-006.json;Forth;pendiente_validacion
+FORTH-007;007;Multi-User Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;007.- Multi-User Forth;Multi-User Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-007.json;Forth;pendiente_validacion
+FORTH-008;008;retroforth;FORTH-CORE;FORTH-CORE;FORTH-CORE;008.- retroforth;retroforth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-008.json;Forth;pendiente_validacion
+FORTH-009;009;stoneknifeforth;FORTH-CORE;FORTH-CORE;FORTH-CORE;009.- stoneknifeforth;stoneknifeforth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-009.json;Forth;pendiente_validacion
+FORTH-010;010;oforth;FORTH-CORE;FORTH-CORE;FORTH-CORE;010.- oforth;oforth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-010.json;Forth;pendiente_validacion
+FORTH-011;011;reforth;FORTH-CORE;FORTH-CORE;FORTH-CORE;011.- reforth;reforth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-011.json;Forth;pendiente_validacion
+FORTH-012;012;preforth;FORTH-CORE;FORTH-CORE;FORTH-CORE;012.- preforth;preforth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-012.json;Forth;pendiente_validacion
+FORTH-013;013;SuperForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;013.- SuperForth;SuperForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-013.json;Forth;pendiente_validacion
+FORTH-014;014;Forth-77;FORTH-CORE;FORTH-CORE;FORTH-CORE;014.- Forth-77;Forth-77.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-014.json;Forth;pendiente_validacion
+FORTH-015;015;Forth-79;FORTH-CORE;FORTH-CORE;FORTH-CORE;015.- Forth-79;Forth-79.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-015.json;Forth;pendiente_validacion
+FORTH-016;016;Forth-83;FORTH-CORE;FORTH-CORE;FORTH-CORE;016.- Forth-83;Forth-83.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-016.json;Forth;pendiente_validacion
+FORTH-017;017;ANS Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;017.- ANS Forth;ANS Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-017.json;Forth;pendiente_validacion
+FORTH-018;018;Forth 2012;FORTH-CORE;FORTH-CORE;FORTH-CORE;018.- Forth 2012;Forth 2012.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-018.json;Forth;pendiente_validacion
+FORTH-019;019;fig-FORTH;FORTH-CORE;FORTH-CORE;FORTH-CORE;019.- fig-FORTH;fig-FORTH.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-019.json;Forth;pendiente_validacion
+FORTH-020;020;polyFORTH;FORTH-CORE;FORTH-CORE;FORTH-CORE;020.- polyFORTH;polyFORTH.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-020.json;Forth;pendiente_validacion
+FORTH-021;021;FORTH Inc. SwiftForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;021.- FORTH Inc. SwiftForth;FORTH Inc. SwiftForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-021.json;Forth;pendiente_validacion
+FORTH-022;022;SwiftX;FORTH-CORE;FORTH-CORE;FORTH-CORE;022.- SwiftX;SwiftX.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-022.json;Forth;pendiente_validacion
+FORTH-023;023;Win32Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;023.- Win32Forth;Win32Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-023.json;Forth;pendiente_validacion
+FORTH-024;024;VFX Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;024.- VFX Forth;VFX Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-024.json;Forth;pendiente_validacion
+FORTH-025;025;MPE PowerForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;025.- MPE PowerForth;MPE PowerForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-025.json;Forth;pendiente_validacion
+FORTH-026;026;bigFORTH;FORTH-CORE;FORTH-CORE;FORTH-CORE;026.- bigFORTH;bigFORTH.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-026.json;Forth;pendiente_validacion
+FORTH-027;027;MINOS Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;027.- MINOS Forth;MINOS Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-027.json;Forth;pendiente_validacion
+FORTH-028;028;F-PC;FORTH-CORE;FORTH-CORE;FORTH-CORE;028.- F-PC;F-PC.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-028.json;Forth;pendiente_validacion
+FORTH-029;029;F83;FORTH-CORE;FORTH-CORE;FORTH-CORE;029.- F83;F83.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-029.json;Forth;pendiente_validacion
+FORTH-030;030;F68K;FORTH-CORE;FORTH-CORE;FORTH-CORE;030.- F68K;F68K.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-030.json;Forth;pendiente_validacion
+FORTH-031;031;Forthmacs;FORTH-CORE;FORTH-CORE;FORTH-CORE;031.- Forthmacs;Forthmacs.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-031.json;Forth;pendiente_validacion
+FORTH-032;032;Open Firmware Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;032.- Open Firmware Forth;Open Firmware Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-032.json;Forth;pendiente_validacion
+FORTH-033;033;OpenBIOS Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;033.- OpenBIOS Forth;OpenBIOS Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-033.json;Forth;pendiente_validacion
+FORTH-034;034;IEEE 1275 FCode;FORTH-CORE;FORTH-CORE;FORTH-CORE;034.- IEEE 1275 FCode;IEEE 1275 FCode.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-034.json;Forth;pendiente_validacion
+FORTH-035;035;eForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;035.- eForth;eForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-035.json;Forth;pendiente_validacion
+FORTH-036;036;CamelForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;036.- CamelForth;CamelForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-036.json;Forth;pendiente_validacion
+FORTH-037;037;amForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;037.- amForth;amForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-037.json;Forth;pendiente_validacion
+FORTH-038;038;FlashForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;038.- FlashForth;FlashForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-038.json;Forth;pendiente_validacion
+FORTH-039;039;Mecrisp-Stellaris;FORTH-CORE;FORTH-CORE;FORTH-CORE;039.- Mecrisp-Stellaris;Mecrisp-Stellaris.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-039.json;Forth;pendiente_validacion
+FORTH-040;040;Mecrisp;FORTH-CORE;FORTH-CORE;FORTH-CORE;040.- Mecrisp;Mecrisp.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-040.json;Forth;pendiente_validacion
+FORTH-041;041;Tachyon Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;041.- Tachyon Forth;Tachyon Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-041.json;Forth;pendiente_validacion
+FORTH-042;042;PropForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;042.- PropForth;PropForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-042.json;Forth;pendiente_validacion
+FORTH-043;043;machineForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;043.- machineForth;machineForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-043.json;Forth;pendiente_validacion
+FORTH-044;044;arrayForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;044.- arrayForth;arrayForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-044.json;Forth;pendiente_validacion
+FORTH-045;045;zeptoforth;FORTH-CORE;FORTH-CORE;FORTH-CORE;045.- zeptoforth;zeptoforth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-045.json;Forth;pendiente_validacion
+FORTH-046;046;uForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;046.- uForth;uForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-046.json;Forth;pendiente_validacion
+FORTH-047;047;4tH;FORTH-CORE;FORTH-CORE;FORTH-CORE;047.- 4tH;4tH.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-047.json;Forth;pendiente_validacion
+FORTH-048;048;ficl;FORTH-CORE;FORTH-CORE;FORTH-CORE;048.- ficl;ficl.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-048.json;Forth;pendiente_validacion
+FORTH-049;049;SP-Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;049.- SP-Forth;SP-Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-049.json;Forth;pendiente_validacion
+FORTH-050;050;kForth;FORTH-CORE;FORTH-CORE;FORTH-CORE;050.- kForth;kForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-050.json;Forth;pendiente_validacion
+FORTH-051;051;PFE;FORTH-CORE;FORTH-CORE;FORTH-CORE;051.- PFE;PFE.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-051.json;Forth;pendiente_validacion
+FORTH-052;052;DX-Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;052.- DX-Forth;DX-Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-052.json;Forth;pendiente_validacion
+FORTH-053;053;ForthScript;FORTH-CORE;FORTH-CORE;FORTH-CORE;053.- ForthScript;ForthScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-053.json;Forth;pendiente_validacion
+FORTH-054;054;Jupiter ACE Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;054.- Jupiter ACE Forth;Jupiter ACE Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-054.json;Forth;pendiente_validacion
+FORTH-055;055;Sinclair Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;055.- Sinclair Forth;Sinclair Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-055.json;Forth;pendiente_validacion
+FORTH-056;056;Atari Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;056.- Atari Forth;Atari Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-056.json;Forth;pendiente_validacion
+FORTH-057;057;Apple Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;057.- Apple Forth;Apple Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-057.json;Forth;pendiente_validacion
+FORTH-058;058;Commodore Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;058.- Commodore Forth;Commodore Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-058.json;Forth;pendiente_validacion
+FORTH-059;059;TI Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;059.- TI Forth;TI Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-059.json;Forth;pendiente_validacion
+FORTH-060;060;HCC Forth;FORTH-CORE;FORTH-CORE;FORTH-CORE;060.- HCC Forth;HCC Forth.png;creada_desde_inventario;Motor/Datos/Configuraciones/FORTH-060.json;Forth;pendiente_validacion

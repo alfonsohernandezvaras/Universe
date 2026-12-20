@@ -1,0 +1,5 @@
+﻿Motor;Editor propuesto;Salida;Estado
+ST-01;Editor, inspector de pila, consola, depurador paso a paso;Texto / traza;Propuesto
+ST-02;Editor de palabras y vocabularios, visor de citas;Pila / consola;Propuesto
+ST-03;Editor PostScript y visor de página;Página / estado;Propuesto
+ST-04;Panel de pilas, colas y posición de ejecución;Estado visual;Propuesto

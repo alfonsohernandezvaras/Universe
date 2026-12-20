@@ -1,0 +1,12 @@
+{
+  "id": "VIS-024",
+  "categoria_id": "57",
+  "motor": "VIS-BLOCK",
+  "entorno": "VIS-BLOCK",
+  "renderizador": "VIS-BLOCK",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Visual Programming",
+  "parametros": {},
+  "soporte": "Perfil de producto",
+  "dependencias_candidatas": []
+}

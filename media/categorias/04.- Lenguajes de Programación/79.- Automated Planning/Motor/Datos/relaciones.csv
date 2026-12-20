@@ -1,0 +1,57 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+APL-0001;001;STRIPS;APL-01;APL-01;APL-01;001.- STRIPS;STRIPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0001.json;Formalismo;pendiente_validacion
+APL-0002;002;ADL;APL-01;APL-01;APL-01;002.- ADL;ADL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0002.json;Formalismo;pendiente_validacion
+APL-0003;003;PDDL;APL-01;APL-01;APL-01;003.- PDDL;PDDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0003.json;Lenguaje base;pendiente_validacion
+APL-0004;004;PDDL 1.2;APL-01;APL-01;APL-01;004.- PDDL 1.2;PDDL 1.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0004.json;Versión;pendiente_validacion
+APL-0005;005;PDDL 2.1;APL-03;APL-03;APL-03;005.- PDDL 2.1;PDDL 2.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0005.json;Versión;pendiente_validacion
+APL-0006;006;PDDL 2.2;APL-03;APL-03;APL-03;006.- PDDL 2.2;PDDL 2.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0006.json;Versión candidata;pendiente_validacion
+APL-0007;007;PDDL 3.0;APL-01;APL-01;APL-01;007.- PDDL 3.0;PDDL 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0007.json;Versión;pendiente_validacion
+APL-0008;008;PDDL 3.1;APL-01;APL-01;APL-01;008.- PDDL 3.1;PDDL 3.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0008.json;Versión candidata;pendiente_validacion
+APL-0009;009;PDDL+;APL-03;APL-03;APL-03;009.- PDDL+;PDDL+.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0009.json;Dialecto candidato;pendiente_validacion
+APL-0010;010;PPDDL;APL-04;APL-04;APL-04;010.- PPDDL;PPDDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0010.json;Dialecto;pendiente_validacion
+APL-0011;011;PSTRIPS;APL-04;APL-04;APL-04;011.- PSTRIPS;PSTRIPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0011.json;Formalismo;pendiente_validacion
+APL-0012;012;RDDL;APL-04;APL-04;APL-04;012.- RDDL;RDDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0012.json;Lenguaje;pendiente_validacion
+APL-0013;013;RDDL2;APL-04;APL-04;APL-04;013.- RDDL2;RDDL2.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0013.json;Versión;pendiente_validacion
+APL-0014;014;HDDL;APL-02;APL-02;APL-02;014.- HDDL;HDDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0014.json;Lenguaje;pendiente_validacion
+APL-0015;015;HDDL 2.1;APL-02;APL-02;APL-02;015.- HDDL 2.1;HDDL 2.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0015.json;Propuesta;pendiente_validacion
+APL-0016;016;ANML;APL-03;APL-03;APL-03;016.- ANML;ANML.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0016.json;Lenguaje;pendiente_validacion
+APL-0017;017;NDDL;APL-03;APL-03;APL-03;017.- NDDL;NDDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0017.json;Lenguaje candidato;pendiente_validacion
+APL-0018;018;DDL (planning);APL-01;APL-01;APL-01;018.- DDL (planning);DDL (planning).png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0018.json;Lenguaje candidato;pendiente_validacion
+APL-0019;019;MA-PDDL;APL-01;APL-01;APL-01;019.- MA-PDDL;MA-PDDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0019.json;Dialecto candidato;pendiente_validacion
+APL-0020;020;MAPL;APL-01;APL-01;APL-01;020.- MAPL;MAPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0020.json;Lenguaje candidato;pendiente_validacion
+APL-0021;021;PDDLStream;APL-01;APL-01;APL-01;021.- PDDLStream;PDDLStream.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0021.json;Dialecto / framework;pendiente_validacion
+APL-0022;022;STRIPStream;APL-01;APL-01;APL-01;022.- STRIPStream;STRIPStream.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0022.json;Precursor / framework;pendiente_validacion
+APL-0023;023;SAS+;APL-01;APL-01;APL-01;023.- SAS+;SAS+.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0023.json;Formalismo;pendiente_validacion
+APL-0024;024;Fast Downward SAS format;APL-01;APL-01;APL-01;024.- Fast Downward SAS format;Fast Downward SAS format.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0024.json;Formato;pendiente_validacion
+APL-0025;025;SHOP;APL-02;APL-02;APL-02;025.- SHOP;SHOP.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0025.json;Entorno / sintaxis;pendiente_validacion
+APL-0026;026;SHOP2;APL-02;APL-02;APL-02;026.- SHOP2;SHOP2.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0026.json;Entorno / sintaxis;pendiente_validacion
+APL-0027;027;JSHOP;APL-02;APL-02;APL-02;027.- JSHOP;JSHOP.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0027.json;Entorno;pendiente_validacion
+APL-0028;028;JSHOP2;APL-02;APL-02;APL-02;028.- JSHOP2;JSHOP2.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0028.json;Entorno / sintaxis;pendiente_validacion
+APL-0029;029;PANDA;APL-02;APL-02;APL-02;029.- PANDA;PANDA.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0029.json;Entorno;pendiente_validacion
+APL-0030;030;PyHOP;APL-02;APL-02;APL-02;030.- PyHOP;PyHOP.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0030.json;Framework candidato;pendiente_validacion
+APL-0031;031;GTpyhop;APL-02;APL-02;APL-02;031.- GTpyhop;GTpyhop.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0031.json;Framework candidato;pendiente_validacion
+APL-0032;032;Unified Planning;APL-03;APL-03;APL-03;032.- Unified Planning;Unified Planning.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0032.json;Framework;pendiente_validacion
+APL-0033;033;Fast Downward;APL-01;APL-01;APL-01;033.- Fast Downward;Fast Downward.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0033.json;Planificador;pendiente_validacion
+APL-0034;034;rddlsim;APL-04;APL-04;APL-04;034.- rddlsim;rddlsim.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0034.json;Simulador;pendiente_validacion
+APL-0035;035;EUROPA;APL-03;APL-03;APL-03;035.- EUROPA;EUROPA.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0035.json;Entorno;pendiente_validacion
+APL-0036;036;APRES;APL-01;APL-01;APL-01;036.- APRES;APRES.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0036.json;Entorno;pendiente_validacion
+APL-0037;037;Golog;APL-01;APL-01;APL-01;037.- Golog;Golog.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0037.json;Lenguaje candidato;pendiente_validacion
+APL-0038;038;ConGolog;APL-01;APL-01;APL-01;038.- ConGolog;ConGolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0038.json;Lenguaje candidato;pendiente_validacion
+APL-0039;039;IndiGolog;APL-01;APL-01;APL-01;039.- IndiGolog;IndiGolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0039.json;Lenguaje candidato;pendiente_validacion
+APL-0040;040;Planner;APL-01;APL-01;APL-01;040.- Planner;Planner.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0040.json;Lenguaje candidato;pendiente_validacion
+APL-0041;041;PLANNER-73;APL-01;APL-01;APL-01;041.- PLANNER-73;PLANNER-73.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0041.json;Versión candidata;pendiente_validacion
+APL-0042;042;Fluent Calculus;APL-01;APL-01;APL-01;042.- Fluent Calculus;Fluent Calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0042.json;Formalismo candidato;pendiente_validacion
+APL-0043;043;Situation Calculus;APL-01;APL-01;APL-01;043.- Situation Calculus;Situation Calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0043.json;Formalismo;pendiente_validacion
+APL-0044;044;FOND PDDL;APL-01;APL-01;APL-01;044.- FOND PDDL;FOND PDDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0044.json;Dialecto candidato;pendiente_validacion
+APL-0045;045;NPDDL;APL-01;APL-01;APL-01;045.- NPDDL;NPDDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0045.json;Dialecto candidato;pendiente_validacion
+APL-0046;046;HSP;APL-01;APL-01;APL-01;046.- HSP;HSP.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0046.json;Planificador candidato;pendiente_validacion
+APL-0047;047;FF;APL-01;APL-01;APL-01;047.- FF;FF.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0047.json;Planificador candidato;pendiente_validacion
+APL-0048;048;LPG;APL-01;APL-01;APL-01;048.- LPG;LPG.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0048.json;Planificador candidato;pendiente_validacion
+APL-0049;049;Graphplan;APL-01;APL-01;APL-01;049.- Graphplan;Graphplan.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0049.json;Planificador candidato;pendiente_validacion
+APL-0050;050;SATPlan;APL-01;APL-01;APL-01;050.- SATPlan;SATPlan.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0050.json;Planificador candidato;pendiente_validacion
+APL-0051;051;Optic;APL-03;APL-03;APL-03;051.- Optic;Optic.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0051.json;Planificador candidato;pendiente_validacion
+APL-0052;052;POPF;APL-03;APL-03;APL-03;052.- POPF;POPF.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0052.json;Planificador candidato;pendiente_validacion
+APL-0053;053;TFD;APL-03;APL-03;APL-03;053.- TFD;TFD.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0053.json;Planificador candidato;pendiente_validacion
+APL-0054;054;UPPAAL TIGA;APL-03;APL-03;APL-03;054.- UPPAAL TIGA;UPPAAL TIGA.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0054.json;Entorno candidato;pendiente_validacion
+APL-0055;055;MiniZinc planning model;APL-01;APL-01;APL-01;055.- MiniZinc planning model;MiniZinc planning model.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0055.json;Aplicación de DSL;pendiente_validacion
+APL-0056;056;ASP planning;APL-01;APL-01;APL-01;056.- ASP planning;ASP planning.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-0056.json;Aplicación de formalismo;pendiente_validacion

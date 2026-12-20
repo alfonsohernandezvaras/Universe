@@ -1,0 +1,12 @@
+{
+  "id": "FBD-043",
+  "categoria_id": "46",
+  "motor": "PLC-61499",
+  "entorno": "PLC-61499",
+  "renderizador": "PLC-61499",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Function Block Diagram (FBD)",
+  "parametros": {},
+  "soporte": "Implementación",
+  "dependencias_candidatas": []
+}

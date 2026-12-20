@@ -1,0 +1,30 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+MOD-001;001;Modula;M14-01;M14-01;M14-01;001.- Modula;Modula.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-001.json;Modula / afines;pendiente_validacion
+MOD-002;002;Modula-2;M14-02;M14-02;M14-02;002.- Modula-2;Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-002.json;Modula-2;pendiente_validacion
+MOD-003;003;Modula/R;M14-01;M14-01;M14-01;003.- Modula-R;Modula-R.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-003.json;Modula / afines;pendiente_validacion
+MOD-004;004;Modula-2+;M14-02;M14-02;M14-02;004.- Modula-2+;Modula-2+.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-004.json;Modula-2;pendiente_validacion
+MOD-005;005;Modula-3;M14-03;M14-03;M14-03;005.- Modula-3;Modula-3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-005.json;Modula-3;pendiente_validacion
+MOD-006;006;Baby modula-3;M14-03;M14-03;M14-03;006.- Baby modula-3;Baby modula-3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-006.json;Modula-3;pendiente_validacion
+MOD-007;007;ORCA/Modula-2;M14-02;M14-02;M14-02;007.- ORCA-Modula-2;ORCA-Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-007.json;Modula-2;pendiente_validacion
+MOD-008;008;Modula-P;M14-01;M14-01;M14-01;008.- Modula-P;Modula-P.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-008.json;Modula / afines;pendiente_validacion
+MOD-009;009;Modula-3*;M14-03;M14-03;M14-03;009.- Modula-3-;Modula-3-.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-009.json;Modula-3;pendiente_validacion
+MOD-010;010;objective-modula-2;M14-02;M14-02;M14-02;010.- objective-modula-2;objective-modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-010.json;Modula-2;pendiente_validacion
+MOD-011;011;GNU Modula-2;M14-02;M14-02;M14-02;011.- GNU Modula-2;GNU Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-011.json;Modula-2;pendiente_validacion
+MOD-012;012;ISO Modula-2;M14-02;M14-02;M14-02;012.- ISO Modula-2;ISO Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-012.json;Modula-2;pendiente_validacion
+MOD-013;013;ISO Object Oriented Modula-2;M14-02;M14-02;M14-02;013.- ISO Object Oriented Modula-2;ISO Object Oriented Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-013.json;Modula-2;pendiente_validacion
+MOD-014;014;ISO Generic Modula-2;M14-02;M14-02;M14-02;014.- ISO Generic Modula-2;ISO Generic Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-014.json;Modula-2;pendiente_validacion
+MOD-015;015;PIM Modula-2;M14-02;M14-02;M14-02;015.- PIM Modula-2;PIM Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-015.json;Modula-2;pendiente_validacion
+MOD-016;016;Mocka;M14-02;M14-02;M14-02;016.- Mocka;Mocka.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-016.json;Modula-2;pendiente_validacion
+MOD-017;017;M2F;M14-02;M14-02;M14-02;017.- M2F;M2F.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-017.json;Modula-2;pendiente_validacion
+MOD-018;018;XDS Modula-2;M14-02;M14-02;M14-02;018.- XDS Modula-2;XDS Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-018.json;Modula-2;pendiente_validacion
+MOD-019;019;p1 Modula-2;M14-02;M14-02;M14-02;019.- p1 Modula-2;p1 Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-019.json;Modula-2;pendiente_validacion
+MOD-020;020;TopSpeed Modula-2;M14-02;M14-02;M14-02;020.- TopSpeed Modula-2;TopSpeed Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-020.json;Modula-2;pendiente_validacion
+MOD-021;021;Logitech Modula-2;M14-02;M14-02;M14-02;021.- Logitech Modula-2;Logitech Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-021.json;Modula-2;pendiente_validacion
+MOD-022;022;FST Modula-2;M14-02;M14-02;M14-02;022.- FST Modula-2;FST Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-022.json;Modula-2;pendiente_validacion
+MOD-023;023;Stony Brook Modula-2;M14-02;M14-02;M14-02;023.- Stony Brook Modula-2;Stony Brook Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-023.json;Modula-2;pendiente_validacion
+MOD-024;024;Gardens Point Modula-2;M14-02;M14-02;M14-02;024.- Gardens Point Modula-2;Gardens Point Modula-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-024.json;Modula-2;pendiente_validacion
+MOD-025;025;Modula-2 R10;M14-02;M14-02;M14-02;025.- Modula-2 R10;Modula-2 R10.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-025.json;Modula-2;pendiente_validacion
+MOD-026;026;SRC Modula-3;M14-03;M14-03;M14-03;026.- SRC Modula-3;SRC Modula-3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-026.json;Modula-3;pendiente_validacion
+MOD-027;027;CM3;M14-03;M14-03;M14-03;027.- CM3;CM3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-027.json;Modula-3;pendiente_validacion
+MOD-028;028;PM3;M14-03;M14-03;M14-03;028.- PM3;PM3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-028.json;Modula-3;pendiente_validacion
+MOD-029;029;EzM3;M14-03;M14-03;M14-03;029.- EzM3;EzM3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-029.json;Modula-3;pendiente_validacion

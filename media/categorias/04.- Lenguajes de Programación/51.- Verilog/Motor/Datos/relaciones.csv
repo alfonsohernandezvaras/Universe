@@ -1,0 +1,71 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+VLG-001;001;Verilog;HDL-V;HDL-V;HDL-V;001.- Verilog;Verilog.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-001.json;Verilog;pendiente_validacion
+VLG-002;002;SystemVerilog;HDL-SV;HDL-SV;HDL-SV;002.- SystemVerilog;SystemVerilog.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-002.json;Verilog;pendiente_validacion
+VLG-003;003;Verilog-A;HDL-AMS;HDL-AMS;HDL-AMS;003.- Verilog-A;Verilog-A.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-003.json;Verilog;pendiente_validacion
+VLG-004;004;Verilog-AMS;HDL-AMS;HDL-AMS;HDL-AMS;004.- Verilog-AMS;Verilog-AMS.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-004.json;Verilog;pendiente_validacion
+VLG-005;005;TL-Verilog;HDL-GEN;HDL-GEN;HDL-GEN;005.- TL-Verilog;TL-Verilog.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-005.json;Verilog;pendiente_validacion
+VLG-006;006;Bluespec;HDL-GEN;HDL-GEN;HDL-GEN;006.- Bluespec;Bluespec.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-006.json;Verilog;pendiente_validacion
+VLG-007;007;Bluespec SystemVerilog (BSV);HDL-GEN;HDL-GEN;HDL-GEN;007.- Bluespec SystemVerilog (BSV);Bluespec SystemVerilog (BSV).png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-007.json;Verilog;pendiente_validacion
+VLG-008;008;Bluespec Haskell (BH);HDL-GEN;HDL-GEN;HDL-GEN;008.- Bluespec Haskell (BH);Bluespec Haskell (BH).png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-008.json;Verilog;pendiente_validacion
+VLG-009;009;Chisel;HDL-GEN;HDL-GEN;HDL-GEN;009.- Chisel;Chisel.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-009.json;Verilog;pendiente_validacion
+VLG-010;010;Universal Verification Methodology (UVM);HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;010.- Universal Verification Methodology (UVM);Universal Verification Methodology (UVM).png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-010.json;Verilog;pendiente_validacion
+VLG-011;011;Icarus Verilog;HDL-V;HDL-V;HDL-V;011.- Icarus Verilog;Icarus Verilog.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-011.json;Verilog;pendiente_validacion
+VLG-012;012;Verilator;HDL-SV;HDL-SV;HDL-SV;012.- Verilator;Verilator.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-012.json;Verilog;pendiente_validacion
+VLG-013;013;Yosys;HDL-SYN;HDL-SYN;HDL-SYN;013.- Yosys;Yosys.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-013.json;Verilog;pendiente_validacion
+VLG-014;014;VeriSim;HDL-V;HDL-V;HDL-V;014.- VeriSim;VeriSim.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-014.json;Verilog;pendiente_validacion
+VLG-015;015;UVM IEEE 1800.2;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;015.- UVM IEEE 1800.2;UVM IEEE 1800.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-015.json;Verilog;pendiente_validacion
+VLG-016;016;Verilog IEEE 1364-1995;HDL-V;HDL-V;HDL-V;016.- Verilog IEEE 1364-1995;Verilog IEEE 1364-1995.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-016.json;Verilog;pendiente_validacion
+VLG-017;017;Verilog IEEE 1364-2001;HDL-V;HDL-V;HDL-V;017.- Verilog IEEE 1364-2001;Verilog IEEE 1364-2001.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-017.json;Verilog;pendiente_validacion
+VLG-018;018;Verilog IEEE 1364-2005;HDL-V;HDL-V;HDL-V;018.- Verilog IEEE 1364-2005;Verilog IEEE 1364-2005.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-018.json;Verilog;pendiente_validacion
+VLG-019;019;SystemVerilog IEEE 1800-2005;HDL-SV;HDL-SV;HDL-SV;019.- SystemVerilog IEEE 1800-2005;SystemVerilog IEEE 1800-2005.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-019.json;Verilog;pendiente_validacion
+VLG-020;020;SystemVerilog IEEE 1800-2009;HDL-SV;HDL-SV;HDL-SV;020.- SystemVerilog IEEE 1800-2009;SystemVerilog IEEE 1800-2009.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-020.json;Verilog;pendiente_validacion
+VLG-021;021;SystemVerilog IEEE 1800-2012;HDL-SV;HDL-SV;HDL-SV;021.- SystemVerilog IEEE 1800-2012;SystemVerilog IEEE 1800-2012.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-021.json;Verilog;pendiente_validacion
+VLG-022;022;SystemVerilog IEEE 1800-2017;HDL-SV;HDL-SV;HDL-SV;022.- SystemVerilog IEEE 1800-2017;SystemVerilog IEEE 1800-2017.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-022.json;Verilog;pendiente_validacion
+VLG-023;023;SystemVerilog IEEE 1800-2023;HDL-SV;HDL-SV;HDL-SV;023.- SystemVerilog IEEE 1800-2023;SystemVerilog IEEE 1800-2023.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-023.json;Verilog;pendiente_validacion
+VLG-024;024;Verilog-AMS-2009;HDL-AMS;HDL-AMS;HDL-AMS;024.- Verilog-AMS-2009;Verilog-AMS-2009.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-024.json;Verilog;pendiente_validacion
+VLG-025;025;Verilog-AMS-2014;HDL-AMS;HDL-AMS;HDL-AMS;025.- Verilog-AMS-2014;Verilog-AMS-2014.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-025.json;Verilog;pendiente_validacion
+VLG-026;026;Verilog-AMS-2023;HDL-AMS;HDL-AMS;HDL-AMS;026.- Verilog-AMS-2023;Verilog-AMS-2023.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-026.json;Verilog;pendiente_validacion
+VLG-027;027;Verilog-XL;HDL-V;HDL-V;HDL-V;027.- Verilog-XL;Verilog-XL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-027.json;Verilog;pendiente_validacion
+VLG-028;028;NC-Verilog;HDL-V;HDL-V;HDL-V;028.- NC-Verilog;NC-Verilog.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-028.json;Verilog;pendiente_validacion
+VLG-029;029;Cadence Xcelium;HDL-V;HDL-V;HDL-V;029.- Cadence Xcelium;Cadence Xcelium.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-029.json;Verilog;pendiente_validacion
+VLG-030;030;Synopsys VCS;HDL-V;HDL-V;HDL-V;030.- Synopsys VCS;Synopsys VCS.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-030.json;Verilog;pendiente_validacion
+VLG-031;031;Siemens Questa;HDL-V;HDL-V;HDL-V;031.- Siemens Questa;Siemens Questa.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-031.json;Verilog;pendiente_validacion
+VLG-032;032;ModelSim (Verilog);HDL-V;HDL-V;HDL-V;032.- ModelSim (Verilog);ModelSim (Verilog).png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-032.json;Verilog;pendiente_validacion
+VLG-033;033;Aldec Riviera-PRO (Verilog);HDL-V;HDL-V;HDL-V;033.- Aldec Riviera-PRO (Verilog);Aldec Riviera-PRO (Verilog).png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-033.json;Verilog;pendiente_validacion
+VLG-034;034;AMD Vivado XSim Verilog;HDL-V;HDL-V;HDL-V;034.- AMD Vivado XSim Verilog;AMD Vivado XSim Verilog.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-034.json;Verilog;pendiente_validacion
+VLG-035;035;Intel Quartus Verilog;HDL-V;HDL-V;HDL-V;035.- Intel Quartus Verilog;Intel Quartus Verilog.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-035.json;Verilog;pendiente_validacion
+VLG-036;036;Verilogger;HDL-V;HDL-V;HDL-V;036.- Verilogger;Verilogger.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-036.json;Verilog;pendiente_validacion
+VLG-037;037;CVC Verilog;HDL-V;HDL-V;HDL-V;037.- CVC Verilog;CVC Verilog.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-037.json;Verilog;pendiente_validacion
+VLG-038;038;Surelog;HDL-V;HDL-V;HDL-V;038.- Surelog;Surelog.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-038.json;Verilog;pendiente_validacion
+VLG-039;039;slang;HDL-V;HDL-V;HDL-V;039.- slang;slang.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-039.json;Verilog;pendiente_validacion
+VLG-040;040;sv2v;HDL-V;HDL-V;HDL-V;040.- sv2v;sv2v.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-040.json;Verilog;pendiente_validacion
+VLG-041;041;Verible;HDL-V;HDL-V;HDL-V;041.- Verible;Verible.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-041.json;Verilog;pendiente_validacion
+VLG-042;042;Pyverilog;HDL-V;HDL-V;HDL-V;042.- Pyverilog;Pyverilog.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-042.json;Verilog;pendiente_validacion
+VLG-043;043;Verilog-to-Routing;HDL-V;HDL-V;HDL-V;043.- Verilog-to-Routing;Verilog-to-Routing.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-043.json;Verilog;pendiente_validacion
+VLG-044;044;ODIN II;HDL-V;HDL-V;HDL-V;044.- ODIN II;ODIN II.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-044.json;Verilog;pendiente_validacion
+VLG-045;045;Yosys+Slang;HDL-V;HDL-V;HDL-V;045.- Yosys+Slang;Yosys+Slang.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-045.json;Verilog;pendiente_validacion
+VLG-046;046;Cocotb (Verilog);HDL-V;HDL-V;HDL-V;046.- Cocotb (Verilog);Cocotb (Verilog).png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-046.json;Verilog;pendiente_validacion
+VLG-047;047;VVP;HDL-V;HDL-V;HDL-V;047.- VVP;VVP.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-047.json;Verilog;pendiente_validacion
+VLG-048;048;SandPiper;HDL-V;HDL-V;HDL-V;048.- SandPiper;SandPiper.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-048.json;Verilog;pendiente_validacion
+VLG-049;049;Makerchip;HDL-V;HDL-V;HDL-V;049.- Makerchip;Makerchip.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-049.json;Verilog;pendiente_validacion
+VLG-050;050;SystemVerilog Assertions (SVA);HDL-GEN;HDL-GEN;HDL-GEN;050.- SystemVerilog Assertions (SVA);SystemVerilog Assertions (SVA).png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-050.json;Verilog;pendiente_validacion
+VLG-051;051;OVM;HDL-GEN;HDL-GEN;HDL-GEN;051.- OVM;OVM.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-051.json;Verilog;pendiente_validacion
+VLG-052;052;VMM;HDL-GEN;HDL-GEN;HDL-GEN;052.- VMM;VMM.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-052.json;Verilog;pendiente_validacion
+VLG-053;053;e language (Specman);HDL-GEN;HDL-GEN;HDL-GEN;053.- e language (Specman);e language (Specman).png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-053.json;Verilog;pendiente_validacion
+VLG-054;054;SystemC;HDL-GEN;HDL-GEN;HDL-GEN;054.- SystemC;SystemC.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-054.json;Verilog;pendiente_validacion
+VLG-055;055;MyHDL;HDL-GEN;HDL-GEN;HDL-GEN;055.- MyHDL;MyHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-055.json;Verilog;pendiente_validacion
+VLG-056;056;Migen;HDL-GEN;HDL-GEN;HDL-GEN;056.- Migen;Migen.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-056.json;Verilog;pendiente_validacion
+VLG-057;057;Amaranth HDL;HDL-GEN;HDL-GEN;HDL-GEN;057.- Amaranth HDL;Amaranth HDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-057.json;Verilog;pendiente_validacion
+VLG-058;058;nMigen;HDL-GEN;HDL-GEN;HDL-GEN;058.- nMigen;nMigen.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-058.json;Verilog;pendiente_validacion
+VLG-059;059;SpinalHDL;HDL-GEN;HDL-GEN;HDL-GEN;059.- SpinalHDL;SpinalHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-059.json;Verilog;pendiente_validacion
+VLG-060;060;Silice;HDL-GEN;HDL-GEN;HDL-GEN;060.- Silice;Silice.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-060.json;Verilog;pendiente_validacion
+VLG-061;061;Veriloggen;HDL-GEN;HDL-GEN;HDL-GEN;061.- Veriloggen;Veriloggen.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-061.json;Verilog;pendiente_validacion
+VLG-062;062;PyMTL;HDL-GEN;HDL-GEN;HDL-GEN;062.- PyMTL;PyMTL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-062.json;Verilog;pendiente_validacion
+VLG-063;063;FIRRTL;HDL-GEN;HDL-GEN;HDL-GEN;063.- FIRRTL;FIRRTL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-063.json;Verilog;pendiente_validacion
+VLG-064;064;CIRCT;HDL-GEN;HDL-GEN;HDL-GEN;064.- CIRCT;CIRCT.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-064.json;Verilog;pendiente_validacion
+VLG-065;065;Lava;HDL-GEN;HDL-GEN;HDL-GEN;065.- Lava;Lava.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-065.json;Verilog;pendiente_validacion
+VLG-066;066;Hardcaml;HDL-GEN;HDL-GEN;HDL-GEN;066.- Hardcaml;Hardcaml.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-066.json;Verilog;pendiente_validacion
+VLG-067;067;Clash;HDL-GEN;HDL-GEN;HDL-GEN;067.- Clash;Clash.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-067.json;Verilog;pendiente_validacion
+VLG-068;068;Lucid HDL;HDL-GEN;HDL-GEN;HDL-GEN;068.- Lucid HDL;Lucid HDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-068.json;Verilog;pendiente_validacion
+VLG-069;069;Verilog HDL (OVI pre-IEEE);HDL-GEN;HDL-GEN;HDL-GEN;069.- Verilog HDL (OVI pre-IEEE);Verilog HDL (OVI pre-IEEE).png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-069.json;Verilog;pendiente_validacion
+VLG-070;070;Verilog-2001 RTL synthesis subset;HDL-GEN;HDL-GEN;HDL-GEN;070.- Verilog-2001 RTL synthesis subset;Verilog-2001 RTL synthesis subset.png;creada_desde_inventario;Motor/Datos/Configuraciones/VLG-070.json;Verilog;pendiente_validacion

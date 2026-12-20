@@ -1,0 +1,12 @@
+{
+  "id": "LC-0029",
+  "categoria_id": "65",
+  "motor": "LC-01",
+  "entorno": "LC-01",
+  "renderizador": "LC-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje visual",
+  "parametros": {},
+  "soporte": "Reductor / intérprete",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "FUZ-0017",
+  "categoria_id": "77",
+  "motor": "FUZ-02",
+  "entorno": "FUZ-02",
+  "renderizador": "FUZ-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / entorno",
+  "parametros": {},
+  "soporte": "Inferencia lógica gradual",
+  "dependencias_candidatas": []
+}

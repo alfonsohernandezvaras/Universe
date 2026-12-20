@@ -1,0 +1,66 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+MAT-001;MAT-CORE;Lenguaje base;;;;;sin_vinculo_propuesto
+MAT-002;MAT-CORE;Precursor;;;;;sin_vinculo_propuesto
+MAT-003;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-004;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-005;MAT-CORE;Versión;;;;;sin_vinculo_propuesto
+MAT-006;MAT-CORE;Versión;;;;;sin_vinculo_propuesto
+MAT-007;MAT-CORE;Versión;;;;;sin_vinculo_propuesto
+MAT-008;MAT-CORE;Versión;;;;;sin_vinculo_propuesto
+MAT-009;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-010;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-011;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-012;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-013;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-014;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-015;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-016;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-017;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-018;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-019;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-020;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-021;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-022;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-023;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-024;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-025;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-026;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-027;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-028;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-029;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-030;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-031;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-032;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-033;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-034;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-035;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-036;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-037;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-038;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-039;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-040;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-041;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-042;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-043;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-044;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-045;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-046;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-047;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-048;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-049;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-050;MAT-CORE;Perfil de producto;;;;;sin_vinculo_propuesto
+MAT-051;MAT-OCT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MAT-052;MAT-SCI;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MAT-053;MAT-CORE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MAT-054;MAT-CORE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MAT-055;MAT-CORE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MAT-056;MAT-CORE;Implementación;;;;;sin_vinculo_propuesto
+MAT-057;MAT-CORE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MAT-058;MAT-CORE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MAT-059;MAT-CORE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MAT-060;MAT-JULIA;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MAT-061;MAT-CORE;Herramienta;;;;;sin_vinculo_propuesto
+MAT-062;MAT-CORE;Herramienta;;;;;sin_vinculo_propuesto
+MAT-063;MAT-CORE;Dialecto;;;;;sin_vinculo_propuesto
+MAT-064;MAT-CORE;Herramienta;;;;;sin_vinculo_propuesto
+MAT-065;MAT-SCI;Herramienta;;;;;sin_vinculo_propuesto

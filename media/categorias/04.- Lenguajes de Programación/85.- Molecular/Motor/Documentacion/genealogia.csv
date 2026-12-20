@@ -1,0 +1,56 @@
+﻿Origen;Destino;Relación;Fuente
+Molecular Programming;Visual DSD;"Afinidad técnica; no implica descendencia directa";https://www.microsoft.com/en-us/research/project/programming-dna-circuits/
+Molecular Programming;CRN++;"Afinidad técnica; no implica descendencia directa";https://arxiv.org/abs/1809.07430
+Molecular Programming;CRN;"Afinidad técnica; no implica descendencia directa";https://arxiv.org/abs/1809.07430
+Molecular Programming;Nuskell;"Afinidad técnica; no implica descendencia directa";https://www.dna.caltech.edu/~badelt/nuskell/
+Molecular Programming;Pepper;"Afinidad técnica; no implica descendencia directa";https://www.dna.caltech.edu/DNA_Sequence_Design_Tools/
+Molecular Programming;Peppercorn;"Afinidad técnica; no implica descendencia directa";https://www.dna.caltech.edu/~badelt/nuskell/
+Molecular Programming;PIL;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;SeesawCompiler;"Afinidad técnica; no implica descendencia directa";https://www.dna.caltech.edu/DNA_Sequence_Design_Tools/
+Molecular Programming;crnverifier;"Afinidad técnica; no implica descendencia directa";https://www.dna.caltech.edu/~badelt/nuskell/
+Molecular Programming;NUPACK;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;Kappa;"Afinidad técnica; no implica descendencia directa";https://kappalanguage.org/
+Kappa;KaSim;Relación técnica documentada;https://kappalanguage.org/
+Kappa;PyKappa;Relación técnica documentada;https://kappalanguage.org/
+Molecular Programming;BNGL;"Afinidad técnica; no implica descendencia directa";https://bionetgen.org/
+BNGL;BioNetGen;Relación técnica documentada;https://bionetgen.org/
+BNGL;NFsim;Relación técnica documentada;https://bionetgen.org/
+BNGL;PyBioNetGen;Relación técnica documentada;https://bionetgen.org/
+Molecular Programming;GEC;"Afinidad técnica; no implica descendencia directa";https://pubmed.ncbi.nlm.nih.gov/25487094/
+Molecular Programming;Eugene;"Afinidad técnica; no implica descendencia directa";https://eugene.sourceforge.net/about.html
+Molecular Programming;Cello;"Afinidad técnica; no implica descendencia directa";https://sbolstandard.org/applications/cello/
+Molecular Programming;GenoCAD;"Afinidad técnica; no implica descendencia directa";https://sbolstandard.org/applications/genocad/
+Molecular Programming;SBOL;"Afinidad técnica; no implica descendencia directa";https://sbolstandard.org/datamodel/
+SBOL;SBOL 2;Relación técnica documentada;https://sbolstandard.org/datamodel/
+SBOL;SBOL 3;Relación técnica documentada;https://sbolstandard.org/datamodel/
+SBOL;SBOL Visual;Relación propuesta;
+Molecular Programming;SBML;"Afinidad técnica; no implica descendencia directa";https://sbml.org/
+SBML;SBML Level 2;Relación técnica documentada;https://sbml.org/
+SBML;SBML Level 3;Relación técnica documentada;https://sbml.org/
+Molecular Programming;CellML;"Afinidad técnica; no implica descendencia directa";https://www.cellml.org/about/about
+Molecular Programming;FieldML;"Afinidad técnica; no implica descendencia directa";https://www.cellml.org/about/about
+Stochastic pi-calculus;SPiM;Relación técnica documentada;https://www.microsoft.com/en-us/research/project/stochastic-pi-machine/
+Molecular Programming;Stochastic pi-calculus;"Afinidad técnica; no implica descendencia directa";https://www.microsoft.com/en-us/research/project/stochastic-pi-machine/
+Molecular Programming;Bio-PEPA;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;PEPA;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;BioAmbients;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;Brane Calculi;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;Beta-binders;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;P systems;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/science/article/pii/S1571066104002932
+P systems;P-Lingua;Relación técnica documentada;https://www.gcn.us.es/?q=software
+P systems;MeCoSim;Relación técnica documentada;https://www.gcn.us.es/?q=software
+P systems;Spiking Neural P Systems;Relación propuesta;
+Molecular Programming;MGS;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/science/article/pii/S1571066104002932
+Molecular Programming;Gamma;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/science/article/pii/S1571066104002932
+Molecular Programming;CHAM;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/science/article/pii/S1571066104002932
+Molecular Programming;HOCL;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;Antimony;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;SED-ML;"Afinidad técnica; no implica descendencia directa";https://sed-ml.org/
+Molecular Programming;SBGN;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;COPASI;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;Tellurium;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;libRoadRunner;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;Virtual Cell;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;aTAM;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;Xgrow;"Afinidad técnica; no implica descendencia directa";
+Molecular Programming;MØD;"Afinidad técnica; no implica descendencia directa";https://kappalanguage.org/

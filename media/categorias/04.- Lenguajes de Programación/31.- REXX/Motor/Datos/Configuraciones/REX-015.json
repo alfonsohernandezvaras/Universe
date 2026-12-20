@@ -1,0 +1,12 @@
+{
+  "id": "REX-015",
+  "categoria_id": "31",
+  "motor": "REX-VM",
+  "entorno": "REX-VM",
+  "renderizador": "REX-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "REXX",
+  "parametros": {},
+  "soporte": "Por clasificar",
+  "dependencias_candidatas": []
+}

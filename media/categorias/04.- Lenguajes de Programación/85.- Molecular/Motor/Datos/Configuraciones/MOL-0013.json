@@ -1,0 +1,12 @@
+{
+  "id": "MOL-0013",
+  "categoria_id": "85",
+  "motor": "MOL-01",
+  "entorno": "MOL-01",
+  "renderizador": "MOL-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Biblioteca",
+  "parametros": {},
+  "soporte": "Motor de reacciones simbólicas",
+  "dependencias_candidatas": []
+}

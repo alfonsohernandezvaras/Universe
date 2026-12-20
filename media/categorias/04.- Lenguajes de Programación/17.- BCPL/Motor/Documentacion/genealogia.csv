@@ -1,0 +1,4 @@
+﻿Origen;Destino;Relación;Fuente
+CPL;BCPL;Antecedente;Pendiente
+BCPL;B;Antecedente;Pendiente
+B;C;"Antecedente; categoría 16";Pendiente

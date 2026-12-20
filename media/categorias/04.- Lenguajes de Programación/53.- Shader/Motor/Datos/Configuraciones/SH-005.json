@@ -1,0 +1,12 @@
+{
+  "id": "SH-005",
+  "categoria_id": "53",
+  "motor": "SH-WG",
+  "entorno": "SH-WG",
+  "renderizador": "SH-WG",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shader Languages",
+  "parametros": {},
+  "soporte": "Lenguaje base",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,47 @@
+﻿Origen;Destino;Relación;Fuente
+Genetic Programming;Push;"Afinidad técnica; no implica descendencia directa";https://faculty.hampshire.edu/lspector/pubs/push-gpem-final.pdf
+Push;Push 2.0;Relación técnica documentada;https://faculty.hampshire.edu/lspector/push2-description.html
+Push;Push 3.0;Relación técnica documentada;https://faculty.hampshire.edu/lspector/push3-description.html
+Push;Push 4;Relación propuesta;
+Push;Clojush;Relación propuesta;
+Push;PyshGP;Relación propuesta;
+Push;PushGP;Relación técnica documentada;https://faculty.hampshire.edu/lspector/pubs/push-gpem-final.pdf
+Push;Pushpop;Relación técnica documentada;https://faculty.hampshire.edu/lspector/pubs/push-gpem-final.pdf
+Push;Plush;Relación propuesta;
+Push;Plushy;Relación propuesta;
+Genetic Programming;Karva;"Afinidad técnica; no implica descendencia directa";https://gene-expression-programming.com/webpapers/Ferreira-BIC2004/Section2/Introduction.htm
+Genetic Programming;Gene Expression Programming;"Afinidad técnica; no implica descendencia directa";https://arxiv.org/abs/cs/0102027
+Genetic Programming;Cartesian Genetic Programming;"Afinidad técnica; no implica descendencia directa";https://doi.org/10.1007/978-3-642-17310-3
+Cartesian Genetic Programming;Modular CGP;Relación técnica documentada;https://doi.org/10.1007/978-3-642-17310-3
+Cartesian Genetic Programming;Self-modifying CGP;Relación técnica documentada;https://doi.org/10.1007/978-3-642-17310-3
+Cartesian Genetic Programming;Embedded CGP;Relación técnica documentada;https://doi.org/10.1007/978-3-642-17310-3
+Genetic Programming;Grammatical Evolution;"Afinidad técnica; no implica descendencia directa";https://arxiv.org/abs/1703.08535
+PonyGE;PonyGE2;Relación técnica documentada;https://arxiv.org/abs/1703.08535
+Genetic Programming;GEVA;"Afinidad técnica; no implica descendencia directa";https://ncra.ucd.ie/GEVA/
+Genetic Programming;PonyGE;"Afinidad técnica; no implica descendencia directa";https://ncra.ucd.ie/GEVA/
+Genetic Programming;Tree-based Genetic Programming;"Afinidad técnica; no implica descendencia directa";https://github.com/DEAP/deap
+Genetic Programming;Strongly Typed Genetic Programming;"Afinidad técnica; no implica descendencia directa";https://github.com/DEAP/deap
+Genetic Programming;Automatically Defined Functions;"Afinidad técnica; no implica descendencia directa";https://github.com/DEAP/deap
+Genetic Programming;Linear Genetic Programming;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;Stack-based Genetic Programming;"Afinidad técnica; no implica descendencia directa";https://faculty.hampshire.edu/lspector/pubs/push-gpem-final.pdf
+Genetic Programming;Grammatical Genetic Programming;"Afinidad técnica; no implica descendencia directa";https://arxiv.org/abs/1703.08535
+Genetic Programming;AIMGP;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;Discipulus;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;DEAP;"Afinidad técnica; no implica descendencia directa";https://github.com/DEAP/deap
+Genetic Programming;gplearn;"Afinidad técnica; no implica descendencia directa";https://gplearn.readthedocs.io/en/stable/
+Genetic Programming;ECJ;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;HeuristicLab;"Afinidad técnica; no implica descendencia directa";https://symreg.at/software/
+Genetic Programming;Operon;"Afinidad técnica; no implica descendencia directa";https://heal-research.heuristiclab.com/operon/
+Genetic Programming;pyoperon;"Afinidad técnica; no implica descendencia directa";https://symreg.at/software/
+Genetic Programming;PySR;"Afinidad técnica; no implica descendencia directa";https://symreg.at/software/
+Genetic Programming;SymbolicRegression.jl;"Afinidad técnica; no implica descendencia directa";https://symreg.at/software/
+Genetic Programming;GPlearn symbolic expressions;"Afinidad técnica; no implica descendencia directa";https://gplearn.readthedocs.io/en/stable/
+Genetic Programming;TinyGP;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;Lilgp;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;GPLAB;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;Open BEAGLE;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;Eureqa;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;GeneXproTools;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;Tierra instruction set;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;Avida instruction set;"Afinidad técnica; no implica descendencia directa";
+Genetic Programming;Brainfuck evolved programs;"Afinidad técnica; no implica descendencia directa";

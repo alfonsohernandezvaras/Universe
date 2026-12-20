@@ -1,0 +1,129 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+C16-001;1972;C;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!435, Estimado!436, Estimado!437;"Lenguaje / variante; clasificación provisional"
+C16-002;1983;Objective-C;Objective-C;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!1124, Estimado!1194;"Lenguaje / variante; clasificación provisional"
+C16-003;1985;C++;C++;Por verificar;M16-02;MASTER;Pendiente de verificación;MASTER / Estimado!1251, Estimado!1252, Estimado!1253;"Lenguaje / variante; clasificación provisional"
+C16-004;1988;Concurrent C++;C++;Por verificar;M16-02;MASTER;Pendiente de verificación;MASTER / Estimado!1554;"Lenguaje / variante; clasificación provisional"
+C16-005;1992;Alef;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!1847, Estimado!5073, Estimado!5169;"Lenguaje afín; familia primaria por revisar"
+C16-006;1997;C--;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2145, Estimado!5781, Estimado!5782;"Lenguaje / variante; clasificación provisional"
+C16-007;;C Intermediate Language;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2147, Estimado!2148, Estimado!2149;"Lenguaje / variante; clasificación provisional"
+C16-008;;C*;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2152, Estimado!2153;"Lenguaje / variante; clasificación provisional"
+C16-009;2002;C++/CLI;C++;Por verificar;M16-02;MASTER;Pendiente de verificación;MASTER / Estimado!2155, Estimado!2156, Estimado!6345;"Lenguaje / variante; clasificación provisional"
+C16-010;;C++/CX;C++;Por verificar;M16-02;MASTER;Pendiente de verificación;MASTER / Estimado!2157, Estimado!2158;"Lenguaje / variante; clasificación provisional"
+C16-011;2012;C2;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2159, Estimado!7151;"Lenguaje / variante; clasificación provisional"
+C16-012;2019;C3;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2161, Estimado!7875, Estimado!8065;"Lenguaje / variante; clasificación provisional"
+C16-013;2020;Carbon;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2194, Estimado!7979;"Lenguaje afín; familia primaria por revisar"
+C16-014;2001;Ch;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2230, Estimado!6239, Estimado!6440;"Lenguaje / variante; clasificación provisional"
+C16-015;;Checked C;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2245, Estimado!2246;"Lenguaje / variante; clasificación provisional"
+C16-016;1993;Cilk;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2261, Estimado!2262, Estimado!2263, Estimado!5185, Estimado!5186;"Lenguaje / variante; clasificación provisional"
+C16-017;2007;CUDA;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2404, Estimado!6757;"Lenguaje / variante; clasificación provisional"
+C16-018;2001;Cyclone;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2421, Estimado!6245;"Lenguaje / variante; clasificación provisional"
+C16-019;2007;Cython;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2428, Estimado!6758;"Lenguaje afín; familia primaria por revisar"
+C16-020;2001;D;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2429, Estimado!6246, Estimado!6442;"Lenguaje afín; familia primaria por revisar"
+C16-021;;Embedded C;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!2607, Estimado!2608;"Lenguaje / variante; clasificación provisional"
+C16-022;1995;Limbo;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!3357, Estimado!5526;"Lenguaje afín; familia primaria por revisar"
+C16-023;;nesC;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!3682, Estimado!3683;"Lenguaje / variante; clasificación provisional"
+C16-024;1993;Objective-C++;C++;Por verificar;M16-02;MASTER;Pendiente de verificación;MASTER / Estimado!3777, Estimado!3778, Estimado!5230;"Lenguaje / variante; clasificación provisional"
+C16-025;2009;OpenCL;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!3829, Estimado!6952;"Lenguaje / variante; clasificación provisional"
+C16-026;1995;Split-C;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!4495, Estimado!5639;"Lenguaje / variante; clasificación provisional"
+C16-027;;Turbo C++;C++;Por verificar;M16-02;MASTER;Pendiente de verificación;MASTER / Estimado!4708, Estimado!4709;Implementación / entorno
+C16-028;2003;Unified Parallel C;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!4746, Estimado!4747, Estimado!6490;"Lenguaje / variante; clasificación provisional"
+C16-029;2006;Vala;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!4771, Estimado!6729;"Lenguaje afín; familia primaria por revisar"
+C16-030;2015;Zig;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!4972, Estimado!7558;"Lenguaje afín; familia primaria por revisar"
+C16-031;1991;C flat;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!4993;"Lenguaje / variante; clasificación provisional"
+C16-032;1993;SAC programming language;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!5243, Estimado!5244, Estimado!5323;"Lenguaje afín; familia primaria por revisar"
+C16-033;1999;c-talk;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!6005;"Lenguaje / variante; clasificación provisional"
+C16-034;2001;Managed Extensions for C++;C++;Por verificar;M16-02;MASTER;Pendiente de verificación;MASTER / Estimado!6279, Estimado!6280;"Lenguaje / variante; clasificación provisional"
+C16-035;2002;c-smile;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!6349;"Lenguaje / variante; clasificación provisional"
+C16-036;2008;Cilk++;C++;Por verificar;M16-02;MASTER;Pendiente de verificación;MASTER / Estimado!6823, Estimado!6824;"Lenguaje / variante; clasificación provisional"
+C16-037;2009;Cilk Plus;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!6915, Estimado!6916;"Lenguaje / variante; clasificación provisional"
+C16-038;2009;Go;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!6926, Estimado!6927, Estimado!6928;"Lenguaje afín; familia primaria por revisar"
+C16-039;2010;Rust;C y afines;Por verificar;M16-01;MASTER;Pendiente de verificación;MASTER / Estimado!7042, Estimado!7043;"Lenguaje afín; familia primaria por revisar"
+C16-040;;C with Classes;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-041;;K&R C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-042;;ANSI C (C89/C90);C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-043;;C95;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-044;;C99;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-045;;C11;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-046;;C17/C18;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-047;;C23;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-048;;C++98;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-049;;C++03;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-050;;C++11;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-051;;C++14;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-052;;C++17;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-053;;C++20;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-054;;C++23;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-055;;Objective-C 2.0;Objective-C;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-056;;Small-C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-057;;Tiny C Compiler;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-058;;Portable C Compiler;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-059;;GCC C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-060;;Clang C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-061;;Microsoft C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-062;;Microsoft Visual C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-063;;Borland C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-064;;Turbo C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-065;;Watcom C/C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-066;;Open Watcom C/C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-067;;LCC;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-068;;SDCC;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-069;;Pelles C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-070;;DICE C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-071;;Aztec C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-072;;Lattice C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-073;;HI-TECH C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-074;;Keil C51;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-075;;Keil C166;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-076;;IAR C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-077;;CCS C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-078;;mikroC;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-079;;XC8;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-080;;XC16;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-081;;XC32;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-082;;avr-gcc;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-083;;DJGPP;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-084;;Cfront;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-085;;Comeau C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-086;;Digital Mars C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-087;;Intel C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-088;;IBM XL C/C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-089;;HP aC++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-090;;Sun Studio C/C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-091;;CINT;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-092;;Cling;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-093;;C++Builder;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-094;;Embedded C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-095;;C++ AMP;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-096;;OpenCL C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-097;;C++ for OpenCL;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-098;;CUDA C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-099;;HIP C++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-100;;SYCL;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-101;;ISPC;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-102;;Brook;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-103;;Brook+;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-104;;C∀;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-105;;CCured;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-106;;Deputy;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-107;;C0;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-108;;CompCert C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-109;;eBPF C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-110;;RenderScript C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-111;;C++/WinRT;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-112;;UPC++;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-113;;Cilk-5;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-114;;OpenCilk;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-115;;Concurrent C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-116;;C-Linda;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-117;;GNU Objective-C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-118;;Objective-C GNUstep;Objective-C;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-119;;Apple Objective-C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-120;;Objective-C++ Clang;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";Implementación / entorno
+C16-121;;C++ for Arduino;C++;Por verificar;M16-02;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-122;;Arduino Wiring;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-123;;Wiring;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-124;;RobotC;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-125;;NXC;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-126;;Lite-C;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-127;;AngelScript;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"
+C16-128;;Squirrel;C y afines;Por verificar;M16-01;Nuevo candidato;Pendiente de verificación;"Conocimiento técnico; sin consulta externa";"Lenguaje / variante; clasificación provisional"

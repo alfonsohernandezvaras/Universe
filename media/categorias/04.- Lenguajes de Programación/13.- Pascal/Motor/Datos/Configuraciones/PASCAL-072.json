@@ -1,0 +1,12 @@
+{
+  "id": "PASCAL-072",
+  "categoria_id": "13",
+  "motor": "PASCAL-CORE",
+  "entorno": "PASCAL-CORE",
+  "renderizador": "PASCAL-CORE",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Object Pascal",
+  "parametros": {},
+  "soporte": "Versión / implementación",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,44 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+LUA-001;1990;Fennel;Lua;Por clasificar;LUA-VM;MASTER;Pendiente;"Estimado!2694; Estimado!7583";Verificar identidad, tipo y fecha
+LUA-002;1990;Luau;Lua;Por clasificar;LUA-VM;MASTER;Pendiente;"Estimado!3448; Estimado!8000";Verificar identidad, tipo y fecha
+LUA-003;1990;MoonScript;Lua;Por clasificar;LUA-VM;MASTER;Pendiente;"Estimado!3609; Estimado!7098";Verificar identidad, tipo y fecha
+LUA-004;1993;Lua;Lua;Por clasificar;LUA-VM;MASTER;Pendiente;"Estimado!5216; Estimado!5217";Verificar identidad, tipo y fecha
+LUA-005;2007;Micro Lua DS;Lua;Por clasificar;LUA-VM;MASTER;Pendiente;"Estimado!6780; Estimado!6781";Verificar identidad, tipo y fecha
+LUA-006;2019;Typed Lua;Lua;Por clasificar;LUA-VM;MASTER;Pendiente;Estimado!7960;Verificar identidad, tipo y fecha
+LUA-007;;Lua 1.0;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-008;;Lua 2.0;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-009;;Lua 2.1;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-010;;Lua 2.2;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-011;;Lua 2.4;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-012;;Lua 2.5;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-013;;Lua 3.0;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-014;;Lua 3.1;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-015;;Lua 3.2;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-016;;Lua 4.0;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-017;;Lua 5.0;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-018;;Lua 5.1;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-019;;Lua 5.2;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-020;;Lua 5.3;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-021;;Lua 5.4;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-022;;LuaJIT;Lua;Implementación / herramienta;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-023;;LuaJIT 2.0;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-024;;LuaJIT 2.1;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-025;;LuaJ;Lua;Implementación / herramienta;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-026;;LuaJIT 1.x;Lua;Versión;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-027;;eLua;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-028;;NodeMCU Lua;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-029;;Garry’s Mod Lua;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-030;;PICO-8 Lua;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-031;;TIC-80 Lua;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-032;;LÖVE Lua;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-033;;Ravi;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-034;;Terra;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-035;;Teal;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-036;;YueScript;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-037;;Metalua;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-038;;Luma;Lua;Por clasificar;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-039;;Luerl;Lua;Implementación / herramienta;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-040;;MoonSharp;Lua;Implementación / herramienta;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-041;;NLua;Lua;Implementación / herramienta;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-042;;Kahlua;Lua;Implementación / herramienta;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+LUA-043;;Fengari;Lua;Implementación / herramienta;LUA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha

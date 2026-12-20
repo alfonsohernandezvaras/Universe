@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+NEU-01;"Simulador discreto de neuronas de impulso y pequeños grafos de conexiones; corriente abstracta, potencial y eventos";Propuesto
+NEU-02;Intérprete de ecuaciones y eventos de modelos neuronales, con monitor de estados;Propuesto
+NEU-03;"Importador de grafos neuronales y representación intermedia; conversión a modelo de ejemplo";Propuesto
+NEU-04;"Simulación de procesos, colas de eventos y mapeo conceptual de hardware; no emulación de silicio exacta";Propuesto

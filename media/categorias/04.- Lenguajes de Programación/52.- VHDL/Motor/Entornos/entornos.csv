@@ -1,0 +1,5 @@
+﻿Motor;Editor propuesto;Salida;Estado
+HDL-VHDL;Editor VHDL/testbench con visor de formas de onda;VCD/GHW/FST/diagnóstico;Propuesto
+HDL-AMS;Editor de modelos mixtos y curvas;Traza virtual;Propuesto
+HDL-VERIFY;Banco de pruebas y reporte;Resultados;Propuesto
+HDL-SYN;Editor y esquema RTL;Netlist virtual;Propuesto

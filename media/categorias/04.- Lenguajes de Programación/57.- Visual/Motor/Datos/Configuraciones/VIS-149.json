@@ -1,0 +1,12 @@
+{
+  "id": "VIS-149",
+  "categoria_id": "57",
+  "motor": "VIS-FLOW",
+  "entorno": "VIS-FLOW",
+  "renderizador": "VIS-FLOW",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Visual Programming",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

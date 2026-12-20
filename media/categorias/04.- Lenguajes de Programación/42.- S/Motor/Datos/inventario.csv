@@ -1,0 +1,39 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+S-001;1976;S;S;Lenguaje base;S-R-EVAL;MASTER;Documentado;"Estimado!664; Estimado!4299; https://cloud.r-project.org/doc/FAQ/R-FAQ.html";"Lenguaje estadístico Bell Labs; año del master | Año(s) master: 1976, 1990"
+S-002;;S versión 1;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cloud.r-project.org/doc/FAQ/R-FAQ.html;"Etapa inicial / Brown Book; no inferir identificación desde S1"
+S-003;1988;S versión 2;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cloud.r-project.org/doc/FAQ/R-FAQ.html;"New S Language; año de publicación de referencia"
+S-004;1992;S versión 3;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cloud.r-project.org/doc/FAQ/R-FAQ.html;"Statistical Models in S; año de publicación de referencia"
+S-005;1998;S versión 4;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cloud.r-project.org/doc/FAQ/R-FAQ.html;"Programming with Data; año de publicación de referencia"
+S-006;;S-PLUS;S;Implementación;S-R-EVAL;MASTER;Documentado;"Estimado!1620; Estimado!4496; https://cloud.r-project.org/doc/FAQ/R-FAQ.html";Implementación comercial de S | Año(s) master: 1988, 1990 | Fecha sin validar
+S-007;;S-PLUS 3.x;S;Perfil de producto;S-R-EVAL;Nuevo candidato;Documentado;https://cloud.r-project.org/doc/FAQ/R-FAQ.html;Motor S antiguo
+S-008;;S-PLUS 4.x;S;Perfil de producto;S-R-EVAL;Nuevo candidato;Documentado;https://cloud.r-project.org/doc/FAQ/R-FAQ.html;Motor S antiguo
+S-009;;S-PLUS 5.x;S;Perfil de producto;S-R-EVAL;Nuevo candidato;Documentado;https://cloud.r-project.org/doc/FAQ/R-FAQ.html;Motor S nuevo
+S-010;;R;S;Dialecto;S-R-EVAL;MASTER;Documentado;"Estimado!4179; Estimado!5239; https://www.r-project.org/about.html";"Implementación diferenciada de S; validación de año pendiente | Año(s) master: 1990, 1993 | Fecha sin validar"
+S-011;2000;R 1.0;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-012;2004;R 2.0;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-013;2013;R 3.0;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-014;2014;R 3.1;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-015;2015;R 3.2;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-016;2016;R 3.3;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-017;2017;R 3.4;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-018;2018;R 3.5;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-019;2019;R 3.6;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-020;2020;R 4.0;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-021;2021;R 4.1;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-022;2022;R 4.2;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-023;2023;R 4.3;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-024;2024;R 4.4;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-025;2025;R 4.5;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-026;2026;R 4.6;S;Versión;S-R-EVAL;Nuevo candidato;Documentado;https://cran.r-project.org/bin/windows/base/old/;"Perfil de semántica y paquetes; distinguir versión de lenguaje independiente"
+S-027;;pqR;S;Implementación;S-R-EVAL;Nuevo candidato;Documentado;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf;Fork de R con optimización
+S-028;;Renjin;S;Implementación;S-R-JVM;Nuevo candidato;Documentado;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf;Intérprete R sobre JVM
+S-029;;FastR;S;Implementación;S-R-JVM;Nuevo candidato;Documentado;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf;R sobre Truffle/Graal
+S-030;;CXXR;S;Implementación;S-R-EVAL;Nuevo candidato;Documentado;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf;Reimplementación/refactor en C++
+S-031;;Riposte;S;Implementación;S-R-EVAL;Nuevo candidato;Documentado;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf;Intérprete experimental C++
+S-032;;ORBIT;S;Implementación;S-R-EVAL;Nuevo candidato;Documentado;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf;Fork de R
+S-033;;TERR;S;Implementación;S-R-EVAL;Nuevo candidato;Documentado;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf;TIBCO Enterprise Runtime for R
+S-034;;rho;S;Implementación;S-R-EVAL;Nuevo candidato;Documentado;https://rstudio-pubs-static.s3.amazonaws.com/893836_facc6d21f0e743a7b2395d49dc6e76c8.html;"Runtime alternativo de R; verificar identidad de homónimos"
+S-035;;Microsoft R Open;S;Distribución;S-R-EVAL;Nuevo candidato;Documentado;https://rstudio-pubs-static.s3.amazonaws.com/893836_facc6d21f0e743a7b2395d49dc6e76c8.html;"Distribución de R; no lenguaje distinto"
+S-036;;WebR;S;Implementación;S-R-WASM;Nuevo candidato;Documentado;https://docs.r-wasm.org/;"R compilado a WebAssembly; candidato clave para kiosko navegador"
+S-037;;R Formula Language;S;DSL;S-R-EVAL;Nuevo candidato;Pendiente;Verificación individual pendiente;"Fórmulas estadísticas de R; validar semántica y fuentes"
+S-038;;Rscript;S;Herramienta;S-R-EVAL;Nuevo candidato;Pendiente;Verificación individual pendiente;"Ejecutor de scripts R; no lenguaje independiente"

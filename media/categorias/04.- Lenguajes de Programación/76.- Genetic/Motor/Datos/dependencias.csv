@@ -1,0 +1,47 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+GP-0001;GP-01;VM de pilas;;;;;sin_vinculo_propuesto
+GP-0002;GP-01;VM de pilas;;;;;sin_vinculo_propuesto
+GP-0003;GP-01;VM de pilas;;;;;sin_vinculo_propuesto
+GP-0004;GP-01;VM de pilas;;;;;sin_vinculo_propuesto
+GP-0005;GP-01;VM de pilas;;;;;sin_vinculo_propuesto
+GP-0006;GP-01;VM de pilas;;;;;sin_vinculo_propuesto
+GP-0007;GP-01;VM de pilas;;;;;sin_vinculo_propuesto
+GP-0008;GP-01;VM de pilas;;;;;sin_vinculo_propuesto
+GP-0009;GP-01;VM de pilas;;;;;sin_vinculo_propuesto
+GP-0010;GP-01;VM de pilas;;;;;sin_vinculo_propuesto
+GP-0011;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0012;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0013;GP-03;Mapeador de programas;;;;;sin_vinculo_propuesto
+GP-0014;GP-03;Mapeador de programas;;;;;sin_vinculo_propuesto
+GP-0015;GP-03;Mapeador de programas;;;;;sin_vinculo_propuesto
+GP-0016;GP-03;Mapeador de programas;;;;;sin_vinculo_propuesto
+GP-0017;GP-03;Mapeador de programas;;;;;sin_vinculo_propuesto
+GP-0018;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0019;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0020;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0021;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0022;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0023;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0024;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0025;GP-01;VM de pilas;;;;;sin_vinculo_propuesto
+GP-0026;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0027;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0028;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0029;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0030;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0031;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0032;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0033;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0034;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0035;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0036;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0037;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0038;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0039;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0040;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0041;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0042;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0043;GP-04;Regresión simbólica;;;;;sin_vinculo_propuesto
+GP-0044;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0045;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto
+GP-0046;GP-02;Motor evolutivo;;;;;sin_vinculo_propuesto

@@ -1,0 +1,12 @@
+{
+  "id": "KRP-0007",
+  "categoria_id": "80",
+  "motor": "KRP-03",
+  "entorno": "KRP-03",
+  "renderizador": "KRP-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje ontológico",
+  "parametros": {},
+  "soporte": "Inferencia lógica",
+  "dependencias_candidatas": []
+}

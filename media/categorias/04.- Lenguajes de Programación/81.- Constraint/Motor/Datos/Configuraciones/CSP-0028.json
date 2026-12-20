@@ -1,0 +1,12 @@
+{
+  "id": "CSP-0028",
+  "categoria_id": "81",
+  "motor": "CSP-01",
+  "entorno": "CSP-01",
+  "renderizador": "CSP-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje",
+  "parametros": {},
+  "soporte": "Motor de dominios",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,36 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+TCL-001;001;Tcl;TCL-CORE;TCL-CORE;TCL-CORE;001.- Tcl;Tcl.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-001.json;Tcl;pendiente_validacion
+TCL-002;002;Tcl 7.0;TCL-CORE;TCL-CORE;TCL-CORE;002.- Tcl 7.0;Tcl 7.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-002.json;Tcl;pendiente_validacion
+TCL-003;003;Tcl 7.3;TCL-CORE;TCL-CORE;TCL-CORE;003.- Tcl 7.3;Tcl 7.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-003.json;Tcl;pendiente_validacion
+TCL-004;004;Tcl 7.4;TCL-CORE;TCL-CORE;TCL-CORE;004.- Tcl 7.4;Tcl 7.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-004.json;Tcl;pendiente_validacion
+TCL-005;005;Tcl 7.5;TCL-CORE;TCL-CORE;TCL-CORE;005.- Tcl 7.5;Tcl 7.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-005.json;Tcl;pendiente_validacion
+TCL-006;006;Tcl 7.6;TCL-CORE;TCL-CORE;TCL-CORE;006.- Tcl 7.6;Tcl 7.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-006.json;Tcl;pendiente_validacion
+TCL-007;007;Tcl 8.0;TCL-CORE;TCL-CORE;TCL-CORE;007.- Tcl 8.0;Tcl 8.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-007.json;Tcl;pendiente_validacion
+TCL-008;008;Tcl 8.1;TCL-CORE;TCL-CORE;TCL-CORE;008.- Tcl 8.1;Tcl 8.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-008.json;Tcl;pendiente_validacion
+TCL-009;009;Tcl 8.2;TCL-CORE;TCL-CORE;TCL-CORE;009.- Tcl 8.2;Tcl 8.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-009.json;Tcl;pendiente_validacion
+TCL-010;010;Tcl 8.3;TCL-CORE;TCL-CORE;TCL-CORE;010.- Tcl 8.3;Tcl 8.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-010.json;Tcl;pendiente_validacion
+TCL-011;011;Tcl 8.4;TCL-CORE;TCL-CORE;TCL-CORE;011.- Tcl 8.4;Tcl 8.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-011.json;Tcl;pendiente_validacion
+TCL-012;012;Tcl 8.5;TCL-CORE;TCL-CORE;TCL-CORE;012.- Tcl 8.5;Tcl 8.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-012.json;Tcl;pendiente_validacion
+TCL-013;013;Tcl 8.6;TCL-CORE;TCL-CORE;TCL-CORE;013.- Tcl 8.6;Tcl 8.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-013.json;Tcl;pendiente_validacion
+TCL-014;014;Tcl 9.0;TCL-CORE;TCL-CORE;TCL-CORE;014.- Tcl 9.0;Tcl 9.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-014.json;Tcl;pendiente_validacion
+TCL-015;015;Tcl 9.1;TCL-CORE;TCL-CORE;TCL-CORE;015.- Tcl 9.1;Tcl 9.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-015.json;Tcl;pendiente_validacion
+TCL-016;016;Incr Tcl;TCL-CORE;TCL-CORE;TCL-CORE;016.- Incr Tcl;Incr Tcl.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-016.json;Tcl;pendiente_validacion
+TCL-017;017;XOTcl;TCL-CORE;TCL-CORE;TCL-CORE;017.- XOTcl;XOTcl.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-017.json;Tcl;pendiente_validacion
+TCL-018;018;OTcl;TCL-CORE;TCL-CORE;TCL-CORE;018.- OTcl;OTcl.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-018.json;Tcl;pendiente_validacion
+TCL-019;019;NX (Next Scripting Language);TCL-CORE;TCL-CORE;TCL-CORE;019.- NX (Next Scripting Language);NX (Next Scripting Language).png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-019.json;Tcl;pendiente_validacion
+TCL-020;020;TclOO;TCL-CORE;TCL-CORE;TCL-CORE;020.- TclOO;TclOO.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-020.json;Tcl;pendiente_validacion
+TCL-021;021;TclX;TCL-CORE;TCL-CORE;TCL-CORE;021.- TclX;TclX.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-021.json;Tcl;pendiente_validacion
+TCL-022;022;Expect;TCL-EXPECT;TCL-EXPECT;TCL-EXPECT;022.- Expect;Expect.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-022.json;Tcl;pendiente_validacion
+TCL-023;023;PL/Tcl;TCL-DB;TCL-DB;TCL-DB;023.- PL-Tcl;PL-Tcl.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-023.json;Tcl;pendiente_validacion
+TCL-024;024;PL/TclU;TCL-DB;TCL-DB;TCL-DB;024.- PL-TclU;PL-TclU.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-024.json;Tcl;pendiente_validacion
+TCL-025;025;Jim Tcl;TCL-EMBED;TCL-EMBED;TCL-EMBED;025.- Jim Tcl;Jim Tcl.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-025.json;Tcl;pendiente_validacion
+TCL-026;026;Jacl;TCL-JVM;TCL-JVM;TCL-JVM;026.- Jacl;Jacl.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-026.json;Tcl;pendiente_validacion
+TCL-027;027;JTcl;TCL-JVM;TCL-JVM;TCL-JVM;027.- JTcl;JTcl.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-027.json;Tcl;pendiente_validacion
+TCL-028;028;ObjectTcl;TCL-CORE;TCL-CORE;TCL-CORE;028.- ObjectTcl;ObjectTcl.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-028.json;Tcl;pendiente_validacion
+TCL-029;029;Tcl-DP;TCL-CORE;TCL-CORE;TCL-CORE;029.- Tcl-DP;Tcl-DP.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-029.json;Tcl;pendiente_validacion
+TCL-030;030;TclBlend;TCL-JVM;TCL-JVM;TCL-JVM;030.- TclBlend;TclBlend.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-030.json;Tcl;pendiente_validacion
+TCL-031;031;TclPro;TCL-CORE;TCL-CORE;TCL-CORE;031.- TclPro;TclPro.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-031.json;Tcl;pendiente_validacion
+TCL-032;032;ActiveTcl;TCL-CORE;TCL-CORE;TCL-CORE;032.- ActiveTcl;ActiveTcl.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-032.json;Tcl;pendiente_validacion
+TCL-033;033;Tclkit;TCL-CORE;TCL-CORE;TCL-CORE;033.- Tclkit;Tclkit.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-033.json;Tcl;pendiente_validacion
+TCL-034;034;Tk;TCL-TK;TCL-TK;TCL-TK;034.- Tk;Tk.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-034.json;Tcl;pendiente_validacion
+TCL-035;035;Incr Tk;TCL-TK;TCL-TK;TCL-TK;035.- Incr Tk;Incr Tk.png;creada_desde_inventario;Motor/Datos/Configuraciones/TCL-035.json;Tcl;pendiente_validacion

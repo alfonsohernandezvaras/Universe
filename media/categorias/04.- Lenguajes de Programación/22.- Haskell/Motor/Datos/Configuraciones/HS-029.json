@@ -1,0 +1,12 @@
+{
+  "id": "HS-029",
+  "categoria_id": "22",
+  "motor": "HS-VM",
+  "entorno": "HS-VM",
+  "renderizador": "HS-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Haskell / afines",
+  "parametros": {},
+  "soporte": "Tipo por verificar",
+  "dependencias_candidatas": []
+}

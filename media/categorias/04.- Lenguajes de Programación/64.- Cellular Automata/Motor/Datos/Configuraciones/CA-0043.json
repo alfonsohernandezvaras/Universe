@@ -1,0 +1,12 @@
+{
+  "id": "CA-0043",
+  "categoria_id": "64",
+  "motor": "CA-01",
+  "entorno": "CA-01",
+  "renderizador": "CA-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Modelo / regla",
+  "parametros": {},
+  "soporte": "Rejilla 1D",
+  "dependencias_candidatas": []
+}

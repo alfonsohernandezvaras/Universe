@@ -1,0 +1,12 @@
+{
+  "id": "IN-0026",
+  "categoria_id": "70",
+  "motor": "IN-01",
+  "entorno": "IN-01",
+  "renderizador": "IN-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Dialecto / implementación",
+  "parametros": {},
+  "soporte": "Por perfil / motor específico",
+  "dependencias_candidatas": []
+}

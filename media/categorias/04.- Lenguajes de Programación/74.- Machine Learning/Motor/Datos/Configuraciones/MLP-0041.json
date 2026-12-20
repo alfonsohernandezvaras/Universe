@@ -1,0 +1,12 @@
+{
+  "id": "MLP-0041",
+  "categoria_id": "74",
+  "motor": "MLP-04",
+  "entorno": "MLP-04",
+  "renderizador": "MLP-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Framework",
+  "parametros": {},
+  "soporte": "Pipeline demostrativo",
+  "dependencias_candidatas": []
+}

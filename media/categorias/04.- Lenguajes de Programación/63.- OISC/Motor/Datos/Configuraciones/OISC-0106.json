@@ -1,0 +1,12 @@
+{
+  "id": "OISC-0106",
+  "categoria_id": "63",
+  "motor": "OISC-01",
+  "entorno": "OISC-01",
+  "renderizador": "OISC-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / arquitectura",
+  "parametros": {},
+  "soporte": "Máquina de memoria",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,16 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+ICO-001;001;Icon;ICO-VM;ICO-VM;ICO-VM;001.- Icon;Icon.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-001.json;Icon;pendiente_validacion
+ICO-002;002;Unicon;ICO-VM;ICO-VM;ICO-VM;002.- Unicon;Unicon.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-002.json;Icon;pendiente_validacion
+ICO-003;003;Jcon;ICO-VM;ICO-VM;ICO-VM;003.- Jcon;Jcon.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-003.json;Icon;pendiente_validacion
+ICO-004;004;Goaldi;ICO-VM;ICO-VM;ICO-VM;004.- Goaldi;Goaldi.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-004.json;Icon;pendiente_validacion
+ICO-005;005;Icon 9;ICO-VM;ICO-VM;ICO-VM;005.- Icon 9;Icon 9.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-005.json;Icon;pendiente_validacion
+ICO-006;006;Icon 8;ICO-VM;ICO-VM;ICO-VM;006.- Icon 8;Icon 8.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-006.json;Icon;pendiente_validacion
+ICO-007;007;Icon 7;ICO-VM;ICO-VM;ICO-VM;007.- Icon 7;Icon 7.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-007.json;Icon;pendiente_validacion
+ICO-008;008;Icon 6;ICO-VM;ICO-VM;ICO-VM;008.- Icon 6;Icon 6.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-008.json;Icon;pendiente_validacion
+ICO-009;009;Icon 5;ICO-VM;ICO-VM;ICO-VM;009.- Icon 5;Icon 5.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-009.json;Icon;pendiente_validacion
+ICO-010;010;Icon 4;ICO-VM;ICO-VM;ICO-VM;010.- Icon 4;Icon 4.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-010.json;Icon;pendiente_validacion
+ICO-011;011;Icon 3;ICO-VM;ICO-VM;ICO-VM;011.- Icon 3;Icon 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-011.json;Icon;pendiente_validacion
+ICO-012;012;Icon 2;ICO-VM;ICO-VM;ICO-VM;012.- Icon 2;Icon 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-012.json;Icon;pendiente_validacion
+ICO-013;013;Icon 1;ICO-VM;ICO-VM;ICO-VM;013.- Icon 1;Icon 1.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-013.json;Icon;pendiente_validacion
+ICO-014;014;Idol;ICO-VM;ICO-VM;ICO-VM;014.- Idol;Idol.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-014.json;Icon;pendiente_validacion
+ICO-015;015;Object Icon;ICO-VM;ICO-VM;ICO-VM;015.- Object Icon;Object Icon.png;creada_desde_inventario;Motor/Datos/Configuraciones/ICO-015.json;Icon;pendiente_validacion

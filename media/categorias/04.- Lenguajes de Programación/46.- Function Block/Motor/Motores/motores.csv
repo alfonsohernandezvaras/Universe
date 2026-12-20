@@ -1,0 +1,7 @@
+﻿ID;Alcance;Estado
+PLC-RUNTIME;Núcleo de tareas, tags e imagen E/S virtual compartido con LD y ST;Propuesto
+PLC-FBD;Grafo tipado de puertos, instancias FB stateful, enlaces, evaluación por red y diagnóstico;Propuesto
+PLC-CFC;Chart libre con orden de evaluación y realimentación explícitos por dialecto;Propuesto
+PLC-DCS;"Modelo de control modules, parámetros, calidad de señal y datos simulados; no conectar a DCS real";Propuesto
+PLC-61499;"Planificador por eventos y datos; no reutilizar scan IEC sin adaptación";Propuesto
+PLC-XML;Importador y exportador de grafo IEC 61131-10;Propuesto

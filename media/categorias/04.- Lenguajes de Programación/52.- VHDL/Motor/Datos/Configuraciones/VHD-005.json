@@ -1,0 +1,12 @@
+{
+  "id": "VHD-005",
+  "categoria_id": "52",
+  "motor": "HDL-SYN",
+  "entorno": "HDL-SYN",
+  "renderizador": "HDL-SYN",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "VHDL",
+  "parametros": {},
+  "soporte": "Implementación",
+  "dependencias_candidatas": []
+}

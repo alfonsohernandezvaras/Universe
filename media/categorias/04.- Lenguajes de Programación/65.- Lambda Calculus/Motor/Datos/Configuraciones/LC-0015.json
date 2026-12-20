@@ -1,0 +1,12 @@
+{
+  "id": "LC-0015",
+  "categoria_id": "65",
+  "motor": "LC-04",
+  "entorno": "LC-04",
+  "renderizador": "LC-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje",
+  "parametros": {},
+  "soporte": "Reductor / intérprete",
+  "dependencias_candidatas": []
+}

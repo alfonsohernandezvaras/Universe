@@ -1,0 +1,4 @@
+﻿ID;Alcance;Estado
+DF-01;Acumulador, cuatro instrucciones, reinicios y salida;Propuesto
+DF-02;Extensiones: entrada, saltos, operadores adicionales según dialecto;Propuesto
+DF-03;Traducción de símbolos a código base;Propuesto

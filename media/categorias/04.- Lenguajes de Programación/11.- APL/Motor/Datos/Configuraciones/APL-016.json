@@ -1,0 +1,12 @@
+{
+  "id": "APL-016",
+  "categoria_id": "11",
+  "motor": "APL-Arrays",
+  "entorno": "APL-Arrays",
+  "renderizador": "APL-Arrays",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Arrays",
+  "parametros": {},
+  "soporte": "Lenguaje / implementación por precisar",
+  "dependencias_candidatas": []
+}

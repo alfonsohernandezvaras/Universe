@@ -1,0 +1,50 @@
+﻿Fuente;URL o archivo;Estado
+MASTER;LENGUAJES_MASTER_FINAL_V2(2).xlsx;Consultado
+G-code;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3;Consultado
+APT;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf;Consultado
+EXAPT;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf;Consultado
+EXAPT 1;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf;Consultado
+EXAPT 2;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf;Consultado
+EXAPT 3;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf;Consultado
+COMPACT II;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf;Consultado
+RS-274;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3;Consultado
+RS274/NGC;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-1;Consultado
+NIST RS274/NGC Interpreter V1;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-1;Consultado
+NIST RS274/NGC Interpreter V2;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-2;Consultado
+NIST RS274/NGC Interpreter V3;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3;Consultado
+LinuxCNC G-code;https://linuxcnc.org/docs/html/gcode/rs274ngc.html;Consultado
+LinuxCNC O-code;https://www.linuxcnc.org/docs/master/html/es/gcode/o-code.html;Consultado
+FANUC G-code;https://www.fanucamerica.com/training/courses/custom-macro-programming-trcnc40-391;Consultado
+FANUC Custom Macro B;https://www.fanucamerica.com/training/courses/custom-macro-programming-trcnc40-391;Consultado
+Haas G-code macros;https://www.haascnc.com/productivity/control/macro.html;Consultado
+Haas G-code;https://g54.app/es/reference/;Consultado
+HEIDENHAIN Klartext;https://www.heidenhain.com/es-es/producto/controles-numericos-y-visualizadores-de-cotas/controles-numericos-cnc/tnc-320;Consultado
+HEIDENHAIN DIN/ISO;https://www.heidenhain.com/es-es/producto/controles-numericos-y-visualizadores-de-cotas/controles-numericos-cnc/tnc-320;Consultado
+HEIDENHAIN Q parameter programming;https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming;Consultado
+SINUMERIK ISO dialect M;https://cache.industry.siemens.com/dl/files/964/57184964/att_8381/v1/siemense_cnc_shopmill_15sp4hf2.pdf;Consultado
+SINUMERIK ISO dialect T;https://cache.industry.siemens.com/dl/files/964/57184964/att_8381/v1/siemense_cnc_shopmill_15sp4hf2.pdf;Consultado
+SINUMERIK NC high-level language;https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming;Consultado
+SINUMERIK ShopMill;https://cache.industry.siemens.com/dl/files/964/57184964/att_8381/v1/siemense_cnc_shopmill_15sp4hf2.pdf;Consultado
+MAZATROL;https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming;Consultado
+Mazak EIA/ISO;https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming;Consultado
+GRBL G-code;https://g54.app/es/reference/;Consultado
+Mach3 G-code;https://g54.app/es/reference/;Consultado
+Mach4 G-code;https://g54.app/es/reference/;Consultado
+Centroid CNC12 G-code;https://g54.app/es/reference/;Consultado
+Centroid CNC12 macro language;https://g54.app/es/reference/;Consultado
+Smoothieware CNC G-code;https://smoothieware.org/software.html;Consultado
+RepRap G-code;https://reprap.org/wiki/GCodes;Consultado
+Marlin G-code;https://reprap.org/wiki/GCodes;Consultado
+RepRapFirmware G-code;https://reprap.org/wiki/GCodes;Consultado
+Klipper G-code;https://reprap.org/wiki/GCodes;Consultado
+Prusa Buddy G-code;https://reprap.org/wiki/GCodes;Consultado
+Repetier G-code;https://reprap.org/wiki/GCodes;Consultado
+Smoothieware G-code;https://reprap.org/wiki/GCodes;Consultado
+MK4duo G-code;https://reprap.org/wiki/GCodes;Consultado
+Sprinter G-code;https://reprap.org/wiki/GCodes;Consultado
+BFB G-code;https://reprap.org/wiki/GCodes;Consultado
+FiveD G-code;https://reprap.org/wiki/GCodes;Consultado
+Machinekit G-code;https://reprap.org/wiki/GCodes;Consultado
+Redeem G-code;https://reprap.org/wiki/GCodes;Consultado
+Teacup G-code;https://reprap.org/wiki/GCodes;Consultado
+MakerBot G-code;https://reprap.org/wiki/GCodes;Consultado

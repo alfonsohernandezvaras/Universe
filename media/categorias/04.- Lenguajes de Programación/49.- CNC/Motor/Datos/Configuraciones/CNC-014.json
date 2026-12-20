@@ -1,0 +1,12 @@
+{
+  "id": "CNC-014",
+  "categoria_id": "49",
+  "motor": "CNC-MACRO",
+  "entorno": "CNC-MACRO",
+  "renderizador": "CNC-MACRO",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "G-code",
+  "parametros": {},
+  "soporte": "Extensión",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,57 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+VHD-001;001;VHDL;HDL-VHDL;HDL-VHDL;HDL-VHDL;001.- VHDL;VHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-001.json;VHDL;pendiente_validacion
+VHD-002;002;VHDL-AMS;HDL-AMS;HDL-AMS;HDL-AMS;002.- VHDL-AMS;VHDL-AMS.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-002.json;VHDL;pendiente_validacion
+VHD-003;003;GHDL;HDL-VHDL;HDL-VHDL;HDL-VHDL;003.- GHDL;GHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-003.json;VHDL;pendiente_validacion
+VHD-004;004;NVC VHDL simulator;HDL-VHDL;HDL-VHDL;HDL-VHDL;004.- NVC VHDL simulator;NVC VHDL simulator.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-004.json;VHDL;pendiente_validacion
+VHD-005;005;GHDL-Yosys plugin;HDL-SYN;HDL-SYN;HDL-SYN;005.- GHDL-Yosys plugin;GHDL-Yosys plugin.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-005.json;VHDL;pendiente_validacion
+VHD-006;006;VHDL-AMS IEEE 1076.1-2017;HDL-AMS;HDL-AMS;HDL-AMS;006.- VHDL-AMS IEEE 1076.1-2017;VHDL-AMS IEEE 1076.1-2017.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-006.json;VHDL;pendiente_validacion
+VHD-007;007;VHDL-AMS IEC/IEEE 61691-6:2021;HDL-AMS;HDL-AMS;HDL-AMS;007.- VHDL-AMS IEC-IEEE 61691-6-2021;VHDL-AMS IEC-IEEE 61691-6-2021.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-007.json;VHDL;pendiente_validacion
+VHD-008;008;VHDL IEEE 1076.1-2007 (AMS);HDL-AMS;HDL-AMS;HDL-AMS;008.- VHDL IEEE 1076.1-2007 (AMS);VHDL IEEE 1076.1-2007 (AMS).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-008.json;VHDL;pendiente_validacion
+VHD-009;009;PSL for VHDL;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;009.- PSL for VHDL;PSL for VHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-009.json;VHDL;pendiente_validacion
+VHD-010;010;VHDL IEEE 1076-1987;HDL-VHDL;HDL-VHDL;HDL-VHDL;010.- VHDL IEEE 1076-1987;VHDL IEEE 1076-1987.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-010.json;VHDL;pendiente_validacion
+VHD-011;011;VHDL IEEE 1076-1993;HDL-VHDL;HDL-VHDL;HDL-VHDL;011.- VHDL IEEE 1076-1993;VHDL IEEE 1076-1993.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-011.json;VHDL;pendiente_validacion
+VHD-012;012;VHDL IEEE 1076-2002;HDL-VHDL;HDL-VHDL;HDL-VHDL;012.- VHDL IEEE 1076-2002;VHDL IEEE 1076-2002.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-012.json;VHDL;pendiente_validacion
+VHD-013;013;VHDL IEEE 1076-2008;HDL-VHDL;HDL-VHDL;HDL-VHDL;013.- VHDL IEEE 1076-2008;VHDL IEEE 1076-2008.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-013.json;VHDL;pendiente_validacion
+VHD-014;014;VHDL IEEE 1076-2019;HDL-VHDL;HDL-VHDL;HDL-VHDL;014.- VHDL IEEE 1076-2019;VHDL IEEE 1076-2019.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-014.json;VHDL;pendiente_validacion
+VHD-015;015;VHDL IEEE 1076-2000;HDL-VHDL;HDL-VHDL;HDL-VHDL;015.- VHDL IEEE 1076-2000;VHDL IEEE 1076-2000.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-015.json;VHDL;pendiente_validacion
+VHD-016;016;VHDL IEEE 1076.1-1999 (AMS);HDL-VHDL;HDL-VHDL;HDL-VHDL;016.- VHDL IEEE 1076.1-1999 (AMS);VHDL IEEE 1076.1-1999 (AMS).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-016.json;VHDL;pendiente_validacion
+VHD-017;017;VHDL IEEE 1164 (std_logic);HDL-VHDL;HDL-VHDL;HDL-VHDL;017.- VHDL IEEE 1164 (std_logic);VHDL IEEE 1164 (std_logic).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-017.json;VHDL;pendiente_validacion
+VHD-018;018;VHDL IEEE 1076.2 (math packages);HDL-VHDL;HDL-VHDL;HDL-VHDL;018.- VHDL IEEE 1076.2 (math packages);VHDL IEEE 1076.2 (math packages).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-018.json;VHDL;pendiente_validacion
+VHD-019;019;VHDL IEEE 1076.3 (numeric packages);HDL-VHDL;HDL-VHDL;HDL-VHDL;019.- VHDL IEEE 1076.3 (numeric packages);VHDL IEEE 1076.3 (numeric packages).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-019.json;VHDL;pendiente_validacion
+VHD-020;020;VHDL IEEE 1076.4 (VITAL);HDL-VHDL;HDL-VHDL;HDL-VHDL;020.- VHDL IEEE 1076.4 (VITAL);VHDL IEEE 1076.4 (VITAL).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-020.json;VHDL;pendiente_validacion
+VHD-021;021;VHDL IEEE 1076.6 (RTL synthesis);HDL-VHDL;HDL-VHDL;HDL-VHDL;021.- VHDL IEEE 1076.6 (RTL synthesis);VHDL IEEE 1076.6 (RTL synthesis).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-021.json;VHDL;pendiente_validacion
+VHD-022;022;VHDL IEEE 1076-202X (proyecto futuro);HDL-VHDL;HDL-VHDL;HDL-VHDL;022.- VHDL IEEE 1076-202X (proyecto futuro);VHDL IEEE 1076-202X (proyecto futuro).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-022.json;VHDL;pendiente_validacion
+VHD-023;023;ModelSim (VHDL);HDL-VHDL;HDL-VHDL;HDL-VHDL;023.- ModelSim (VHDL);ModelSim (VHDL).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-023.json;VHDL;pendiente_validacion
+VHD-024;024;Siemens Questa (VHDL);HDL-VHDL;HDL-VHDL;HDL-VHDL;024.- Siemens Questa (VHDL);Siemens Questa (VHDL).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-024.json;VHDL;pendiente_validacion
+VHD-025;025;Aldec Active-HDL;HDL-VHDL;HDL-VHDL;HDL-VHDL;025.- Aldec Active-HDL;Aldec Active-HDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-025.json;VHDL;pendiente_validacion
+VHD-026;026;Aldec Riviera-PRO (VHDL);HDL-VHDL;HDL-VHDL;HDL-VHDL;026.- Aldec Riviera-PRO (VHDL);Aldec Riviera-PRO (VHDL).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-026.json;VHDL;pendiente_validacion
+VHD-027;027;AMD Vivado XSim VHDL;HDL-VHDL;HDL-VHDL;HDL-VHDL;027.- AMD Vivado XSim VHDL;AMD Vivado XSim VHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-027.json;VHDL;pendiente_validacion
+VHD-028;028;Intel Quartus VHDL;HDL-VHDL;HDL-VHDL;HDL-VHDL;028.- Intel Quartus VHDL;Intel Quartus VHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-028.json;VHDL;pendiente_validacion
+VHD-029;029;Cadence Xcelium VHDL;HDL-VHDL;HDL-VHDL;HDL-VHDL;029.- Cadence Xcelium VHDL;Cadence Xcelium VHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-029.json;VHDL;pendiente_validacion
+VHD-030;030;Synopsys VCS MX;HDL-VHDL;HDL-VHDL;HDL-VHDL;030.- Synopsys VCS MX;Synopsys VCS MX.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-030.json;VHDL;pendiente_validacion
+VHD-031;031;Synopsys VHDL Compiler;HDL-VHDL;HDL-VHDL;HDL-VHDL;031.- Synopsys VHDL Compiler;Synopsys VHDL Compiler.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-031.json;VHDL;pendiente_validacion
+VHD-032;032;Mentor Graphics VHDL simulator;HDL-VHDL;HDL-VHDL;HDL-VHDL;032.- Mentor Graphics VHDL simulator;Mentor Graphics VHDL simulator.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-032.json;VHDL;pendiente_validacion
+VHD-033;033;VHDL Simili;HDL-VHDL;HDL-VHDL;HDL-VHDL;033.- VHDL Simili;VHDL Simili.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-033.json;VHDL;pendiente_validacion
+VHD-034;034;FreeHDL;HDL-VHDL;HDL-VHDL;HDL-VHDL;034.- FreeHDL;FreeHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-034.json;VHDL;pendiente_validacion
+VHD-035;035;GHDL LLVM backend;HDL-VHDL;HDL-VHDL;HDL-VHDL;035.- GHDL LLVM backend;GHDL LLVM backend.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-035.json;VHDL;pendiente_validacion
+VHD-036;036;GHDL GCC backend;HDL-VHDL;HDL-VHDL;HDL-VHDL;036.- GHDL GCC backend;GHDL GCC backend.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-036.json;VHDL;pendiente_validacion
+VHD-037;037;GHDL mcode backend;HDL-VHDL;HDL-VHDL;HDL-VHDL;037.- GHDL mcode backend;GHDL mcode backend.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-037.json;VHDL;pendiente_validacion
+VHD-038;038;GHDL VPI/VHPIDIRECT;HDL-VHDL;HDL-VHDL;HDL-VHDL;038.- GHDL VPI-VHPIDIRECT;GHDL VPI-VHPIDIRECT.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-038.json;VHDL;pendiente_validacion
+VHD-039;039;Cocotb (VHDL);HDL-VHDL;HDL-VHDL;HDL-VHDL;039.- Cocotb (VHDL);Cocotb (VHDL).png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-039.json;VHDL;pendiente_validacion
+VHD-040;040;VHDL-AMS SystemVision;HDL-VHDL;HDL-VHDL;HDL-VHDL;040.- VHDL-AMS SystemVision;VHDL-AMS SystemVision.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-040.json;VHDL;pendiente_validacion
+VHD-041;041;VHDL-AMS Saber;HDL-VHDL;HDL-VHDL;HDL-VHDL;041.- VHDL-AMS Saber;VHDL-AMS Saber.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-041.json;VHDL;pendiente_validacion
+VHD-042;042;VHDL-AMS Simplorer;HDL-VHDL;HDL-VHDL;HDL-VHDL;042.- VHDL-AMS Simplorer;VHDL-AMS Simplorer.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-042.json;VHDL;pendiente_validacion
+VHD-043;043;VHDL-AMS SMASH;HDL-VHDL;HDL-VHDL;HDL-VHDL;043.- VHDL-AMS SMASH;VHDL-AMS SMASH.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-043.json;VHDL;pendiente_validacion
+VHD-044;044;VHDL-AMS hAMSter;HDL-VHDL;HDL-VHDL;HDL-VHDL;044.- VHDL-AMS hAMSter;VHDL-AMS hAMSter.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-044.json;VHDL;pendiente_validacion
+VHD-045;045;VHDL-93 shared variables profile;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;045.- VHDL-93 shared variables profile;VHDL-93 shared variables profile.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-045.json;VHDL;pendiente_validacion
+VHD-046;046;VHDL-2008 fixed point packages;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;046.- VHDL-2008 fixed point packages;VHDL-2008 fixed point packages.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-046.json;VHDL;pendiente_validacion
+VHD-047;047;VHDL VITAL timing models;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;047.- VHDL VITAL timing models;VHDL VITAL timing models.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-047.json;VHDL;pendiente_validacion
+VHD-048;048;OSVVM;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;048.- OSVVM;OSVVM.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-048.json;VHDL;pendiente_validacion
+VHD-049;049;UVVM;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;049.- UVVM;UVVM.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-049.json;VHDL;pendiente_validacion
+VHD-050;050;VUnit;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;050.- VUnit;VUnit.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-050.json;VHDL;pendiente_validacion
+VHD-051;051;VHDL-2008 verification subset;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;051.- VHDL-2008 verification subset;VHDL-2008 verification subset.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-051.json;VHDL;pendiente_validacion
+VHD-052;052;MyHDL to VHDL;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;052.- MyHDL to VHDL;MyHDL to VHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-052.json;VHDL;pendiente_validacion
+VHD-053;053;Clash to VHDL;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;053.- Clash to VHDL;Clash to VHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-053.json;VHDL;pendiente_validacion
+VHD-054;054;SpinalHDL VHDL backend;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;054.- SpinalHDL VHDL backend;SpinalHDL VHDL backend.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-054.json;VHDL;pendiente_validacion
+VHD-055;055;Lava to VHDL;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;055.- Lava to VHDL;Lava to VHDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-055.json;VHDL;pendiente_validacion
+VHD-056;056;VHDL-AMS analog-only subset;HDL-VERIFY;HDL-VERIFY;HDL-VERIFY;056.- VHDL-AMS analog-only subset;VHDL-AMS analog-only subset.png;creada_desde_inventario;Motor/Datos/Configuraciones/VHD-056.json;VHDL;pendiente_validacion

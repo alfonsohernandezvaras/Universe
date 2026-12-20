@@ -1,0 +1,5 @@
+﻿Motor;Editor propuesto;Salida;Estado
+SS-CELL;Editor de celdas, hoja y barra de fórmulas original;Libro / CSV / resultados;Propuesto
+SS-MACRO;Editor de macros y depurador aislado;Proyecto / traza virtual;Propuesto
+SS-ETL;Editor de transformaciones y vista previa;Tabla local / CSV;Propuesto
+SS-TAB;Editor de medidas, modelo relacional y vista de resultados;Tabla / reporte;Propuesto

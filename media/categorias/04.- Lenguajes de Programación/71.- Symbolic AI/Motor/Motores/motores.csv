@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+SAI-01;Inferencia simbólica: AST, patrones, unificación, hechos, marcos y backtracking;Propuesto
+SAI-02;Planificación: estados, operadores, precondiciones, efectos y búsqueda;Propuesto
+SAI-03;Ontologías: tripletas, axiomas, clasificadores y consultas;Propuesto
+SAI-04;Agentes: mensajes y ciclo de decisión;Propuesto

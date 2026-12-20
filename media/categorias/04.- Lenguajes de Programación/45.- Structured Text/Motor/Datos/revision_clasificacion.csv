@@ -1,0 +1,4 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+ST-006;Siemens STEP 7 / TIA Portal ST;Siemens STEP 7 - TIA Portal ST;;;revisar;Adaptación para ruta Windows
+ST-008;Schneider Unity Pro / Control Expert ST;Schneider Unity Pro - Control Expert ST;;;revisar;Adaptación para ruta Windows
+ST-020;Eaton easySoft / easyE4 ST;Eaton easySoft - easyE4 ST;;;revisar;Adaptación para ruta Windows

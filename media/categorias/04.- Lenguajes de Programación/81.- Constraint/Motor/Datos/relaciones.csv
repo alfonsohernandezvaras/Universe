@@ -1,0 +1,58 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+CSP-0001;001;MiniZinc;CSP-01;CSP-01;CSP-01;001.- MiniZinc;MiniZinc.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0001.json;Lenguaje de modelado;pendiente_validacion
+CSP-0002;002;FlatZinc;CSP-04;CSP-04;CSP-04;002.- FlatZinc;FlatZinc.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0002.json;Lenguaje intermedio;pendiente_validacion
+CSP-0003;003;Zinc;CSP-01;CSP-01;CSP-01;003.- Zinc;Zinc.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0003.json;Lenguaje de modelado;pendiente_validacion
+CSP-0004;004;ECLiPSe;CSP-01;CSP-01;CSP-01;004.- ECLiPSe;ECLiPSe.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0004.json;Lenguaje y sistema;pendiente_validacion
+CSP-0005;005;CLP(R);CSP-02;CSP-02;CSP-02;005.- CLP(R);CLP(R).png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0005.json;Lenguaje lógico;pendiente_validacion
+CSP-0006;006;CLP(FD);CSP-02;CSP-02;CSP-02;006.- CLP(FD);CLP(FD).png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0006.json;Dialecto;pendiente_validacion
+CSP-0007;007;CLP(Q);CSP-02;CSP-02;CSP-02;007.- CLP(Q);CLP(Q).png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0007.json;Dialecto;pendiente_validacion
+CSP-0008;008;CLP(B);CSP-02;CSP-02;CSP-02;008.- CLP(B);CLP(B).png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0008.json;Dialecto;pendiente_validacion
+CSP-0009;009;CLP(PB);CSP-02;CSP-02;CSP-02;009.- CLP(PB);CLP(PB).png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0009.json;Dialecto;pendiente_validacion
+CSP-0010;010;Prolog III;CSP-02;CSP-02;CSP-02;010.- Prolog III;Prolog III.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0010.json;Dialecto;pendiente_validacion
+CSP-0011;011;Prolog II;CSP-02;CSP-02;CSP-02;011.- Prolog II;Prolog II.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0011.json;Dialecto;pendiente_validacion
+CSP-0012;012;CHIP;CSP-02;CSP-02;CSP-02;012.- CHIP;CHIP.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0012.json;Lenguaje lógico;pendiente_validacion
+CSP-0013;013;CAL;CSP-02;CSP-02;CSP-02;013.- CAL;CAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0013.json;Lenguaje lógico;pendiente_validacion
+CSP-0014;014;GDCC;CSP-02;CSP-02;CSP-02;014.- GDCC;GDCC.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0014.json;Lenguaje lógico;pendiente_validacion
+CSP-0015;015;CHARME;CSP-01;CSP-01;CSP-01;015.- CHARME;CHARME.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0015.json;Lenguaje de modelado;pendiente_validacion
+CSP-0016;016;2LP;CSP-03;CSP-03;CSP-03;016.- 2LP;2LP.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0016.json;Lenguaje;pendiente_validacion
+CSP-0017;017;HELIOS;CSP-01;CSP-01;CSP-01;017.- HELIOS;HELIOS.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0017.json;Lenguaje de modelado;pendiente_validacion
+CSP-0018;018;AKL;CSP-02;CSP-02;CSP-02;018.- AKL;AKL.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0018.json;Lenguaje concurrente;pendiente_validacion
+CSP-0019;019;Oz;CSP-02;CSP-02;CSP-02;019.- Oz;Oz.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0019.json;Lenguaje concurrente;pendiente_validacion
+CSP-0020;020;Ciao;CSP-01;CSP-01;CSP-01;020.- Ciao;Ciao.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0020.json;Lenguaje y sistema;pendiente_validacion
+CSP-0021;021;ALPS;CSP-01;CSP-01;CSP-01;021.- ALPS;ALPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0021.json;Familia de lenguajes;pendiente_validacion
+CSP-0022;022;CHR;CSP-02;CSP-02;CSP-02;022.- CHR;CHR.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0022.json;Lenguaje de reglas;pendiente_validacion
+CSP-0023;023;cc(FD);CSP-02;CSP-02;CSP-02;023.- cc(FD);cc(FD).png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0023.json;Dialecto;pendiente_validacion
+CSP-0024;024;CCP;CSP-02;CSP-02;CSP-02;024.- CCP;CCP.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0024.json;Formalismo;pendiente_validacion
+CSP-0025;025;Janus;CSP-02;CSP-02;CSP-02;025.- Janus;Janus.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0025.json;Lenguaje concurrente;pendiente_validacion
+CSP-0026;026;Picat;CSP-01;CSP-01;CSP-01;026.- Picat;Picat.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0026.json;Lenguaje;pendiente_validacion
+CSP-0027;027;B-Prolog;CSP-02;CSP-02;CSP-02;027.- B-Prolog;B-Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0027.json;Dialecto;pendiente_validacion
+CSP-0028;028;Curry;CSP-01;CSP-01;CSP-01;028.- Curry;Curry.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0028.json;Lenguaje;pendiente_validacion
+CSP-0029;029;Essence;CSP-01;CSP-01;CSP-01;029.- Essence;Essence.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0029.json;Lenguaje de modelado;pendiente_validacion
+CSP-0030;030;Essence Prime;CSP-01;CSP-01;CSP-01;030.- Essence Prime;Essence Prime.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0030.json;Lenguaje de modelado;pendiente_validacion
+CSP-0031;031;Conjure;CSP-04;CSP-04;CSP-04;031.- Conjure;Conjure.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0031.json;Herramienta;pendiente_validacion
+CSP-0032;032;Savile Row;CSP-04;CSP-04;CSP-04;032.- Savile Row;Savile Row.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0032.json;Herramienta;pendiente_validacion
+CSP-0033;033;XCSP3;CSP-04;CSP-04;CSP-04;033.- XCSP3;XCSP3.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0033.json;Formato;pendiente_validacion
+CSP-0034;034;XCSP3-core;CSP-01;CSP-01;CSP-01;034.- XCSP3-core;XCSP3-core.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0034.json;Subconjunto;pendiente_validacion
+CSP-0035;035;PyCSP3;CSP-01;CSP-01;CSP-01;035.- PyCSP3;PyCSP3.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0035.json;Biblioteca DSL;pendiente_validacion
+CSP-0036;036;XCSP 2.1;CSP-04;CSP-04;CSP-04;036.- XCSP 2.1;XCSP 2.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0036.json;Formato;pendiente_validacion
+CSP-0037;037;OPL;CSP-03;CSP-03;CSP-03;037.- OPL;OPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0037.json;Lenguaje de modelado;pendiente_validacion
+CSP-0038;038;Comet;CSP-03;CSP-03;CSP-03;038.- Comet;Comet.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0038.json;Lenguaje;pendiente_validacion
+CSP-0039;039;AMPL;CSP-03;CSP-03;CSP-03;039.- AMPL;AMPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0039.json;Lenguaje de modelado;pendiente_validacion
+CSP-0040;040;MiniSearch;CSP-01;CSP-01;CSP-01;040.- MiniSearch;MiniSearch.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0040.json;Lenguaje de búsqueda;pendiente_validacion
+CSP-0041;041;Gecode;CSP-01;CSP-01;CSP-01;041.- Gecode;Gecode.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0041.json;Biblioteca solver;pendiente_validacion
+CSP-0042;042;Minion;CSP-01;CSP-01;CSP-01;042.- Minion;Minion.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0042.json;Solver;pendiente_validacion
+CSP-0043;043;MiniCP;CSP-01;CSP-01;CSP-01;043.- MiniCP;MiniCP.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0043.json;Solver;pendiente_validacion
+CSP-0044;044;Choco;CSP-01;CSP-01;CSP-01;044.- Choco;Choco.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0044.json;Biblioteca solver;pendiente_validacion
+CSP-0045;045;ILOG Solver;CSP-01;CSP-01;CSP-01;045.- ILOG Solver;ILOG Solver.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0045.json;Biblioteca solver;pendiente_validacion
+CSP-0046;046;Mozart;CSP-01;CSP-01;CSP-01;046.- Mozart;Mozart.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0046.json;Entorno;pendiente_validacion
+CSP-0047;047;JaCoP;CSP-01;CSP-01;CSP-01;047.- JaCoP;JaCoP.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0047.json;Biblioteca solver;pendiente_validacion
+CSP-0048;048;OR-Tools CP-SAT;CSP-03;CSP-03;CSP-03;048.- OR-Tools CP-SAT;OR-Tools CP-SAT.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0048.json;Biblioteca solver;pendiente_validacion
+CSP-0049;049;IBM CP Optimizer;CSP-01;CSP-01;CSP-01;049.- IBM CP Optimizer;IBM CP Optimizer.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0049.json;Solver;pendiente_validacion
+CSP-0050;050;Chuffed;CSP-01;CSP-01;CSP-01;050.- Chuffed;Chuffed.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0050.json;Solver;pendiente_validacion
+CSP-0051;051;Sugar;CSP-04;CSP-04;CSP-04;051.- Sugar;Sugar.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0051.json;Traductor;pendiente_validacion
+CSP-0052;052;BEE;CSP-04;CSP-04;CSP-04;052.- BEE;BEE.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0052.json;Traductor;pendiente_validacion
+CSP-0053;053;Numberjack;CSP-01;CSP-01;CSP-01;053.- Numberjack;Numberjack.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0053.json;Biblioteca DSL;pendiente_validacion
+CSP-0054;054;CPMpy;CSP-01;CSP-01;CSP-01;054.- CPMpy;CPMpy.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0054.json;Biblioteca DSL;pendiente_validacion
+CSP-0055;055;Z3Py;CSP-02;CSP-02;CSP-02;055.- Z3Py;Z3Py.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0055.json;Biblioteca DSL;pendiente_validacion
+CSP-0056;056;SICStus Prolog CLPFD;CSP-02;CSP-02;CSP-02;056.- SICStus Prolog CLPFD;SICStus Prolog CLPFD.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0056.json;Extensión;pendiente_validacion
+CSP-0057;057;SWI-Prolog CLPFD;CSP-02;CSP-02;CSP-02;057.- SWI-Prolog CLPFD;SWI-Prolog CLPFD.png;creada_desde_inventario;Motor/Datos/Configuraciones/CSP-0057.json;Extensión;pendiente_validacion

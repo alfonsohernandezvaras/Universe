@@ -1,0 +1,8 @@
+﻿ID;Alcance;Estado
+HDL-EVENT;"Núcleo común de eventos, tiempo, señales multivalor, instancias jerárquicas y reloj; semántica por lenguaje";Propuesto
+HDL-V;"Parser Verilog y elaborador; scheduler de regiones, asignaciones y delays";Propuesto
+HDL-SV;Extensiones SystemVerilog y verificación según cobertura;Propuesto
+HDL-AMS;"Solucionador analógico y mixto; sincronizar tiempo continuo/discreto";Propuesto
+HDL-GEN;"Frontends HDL de alto nivel a IR/netlist; no equiparar dialectos";Propuesto
+HDL-SYN;"Síntesis virtual y netlists; sin descarga a FPGA";Propuesto
+HDL-VERIFY;Testbench, assertions y cobertura;Propuesto

@@ -1,0 +1,65 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+ST-001;001;Smalltalk;ST-VM;ST-VM;ST-VM;001.- Smalltalk;Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-001.json;Smalltalk / afines;pendiente_validacion
+ST-002;002;Smalltalk-76;ST-VM;ST-VM;ST-VM;002.- Smalltalk-76;Smalltalk-76.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-002.json;Smalltalk / afines;pendiente_validacion
+ST-003;003;Rosetta SMALLTALK;ST-VM;ST-VM;ST-VM;003.- Rosetta SMALLTALK;Rosetta SMALLTALK.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-003.json;Smalltalk / afines;pendiente_validacion
+ST-004;004;Distributed Smalltalk;ST-VM;ST-VM;ST-VM;004.- Distributed Smalltalk;Distributed Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-004.json;Smalltalk / afines;pendiente_validacion
+ST-005;005;Smalltalk-80;ST-VM;ST-VM;ST-VM;005.- Smalltalk-80;Smalltalk-80.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-005.json;Smalltalk / afines;pendiente_validacion
+ST-006;006;VisualWorks;ST-VM;ST-VM;ST-VM;006.- VisualWorks;VisualWorks.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-006.json;Smalltalk / afines;pendiente_validacion
+ST-007;007;Smalltalk/V;ST-VM;ST-VM;ST-VM;007.- Smalltalk-V;Smalltalk-V.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-007.json;Smalltalk / afines;pendiente_validacion
+ST-008;008;Little Smalltalk;ST-VM;ST-VM;ST-VM;008.- Little Smalltalk;Little Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-008.json;Smalltalk / afines;pendiente_validacion
+ST-009;009;Self;ST-VM;ST-VM;ST-VM;009.- Self;Self.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-009.json;Smalltalk / afines;pendiente_validacion
+ST-010;010;Cuis Smalltalk;ST-VM;ST-VM;ST-VM;010.- Cuis Smalltalk;Cuis Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-010.json;Smalltalk / afines;pendiente_validacion
+ST-011;011;Newspeak;ST-VM;ST-VM;ST-VM;011.- Newspeak;Newspeak.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-011.json;Smalltalk / afines;pendiente_validacion
+ST-012;012;Pharo;ST-VM;ST-VM;ST-VM;012.- Pharo;Pharo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-012.json;Smalltalk / afines;pendiente_validacion
+ST-013;013;Squeak;ST-VM;ST-VM;ST-VM;013.- Squeak;Squeak.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-013.json;Smalltalk / afines;pendiente_validacion
+ST-014;014;Strongtalk;ST-VM;ST-VM;ST-VM;014.- Strongtalk;Strongtalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-014.json;Smalltalk / afines;pendiente_validacion
+ST-015;015;Visual Smalltalk Enterprise;ST-VM;ST-VM;ST-VM;015.- Visual Smalltalk Enterprise;Visual Smalltalk Enterprise.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-015.json;Smalltalk / afines;pendiente_validacion
+ST-016;016;Smalltalk MT;ST-VM;ST-VM;ST-VM;016.- Smalltalk MT;Smalltalk MT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-016.json;Smalltalk / afines;pendiente_validacion
+ST-017;017;Pocket Smalltalk;ST-VM;ST-VM;ST-VM;017.- Pocket Smalltalk;Pocket Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-017.json;Smalltalk / afines;pendiente_validacion
+ST-018;018;Smalltalk YX;ST-VM;ST-VM;ST-VM;018.- Smalltalk YX;Smalltalk YX.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-018.json;Smalltalk / afines;pendiente_validacion
+ST-019;019;Bistro Smalltalk;ST-VM;ST-VM;ST-VM;019.- Bistro Smalltalk;Bistro Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-019.json;Smalltalk / afines;pendiente_validacion
+ST-020;020;Hoot Smalltalk;ST-VM;ST-VM;ST-VM;020.- Hoot Smalltalk;Hoot Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-020.json;Smalltalk / afines;pendiente_validacion
+ST-021;021;Smalltalk-72;ST-VM;ST-VM;ST-VM;021.- Smalltalk-72;Smalltalk-72.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-021.json;Smalltalk / afines;pendiente_validacion
+ST-022;022;Smalltalk-74;ST-VM;ST-VM;ST-VM;022.- Smalltalk-74;Smalltalk-74.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-022.json;Smalltalk / afines;pendiente_validacion
+ST-023;023;Smalltalk-78;ST-VM;ST-VM;ST-VM;023.- Smalltalk-78;Smalltalk-78.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-023.json;Smalltalk / afines;pendiente_validacion
+ST-024;024;GNU Smalltalk;ST-VM;ST-VM;ST-VM;024.- GNU Smalltalk;GNU Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-024.json;Smalltalk / afines;pendiente_validacion
+ST-025;025;Dolphin Smalltalk;ST-VM;ST-VM;ST-VM;025.- Dolphin Smalltalk;Dolphin Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-025.json;Smalltalk / afines;pendiente_validacion
+ST-026;026;Amber Smalltalk;ST-VM;ST-VM;ST-VM;026.- Amber Smalltalk;Amber Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-026.json;Smalltalk / afines;pendiente_validacion
+ST-027;027;GemStone/S;ST-VM;ST-VM;ST-VM;027.- GemStone-S;GemStone-S.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-027.json;Smalltalk / afines;pendiente_validacion
+ST-028;028;VA Smalltalk;ST-VM;ST-VM;ST-VM;028.- VA Smalltalk;VA Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-028.json;Smalltalk / afines;pendiente_validacion
+ST-029;029;IBM VisualAge Smalltalk;ST-VM;ST-VM;ST-VM;029.- IBM VisualAge Smalltalk;IBM VisualAge Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-029.json;Smalltalk / afines;pendiente_validacion
+ST-030;030;ObjectStudio;ST-VM;ST-VM;ST-VM;030.- ObjectStudio;ObjectStudio.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-030.json;Smalltalk / afines;pendiente_validacion
+ST-031;031;Smalltalk/X;ST-VM;ST-VM;ST-VM;031.- Smalltalk-X;Smalltalk-X.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-031.json;Smalltalk / afines;pendiente_validacion
+ST-032;032;SmalltalkAgents;ST-VM;ST-VM;ST-VM;032.- SmalltalkAgents;SmalltalkAgents.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-032.json;Smalltalk / afines;pendiente_validacion
+ST-033;033;Smalltalk Express;ST-VM;ST-VM;ST-VM;033.- Smalltalk Express;Smalltalk Express.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-033.json;Smalltalk / afines;pendiente_validacion
+ST-034;034;Smalltalk/V DOS;ST-VM;ST-VM;ST-VM;034.- Smalltalk-V DOS;Smalltalk-V DOS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-034.json;Smalltalk / afines;pendiente_validacion
+ST-035;035;Smalltalk/V Windows;ST-VM;ST-VM;ST-VM;035.- Smalltalk-V Windows;Smalltalk-V Windows.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-035.json;Smalltalk / afines;pendiente_validacion
+ST-036;036;Smalltalk/V Mac;ST-VM;ST-VM;ST-VM;036.- Smalltalk-V Mac;Smalltalk-V Mac.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-036.json;Smalltalk / afines;pendiente_validacion
+ST-037;037;SqueakJS;ST-VM;ST-VM;ST-VM;037.- SqueakJS;SqueakJS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-037.json;Smalltalk / afines;pendiente_validacion
+ST-038;038;Squeak Etoys;ST-VM;ST-VM;ST-VM;038.- Squeak Etoys;Squeak Etoys.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-038.json;Smalltalk / afines;pendiente_validacion
+ST-039;039;Redline Smalltalk;ST-VM;ST-VM;ST-VM;039.- Redline Smalltalk;Redline Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-039.json;Smalltalk / afines;pendiente_validacion
+ST-040;040;TruffleSqueak;ST-VM;ST-VM;ST-VM;040.- TruffleSqueak;TruffleSqueak.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-040.json;Smalltalk / afines;pendiente_validacion
+ST-041;041;Little Smalltalk 2;ST-VM;ST-VM;ST-VM;041.- Little Smalltalk 2;Little Smalltalk 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-041.json;Smalltalk / afines;pendiente_validacion
+ST-042;042;Little Smalltalk 3;ST-VM;ST-VM;ST-VM;042.- Little Smalltalk 3;Little Smalltalk 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-042.json;Smalltalk / afines;pendiente_validacion
+ST-043;043;Little Smalltalk 4;ST-VM;ST-VM;ST-VM;043.- Little Smalltalk 4;Little Smalltalk 4.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-043.json;Smalltalk / afines;pendiente_validacion
+ST-044;044;Lively Kernel;ST-VM;ST-VM;ST-VM;044.- Lively Kernel;Lively Kernel.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-044.json;Smalltalk / afines;pendiente_validacion
+ST-045;045;Grace;ST-VM;ST-VM;ST-VM;045.- Grace;Grace.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-045.json;Smalltalk / afines;pendiente_validacion
+ST-046;046;Agora;ST-VM;ST-VM;ST-VM;046.- Agora;Agora.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-046.json;Smalltalk / afines;pendiente_validacion
+ST-047;047;Slate;ST-VM;ST-VM;ST-VM;047.- Slate;Slate.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-047.json;Smalltalk / afines;pendiente_validacion
+ST-048;048;Fancy;ST-VM;ST-VM;ST-VM;048.- Fancy;Fancy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-048.json;Smalltalk / afines;pendiente_validacion
+ST-049;049;Bistro Smalltalk;ST-VM;ST-VM;ST-VM;049.- Bistro Smalltalk;Bistro Smalltalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-049.json;Smalltalk / afines;pendiente_validacion
+ST-050;050;Caffeine;ST-VM;ST-VM;ST-VM;050.- Caffeine;Caffeine.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-050.json;Smalltalk / afines;pendiente_validacion
+ST-051;051;Squeak 1.0;ST-VM;ST-VM;ST-VM;051.- Squeak 1.0;Squeak 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-051.json;Smalltalk / afines;pendiente_validacion
+ST-052;052;Pharo 1.0;ST-VM;ST-VM;ST-VM;052.- Pharo 1.0;Pharo 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-052.json;Smalltalk / afines;pendiente_validacion
+ST-053;053;Pharo 2.0;ST-VM;ST-VM;ST-VM;053.- Pharo 2.0;Pharo 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-053.json;Smalltalk / afines;pendiente_validacion
+ST-054;054;Pharo 3.0;ST-VM;ST-VM;ST-VM;054.- Pharo 3.0;Pharo 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-054.json;Smalltalk / afines;pendiente_validacion
+ST-055;055;Pharo 4.0;ST-VM;ST-VM;ST-VM;055.- Pharo 4.0;Pharo 4.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-055.json;Smalltalk / afines;pendiente_validacion
+ST-056;056;Pharo 5.0;ST-VM;ST-VM;ST-VM;056.- Pharo 5.0;Pharo 5.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-056.json;Smalltalk / afines;pendiente_validacion
+ST-057;057;Pharo 6.0;ST-VM;ST-VM;ST-VM;057.- Pharo 6.0;Pharo 6.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-057.json;Smalltalk / afines;pendiente_validacion
+ST-058;058;Pharo 7.0;ST-VM;ST-VM;ST-VM;058.- Pharo 7.0;Pharo 7.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-058.json;Smalltalk / afines;pendiente_validacion
+ST-059;059;Pharo 8.0;ST-VM;ST-VM;ST-VM;059.- Pharo 8.0;Pharo 8.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-059.json;Smalltalk / afines;pendiente_validacion
+ST-060;060;Pharo 9.0;ST-VM;ST-VM;ST-VM;060.- Pharo 9.0;Pharo 9.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-060.json;Smalltalk / afines;pendiente_validacion
+ST-061;061;Pharo 10;ST-VM;ST-VM;ST-VM;061.- Pharo 10;Pharo 10.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-061.json;Smalltalk / afines;pendiente_validacion
+ST-062;062;Pharo 11;ST-VM;ST-VM;ST-VM;062.- Pharo 11;Pharo 11.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-062.json;Smalltalk / afines;pendiente_validacion
+ST-063;063;Pharo 12;ST-VM;ST-VM;ST-VM;063.- Pharo 12;Pharo 12.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-063.json;Smalltalk / afines;pendiente_validacion
+ST-064;064;Pharo 13;ST-VM;ST-VM;ST-VM;064.- Pharo 13;Pharo 13.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-064.json;Smalltalk / afines;pendiente_validacion

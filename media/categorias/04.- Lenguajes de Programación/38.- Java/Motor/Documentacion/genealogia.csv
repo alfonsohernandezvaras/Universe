@@ -1,0 +1,60 @@
+﻿Origen;Destino;Relación;Fuente
+Java;Oak;Precursor histórico;Pendiente
+Java;Java 1.0;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 1.1;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 1.2;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 1.3;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 1.4;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 5;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 6;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 7;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 8;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 9;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 10;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 11;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 12;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 13;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 14;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 15;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 16;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 17;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 18;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 19;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 20;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 21;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 22;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 23;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 24;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 25;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 26;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Java 27;Evolución de versión;https://docs.oracle.com/javase/specs/index.html
+Java;Pizza;Extensión / variante;https://lampwww.epfl.ch/gj/Related/pizza.html
+Java;GJ;Extensión / variante;https://lampwww.epfl.ch/gj/Related/pizza.html
+Java;Jif;Extensión / variante;https://www.cs.cornell.edu/jif/
+Java;MultiJava;Extensión / variante;https://web.cs.ucla.edu/~todd/research/pub.php?id=toplas06
+Java;AspectJ;Extensión / variante;Pendiente
+Java;Join Java;Extensión / variante;Pendiente
+Java;Flow Java;Extensión / variante;Pendiente
+Java;Deterministic Parallel Java;Extensión / variante;Pendiente
+Java;OpenJava;Extensión / variante;Pendiente
+Java;JavaCOP;Extensión / variante;Pendiente
+Java;JML;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Java;Nice;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Java;X10;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Java;JavaFX Script;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Java;BeanShell;Extensión / variante;Pendiente
+Java;Processing;Extensión / variante;Pendiente
+Java;J++;Extensión / variante;Pendiente
+Java;J#;Extensión / variante;Pendiente
+Java;Groovy;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Java;Gosu;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Java;Ceylon;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Java;Kotlin;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Java;Scala;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Java;Fantom;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Java;Java Bytecode;Representación de ejecución;https://docs.oracle.com/javase/specs/index.html
+Java;Java Server Pages;Lenguaje de dominio;Pendiente
+Java;Groovy Server Pages;Lenguaje de dominio;Pendiente
+Java;Java Properties;Formato declarativo;Pendiente
+Java;Gradle Kotlin DSL;Lenguaje de dominio;Pendiente
+Java;PL/Java;Adaptador / compilador;Pendiente

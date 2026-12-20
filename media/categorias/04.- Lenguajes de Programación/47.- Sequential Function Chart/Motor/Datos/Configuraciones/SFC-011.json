@@ -1,0 +1,12 @@
+{
+  "id": "SFC-011",
+  "categoria_id": "47",
+  "motor": "PLC-SFC",
+  "entorno": "PLC-SFC",
+  "renderizador": "PLC-SFC",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Sequential Function Chart (SFC)",
+  "parametros": {},
+  "soporte": "Perfil de implementación",
+  "dependencias_candidatas": []
+}

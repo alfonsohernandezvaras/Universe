@@ -1,0 +1,12 @@
+{
+  "id": "CA-0004",
+  "categoria_id": "64",
+  "motor": "CA-03",
+  "entorno": "CA-03",
+  "renderizador": "CA-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / variante",
+  "parametros": {},
+  "soporte": "Rejilla / grafo",
+  "dependencias_candidatas": []
+}

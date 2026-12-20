@@ -1,0 +1,4 @@
+﻿Origen;Destino;Relación;Fuente
+C;C++;Antecedente;Pendiente
+C;Objective-C;Base;Pendiente
+C;nesC;Extensión;Pendiente

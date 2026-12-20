@@ -1,0 +1,12 @@
+{
+  "id": "FBD-030",
+  "categoria_id": "46",
+  "motor": "PLC-DCS",
+  "entorno": "PLC-DCS",
+  "renderizador": "PLC-DCS",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Function Block Diagram (FBD)",
+  "parametros": {},
+  "soporte": "Dialecto",
+  "dependencias_candidatas": []
+}

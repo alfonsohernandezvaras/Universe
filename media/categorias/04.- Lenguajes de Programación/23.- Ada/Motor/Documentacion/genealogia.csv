@@ -1,0 +1,6 @@
+﻿Origen;Destino;Relación;Fuente
+Ada 83;Ada 95;Evolución;Pendiente
+Ada 95;Ada 2005;Evolución;Pendiente
+Ada 2005;Ada 2012;Evolución;Pendiente
+Ada 2012;Ada 2022;Evolución;Pendiente
+Ada;SPARK;Subconjunto / extensión;Pendiente

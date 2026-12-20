@@ -1,0 +1,12 @@
+{
+  "id": "ST-037",
+  "categoria_id": "45",
+  "motor": "PLC-ST-LLVM",
+  "entorno": "PLC-ST-LLVM",
+  "renderizador": "PLC-ST-LLVM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Structured Text (ST)",
+  "parametros": {},
+  "soporte": "Implementación",
+  "dependencias_candidatas": []
+}

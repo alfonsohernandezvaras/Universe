@@ -1,0 +1,12 @@
+{
+  "id": "KRP-0010",
+  "categoria_id": "80",
+  "motor": "KRP-02",
+  "entorno": "KRP-02",
+  "renderizador": "KRP-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje de vocabulario",
+  "parametros": {},
+  "soporte": "Clasificador de ontologías",
+  "dependencias_candidatas": []
+}

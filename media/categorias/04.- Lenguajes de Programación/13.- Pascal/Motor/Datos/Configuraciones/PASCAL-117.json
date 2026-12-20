@@ -1,0 +1,12 @@
+{
+  "id": "PASCAL-117",
+  "categoria_id": "13",
+  "motor": "PASCAL-CORE",
+  "entorno": "PASCAL-CORE",
+  "renderizador": "PASCAL-CORE",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Pascal",
+  "parametros": {},
+  "soporte": "Lenguaje / implementación por verificar",
+  "dependencias_candidatas": []
+}

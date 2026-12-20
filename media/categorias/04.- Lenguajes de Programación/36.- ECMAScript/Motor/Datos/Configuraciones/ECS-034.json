@@ -1,0 +1,12 @@
+{
+  "id": "ECS-034",
+  "categoria_id": "36",
+  "motor": "ECS-VM",
+  "entorno": "ECS-VM",
+  "renderizador": "ECS-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "ECMAScript",
+  "parametros": {},
+  "soporte": "Por clasificar",
+  "dependencias_candidatas": []
+}

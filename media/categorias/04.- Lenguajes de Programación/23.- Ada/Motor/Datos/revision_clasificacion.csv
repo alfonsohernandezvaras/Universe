@@ -1,0 +1,5 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+ADA-011;PDL/Ada;PDL-Ada;;;revisar;Adaptación para ruta Windows
+ADA-012;Ada/TL;Ada-TL;;;revisar;Adaptación para ruta Windows
+ADA-022;Janus/Ada;Janus-Ada;;;revisar;Adaptación para ruta Windows
+ADA-031;Ada/Ed;Ada-Ed;;;revisar;Adaptación para ruta Windows

@@ -1,0 +1,12 @@
+{
+  "id": "KRP-0015",
+  "categoria_id": "80",
+  "motor": "KRP-01",
+  "entorno": "KRP-01",
+  "renderizador": "KRP-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Perfil",
+  "parametros": {},
+  "soporte": "Grafo semántico",
+  "dependencias_candidatas": []
+}

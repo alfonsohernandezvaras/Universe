@@ -1,0 +1,12 @@
+{
+  "id": "SIM-111",
+  "categoria_id": "54",
+  "motor": "SIM-HYBRID",
+  "entorno": "SIM-HYBRID",
+  "renderizador": "SIM-HYBRID",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Simulation Languages",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

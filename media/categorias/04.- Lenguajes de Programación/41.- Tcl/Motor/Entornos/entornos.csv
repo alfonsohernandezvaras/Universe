@@ -1,0 +1,6 @@
+﻿Motor;Editor propuesto;Salida;Estado
+TCL-CORE;Editor .tcl, consola tclsh;Script / consola;Propuesto
+TCL-TK;Editor, ventana gráfica y eventos;Aplicación Tk;Propuesto
+TCL-EXPECT;Editor y terminal virtual;Script de automatización;Propuesto
+TCL-DB;Editor de procedimientos;Funciones SQL simuladas;Propuesto
+TCL-JVM;"Editor Tcl; perfil del intérprete";JAR / script;Propuesto

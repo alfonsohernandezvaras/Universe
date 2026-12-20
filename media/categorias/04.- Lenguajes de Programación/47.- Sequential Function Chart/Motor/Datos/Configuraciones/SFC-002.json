@@ -1,0 +1,12 @@
+{
+  "id": "SFC-002",
+  "categoria_id": "47",
+  "motor": "PLC-GRAFCET",
+  "entorno": "PLC-GRAFCET",
+  "renderizador": "PLC-GRAFCET",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Sequential Function Chart (SFC)",
+  "parametros": {},
+  "soporte": "Precursor",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+MLP-01;"Cálculo matricial, carga CSV, regresión y clasificación simples; ejecutar ejemplos con datos pequeños";Propuesto
+MLP-02;Consultas y comandos SQL de entrenamiento e inferencia en subconjunto local;Propuesto
+MLP-03;Importación de representación de modelo, inspección y predicción;Propuesto
+MLP-04;Simulación de pipeline: transformación, división de datos, entrenamiento y métricas;Propuesto

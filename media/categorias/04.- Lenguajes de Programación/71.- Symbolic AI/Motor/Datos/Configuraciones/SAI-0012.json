@@ -1,0 +1,12 @@
+{
+  "id": "SAI-0012",
+  "categoria_id": "71",
+  "motor": "SAI-02",
+  "entorno": "SAI-02",
+  "renderizador": "SAI-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje de dominio",
+  "parametros": {},
+  "soporte": "Planificador",
+  "dependencias_candidatas": []
+}

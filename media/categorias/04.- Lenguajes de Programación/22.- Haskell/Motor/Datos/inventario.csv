@@ -1,0 +1,56 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+HS-001;1985;Miranda;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!1311; Estimado!3577";Verificar identidad, fecha y genealogía
+HS-002;1987;Clean;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!1471; Estimado!1472; Estimado!2277";Verificar identidad, fecha y genealogía
+HS-003;1990;Agda;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!1824; Estimado!6741; Estimado!6742";Verificar identidad, fecha y genealogía
+HS-004;1990;C2hs Haskell;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!2160; Estimado!5999";Verificar identidad, fecha y genealogía
+HS-005;1990;Concurrent Haskell;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!2351; Estimado!2352";Verificar identidad, fecha y genealogía
+HS-006;1990;Curry;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!2416; Estimado!2417; Estimado!5796";Verificar identidad, fecha y genealogía
+HS-007;1990;Frege;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!2772; Estimado!7076";Verificar identidad, fecha y genealogía
+HS-008;1990;Gofer;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!2905; Estimado!5282";Verificar identidad, fecha y genealogía
+HS-009;1990;Haskell;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!2967; Estimado!2968";Verificar identidad, fecha y genealogía
+HS-010;1990;Haskell 98 features;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!2969; Estimado!5915";Verificar identidad, fecha y genealogía
+HS-011;1990;Helium;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!2972; Estimado!6461";Verificar identidad, fecha y genealogía
+HS-012;1990;Idris;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!3068; Estimado!7388";Verificar identidad, fecha y genealogía
+HS-013;1990;Literate Agda;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!3398; Estimado!6941";Verificar identidad, fecha y genealogía
+HS-014;1990;Literate Haskell;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;"Estimado!3400; Estimado!5022";Verificar identidad, fecha y genealogía
+HS-015;1991;Haskell#;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;Estimado!5010;Verificar identidad, fecha y genealogía
+HS-016;2000;Generic Haskell;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;Estimado!6122;Verificar identidad, fecha y genealogía
+HS-017;2002;O'Haskell;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;Estimado!6383;Verificar identidad, fecha y genealogía
+HS-018;2013;minihaskell;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;Estimado!7295;Verificar identidad, fecha y genealogía
+HS-019;2017;eta;Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;Estimado!7675;Verificar identidad, fecha y genealogía
+HS-020;1879;concept-script (Begriffsschrift de Gottlob Frege, primer lenguaje formal de lógica matemática, cuantificadores y variables ligadas);Haskell / afines;Tipo por verificar;HS-VM;MASTER;Pendiente;milenio 1.8!9;Verificar identidad, fecha y genealogía
+HS-021;;Haskell 1.0;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-022;;Haskell 1.1;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-023;;Haskell 1.2;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-024;;Haskell 1.3;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-025;;Haskell 1.4;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-026;;Haskell 98;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-027;;Haskell 2010;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-028;;GHC2021;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-029;;GHC2024;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-030;;GHC;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-031;;Hugs;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-032;;HBC;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-033;;nhc98;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-034;;Yhc;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-035;;UHC;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-036;;Jhc;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-037;;LHC;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-038;;GHCJS;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-039;;Asterius;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-040;;MicroHs;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-041;;Haste;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-042;;Haskell for Mac;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-043;;Template Haskell;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-044;;Liquid Haskell;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-045;;Dependent Haskell;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-046;;Granule;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-047;;PAKCS;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-048;;KiCS2;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-049;;Curry2Go;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-050;;Toy;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-051;;Idris 2;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-052;;Agda 2;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-053;;PureScript;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-054;;Elm;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+HS-055;;Disciple;Haskell / afines;Tipo por verificar;HS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía

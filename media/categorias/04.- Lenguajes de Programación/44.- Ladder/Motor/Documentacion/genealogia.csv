@@ -1,0 +1,45 @@
+﻿Origen;Destino;Relación;Fuente
+Ladder Diagram (LD);LD IEC 61131-3 Ed. 1;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Ladder Diagram (LD);LD IEC 61131-3 Ed. 2;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Ladder Diagram (LD);LD IEC 61131-3 Ed. 3;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Ladder Diagram (LD);LD IEC 61131-3 Ed. 4;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Ladder Diagram (LD);Siemens STEP 7 / TIA Portal LD;"Implementación de familia; no lenguaje distinto";https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf
+Ladder Diagram (LD);Rockwell Studio 5000 Logix Designer LD;"Implementación de familia; no lenguaje distinto";https://www.rockwellautomation.com/en-us/docs/studio-5000-logix-designer/39-00/contents-ditamap/instruction-set/logix-designer-instruction-set.html
+Ladder Diagram (LD);Schneider Unity Pro / Control Expert LD;"Implementación de familia; no lenguaje distinto";https://www.se.com/th/en/faqs/FA278538/
+Ladder Diagram (LD);GE Proficy Logic Developer PLC LD;"Implementación de familia; no lenguaje distinto";https://cdn.logic-control.com/docs/emerson/machine-edition-software/Logic%20Developer%20-%20PLC%20Getting%20StartedGFK-1918S.pdf
+Ladder Diagram (LD);Emerson PAC Machine Edition LD;"Implementación de familia; no lenguaje distinto";https://www.emerson.com/is/content/emerson/en/systems-and-software/programmable-logic-controllers/pacsystems-plcs/data-sheets/pds-pacsystems-pac-machine-edition-10.pdf
+Ladder Diagram (LD);Mitsubishi GX Works3 LD;"Implementación de familia; no lenguaje distinto";https://dl.mitsubishielectric.com/dl/fa/document/manual/plc/sh081215eng/sh081215engas.pdf
+Ladder Diagram (LD);CODESYS Development System LD;"Implementación de familia; no lenguaje distinto";https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_struct_reference_programming_languages_and_editors.html
+Ladder Diagram (LD);Beckhoff TwinCAT 3 PLC LD;"Implementación de familia; no lenguaje distinto";https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528205707.html
+Ladder Diagram (LD);Beckhoff TwinCAT PLC Control LD;"Implementación de familia; no lenguaje distinto";https://infosys.beckhoff.com/content/1033/tcquickstart/5281652875.html
+Ladder Diagram (LD);ABB AC500 Automation Builder LD;"Implementación de familia; no lenguaje distinto";https://en.help.plc.abb.com/software_short_description_automation_builder.html
+Ladder Diagram (LD);Omron Sysmac Studio LD;"Implementación de familia; no lenguaje distinto";https://www.ia.omron.com/sysmac/data/pdf/p122-e1-02_nx1p2_sysmac-se20.pdf
+Ladder Diagram (LD);Panasonic FPWIN Pro LD;"Implementación de familia; no lenguaje distinto";https://industry.panasonic.eu/products/automation-devices-solutions/programmable-logic-controllers-plc/plc-software/programming-software-control-fpwin-pro
+Ladder Diagram (LD);Delta ISPSoft LD;"Implementación de familia; no lenguaje distinto";https://www.delta-americas.com/en-US/products/PLC-Programmable-Logic-Controllers/3630/
+Ladder Diagram (LD);B&R Automation Studio LD;"Implementación de familia; no lenguaje distinto";https://www.br-automation.com/en-us/products/software/additional-information/programming/
+Ladder Diagram (LD);Eaton easySoft / easyE4 LD;"Implementación de familia; no lenguaje distinto";https://documents.eaton.com/en-us/products/industrial-controls-drives-sensors/plcs-io/easye4-programmable-relays/v900/Content/15_methods/00_general.htm
+Ladder Diagram (LD);Siemens LOGO! Soft Comfort LD;"Implementación de familia; no lenguaje distinto";https://cache.industry.siemens.com/dl/files/732/109974732/att_1341396/v1/logo_system_manual_en-US_en-US.pdf
+Ladder Diagram (LD);Schneider Zelio Soft LD;"Implementación de familia; no lenguaje distinto";https://www.se.com/us/en/faqs/FAQ000271499/
+Ladder Diagram (LD);KEYENCE KV STUDIO LD;"Implementación de familia; no lenguaje distinto";https://www.keyence.com/support/user/controls/plc/video/
+Ladder Diagram (LD);ABB 800xA Control Builder LD;"Implementación de familia; no lenguaje distinto";https://new.abb.com/control-systems/ja/system-800xa/800xa-dcs/control-i-o/control-builder
+Ladder Diagram (LD);Beremiz LD;"Implementación de familia; no lenguaje distinto";https://beremiz.org/
+Ladder Diagram (LD);OpenPLC Editor LD;"Implementación de familia; no lenguaje distinto";https://edge.autonomylogic.com/docs/openplc-editor/overview/
+Relay ladder diagrams (electromecánico);Ladder Diagram (LD);Precursor histórico;Pendiente
+Ladder Diagram (LD);Modicon Ladder Logic 984 (LL984);Extensión / variante;https://www.se.com/th/en/faqs/FA278538/
+Ladder Diagram (LD);Mitsubishi FBD/LD (perfil LD);"Combinación de editores; cruce de familia";https://dl.mitsubishielectric.com/dl/fa/document/manual/plc/sh081215eng/sh081215engas.pdf
+Ladder Diagram (LD);LDmicro;Adaptador / compilador;https://github.com/LDmicro/LDmicro
+Ladder Diagram (LD);Siemens S5 STEP 5 KOP;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);Siemens STEP 7 Classic LAD;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);Allen-Bradley PLC-5 RSLogix 5 Ladder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);Allen-Bradley SLC / MicroLogix RSLogix 500 Ladder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);Omron CX-Programmer Ladder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);Mitsubishi GX Developer Ladder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);Schneider PL7 Ladder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);AutomationDirect DirectSOFT Ladder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);AutomationDirect CLICK Ladder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);AutomationDirect Do-more Designer Ladder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);IDEC WindLDR Ladder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);Unitronics UniLogic Ladder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);LS Electric XG5000 Ladder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);FATEK WinProLadder;"Implementación de familia; no lenguaje distinto";Pendiente
+Ladder Diagram (LD);PLCopen XML (LD);Serialización y transferencia;https://www.plcopen.org/standards/logic/iec-61131-10/

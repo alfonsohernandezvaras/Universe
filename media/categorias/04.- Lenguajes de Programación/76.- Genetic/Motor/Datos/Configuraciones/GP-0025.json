@@ -1,0 +1,12 @@
+{
+  "id": "GP-0025",
+  "categoria_id": "76",
+  "motor": "GP-01",
+  "entorno": "GP-01",
+  "renderizador": "GP-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Representación",
+  "parametros": {},
+  "soporte": "VM de pilas",
+  "dependencias_candidatas": []
+}

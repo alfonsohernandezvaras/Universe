@@ -1,0 +1,12 @@
+{
+  "id": "ES-0038",
+  "categoria_id": "72",
+  "motor": "ES-03",
+  "entorno": "ES-03",
+  "renderizador": "ES-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / entorno",
+  "parametros": {},
+  "soporte": "Motor de decisión",
+  "dependencias_candidatas": []
+}

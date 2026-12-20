@@ -1,0 +1,12 @@
+{
+  "id": "ERL-032",
+  "categoria_id": "40",
+  "motor": "ERL-BEAM",
+  "entorno": "ERL-BEAM",
+  "renderizador": "ERL-BEAM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Erlang",
+  "parametros": {},
+  "soporte": "Implementación",
+  "dependencias_candidatas": []
+}

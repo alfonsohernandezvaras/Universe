@@ -1,0 +1,12 @@
+{
+  "id": "TD-0009",
+  "categoria_id": "68",
+  "motor": "TD-04",
+  "entorno": "TD-04",
+  "renderizador": "TD-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / memoria 2D",
+  "parametros": {},
+  "soporte": "Motor 2D",
+  "dependencias_candidatas": []
+}

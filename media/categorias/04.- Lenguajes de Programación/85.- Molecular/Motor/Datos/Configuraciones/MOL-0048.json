@@ -1,0 +1,12 @@
+{
+  "id": "MOL-0048",
+  "categoria_id": "85",
+  "motor": "MOL-03",
+  "entorno": "MOL-03",
+  "renderizador": "MOL-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Notación",
+  "parametros": {},
+  "soporte": "Visor de modelos abstractos",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SH-013",
+  "categoria_id": "53",
+  "motor": "SH-CG",
+  "entorno": "SH-CG",
+  "renderizador": "SH-CG",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shader Languages",
+  "parametros": {},
+  "soporte": "Implementación",
+  "dependencias_candidatas": []
+}

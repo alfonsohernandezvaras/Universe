@@ -1,0 +1,39 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+S-001;S-R-EVAL;Lenguaje base;;;;;sin_vinculo_propuesto
+S-002;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-003;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-004;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-005;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-006;S-R-EVAL;Implementación;;;;;sin_vinculo_propuesto
+S-007;S-R-EVAL;Perfil de producto;;;;;sin_vinculo_propuesto
+S-008;S-R-EVAL;Perfil de producto;;;;;sin_vinculo_propuesto
+S-009;S-R-EVAL;Perfil de producto;;;;;sin_vinculo_propuesto
+S-010;S-R-EVAL;Dialecto;;;;;sin_vinculo_propuesto
+S-011;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-012;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-013;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-014;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-015;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-016;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-017;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-018;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-019;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-020;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-021;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-022;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-023;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-024;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-025;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-026;S-R-EVAL;Versión;;;;;sin_vinculo_propuesto
+S-027;S-R-EVAL;Implementación;;;;;sin_vinculo_propuesto
+S-028;S-R-JVM;Implementación;;;;;sin_vinculo_propuesto
+S-029;S-R-JVM;Implementación;;;;;sin_vinculo_propuesto
+S-030;S-R-EVAL;Implementación;;;;;sin_vinculo_propuesto
+S-031;S-R-EVAL;Implementación;;;;;sin_vinculo_propuesto
+S-032;S-R-EVAL;Implementación;;;;;sin_vinculo_propuesto
+S-033;S-R-EVAL;Implementación;;;;;sin_vinculo_propuesto
+S-034;S-R-EVAL;Implementación;;;;;sin_vinculo_propuesto
+S-035;S-R-EVAL;Distribución;;;;;sin_vinculo_propuesto
+S-036;S-R-WASM;Implementación;;;;;sin_vinculo_propuesto
+S-037;S-R-EVAL;DSL;;;;;sin_vinculo_propuesto
+S-038;S-R-EVAL;Herramienta;;;;;sin_vinculo_propuesto

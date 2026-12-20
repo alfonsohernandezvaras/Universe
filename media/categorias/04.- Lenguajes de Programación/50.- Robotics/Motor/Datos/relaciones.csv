@@ -1,0 +1,147 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+ROB-001;001;WAVE;ROB-IND;ROB-IND;ROB-IND;001.- WAVE;WAVE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-001.json;Robotics Languages;pendiente_validacion
+ROB-002;002;AL (Stanford robot language);ROB-IND;ROB-IND;ROB-IND;002.- AL (Stanford robot language);AL (Stanford robot language).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-002.json;Robotics Languages;pendiente_validacion
+ROB-003;003;LAMA;ROB-TASK;ROB-TASK;ROB-TASK;003.- LAMA;LAMA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-003.json;Robotics Languages;pendiente_validacion
+ROB-004;004;AUTOPASS;ROB-TASK;ROB-TASK;ROB-TASK;004.- AUTOPASS;AUTOPASS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-004.json;Robotics Languages;pendiente_validacion
+ROB-005;005;RAPT;ROB-TASK;ROB-TASK;ROB-TASK;005.- RAPT;RAPT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-005.json;Robotics Languages;pendiente_validacion
+ROB-006;006;VAL (Unimation);ROB-IND;ROB-IND;ROB-IND;006.- VAL (Unimation);VAL (Unimation).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-006.json;Robotics Languages;pendiente_validacion
+ROB-007;007;VAL II;ROB-IND;ROB-IND;ROB-IND;007.- VAL II;VAL II.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-007.json;Robotics Languages;pendiente_validacion
+ROB-008;008;AML (IBM A Manufacturing Language);ROB-IND;ROB-IND;ROB-IND;008.- AML (IBM A Manufacturing Language);AML (IBM A Manufacturing Language).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-008.json;Robotics Languages;pendiente_validacion
+ROB-009;009;ABB RAPID;ROB-IND;ROB-IND;ROB-IND;009.- ABB RAPID;ABB RAPID.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-009.json;Robotics Languages;pendiente_validacion
+ROB-010;010;KUKA Robot Language (KRL);ROB-IND;ROB-IND;ROB-IND;010.- KUKA Robot Language (KRL);KUKA Robot Language (KRL).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-010.json;Robotics Languages;pendiente_validacion
+ROB-011;011;FANUC KAREL;ROB-IND;ROB-IND;ROB-IND;011.- FANUC KAREL;FANUC KAREL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-011.json;Robotics Languages;pendiente_validacion
+ROB-012;012;FANUC Teach Pendant (TP);ROB-IND;ROB-IND;ROB-IND;012.- FANUC Teach Pendant (TP);FANUC Teach Pendant (TP).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-012.json;Robotics Languages;pendiente_validacion
+ROB-013;013;Yaskawa INFORM;ROB-IND;ROB-IND;ROB-IND;013.- Yaskawa INFORM;Yaskawa INFORM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-013.json;Robotics Languages;pendiente_validacion
+ROB-014;014;Kawasaki AS;ROB-IND;ROB-IND;ROB-IND;014.- Kawasaki AS;Kawasaki AS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-014.json;Robotics Languages;pendiente_validacion
+ROB-015;015;Stäubli VAL 3;ROB-IND;ROB-IND;ROB-IND;015.- Stäubli VAL 3;Stäubli VAL 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-015.json;Robotics Languages;pendiente_validacion
+ROB-016;016;URScript;ROB-IND;ROB-IND;ROB-IND;016.- URScript;URScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-016.json;Robotics Languages;pendiente_validacion
+ROB-017;017;Comau PDL2;ROB-IND;ROB-IND;ROB-IND;017.- Comau PDL2;Comau PDL2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-017.json;Robotics Languages;pendiente_validacion
+ROB-018;018;MELFA BASIC V;ROB-IND;ROB-IND;ROB-IND;018.- MELFA BASIC V;MELFA BASIC V.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-018.json;Robotics Languages;pendiente_validacion
+ROB-019;019;MELFA BASIC VI;ROB-IND;ROB-IND;ROB-IND;019.- MELFA BASIC VI;MELFA BASIC VI.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-019.json;Robotics Languages;pendiente_validacion
+ROB-020;020;Karel the Robot;ROB-GRID;ROB-GRID;ROB-GRID;020.- Karel the Robot;Karel the Robot.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-020.json;Robotics Languages;pendiente_validacion
+ROB-021;021;Karel & Karin the Robots;ROB-GRID;ROB-GRID;ROB-GRID;021.- Karel & Karin the Robots;Karel & Karin the Robots.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-021.json;Robotics Languages;pendiente_validacion
+ROB-022;022;Karel++;ROB-GRID;ROB-GRID;ROB-GRID;022.- Karel++;Karel++.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-022.json;Robotics Languages;pendiente_validacion
+ROB-023;023;ROBOTC;ROB-EDU;ROB-EDU;ROB-EDU;023.- ROBOTC;ROBOTC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-023.json;Robotics Languages;pendiente_validacion
+ROB-024;024;RoboMind;ROB-GRID;ROB-GRID;ROB-GRID;024.- RoboMind;RoboMind.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-024.json;Robotics Languages;pendiente_validacion
+ROB-025;025;EusLisp Robot Programming Language;ROB-TASK;ROB-TASK;ROB-TASK;025.- EusLisp Robot Programming Language;EusLisp Robot Programming Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-025.json;Robotics Languages;pendiente_validacion
+ROB-026;026;Robot Battle;ROB-GRID;ROB-GRID;ROB-GRID;026.- Robot Battle;Robot Battle.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-026.json;Robotics Languages;pendiente_validacion
+ROB-027;027;V+ (Adept);ROB-IND;ROB-IND;ROB-IND;027.- V+ (Adept);V+ (Adept).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-027.json;Robotics Languages;pendiente_validacion
+ROB-028;028;SPEL (Seiko Epson);ROB-IND;ROB-IND;ROB-IND;028.- SPEL (Seiko Epson);SPEL (Seiko Epson).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-028.json;Robotics Languages;pendiente_validacion
+ROB-029;029;PolyScope program (.urp);ROB-IO;ROB-IO;ROB-IO;029.- PolyScope program (.urp);PolyScope program (.urp).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-029.json;Robotics Languages;pendiente_validacion
+ROB-030;030;ROBOTC VEX;ROB-EDU;ROB-EDU;ROB-EDU;030.- ROBOTC VEX;ROBOTC VEX.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-030.json;Robotics Languages;pendiente_validacion
+ROB-031;031;ROBOTC LEGO Mindstorms;ROB-EDU;ROB-EDU;ROB-EDU;031.- ROBOTC LEGO Mindstorms;ROBOTC LEGO Mindstorms.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-031.json;Robotics Languages;pendiente_validacion
+ROB-032;032;ROBOTC Arduino;ROB-EDU;ROB-EDU;ROB-EDU;032.- ROBOTC Arduino;ROBOTC Arduino.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-032.json;Robotics Languages;pendiente_validacion
+ROB-033;033;LM;ROB-TASK;ROB-TASK;ROB-TASK;033.- LM;LM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-033.json;Robotics Languages;pendiente_validacion
+ROB-034;034;PLAW;ROB-TASK;ROB-TASK;ROB-TASK;034.- PLAW;PLAW.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-034.json;Robotics Languages;pendiente_validacion
+ROB-035;035;ROBEX;ROB-TASK;ROB-TASK;ROB-TASK;035.- ROBEX;ROBEX.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-035.json;Robotics Languages;pendiente_validacion
+ROB-036;036;RPL (robot programming candidate);ROB-TASK;ROB-TASK;ROB-TASK;036.- RPL (robot programming candidate);RPL (robot programming candidate).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-036.json;Robotics Languages;pendiente_validacion
+ROB-037;037;VML;ROB-TASK;ROB-TASK;ROB-TASK;037.- VML;VML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-037.json;Robotics Languages;pendiente_validacion
+ROB-038;038;RAIL;ROB-TASK;ROB-TASK;ROB-TASK;038.- RAIL;RAIL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-038.json;Robotics Languages;pendiente_validacion
+ROB-039;039;RPS;ROB-TASK;ROB-TASK;ROB-TASK;039.- RPS;RPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-039.json;Robotics Languages;pendiente_validacion
+ROB-040;040;XPROBE;ROB-TASK;ROB-TASK;ROB-TASK;040.- XPROBE;XPROBE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-040.json;Robotics Languages;pendiente_validacion
+ROB-041;041;AML/E;ROB-TASK;ROB-TASK;ROB-TASK;041.- AML-E;AML-E.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-041.json;Robotics Languages;pendiente_validacion
+ROB-042;042;AML/V;ROB-TASK;ROB-TASK;ROB-TASK;042.- AML-V;AML-V.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-042.json;Robotics Languages;pendiente_validacion
+ROB-043;043;ANDROTEXT;ROB-TASK;ROB-TASK;ROB-TASK;043.- ANDROTEXT;ANDROTEXT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-043.json;Robotics Languages;pendiente_validacion
+ROB-044;044;AR-SMART;ROB-TASK;ROB-TASK;ROB-TASK;044.- AR-SMART;AR-SMART.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-044.json;Robotics Languages;pendiente_validacion
+ROB-045;045;ARLA;ROB-TASK;ROB-TASK;ROB-TASK;045.- ARLA;ARLA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-045.json;Robotics Languages;pendiente_validacion
+ROB-046;046;ARMBASIC;ROB-TASK;ROB-TASK;ROB-TASK;046.- ARMBASIC;ARMBASIC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-046.json;Robotics Languages;pendiente_validacion
+ROB-047;047;FEL;ROB-TASK;ROB-TASK;ROB-TASK;047.- FEL;FEL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-047.json;Robotics Languages;pendiente_validacion
+ROB-048;048;LENNY;ROB-TASK;ROB-TASK;ROB-TASK;048.- LENNY;LENNY.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-048.json;Robotics Languages;pendiente_validacion
+ROB-049;049;LM-GEO;ROB-TASK;ROB-TASK;ROB-TASK;049.- LM-GEO;LM-GEO.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-049.json;Robotics Languages;pendiente_validacion
+ROB-050;050;MAPS;ROB-TASK;ROB-TASK;ROB-TASK;050.- MAPS;MAPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-050.json;Robotics Languages;pendiente_validacion
+ROB-051;051;PADL-2;ROB-TASK;ROB-TASK;ROB-TASK;051.- PADL-2;PADL-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-051.json;Robotics Languages;pendiente_validacion
+ROB-052;052;PAM;ROB-TASK;ROB-TASK;ROB-TASK;052.- PAM;PAM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-052.json;Robotics Languages;pendiente_validacion
+ROB-053;053;ROBOFORTH;ROB-TASK;ROB-TASK;ROB-TASK;053.- ROBOFORTH;ROBOFORTH.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-053.json;Robotics Languages;pendiente_validacion
+ROB-054;054;ARL;ROB-TASK;ROB-TASK;ROB-TASK;054.- ARL;ARL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-054.json;Robotics Languages;pendiente_validacion
+ROB-055;055;EARLS-2;ROB-TASK;ROB-TASK;ROB-TASK;055.- EARLS-2;EARLS-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-055.json;Robotics Languages;pendiente_validacion
+ROB-056;056;HARL;ROB-TASK;ROB-TASK;ROB-TASK;056.- HARL;HARL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-056.json;Robotics Languages;pendiente_validacion
+ROB-057;057;HIGH;ROB-TASK;ROB-TASK;ROB-TASK;057.- HIGH;HIGH.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-057.json;Robotics Languages;pendiente_validacion
+ROB-058;058;IRPASS;ROB-TASK;ROB-TASK;ROB-TASK;058.- IRPASS;IRPASS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-058.json;Robotics Languages;pendiente_validacion
+ROB-059;059;MAL-Ex;ROB-TASK;ROB-TASK;ROB-TASK;059.- MAL-Ex;MAL-Ex.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-059.json;Robotics Languages;pendiente_validacion
+ROB-060;060;PASLA;ROB-TASK;ROB-TASK;ROB-TASK;060.- PASLA;PASLA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-060.json;Robotics Languages;pendiente_validacion
+ROB-061;061;PASRO;ROB-TASK;ROB-TASK;ROB-TASK;061.- PASRO;PASRO.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-061.json;Robotics Languages;pendiente_validacion
+ROB-062;062;RCCL;ROB-TASK;ROB-TASK;ROB-TASK;062.- RCCL;RCCL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-062.json;Robotics Languages;pendiente_validacion
+ROB-063;063;RCL (1983);ROB-TASK;ROB-TASK;ROB-TASK;063.- RCL (1983);RCL (1983).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-063.json;Robotics Languages;pendiente_validacion
+ROB-064;064;ROBOS;ROB-TASK;ROB-TASK;ROB-TASK;064.- ROBOS;ROBOS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-064.json;Robotics Languages;pendiente_validacion
+ROB-065;065;RSS;ROB-TASK;ROB-TASK;ROB-TASK;065.- RSS;RSS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-065.json;Robotics Languages;pendiente_validacion
+ROB-066;066;SRL;ROB-TASK;ROB-TASK;ROB-TASK;066.- SRL;SRL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-066.json;Robotics Languages;pendiente_validacion
+ROB-067;067;AR-BASIC;ROB-TASK;ROB-TASK;ROB-TASK;067.- AR-BASIC;AR-BASIC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-067.json;Robotics Languages;pendiente_validacion
+ROB-068;068;ARCLE;ROB-TASK;ROB-TASK;ROB-TASK;068.- ARCLE;ARCLE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-068.json;Robotics Languages;pendiente_validacion
+ROB-069;069;LERNA;ROB-TASK;ROB-TASK;ROB-TASK;069.- LERNA;LERNA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-069.json;Robotics Languages;pendiente_validacion
+ROB-070;070;LMAC;ROB-TASK;ROB-TASK;ROB-TASK;070.- LMAC;LMAC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-070.json;Robotics Languages;pendiente_validacion
+ROB-071;071;RCS;ROB-TASK;ROB-TASK;ROB-TASK;071.- RCS;RCS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-071.json;Robotics Languages;pendiente_validacion
+ROB-072;072;ROMPS;ROB-TASK;ROB-TASK;ROB-TASK;072.- ROMPS;ROMPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-072.json;Robotics Languages;pendiente_validacion
+ROB-073;073;CIMPLER;ROB-TASK;ROB-TASK;ROB-TASK;073.- CIMPLER;CIMPLER.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-073.json;Robotics Languages;pendiente_validacion
+ROB-074;074;COL;ROB-TASK;ROB-TASK;ROB-TASK;074.- COL;COL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-074.json;Robotics Languages;pendiente_validacion
+ROB-075;075;HR-BASIC;ROB-TASK;ROB-TASK;ROB-TASK;075.- HR-BASIC;HR-BASIC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-075.json;Robotics Languages;pendiente_validacion
+ROB-076;076;HZAPT;ROB-TASK;ROB-TASK;ROB-TASK;076.- HZAPT;HZAPT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-076.json;Robotics Languages;pendiente_validacion
+ROB-077;077;ROBOCAM;ROB-TASK;ROB-TASK;ROB-TASK;077.- ROBOCAM;ROBOCAM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-077.json;Robotics Languages;pendiente_validacion
+ROB-078;078;ROPS;ROB-TASK;ROB-TASK;ROB-TASK;078.- ROPS;ROPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-078.json;Robotics Languages;pendiente_validacion
+ROB-079;079;AML/X;ROB-TASK;ROB-TASK;ROB-TASK;079.- AML-X;AML-X.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-079.json;Robotics Languages;pendiente_validacion
+ROB-080;080;AML/2;ROB-TASK;ROB-TASK;ROB-TASK;080.- AML-2;AML-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-080.json;Robotics Languages;pendiente_validacion
+ROB-081;081;AMPLE;ROB-TASK;ROB-TASK;ROB-TASK;081.- AMPLE;AMPLE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-081.json;Robotics Languages;pendiente_validacion
+ROB-082;082;HZAPT-2;ROB-TASK;ROB-TASK;ROB-TASK;082.- HZAPT-2;HZAPT-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-082.json;Robotics Languages;pendiente_validacion
+ROB-083;083;ARCL (1988);ROB-TASK;ROB-TASK;ROB-TASK;083.- ARCL (1988);ARCL (1988).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-083.json;Robotics Languages;pendiente_validacion
+ROB-084;084;IRL (1988);ROB-TASK;ROB-TASK;ROB-TASK;084.- IRL (1988);IRL (1988).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-084.json;Robotics Languages;pendiente_validacion
+ROB-085;085;ZDRL;ROB-TASK;ROB-TASK;ROB-TASK;085.- ZDRL;ZDRL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-085.json;Robotics Languages;pendiente_validacion
+ROB-086;086;MML;ROB-TASK;ROB-TASK;ROB-TASK;086.- MML;MML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-086.json;Robotics Languages;pendiente_validacion
+ROB-087;087;ACL;ROB-TASK;ROB-TASK;ROB-TASK;087.- ACL;ACL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-087.json;Robotics Languages;pendiente_validacion
+ROB-088;088;BEHAVIOR;ROB-TASK;ROB-TASK;ROB-TASK;088.- BEHAVIOR;BEHAVIOR.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-088.json;Robotics Languages;pendiente_validacion
+ROB-089;089;RIPL;ROB-TASK;ROB-TASK;ROB-TASK;089.- RIPL;RIPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-089.json;Robotics Languages;pendiente_validacion
+ROB-090;090;YALTA;ROB-TASK;ROB-TASK;ROB-TASK;090.- YALTA;YALTA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-090.json;Robotics Languages;pendiente_validacion
+ROB-091;091;ALFA (1991);ROB-TASK;ROB-TASK;ROB-TASK;091.- ALFA (1991);ALFA (1991).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-091.json;Robotics Languages;pendiente_validacion
+ROB-092;092;ESL;ROB-TASK;ROB-TASK;ROB-TASK;092.- ESL;ESL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-092.json;Robotics Languages;pendiente_validacion
+ROB-093;093;GERCS;ROB-TASK;ROB-TASK;ROB-TASK;093.- GERCS;GERCS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-093.json;Robotics Languages;pendiente_validacion
+ROB-094;094;LINGRAPHICA;ROB-TASK;ROB-TASK;ROB-TASK;094.- LINGRAPHICA;LINGRAPHICA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-094.json;Robotics Languages;pendiente_validacion
+ROB-095;095;RCL (1991);ROB-TASK;ROB-TASK;ROB-TASK;095.- RCL (1991);RCL (1991).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-095.json;Robotics Languages;pendiente_validacion
+ROB-096;096;RobTalk (Stanford);ROB-TASK;ROB-TASK;ROB-TASK;096.- RobTalk (Stanford);RobTalk (Stanford).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-096.json;Robotics Languages;pendiente_validacion
+ROB-097;097;SRPL;ROB-TASK;ROB-TASK;ROB-TASK;097.- SRPL;SRPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-097.json;Robotics Languages;pendiente_validacion
+ROB-098;098;CURL (robotics);ROB-TASK;ROB-TASK;ROB-TASK;098.- CURL (robotics);CURL (robotics).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-098.json;Robotics Languages;pendiente_validacion
+ROB-099;099;ARCL (1995);ROB-TASK;ROB-TASK;ROB-TASK;099.- ARCL (1995);ARCL (1995).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-099.json;Robotics Languages;pendiente_validacion
+ROB-100;100;FDTL;ROB-TASK;ROB-TASK;ROB-TASK;100.- FDTL;FDTL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-100.json;Robotics Languages;pendiente_validacion
+ROB-101;101;K2 (robotics);ROB-TASK;ROB-TASK;ROB-TASK;101.- K2 (robotics);K2 (robotics).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-101.json;Robotics Languages;pendiente_validacion
+ROB-102;102;PILOT (robotics);ROB-TASK;ROB-TASK;ROB-TASK;102.- PILOT (robotics);PILOT (robotics).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-102.json;Robotics Languages;pendiente_validacion
+ROB-103;103;TPP;ROB-TASK;ROB-TASK;ROB-TASK;103.- TPP;TPP.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-103.json;Robotics Languages;pendiente_validacion
+ROB-104;104;PRS (robotics);ROB-TASK;ROB-TASK;ROB-TASK;104.- PRS (robotics);PRS (robotics).png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-104.json;Robotics Languages;pendiente_validacion
+ROB-105;105;FSTN;ROB-TASK;ROB-TASK;ROB-TASK;105.- FSTN;FSTN.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-105.json;Robotics Languages;pendiente_validacion
+ROB-106;106;GOLOG;ROB-TASK;ROB-TASK;ROB-TASK;106.- GOLOG;GOLOG.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-106.json;Robotics Languages;pendiente_validacion
+ROB-107;107;SPLAT;ROB-TASK;ROB-TASK;ROB-TASK;107.- SPLAT;SPLAT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-107.json;Robotics Languages;pendiente_validacion
+ROB-108;108;GRL;ROB-TASK;ROB-TASK;ROB-TASK;108.- GRL;GRL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-108.json;Robotics Languages;pendiente_validacion
+ROB-109;109;MRL;ROB-TASK;ROB-TASK;ROB-TASK;109.- MRL;MRL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-109.json;Robotics Languages;pendiente_validacion
+ROB-110;110;RobotScript;ROB-TASK;ROB-TASK;ROB-TASK;110.- RobotScript;RobotScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-110.json;Robotics Languages;pendiente_validacion
+ROB-111;111;TDL;ROB-TASK;ROB-TASK;ROB-TASK;111.- TDL;TDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-111.json;Robotics Languages;pendiente_validacion
+ROB-112;112;FROB;ROB-TASK;ROB-TASK;ROB-TASK;112.- FROB;FROB.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-112.json;Robotics Languages;pendiente_validacion
+ROB-113;113;RoboML;ROB-TASK;ROB-TASK;ROB-TASK;113.- RoboML;RoboML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-113.json;Robotics Languages;pendiente_validacion
+ROB-114;114;IBL;ROB-TASK;ROB-TASK;ROB-TASK;114.- IBL;IBL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-114.json;Robotics Languages;pendiente_validacion
+ROB-115;115;XABSL;ROB-TASK;ROB-TASK;ROB-TASK;115.- XABSL;XABSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-115.json;Robotics Languages;pendiente_validacion
+ROB-116;116;HMDL;ROB-TASK;ROB-TASK;ROB-TASK;116.- HMDL;HMDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-116.json;Robotics Languages;pendiente_validacion
+ROB-117;117;ILMR;ROB-TASK;ROB-TASK;ROB-TASK;117.- ILMR;ILMR.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-117.json;Robotics Languages;pendiente_validacion
+ROB-118;118;URBISCRIPT;ROB-TASK;ROB-TASK;ROB-TASK;118.- URBISCRIPT;URBISCRIPT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-118.json;Robotics Languages;pendiente_validacion
+ROB-119;119;ROLL;ROB-TASK;ROB-TASK;ROB-TASK;119.- ROLL;ROLL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-119.json;Robotics Languages;pendiente_validacion
+ROB-120;120;SPEL+;ROB-IND;ROB-IND;ROB-IND;120.- SPEL+;SPEL+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-120.json;Robotics Languages;pendiente_validacion
+ROB-121;121;DENSO PACScript;ROB-IND;ROB-IND;ROB-IND;121.- DENSO PACScript;DENSO PACScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-121.json;Robotics Languages;pendiente_validacion
+ROB-122;122;DENSO PAC;ROB-IND;ROB-IND;ROB-IND;122.- DENSO PAC;DENSO PAC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-122.json;Robotics Languages;pendiente_validacion
+ROB-123;123;Yaskawa INFORM II;ROB-IND;ROB-IND;ROB-IND;123.- Yaskawa INFORM II;Yaskawa INFORM II.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-123.json;Robotics Languages;pendiente_validacion
+ROB-124;124;Yaskawa INFORM III;ROB-IND;ROB-IND;ROB-IND;124.- Yaskawa INFORM III;Yaskawa INFORM III.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-124.json;Robotics Languages;pendiente_validacion
+ROB-125;125;ABB RAPID S4;ROB-IND;ROB-IND;ROB-IND;125.- ABB RAPID S4;ABB RAPID S4.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-125.json;Robotics Languages;pendiente_validacion
+ROB-126;126;ABB RAPID IRC5;ROB-IND;ROB-IND;ROB-IND;126.- ABB RAPID IRC5;ABB RAPID IRC5.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-126.json;Robotics Languages;pendiente_validacion
+ROB-127;127;ABB RAPID OmniCore;ROB-IND;ROB-IND;ROB-IND;127.- ABB RAPID OmniCore;ABB RAPID OmniCore.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-127.json;Robotics Languages;pendiente_validacion
+ROB-128;128;KUKA KRL KRC2;ROB-IND;ROB-IND;ROB-IND;128.- KUKA KRL KRC2;KUKA KRL KRC2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-128.json;Robotics Languages;pendiente_validacion
+ROB-129;129;KUKA KRL KRC4;ROB-IND;ROB-IND;ROB-IND;129.- KUKA KRL KRC4;KUKA KRL KRC4.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-129.json;Robotics Languages;pendiente_validacion
+ROB-130;130;KUKA KRL KRC5;ROB-IND;ROB-IND;ROB-IND;130.- KUKA KRL KRC5;KUKA KRL KRC5.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-130.json;Robotics Languages;pendiente_validacion
+ROB-131;131;KUKA Sunrise Java;ROB-IND;ROB-IND;ROB-IND;131.- KUKA Sunrise Java;KUKA Sunrise Java.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-131.json;Robotics Languages;pendiente_validacion
+ROB-132;132;FANUC TP R-30iB;ROB-IND;ROB-IND;ROB-IND;132.- FANUC TP R-30iB;FANUC TP R-30iB.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-132.json;Robotics Languages;pendiente_validacion
+ROB-133;133;MELFA BASIC IV;ROB-IND;ROB-IND;ROB-IND;133.- MELFA BASIC IV;MELFA BASIC IV.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-133.json;Robotics Languages;pendiente_validacion
+ROB-134;134;Omron Adept V+;ROB-IND;ROB-IND;ROB-IND;134.- Omron Adept V+;Omron Adept V+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-134.json;Robotics Languages;pendiente_validacion
+ROB-135;135;Omron eV+;ROB-IND;ROB-IND;ROB-IND;135.- Omron eV+;Omron eV+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-135.json;Robotics Languages;pendiente_validacion
+ROB-136;136;Nachi SLIM;ROB-IND;ROB-IND;ROB-IND;136.- Nachi SLIM;Nachi SLIM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-136.json;Robotics Languages;pendiente_validacion
+ROB-137;137;DobotScript;ROB-IND;ROB-IND;ROB-IND;137.- DobotScript;DobotScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-137.json;Robotics Languages;pendiente_validacion
+ROB-138;138;RoboBasic;ROB-IND;ROB-IND;ROB-IND;138.- RoboBasic;RoboBasic.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-138.json;Robotics Languages;pendiente_validacion
+ROB-139;139;LEGO NQC;ROB-IND;ROB-IND;ROB-IND;139.- LEGO NQC;LEGO NQC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-139.json;Robotics Languages;pendiente_validacion
+ROB-140;140;LEGO NXC;ROB-IND;ROB-IND;ROB-IND;140.- LEGO NXC;LEGO NXC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-140.json;Robotics Languages;pendiente_validacion
+ROB-141;141;LEGO NBC;ROB-IND;ROB-IND;ROB-IND;141.- LEGO NBC;LEGO NBC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-141.json;Robotics Languages;pendiente_validacion
+ROB-142;142;VEXcode Blocks;ROB-IND;ROB-IND;ROB-IND;142.- VEXcode Blocks;VEXcode Blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-142.json;Robotics Languages;pendiente_validacion
+ROB-143;143;VEXcode Python;ROB-IND;ROB-IND;ROB-IND;143.- VEXcode Python;VEXcode Python.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-143.json;Robotics Languages;pendiente_validacion
+ROB-144;144;Microsoft Robotics VPL;ROB-IND;ROB-IND;ROB-IND;144.- Microsoft Robotics VPL;Microsoft Robotics VPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-144.json;Robotics Languages;pendiente_validacion
+ROB-145;145;Robocode;ROB-IND;ROB-IND;ROB-IND;145.- Robocode;Robocode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-145.json;Robotics Languages;pendiente_validacion
+ROB-146;146;RoboLogix;ROB-IND;ROB-IND;ROB-IND;146.- RoboLogix;RoboLogix.png;creada_desde_inventario;Motor/Datos/Configuraciones/ROB-146.json;Robotics Languages;pendiente_validacion

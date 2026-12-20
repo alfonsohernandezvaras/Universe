@@ -1,0 +1,12 @@
+{
+  "id": "CA-0060",
+  "categoria_id": "64",
+  "motor": "CA-04",
+  "entorno": "CA-04",
+  "renderizador": "CA-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Motor / herramienta",
+  "parametros": {},
+  "soporte": "Simulador",
+  "dependencias_candidatas": []
+}

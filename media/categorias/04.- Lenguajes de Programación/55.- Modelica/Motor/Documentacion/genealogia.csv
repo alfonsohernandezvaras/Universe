@@ -1,0 +1,109 @@
+﻿Origen;Destino;Relación;Fuente
+Dymola (lenguaje histórico);Modelica;Precursor histórico;https://iea-ebc.org/Data/publications/IEA_EBC_Annex_60_Final_Report.pdf
+NMF (Neutral Model Format);Modelica;Precursor histórico;https://iea-ebc.org/Data/publications/IEA_EBC_Annex_60_Final_Report.pdf
+Allan;Modelica;Precursor histórico;https://modelica.org/association/
+ObjectMath;Modelica;Precursor histórico;https://modelica.org/association/
+Omola;Modelica;Precursor histórico;https://modelica.org/association/
+SIDOPS+;Modelica;Precursor histórico;https://modelica.org/association/
+Smile (modeling language);Modelica;Precursor histórico;https://modelica.org/association/
+Modelica;OpenModelica;Adaptador / compilador;https://modelica.org/tools/
+Modelica;OMC;Adaptador / compilador;https://openmodelica.org/useresresources/tools/
+Modelica;OpenModelica scripting (.mos);Extiende comandos/sintaxis;https://openmodelica.org/useresresources/tools/
+Modelica;OMEdit;Adaptador / compilador;https://openmodelica.org/useresresources/tools/omedit/
+Modelica;OMNotebook;Adaptador / compilador;https://openmodelica.org/useresresources/tools/omedit/
+Modelica;OMShell;Adaptador / compilador;https://openmodelica.org/useresresources/tools/
+Modelica;OMSimulator;Adaptador / compilador;https://openmodelica.org/useresresources/tools/omsimulator/
+Modelica;OMSimulatorGui;Adaptador / compilador;https://openmodelica.org/useresresources/tools/omsimulator/
+Modelica;JModelica.org;Adaptador / compilador;Pendiente
+Modelica;MetaModelica;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Modelica;Optimica;Extiende comandos/sintaxis;Pendiente
+Modelica;FMI;Estándar neutral complementario, no descendencia;https://fmi-standard.org/
+FMI;FMU;"Formato asociado; no descendencia";https://fmi-standard.org/
+FMI;FMI Model Exchange;"Edición/estándar; no lenguaje separado";https://github.com/modelica/fmi-standard/blob/main/docs/3___model_exchange.adoc
+FMI;FMI Co-Simulation;"Edición/estándar; no lenguaje separado";https://github.com/modelica/fmi-standard/blob/main/docs/4___co-simulation.adoc
+FMI;FMI Scheduled Execution;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+Modelica;SSP (System Structure and Parameterization);"Formato asociado; no descendencia";https://openmodelica.org/useresresources/tools/omsimulator/
+Modelica;Modelica Standard Library (MSL);Biblioteca;https://modelica.org/tools/
+Modelica;Modelica 1.0;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 1.1;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 1.2;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 1.3;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 1.4;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 2.0;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 2.1;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 2.2;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.0;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.1;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.2;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.3;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.2rev1;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.2rev2;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.3rev1;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.4;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.5;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.6;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.7;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+Modelica;Modelica 3.8-dev;"Edición/estándar; no lenguaje separado";https://specification.modelica.org/
+FMI;FMI 1.0;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+FMI;FMI 1.0.1;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+FMI;FMI 2.0;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+FMI;FMI 2.0.1;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+FMI;FMI 2.0.2;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+FMI;FMI 2.0.3;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+FMI;FMI 2.0.4;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+FMI;FMI 2.0.5;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+FMI;FMI 3.0;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+FMI;FMI 3.0.1;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+FMI;FMI 3.0.2;"Edición/estándar; no lenguaje separado";https://fmi-standard.org/
+Modelica;Dymola (producto);Adaptador / compilador;https://modelica.org/tools/
+Modelica;SimulationX;Adaptador / compilador;https://modelica.org/tools/
+Modelica;MapleSim;Adaptador / compilador;https://modelica.org/tools/
+Modelica;Modelon Impact;Adaptador / compilador;https://modelica.org/tools/
+Modelica;rumoca;Adaptador / compilador;https://modelica.org/tools/
+Modelica;Modicalc;Adaptador / compilador;https://modelica.org/tools/
+Modelica;Modiator;Adaptador / compilador;https://modelica.org/tools/
+Modelica;Wolfram SystemModeler;Adaptador / compilador;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf
+Modelica;Altair Activate;Adaptador / compilador;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf
+Modelica;Simcenter Amesim;Adaptador / compilador;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf
+Modelica;MWORKS;Adaptador / compilador;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf
+Modelica;IDA Simulation Environment;Adaptador / compilador;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf
+Modelica;ANSYS Simplorer (Modelica);Adaptador / compilador;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf
+Modelica;ABB Optimax (Modelica);Adaptador / compilador;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf
+Modelica;Bosch Rexroth Control Edge Designer;Adaptador / compilador;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf
+Modelica;MIKE DHI (Modelica);Adaptador / compilador;https://openmodelica.org/images/M_images/250204-ModelicaTutorial-PeterFritzson-AdrianPop-MODPROD-2025.pdf
+Modelica;ModelicaML;"Afinidad; familia principal por revisar";Pendiente
+Modelica;ModelicaXML;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Flat Modelica;"Afinidad; familia principal por revisar";Pendiente
+Modelica;ModelicaDEVS;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica State Machines;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica synchronous language elements;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica.Clocked;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica.Blocks;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica.Electrical;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica.Mechanics;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica.Fluid;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica.Media;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica.Thermal;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica.Magnetic;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica.Units;"Afinidad; familia principal por revisar";Pendiente
+Modelica;ModelicaServices;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica_DeviceDrivers;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Buildings library;"Afinidad; familia principal por revisar";Pendiente
+Modelica;IBPSA library;"Afinidad; familia principal por revisar";Pendiente
+Modelica;OpenModelica Playground;"Afinidad; familia principal por revisar";Pendiente
+Modelica;OMPython;"Afinidad; familia principal por revisar";Pendiente
+Modelica;OMJulia;"Afinidad; familia principal por revisar";Pendiente
+Modelica;OMCompiler;"Afinidad; familia principal por revisar";Pendiente
+Modelica;PyFMI;"Afinidad; familia principal por revisar";Pendiente
+Modelica;PyModelica;"Afinidad; familia principal por revisar";Pendiente
+Modelica;FMPy;"Afinidad; familia principal por revisar";Pendiente
+FMI;FMI Library;"Afinidad; familia principal por revisar";Pendiente
+Modelica;FMILibrary;"Afinidad; familia principal por revisar";Pendiente
+FMI;FMI cross-check;"Afinidad; familia principal por revisar";Pendiente
+Modelica;eFMI;"Afinidad; familia principal por revisar";Pendiente
+Modelica;FMI-LS-BUS;"Afinidad; familia principal por revisar";Pendiente
+Modelica;SSP 1.0;"Afinidad; familia principal por revisar";Pendiente
+Modelica;SSP 2.0;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica Scripting API Dymola;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Dymola Python Interface;"Afinidad; familia principal por revisar";Pendiente
+Modelica;Modelica Compiler Toolkit;"Afinidad; familia principal por revisar";Pendiente

@@ -1,0 +1,19 @@
+﻿Fuente;URL o archivo;Estado
+DiffTaichi paper;https://arxiv.org/abs/1910.00935;Consultada
+ADOL-C documentation;https://coin-or.github.io/ADOL-C/;Consultada
+CoDiPack documentation;https://scicomp.rptu.de/codi/index.html;Consultada
+JAX autodiff;https://docs.jax.dev/en/latest/automatic-differentiation.html;Consultada
+Futhark AD;https://www.futhark-lang.org/docs/prelude/doc/prelude/ad.html;Consultada
+Dr.Jit documentation;https://drjit.readthedocs.io/_/downloads/en/latest/pdf/;Consultada
+Mooncake.jl repository;https://github.com/chalk-lab/Mooncake.jl;Consultada
+Dex repository;https://github.com/google-research/dex-lang;Consultada
+Differentiable Swift;https://github.com/differentiable-swift;Consultada
+Slang AD documentation;https://docs.shader-slang.org/en/latest/external/slang/docs/user-guide/07-autodiff.html;Consultada
+Enzyme project;https://enzyme.mit.edu/;Consultada
+Enzyme.jl documentation;https://enzyme.mit.edu/julia/stable/;Consultada
+DiffSharp project;https://diffsharp.github.io/DiffSharp/;Consultada
+Julia Packages Zygote;https://juliapackages.com/p/zygote;Consultada
+Tangent NeurIPS 2018;https://proceedings.neurips.cc/paper_files/paper/2018/hash/748d6b6ed8e13f857ceaa6cfbdca14b8-Abstract.html;Consultada
+MASTER original, hoja Estimado;LENGUAJES_MASTER_FINAL_V2(2).xlsx;Inspeccionada
+Inventarios anteriores, 79 archivos;01–79;"Cruce nominal; identidad por validar"
+Candidatos sin URL individual;Pendiente de localizar documentación;"No verificados; no contar como nuevos lenguajes confirmados"

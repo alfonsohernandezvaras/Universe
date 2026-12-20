@@ -1,0 +1,12 @@
+{
+  "id": "SR-0085",
+  "categoria_id": "66",
+  "motor": "SR-02",
+  "entorno": "SR-02",
+  "renderizador": "SR-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / candidato",
+  "parametros": {},
+  "soporte": "Motor de reglas",
+  "dependencias_candidatas": []
+}

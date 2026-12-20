@@ -1,0 +1,57 @@
+﻿Origen;Destino;Relación;Fuente
+Neuromorphic Programming;NESTML;"Afinidad técnica; no implica descendencia directa";https://nestml.readthedocs.io/en/latest/
+NESTML;PyNESTML;Relación técnica documentada;https://nestml.readthedocs.io/en/latest/
+Neuromorphic Programming;NeuroML;"Afinidad técnica; no implica descendencia directa";https://docs.neuroml.org/
+NeuroML / LEMS;NeuroML 2;Relación técnica documentada;https://docs.neuroml.org/Userdocs/NeuroMLv2AndLEMS.html
+Neuromorphic Programming;LEMS;"Afinidad técnica; no implica descendencia directa";https://docs.neuroml.org/Userdocs/NeuroMLv2AndLEMS.html
+LEMS;jLEMS;Relación técnica documentada;https://docs.neuroml.org/Userdocs/Software/Software.html
+LEMS;PyLEMS;Relación técnica documentada;https://docs.neuroml.org/Userdocs/Software/Software.html
+NeuroML;libNeuroML;Relación técnica documentada;https://docs.neuroml.org/Userdocs/Software/Software.html
+NeuroML;pyNeuroML;Relación técnica documentada;https://docs.neuroml.org/Userdocs/Software/Software.html
+NeuroML;jNeuroML;Relación técnica documentada;https://docs.neuroml.org/Userdocs/Software/Software.html
+Neuromorphic Programming;NIR;"Afinidad técnica; no implica descendencia directa";https://github.com/neuromorphs/NIR
+Neuromorphic Programming;PyNN;"Afinidad técnica; no implica descendencia directa";https://pynn.readthedocs.io/en/latest/introduction.html
+Neuromorphic Programming;NEST;"Afinidad técnica; no implica descendencia directa";https://www.mdpi.com/2076-3425/13/9/1316
+Neuromorphic Programming;SLI;"Afinidad técnica; no implica descendencia directa";
+Neuromorphic Programming;Brian;"Afinidad técnica; no implica descendencia directa";https://briansimulator.org/
+Brian;Brian 2;Relación técnica documentada;https://briansimulator.org/
+Brian;Brian equations;Relación técnica documentada;https://briansimulator.org/
+Neuromorphic Programming;NEURON;"Afinidad técnica; no implica descendencia directa";https://www.mdpi.com/2076-3425/13/9/1316
+NEURON;HOC;Relación técnica documentada;https://www.mdpi.com/2076-3425/13/9/1316
+NEURON;NMODL;Relación técnica documentada;https://www.neuronsimulator.org/en/latest/nmodl/transpiler/language.html
+NEURON;CoreNEURON;Relación propuesta;
+Neuromorphic Programming;BindsNET;"Afinidad técnica; no implica descendencia directa";https://www.mdpi.com/2076-3425/13/9/1316
+Neuromorphic Programming;ANNarchy;"Afinidad técnica; no implica descendencia directa";https://www.mdpi.com/2076-3425/13/9/1316
+Neuromorphic Programming;CARLsim;"Afinidad técnica; no implica descendencia directa";https://www.mdpi.com/2076-3425/13/9/1316
+Neuromorphic Programming;Nengo;"Afinidad técnica; no implica descendencia directa";https://www.nengo.ca/
+Nengo;NengoDL;Relación propuesta;
+Nengo;NengoLoihi;Relación propuesta;
+Nengo;NengoSpiNNaker;Relación propuesta;
+Nengo;NengoOCL;Relación propuesta;
+Neuromorphic Programming;NEF;"Afinidad técnica; no implica descendencia directa";
+Neuromorphic Programming;Lava;"Afinidad técnica; no implica descendencia directa";https://lava-nc.org/lava/notebooks/in_depth/tutorial02_processes.html
+Lava;Lava-DL;Relación técnica documentada;https://neuroir.org/docs/support/
+Neuromorphic Programming;NxSDK;"Afinidad técnica; no implica descendencia directa";
+PyNN;sPyNNaker;Relación técnica documentada;https://spynnaker.readthedocs.io/en/latest/neural_modelling/
+Neuromorphic Programming;SpiNNaker2;"Afinidad técnica; no implica descendencia directa";https://neuroir.org/docs/support/
+Neuromorphic Programming;Loihi;"Afinidad técnica; no implica descendencia directa";https://neuroir.org/docs/support/
+Neuromorphic Programming;BrainScaleS-2;"Afinidad técnica; no implica descendencia directa";https://neuroir.org/docs/support/
+Neuromorphic Programming;hxtorch;"Afinidad técnica; no implica descendencia directa";https://neuroir.org/docs/support/
+Neuromorphic Programming;jaxsnn;"Afinidad técnica; no implica descendencia directa";https://neuroir.org/docs/support/
+Neuromorphic Programming;Norse;"Afinidad técnica; no implica descendencia directa";https://neuroir.org/docs/support/
+Neuromorphic Programming;Rockpool;"Afinidad técnica; no implica descendencia directa";https://neuroir.org/docs/support/
+Neuromorphic Programming;Sinabs;"Afinidad técnica; no implica descendencia directa";https://neuroir.org/docs/support/
+Neuromorphic Programming;snnTorch;"Afinidad técnica; no implica descendencia directa";https://neuroir.org/docs/support/
+Neuromorphic Programming;Spyx;"Afinidad técnica; no implica descendencia directa";https://neuroir.org/docs/support/
+Neuromorphic Programming;SpikingJelly;"Afinidad técnica; no implica descendencia directa";
+Neuromorphic Programming;GeNN;"Afinidad técnica; no implica descendencia directa";
+Neuromorphic Programming;PyGeNN;"Afinidad técnica; no implica descendencia directa";
+Neuromorphic Programming;Arbor;"Afinidad técnica; no implica descendencia directa";https://pynn.readthedocs.io/en/latest/introduction.html
+Neuromorphic Programming;NeuroFlow;"Afinidad técnica; no implica descendencia directa";https://pmc.ncbi.nlm.nih.gov/articles/PMC4712299/
+Neuromorphic Programming;NCS;"Afinidad técnica; no implica descendencia directa";
+Neuromorphic Programming;GENESIS;"Afinidad técnica; no implica descendencia directa";
+Neuromorphic Programming;GENESIS SLI;"Afinidad técnica; no implica descendencia directa";
+Neuromorphic Programming;MOOSE;"Afinidad técnica; no implica descendencia directa";
+Neuromorphic Programming;NetPyNE;"Afinidad técnica; no implica descendencia directa";
+Neuromorphic Programming;SONATA;"Afinidad técnica; no implica descendencia directa";
+Neuromorphic Programming;Connection Set Algebra;"Afinidad técnica; no implica descendencia directa";https://pynn.readthedocs.io/en/latest/introduction.html

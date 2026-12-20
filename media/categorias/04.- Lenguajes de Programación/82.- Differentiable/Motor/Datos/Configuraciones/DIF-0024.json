@@ -1,0 +1,12 @@
+{
+  "id": "DIF-0024",
+  "categoria_id": "82",
+  "motor": "DIF-03",
+  "entorno": "DIF-03",
+  "renderizador": "DIF-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Compilador AD",
+  "parametros": {},
+  "soporte": "Transformador AD",
+  "dependencias_candidatas": []
+}

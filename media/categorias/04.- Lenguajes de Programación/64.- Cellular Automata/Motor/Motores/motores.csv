@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+CA-01;Rejilla 1D, reglas locales, límites, avance síncrono;Propuesto
+CA-02;"Rejilla 2D y vecindarios; agentes y autómatas multestado";Propuesto
+CA-03;"Parser de DSL, reglas y grafo; compilación a representación común";Propuesto
+CA-04;Motores optimizados, almacenamiento de patrones y aceleración;Propuesto

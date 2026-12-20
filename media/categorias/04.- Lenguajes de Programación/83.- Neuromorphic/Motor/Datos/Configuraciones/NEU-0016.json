@@ -1,0 +1,12 @@
+{
+  "id": "NEU-0016",
+  "categoria_id": "83",
+  "motor": "NEU-02",
+  "entorno": "NEU-02",
+  "renderizador": "NEU-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Versión",
+  "parametros": {},
+  "soporte": "Intérprete de modelos",
+  "dependencias_candidatas": []
+}

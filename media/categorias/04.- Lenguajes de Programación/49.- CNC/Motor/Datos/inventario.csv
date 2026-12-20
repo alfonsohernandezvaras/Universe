@@ -1,0 +1,72 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+CNC-001;;G-code;G-code;Lenguaje base;CNC-G;MASTER;Documentado;"Estimado!2805; milenio 1.85!26; https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3";"Familia de control numérico; no asumir que todos los dialectos comparten semántica. Fecha de origen por verificar. | Año(s) master: 1950, 1990 | Fecha sin validar"
+CNC-002;;APT;G-code;Lenguaje relacionado;CNC-APT;MASTER;Documentado;"Estimado!1939; Estimado!1940; https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf";"Automatically Programmed Tools; desarrollado MIT 1955–60; genera trayectorias, no dialecto G-code. | Año(s) master: 1990 | Fecha sin validar"
+CNC-003;1967;EXAPT;G-code;Lenguaje relacionado;CNC-APT;MASTER;Documentado;"Estimado!196; Estimado!2651; milenio 1.87!194; https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf";"Familia derivada de APT; año según master, verificar fecha exacta. | Año(s) master: 1967, 1990"
+CNC-004;;EXAPT 1;G-code;Dialecto;CNC-APT;Nuevo candidato;Documentado;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf;Módulo para taladrado dentro de EXAPT
+CNC-005;;EXAPT 2;G-code;Dialecto;CNC-APT;Nuevo candidato;Documentado;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf;Módulo para torneado dentro de EXAPT
+CNC-006;;EXAPT 3;G-code;Dialecto;CNC-APT;Nuevo candidato;Documentado;https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf;Módulo para fresado dentro de EXAPT
+CNC-007;;COMPACT II;G-code;Lenguaje relacionado;CNC-APT;MASTER;Documentado;"Estimado!2342; Estimado!2343; https://wrap.warwick.ac.uk/id/eprint/106483/1/WRAP_Theses_Summerfield_1984.pdf";"Sistema/lenguaje propietario MDSI; no asumir descendencia de APT. | Año(s) master: 1990 | Fecha sin validar"
+CNC-008;;RS-274;G-code;Perfil normativo;CNC-G;Nuevo candidato;Documentado;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3;"Familia de estándares NC; revisar ediciones"
+CNC-009;1994;RS274/NGC;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-1;"Primera versión NIST de intérprete publicada en 1994; no fecha del estándar."
+CNC-010;1994;NIST RS274/NGC Interpreter V1;G-code;Implementación;CNC-G;Nuevo candidato;Documentado;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-1;Versión publicada del intérprete
+CNC-011;1995;NIST RS274/NGC Interpreter V2;G-code;Implementación;CNC-G;Nuevo candidato;Documentado;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-2;Versión publicada del intérprete
+CNC-012;2000;NIST RS274/NGC Interpreter V3;G-code;Implementación;CNC-G;Nuevo candidato;Documentado;https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3;Emite funciones canónicas de mecanizado
+CNC-013;;LinuxCNC G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://linuxcnc.org/docs/html/gcode/rs274ngc.html;Extensiones y diferencias explícitas respecto de RS274/NGC
+CNC-014;;LinuxCNC O-code;G-code;Extensión;CNC-MACRO;Nuevo candidato;Documentado;https://www.linuxcnc.org/docs/master/html/es/gcode/o-code.html;"Subprogramas y control de flujo; no lenguaje separado"
+CNC-015;;FANUC G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://www.fanucamerica.com/training/courses/custom-macro-programming-trcnc40-391;"Familia de controladores; perfiles de códigos por modelo"
+CNC-016;;FANUC Custom Macro B;G-code;Extensión;CNC-MACRO;Nuevo candidato;Documentado;https://www.fanucamerica.com/training/courses/custom-macro-programming-trcnc40-391;"Macros y variables; validar versiones A/B con manual"
+CNC-017;;Haas G-code macros;G-code;Extensión;CNC-MACRO;Nuevo candidato;Documentado;https://www.haascnc.com/productivity/control/macro.html;"Subprogramas y lógica propia; no asumir equivalencia FANUC"
+CNC-018;;Haas G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://g54.app/es/reference/;"Perfil de control; fuente comparativa"
+CNC-019;;HEIDENHAIN Klartext;G-code;Lenguaje relacionado;CNC-CONV;Nuevo candidato;Documentado;https://www.heidenhain.com/es-es/producto/controles-numericos-y-visualizadores-de-cotas/controles-numericos-cnc/tnc-320;"Lenguaje conversacional; no es sintaxis G-code"
+CNC-020;;HEIDENHAIN DIN/ISO;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://www.heidenhain.com/es-es/producto/controles-numericos-y-visualizadores-de-cotas/controles-numericos-cnc/tnc-320;Modo DIN/ISO de controles TNC
+CNC-021;;HEIDENHAIN Q parameter programming;G-code;Extensión;CNC-MACRO;Nuevo candidato;Documentado;https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming;"Parametrización Klartext/DIN/ISO; verificar manual"
+CNC-022;;SINUMERIK ISO dialect M;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://cache.industry.siemens.com/dl/files/964/57184964/att_8381/v1/siemense_cnc_shopmill_15sp4hf2.pdf;Perfil ISO fresado
+CNC-023;;SINUMERIK ISO dialect T;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://cache.industry.siemens.com/dl/files/964/57184964/att_8381/v1/siemense_cnc_shopmill_15sp4hf2.pdf;Perfil ISO torneado
+CNC-024;;SINUMERIK NC high-level language;G-code;Dialecto;CNC-MACRO;Nuevo candidato;Documentado;https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming;"Variables tipadas y flujo; verificar manual por controlador"
+CNC-025;;SINUMERIK ShopMill;G-code;Perfil conversacional;CNC-CONV;Nuevo candidato;Documentado;https://cache.industry.siemens.com/dl/files/964/57184964/att_8381/v1/siemense_cnc_shopmill_15sp4hf2.pdf;Editor/entorno y ciclos, no lenguaje independiente demostrado
+CNC-026;;MAZATROL;G-code;Lenguaje relacionado;CNC-CONV;Nuevo candidato;Documentado;https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming;"Programación conversacional; confirmar documentación primaria"
+CNC-027;;Mazak EIA/ISO;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://industrialmonitordirect.com/blogs/knowledgebase/why-modern-cnc-controls-must-evolve-beyond-g-code-programming;"Perfil G-code en controles Mazak; validar marca y versión"
+CNC-028;;GRBL G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://g54.app/es/reference/;Subconjunto de códigos por versión
+CNC-029;;Mach3 G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://g54.app/es/reference/;Perfil comparativo
+CNC-030;;Mach4 G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://g54.app/es/reference/;Perfil comparativo
+CNC-031;;Centroid CNC12 G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://g54.app/es/reference/;Perfil comparativo
+CNC-032;;Centroid CNC12 macro language;G-code;Extensión;CNC-MACRO;Nuevo candidato;Documentado;https://g54.app/es/reference/;Referencia de guía de macros en fuente comparativa
+CNC-033;;Smoothieware CNC G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Documentado;https://smoothieware.org/software.html;"Modo CNC documentado; diferenciar de impresión 3D"
+CNC-034;;RepRap G-code;G-code;Dialecto;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Familia de comandos para fabricación aditiva; extensiones por firmware"
+CNC-035;;Marlin G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-036;;RepRapFirmware G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-037;;Klipper G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-038;;Prusa Buddy G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-039;;Repetier G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-040;;Smoothieware G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-041;;MK4duo G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-042;;Sprinter G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-043;;BFB G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-044;;FiveD G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-045;;Machinekit G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-046;;Redeem G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-047;;Teacup G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-048;;MakerBot G-code;G-code;Perfil de implementación;CNC-ADD;Nuevo candidato;Documentado;https://reprap.org/wiki/GCodes;"Perfil de firmware; tabla comparativa no garantiza implementación de todos los códigos"
+CNC-049;;ADAPT;G-code;Lenguaje relacionado;CNC-APT;Nuevo candidato;Pendiente;Verificación individual pendiente;"Candidato histórico; verificar historia de APT"
+CNC-050;;AUTOSPOT;G-code;Lenguaje relacionado;CNC-APT;Nuevo candidato;Pendiente;Verificación individual pendiente;"Candidato histórico; documentación individual pendiente"
+CNC-051;;UNIAPT;G-code;Lenguaje relacionado;CNC-APT;Nuevo candidato;Pendiente;Verificación individual pendiente;"Candidato histórico; verificar relación"
+CNC-052;;NCL (Numerical Control Language);G-code;Lenguaje relacionado;CNC-APT;Nuevo candidato;Pendiente;Verificación individual pendiente;"Candidato CNC; el NCL del master es homónimo no resuelto"
+CNC-053;;FAPT;G-code;Lenguaje relacionado;CNC-CONV;Nuevo candidato;Pendiente;Verificación individual pendiente;"Candidato FANUC; comprobar productos y variantes"
+CNC-054;;FANUC Custom Macro A;G-code;Extensión;CNC-MACRO;Nuevo candidato;Pendiente;Verificación individual pendiente;"Candidato histórico; manual pendiente"
+CNC-055;;SINUMERIK ShopTurn;G-code;Perfil conversacional;CNC-CONV;Nuevo candidato;Pendiente;Verificación individual pendiente;"Candidato entorno; verificar manual"
+CNC-056;;Okuma OSP G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar modelo OSP
+CNC-057;;Okuma User Task;G-code;Extensión;CNC-MACRO;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar versiones y semántica
+CNC-058;;Fagor CNC G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar CNC 8055/8065/8070
+CNC-059;;Fagor CNC conversational;G-code;Perfil conversacional;CNC-CONV;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar modelo
+CNC-060;;Mitsubishi MELDAS G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar generación
+CNC-061;;Brother CNC G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar controlador
+CNC-062;;Hurco WinMax conversational;G-code;Perfil conversacional;CNC-CONV;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar formato
+CNC-063;;Hurco WinMax NC;G-code;Dialecto;CNC-G;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar formato
+CNC-064;;PathPilot G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar extensiones LinuxCNC
+CNC-065;;Syntec G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar controlador
+CNC-066;;EdingCNC G-code;G-code;Dialecto;CNC-G;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar manual
+CNC-067;;STEP-NC (ISO 14649);G-code;Formato declarativo;CNC-FEATURE;Nuevo candidato;Pendiente;Verificación individual pendiente;"Modelo de operaciones; no G-code. Verificar norma."
+CNC-068;;STEP-NC AP238;G-code;Formato de intercambio;CNC-FEATURE;Nuevo candidato;Pendiente;Verificación individual pendiente;"Modelo STEP; verificar norma y esquemas"
+CNC-069;;CLDATA;G-code;Formato de intercambio;CNC-APT;Nuevo candidato;Pendiente;Verificación individual pendiente;"Datos de trayectoria intermedios; verificar estándar"
+CNC-070;;G-code ISO 6983;G-code;Perfil normativo;CNC-G;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar parte y edición
+CNC-071;;EIA RS-274-D;G-code;Perfil normativo;CNC-G;Nuevo candidato;Pendiente;Verificación individual pendiente;Verificar publicación original

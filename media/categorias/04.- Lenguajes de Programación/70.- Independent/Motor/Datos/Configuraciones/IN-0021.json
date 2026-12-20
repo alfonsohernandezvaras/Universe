@@ -1,0 +1,12 @@
+{
+  "id": "IN-0021",
+  "categoria_id": "70",
+  "motor": "IN-06",
+  "entorno": "IN-06",
+  "renderizador": "IN-06",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "DSL de telecomunicaciones",
+  "parametros": {},
+  "soporte": "Por perfil / motor específico",
+  "dependencias_candidatas": []
+}

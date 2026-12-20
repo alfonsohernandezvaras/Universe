@@ -1,0 +1,4 @@
+﻿Motor;Editor propuesto;Salida;Estado
+PLC-SFC;Editor de pasos, transiciones, acciones y monitor de estados;Proyecto / simulación;Propuesto
+PLC-GRAFCET;Editor de modelo y verificador de transiciones;Modelo / traza;Propuesto
+PLC-SFC-IO;Importador de archivos con reporte de cobertura;IR normalizado;Propuesto

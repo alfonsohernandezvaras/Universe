@@ -1,0 +1,38 @@
+﻿Origen;Destino;Relación;Fuente
+S;S versión 1;Evolución de versión;https://cloud.r-project.org/doc/FAQ/R-FAQ.html
+S;S versión 2;Evolución de versión;https://cloud.r-project.org/doc/FAQ/R-FAQ.html
+S;S versión 3;Evolución de versión;https://cloud.r-project.org/doc/FAQ/R-FAQ.html
+S;S versión 4;Evolución de versión;https://cloud.r-project.org/doc/FAQ/R-FAQ.html
+S;S-PLUS;Adaptador / compilador;https://cloud.r-project.org/doc/FAQ/R-FAQ.html
+S;S-PLUS 3.x;Perfil histórico de compatibilidad;https://cloud.r-project.org/doc/FAQ/R-FAQ.html
+S;S-PLUS 4.x;Perfil histórico de compatibilidad;https://cloud.r-project.org/doc/FAQ/R-FAQ.html
+S;S-PLUS 5.x;Perfil histórico de compatibilidad;https://cloud.r-project.org/doc/FAQ/R-FAQ.html
+S;R;Extensión / variante;https://www.r-project.org/about.html
+S;R 1.0;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 2.0;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 3.0;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 3.1;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 3.2;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 3.3;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 3.4;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 3.5;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 3.6;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 4.0;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 4.1;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 4.2;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 4.3;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 4.4;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 4.5;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;R 4.6;Evolución de versión;https://cran.r-project.org/bin/windows/base/old/
+S;pqR;Adaptador / compilador;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf
+S;Renjin;Adaptador / compilador;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf
+S;FastR;Adaptador / compilador;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf
+S;CXXR;Adaptador / compilador;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf
+S;Riposte;Adaptador / compilador;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf
+S;ORBIT;Adaptador / compilador;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf
+S;TERR;Adaptador / compilador;https://groupe-calcul.cnrs.fr/attachments/spip/IMG/pdf/r-history-ecology.pdf
+S;rho;Adaptador / compilador;https://rstudio-pubs-static.s3.amazonaws.com/893836_facc6d21f0e743a7b2395d49dc6e76c8.html
+S;Microsoft R Open;Distribución del lenguaje;https://rstudio-pubs-static.s3.amazonaws.com/893836_facc6d21f0e743a7b2395d49dc6e76c8.html
+S;WebR;Adaptador / compilador;https://docs.r-wasm.org/
+S;R Formula Language;Lenguaje de dominio;Pendiente
+S;Rscript;Herramienta asociada;Pendiente

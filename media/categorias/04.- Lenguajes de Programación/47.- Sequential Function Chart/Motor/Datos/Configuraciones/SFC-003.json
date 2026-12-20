@@ -1,0 +1,12 @@
+{
+  "id": "SFC-003",
+  "categoria_id": "47",
+  "motor": "PLC-SFC-GRAPH",
+  "entorno": "PLC-SFC-GRAPH",
+  "renderizador": "PLC-SFC-GRAPH",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Sequential Function Chart (SFC)",
+  "parametros": {},
+  "soporte": "Dialecto",
+  "dependencias_candidatas": []
+}

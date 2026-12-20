@@ -1,0 +1,114 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+FNG-0001;001;Befunge-93;FUNGE-2D;FUNGE-2D;FUNGE-2D;001.- Befunge-93;Befunge-93.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0001.json;Befunge Based;pendiente_validacion
+FNG-0002;002;Befunge-96;FUNGE-2D;FUNGE-2D;FUNGE-2D;002.- Befunge-96;Befunge-96.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0002.json;Befunge Based;pendiente_validacion
+FNG-0003;003;Funge-97;FUNGE-ND;FUNGE-ND;FUNGE-ND;003.- Funge-97;Funge-97.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0003.json;Befunge Based;pendiente_validacion
+FNG-0004;004;Funge-98;FUNGE-ND;FUNGE-ND;FUNGE-ND;004.- Funge-98;Funge-98.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0004.json;Befunge Based;pendiente_validacion
+FNG-0005;005;Unefunge-98;FUNGE-ND;FUNGE-ND;FUNGE-ND;005.- Unefunge-98;Unefunge-98.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0005.json;Befunge Based;pendiente_validacion
+FNG-0006;006;Befunge-98;FUNGE-ND;FUNGE-ND;FUNGE-ND;006.- Befunge-98;Befunge-98.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0006.json;Befunge Based;pendiente_validacion
+FNG-0007;007;Trefunge-98;FUNGE-ND;FUNGE-ND;FUNGE-ND;007.- Trefunge-98;Trefunge-98.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0007.json;Befunge Based;pendiente_validacion
+FNG-0008;008;Nefunge;FUNGE-ND;FUNGE-ND;FUNGE-ND;008.- Nefunge;Nefunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0008.json;Befunge Based;pendiente_validacion
+FNG-0009;009;Nopfunge;FUNGE-2D;FUNGE-2D;FUNGE-2D;009.- Nopfunge;Nopfunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0009.json;Befunge Based;pendiente_validacion
+FNG-0010;010;Fish (><>);FUNGE-2D;FUNGE-2D;FUNGE-2D;010.- Fish (---);Fish (---).png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0010.json;Befunge Based;pendiente_validacion
+FNG-0011;011;Befreak;FUNGE-2D;FUNGE-2D;FUNGE-2D;011.- Befreak;Befreak.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0011.json;Befunge Based;pendiente_validacion
+FNG-0012;012;Bifunge;FUNGE-2D;FUNGE-2D;FUNGE-2D;012.- Bifunge;Bifunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0012.json;Befunge Based;pendiente_validacion
+FNG-0013;013;OW-1;FUNGE-2D;FUNGE-2D;FUNGE-2D;013.- OW-1;OW-1.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0013.json;Befunge Based;pendiente_validacion
+FNG-0014;014;Leocode;FUNGE-2D;FUNGE-2D;FUNGE-2D;014.- Leocode;Leocode.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0014.json;Befunge Based;pendiente_validacion
+FNG-0015;015;Enema;FUNGE-ND;FUNGE-ND;FUNGE-ND;015.- Enema;Enema.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0015.json;Befunge Based;pendiente_validacion
+FNG-0016;016;befunge-with-graphics;FUNGE-2D;FUNGE-2D;FUNGE-2D;016.- befunge-with-graphics;befunge-with-graphics.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0016.json;Befunge Based;pendiente_validacion
+FNG-0017;017;Wierd;FUNGE-2D;FUNGE-2D;FUNGE-2D;017.- Wierd;Wierd.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0017.json;Befunge Based;pendiente_validacion
+FNG-0018;018;PATH;FUNGE-2D;FUNGE-2D;FUNGE-2D;018.- PATH;PATH.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0018.json;Befunge Based;pendiente_validacion
+FNG-0019;019;Flobnar;FUNGE-2D;FUNGE-2D;FUNGE-2D;019.- Flobnar;Flobnar.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0019.json;Befunge Based;pendiente_validacion
+FNG-0020;020;Ndim;FUNGE-2D;FUNGE-2D;FUNGE-2D;020.- Ndim;Ndim.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0020.json;Befunge Based;pendiente_validacion
+FNG-0021;021;Biota;FUNGE-2D;FUNGE-2D;FUNGE-2D;021.- Biota;Biota.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0021.json;Befunge Based;pendiente_validacion
+FNG-0022;022;Orthagonal;FUNGE-2D;FUNGE-2D;FUNGE-2D;022.- Orthagonal;Orthagonal.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0022.json;Befunge Based;pendiente_validacion
+FNG-0023;023;FBBI;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;023.- FBBI;FBBI.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0023.json;Befunge Based;pendiente_validacion
+FNG-0024;024;CCBI;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;024.- CCBI;CCBI.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0024.json;Befunge Based;pendiente_validacion
+FNG-0025;025;cfunge;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;025.- cfunge;cfunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0025.json;Befunge Based;pendiente_validacion
+FNG-0026;026;efunge;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;026.- efunge;efunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0026.json;Befunge Based;pendiente_validacion
+FNG-0027;027;Rc/Funge-98;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;027.- Rc-Funge-98;Rc-Funge-98.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0027.json;Befunge Based;pendiente_validacion
+FNG-0028;028;PyFunge;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;028.- PyFunge;PyFunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0028.json;Befunge Based;pendiente_validacion
+FNG-0029;029;Fungi;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;029.- Fungi;Fungi.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0029.json;Befunge Based;pendiente_validacion
+FNG-0030;030;BefungeSharp;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;030.- BefungeSharp;BefungeSharp.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0030.json;Befunge Based;pendiente_validacion
+FNG-0031;031;Fungus;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;031.- Fungus;Fungus.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0031.json;Befunge Based;pendiente_validacion
+FNG-0032;032;BeQunge;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;032.- BeQunge;BeQunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0032.json;Befunge Based;pendiente_validacion
+FNG-0033;033;Befunge83p;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;033.- Befunge83p;Befunge83p.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0033.json;Befunge Based;pendiente_validacion
+FNG-0034;034;Hardfunge;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;034.- Hardfunge;Hardfunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0034.json;Befunge Based;pendiente_validacion
+FNG-0035;035;MTFI;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;035.- MTFI;MTFI.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0035.json;Befunge Based;pendiente_validacion
+FNG-0036;036;Closidrium;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;036.- Closidrium;Closidrium.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0036.json;Befunge Based;pendiente_validacion
+FNG-0037;037;Multilang;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;037.- Multilang;Multilang.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0037.json;Befunge Based;pendiente_validacion
+FNG-0038;038;Mycology;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;038.- Mycology;Mycology.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0038.json;Befunge Based;pendiente_validacion
+FNG-0039;039;Sponge;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;039.- Sponge;Sponge.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0039.json;Befunge Based;pendiente_validacion
+FNG-0040;040;BefunGen;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;040.- BefunGen;BefunGen.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0040.json;Befunge Based;pendiente_validacion
+FNG-0041;041;Fungewars;FUNGE-TOOLS;FUNGE-TOOLS;FUNGE-TOOLS;041.- Fungewars;Fungewars.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0041.json;Befunge Based;pendiente_validacion
+FNG-0042;042;Funge-98 3DSP;FUNGE-FP;FUNGE-FP;FUNGE-FP;042.- Funge-98 3DSP;Funge-98 3DSP.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0042.json;Befunge Based;pendiente_validacion
+FNG-0043;043;Funge-98 ARRY;FUNGE-FP;FUNGE-FP;FUNGE-FP;043.- Funge-98 ARRY;Funge-98 ARRY.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0043.json;Befunge Based;pendiente_validacion
+FNG-0044;044;Funge-98 BASE;FUNGE-FP;FUNGE-FP;FUNGE-FP;044.- Funge-98 BASE;Funge-98 BASE.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0044.json;Befunge Based;pendiente_validacion
+FNG-0045;045;Funge-98 BOOL;FUNGE-FP;FUNGE-FP;FUNGE-FP;045.- Funge-98 BOOL;Funge-98 BOOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0045.json;Befunge Based;pendiente_validacion
+FNG-0046;046;Funge-98 CFFI;FUNGE-FP;FUNGE-FP;FUNGE-FP;046.- Funge-98 CFFI;Funge-98 CFFI.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0046.json;Befunge Based;pendiente_validacion
+FNG-0047;047;Funge-98 CPLI;FUNGE-FP;FUNGE-FP;FUNGE-FP;047.- Funge-98 CPLI;Funge-98 CPLI.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0047.json;Befunge Based;pendiente_validacion
+FNG-0048;048;Funge-98 DATE;FUNGE-FP;FUNGE-FP;FUNGE-FP;048.- Funge-98 DATE;Funge-98 DATE.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0048.json;Befunge Based;pendiente_validacion
+FNG-0049;049;Funge-98 DIRF;FUNGE-FP;FUNGE-FP;FUNGE-FP;049.- Funge-98 DIRF;Funge-98 DIRF.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0049.json;Befunge Based;pendiente_validacion
+FNG-0050;050;Funge-98 EMEM;FUNGE-FP;FUNGE-FP;FUNGE-FP;050.- Funge-98 EMEM;Funge-98 EMEM.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0050.json;Befunge Based;pendiente_validacion
+FNG-0051;051;Funge-98 EVAR;FUNGE-FP;FUNGE-FP;FUNGE-FP;051.- Funge-98 EVAR;Funge-98 EVAR.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0051.json;Befunge Based;pendiente_validacion
+FNG-0052;052;Funge-98 EXEC;FUNGE-FP;FUNGE-FP;FUNGE-FP;052.- Funge-98 EXEC;Funge-98 EXEC.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0052.json;Befunge Based;pendiente_validacion
+FNG-0053;053;Funge-98 FILE;FUNGE-FP;FUNGE-FP;FUNGE-FP;053.- Funge-98 FILE;Funge-98 FILE.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0053.json;Befunge Based;pendiente_validacion
+FNG-0054;054;Funge-98 FING;FUNGE-FP;FUNGE-FP;FUNGE-FP;054.- Funge-98 FING;Funge-98 FING.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0054.json;Befunge Based;pendiente_validacion
+FNG-0055;055;Funge-98 FIXP;FUNGE-FP;FUNGE-FP;FUNGE-FP;055.- Funge-98 FIXP;Funge-98 FIXP.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0055.json;Befunge Based;pendiente_validacion
+FNG-0056;056;Funge-98 FNGR;FUNGE-FP;FUNGE-FP;FUNGE-FP;056.- Funge-98 FNGR;Funge-98 FNGR.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0056.json;Befunge Based;pendiente_validacion
+FNG-0057;057;Funge-98 FOBJ;FUNGE-FP;FUNGE-FP;FUNGE-FP;057.- Funge-98 FOBJ;Funge-98 FOBJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0057.json;Befunge Based;pendiente_validacion
+FNG-0058;058;Funge-98 FORK;FUNGE-FP;FUNGE-FP;FUNGE-FP;058.- Funge-98 FORK;Funge-98 FORK.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0058.json;Befunge Based;pendiente_validacion
+FNG-0059;059;Funge-98 FPDP;FUNGE-FP;FUNGE-FP;FUNGE-FP;059.- Funge-98 FPDP;Funge-98 FPDP.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0059.json;Befunge Based;pendiente_validacion
+FNG-0060;060;Funge-98 FPRT;FUNGE-FP;FUNGE-FP;FUNGE-FP;060.- Funge-98 FPRT;Funge-98 FPRT.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0060.json;Befunge Based;pendiente_validacion
+FNG-0061;061;Funge-98 FPSP;FUNGE-FP;FUNGE-FP;FUNGE-FP;061.- Funge-98 FPSP;Funge-98 FPSP.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0061.json;Befunge Based;pendiente_validacion
+FNG-0062;062;Funge-98 FRTH;FUNGE-FP;FUNGE-FP;FUNGE-FP;062.- Funge-98 FRTH;Funge-98 FRTH.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0062.json;Befunge Based;pendiente_validacion
+FNG-0063;063;Funge-98 HRTI;FUNGE-FP;FUNGE-FP;FUNGE-FP;063.- Funge-98 HRTI;Funge-98 HRTI.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0063.json;Befunge Based;pendiente_validacion
+FNG-0064;064;Funge-98 ICAL;FUNGE-FP;FUNGE-FP;FUNGE-FP;064.- Funge-98 ICAL;Funge-98 ICAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0064.json;Befunge Based;pendiente_validacion
+FNG-0065;065;Funge-98 IFFI;FUNGE-FP;FUNGE-FP;FUNGE-FP;065.- Funge-98 IFFI;Funge-98 IFFI.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0065.json;Befunge Based;pendiente_validacion
+FNG-0066;066;Funge-98 IIPC;FUNGE-FP;FUNGE-FP;FUNGE-FP;066.- Funge-98 IIPC;Funge-98 IIPC.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0066.json;Befunge Based;pendiente_validacion
+FNG-0067;067;Funge-98 IMAP;FUNGE-FP;FUNGE-FP;FUNGE-FP;067.- Funge-98 IMAP;Funge-98 IMAP.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0067.json;Befunge Based;pendiente_validacion
+FNG-0068;068;Funge-98 IMTH;FUNGE-FP;FUNGE-FP;FUNGE-FP;068.- Funge-98 IMTH;Funge-98 IMTH.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0068.json;Befunge Based;pendiente_validacion
+FNG-0069;069;Funge-98 INDV;FUNGE-FP;FUNGE-FP;FUNGE-FP;069.- Funge-98 INDV;Funge-98 INDV.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0069.json;Befunge Based;pendiente_validacion
+FNG-0070;070;Funge-98 IPMD;FUNGE-FP;FUNGE-FP;FUNGE-FP;070.- Funge-98 IPMD;Funge-98 IPMD.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0070.json;Befunge Based;pendiente_validacion
+FNG-0071;071;Funge-98 JSTR;FUNGE-FP;FUNGE-FP;FUNGE-FP;071.- Funge-98 JSTR;Funge-98 JSTR.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0071.json;Befunge Based;pendiente_validacion
+FNG-0072;072;Funge-98 LONG;FUNGE-FP;FUNGE-FP;FUNGE-FP;072.- Funge-98 LONG;Funge-98 LONG.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0072.json;Befunge Based;pendiente_validacion
+FNG-0073;073;Funge-98 MACR;FUNGE-FP;FUNGE-FP;FUNGE-FP;073.- Funge-98 MACR;Funge-98 MACR.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0073.json;Befunge Based;pendiente_validacion
+FNG-0074;074;Funge-98 MODE;FUNGE-FP;FUNGE-FP;FUNGE-FP;074.- Funge-98 MODE;Funge-98 MODE.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0074.json;Befunge Based;pendiente_validacion
+FNG-0075;075;Funge-98 MODU;FUNGE-FP;FUNGE-FP;FUNGE-FP;075.- Funge-98 MODU;Funge-98 MODU.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0075.json;Befunge Based;pendiente_validacion
+FNG-0076;076;Funge-98 MSGQ;FUNGE-FP;FUNGE-FP;FUNGE-FP;076.- Funge-98 MSGQ;Funge-98 MSGQ.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0076.json;Befunge Based;pendiente_validacion
+FNG-0077;077;Funge-98 MVRS;FUNGE-FP;FUNGE-FP;FUNGE-FP;077.- Funge-98 MVRS;Funge-98 MVRS.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0077.json;Befunge Based;pendiente_validacion
+FNG-0078;078;Funge-98 NCRS;FUNGE-FP;FUNGE-FP;FUNGE-FP;078.- Funge-98 NCRS;Funge-98 NCRS.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0078.json;Befunge Based;pendiente_validacion
+FNG-0079;079;Funge-98 NULL;FUNGE-FP;FUNGE-FP;FUNGE-FP;079.- Funge-98 NULL;Funge-98 NULL.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0079.json;Befunge Based;pendiente_validacion
+FNG-0080;080;Funge-98 ORTH;FUNGE-FP;FUNGE-FP;FUNGE-FP;080.- Funge-98 ORTH;Funge-98 ORTH.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0080.json;Befunge Based;pendiente_validacion
+FNG-0081;081;Funge-98 PERL;FUNGE-FP;FUNGE-FP;FUNGE-FP;081.- Funge-98 PERL;Funge-98 PERL.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0081.json;Befunge Based;pendiente_validacion
+FNG-0082;082;Funge-98 RAND;FUNGE-FP;FUNGE-FP;FUNGE-FP;082.- Funge-98 RAND;Funge-98 RAND.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0082.json;Befunge Based;pendiente_validacion
+FNG-0083;083;Funge-98 REFC;FUNGE-FP;FUNGE-FP;FUNGE-FP;083.- Funge-98 REFC;Funge-98 REFC.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0083.json;Befunge Based;pendiente_validacion
+FNG-0084;084;Funge-98 REXP;FUNGE-FP;FUNGE-FP;FUNGE-FP;084.- Funge-98 REXP;Funge-98 REXP.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0084.json;Befunge Based;pendiente_validacion
+FNG-0085;085;Funge-98 ROMA;FUNGE-FP;FUNGE-FP;FUNGE-FP;085.- Funge-98 ROMA;Funge-98 ROMA.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0085.json;Befunge Based;pendiente_validacion
+FNG-0086;086;Funge-98 SCKE;FUNGE-FP;FUNGE-FP;FUNGE-FP;086.- Funge-98 SCKE;Funge-98 SCKE.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0086.json;Befunge Based;pendiente_validacion
+FNG-0087;087;Funge-98 SETS;FUNGE-FP;FUNGE-FP;FUNGE-FP;087.- Funge-98 SETS;Funge-98 SETS.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0087.json;Befunge Based;pendiente_validacion
+FNG-0088;088;Funge-98 SGNE;FUNGE-FP;FUNGE-FP;FUNGE-FP;088.- Funge-98 SGNE;Funge-98 SGNE.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0088.json;Befunge Based;pendiente_validacion
+FNG-0089;089;Funge-98 SGNL;FUNGE-FP;FUNGE-FP;FUNGE-FP;089.- Funge-98 SGNL;Funge-98 SGNL.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0089.json;Befunge Based;pendiente_validacion
+FNG-0090;090;Funge-98 SMEM;FUNGE-FP;FUNGE-FP;FUNGE-FP;090.- Funge-98 SMEM;Funge-98 SMEM.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0090.json;Befunge Based;pendiente_validacion
+FNG-0091;091;Funge-98 SMPH;FUNGE-FP;FUNGE-FP;FUNGE-FP;091.- Funge-98 SMPH;Funge-98 SMPH.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0091.json;Befunge Based;pendiente_validacion
+FNG-0092;092;Funge-98 SOCK;FUNGE-FP;FUNGE-FP;FUNGE-FP;092.- Funge-98 SOCK;Funge-98 SOCK.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0092.json;Befunge Based;pendiente_validacion
+FNG-0093;093;Funge-98 SORT;FUNGE-FP;FUNGE-FP;FUNGE-FP;093.- Funge-98 SORT;Funge-98 SORT.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0093.json;Befunge Based;pendiente_validacion
+FNG-0094;094;Funge-98 STCK;FUNGE-FP;FUNGE-FP;FUNGE-FP;094.- Funge-98 STCK;Funge-98 STCK.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0094.json;Befunge Based;pendiente_validacion
+FNG-0095;095;Funge-98 STRN;FUNGE-FP;FUNGE-FP;FUNGE-FP;095.- Funge-98 STRN;Funge-98 STRN.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0095.json;Befunge Based;pendiente_validacion
+FNG-0096;096;Funge-98 SUBR;FUNGE-FP;FUNGE-FP;FUNGE-FP;096.- Funge-98 SUBR;Funge-98 SUBR.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0096.json;Befunge Based;pendiente_validacion
+FNG-0097;097;Funge-98 TERM;FUNGE-FP;FUNGE-FP;FUNGE-FP;097.- Funge-98 TERM;Funge-98 TERM.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0097.json;Befunge Based;pendiente_validacion
+FNG-0098;098;Funge-98 TIME;FUNGE-FP;FUNGE-FP;FUNGE-FP;098.- Funge-98 TIME;Funge-98 TIME.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0098.json;Befunge Based;pendiente_validacion
+FNG-0099;099;Funge-98 TOYS;FUNGE-FP;FUNGE-FP;FUNGE-FP;099.- Funge-98 TOYS;Funge-98 TOYS.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0099.json;Befunge Based;pendiente_validacion
+FNG-0100;100;Funge-98 TRDS;FUNGE-FP;FUNGE-FP;FUNGE-FP;100.- Funge-98 TRDS;Funge-98 TRDS.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0100.json;Befunge Based;pendiente_validacion
+FNG-0101;101;Funge-98 TRGR;FUNGE-FP;FUNGE-FP;FUNGE-FP;101.- Funge-98 TRGR;Funge-98 TRGR.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0101.json;Befunge Based;pendiente_validacion
+FNG-0102;102;Funge-98 TURT;FUNGE-FP;FUNGE-FP;FUNGE-FP;102.- Funge-98 TURT;Funge-98 TURT.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0102.json;Befunge Based;pendiente_validacion
+FNG-0103;103;Funge-98 UNIX;FUNGE-FP;FUNGE-FP;FUNGE-FP;103.- Funge-98 UNIX;Funge-98 UNIX.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0103.json;Befunge Based;pendiente_validacion
+FNG-0104;104;Funge-98 WIND;FUNGE-FP;FUNGE-FP;FUNGE-FP;104.- Funge-98 WIND;Funge-98 WIND.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0104.json;Befunge Based;pendiente_validacion
+FNG-0105;105;SNUSP;FUNGE-2D;FUNGE-2D;FUNGE-2D;105.- SNUSP;SNUSP.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0105.json;Befunge Based;pendiente_validacion
+FNG-0106;106;Befinde;FUNGE-ND;FUNGE-ND;FUNGE-ND;106.- Befinde;Befinde.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0106.json;Befunge Based;pendiente_validacion
+FNG-0107;107;Beforge;FUNGE-ND;FUNGE-ND;FUNGE-ND;107.- Beforge;Beforge.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0107.json;Befunge Based;pendiente_validacion
+FNG-0108;108;Hexagony;FUNGE-2D;FUNGE-2D;FUNGE-2D;108.- Hexagony;Hexagony.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0108.json;Befunge Based;pendiente_validacion
+FNG-0109;109;Hexafunge;FUNGE-2D;FUNGE-2D;FUNGE-2D;109.- Hexafunge;Hexafunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0109.json;Befunge Based;pendiente_validacion
+FNG-0110;110;Befalse;FUNGE-2D;FUNGE-2D;FUNGE-2D;110.- Befalse;Befalse.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0110.json;Befunge Based;pendiente_validacion
+FNG-0111;111;Core SNUSP;FUNGE-2D;FUNGE-2D;FUNGE-2D;111.- Core SNUSP;Core SNUSP.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0111.json;Befunge Based;pendiente_validacion
+FNG-0112;112;Modular SNUSP;FUNGE-2D;FUNGE-2D;FUNGE-2D;112.- Modular SNUSP;Modular SNUSP.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0112.json;Befunge Based;pendiente_validacion
+FNG-0113;113;Bloated SNUSP;FUNGE-2D;FUNGE-2D;FUNGE-2D;113.- Bloated SNUSP;Bloated SNUSP.png;creada_desde_inventario;Motor/Datos/Configuraciones/FNG-0113.json;Befunge Based;pendiente_validacion

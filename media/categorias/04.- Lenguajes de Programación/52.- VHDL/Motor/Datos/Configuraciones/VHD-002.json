@@ -1,0 +1,12 @@
+{
+  "id": "VHD-002",
+  "categoria_id": "52",
+  "motor": "HDL-AMS",
+  "entorno": "HDL-AMS",
+  "renderizador": "HDL-AMS",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "VHDL",
+  "parametros": {},
+  "soporte": "Extensión",
+  "dependencias_candidatas": []
+}

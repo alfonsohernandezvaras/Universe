@@ -1,0 +1,8 @@
+﻿ID;Motor;Alcance propuesto;Estado
+PLC-RUNTIME;PLC-RUNTIME;;Propuesto
+PLC-SFC;PLC-SFC;Editor de pasos, transiciones, acciones y monitor de estados / Proyecto / simulación;Propuesto
+PLC-GRAFCET;PLC-GRAFCET;Editor de modelo y verificador de transiciones / Modelo / traza;Propuesto
+PLC-SFC-GRAPH;PLC-SFC-GRAPH;;Propuesto
+PLC-SFC-DCS;PLC-SFC-DCS;;Propuesto
+PLC-SFC-MEL;PLC-SFC-MEL;;Propuesto
+PLC-SFC-IO;PLC-SFC-IO;Importador de archivos con reporte de cobertura / IR normalizado;Propuesto

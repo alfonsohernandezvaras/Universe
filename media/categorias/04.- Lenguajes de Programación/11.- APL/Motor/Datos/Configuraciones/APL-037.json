@@ -1,0 +1,12 @@
+{
+  "id": "APL-037",
+  "categoria_id": "11",
+  "motor": "APL-APL",
+  "entorno": "APL-APL",
+  "renderizador": "APL-APL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "APL",
+  "parametros": {},
+  "soporte": "Lenguaje inspirado",
+  "dependencias_candidatas": []
+}

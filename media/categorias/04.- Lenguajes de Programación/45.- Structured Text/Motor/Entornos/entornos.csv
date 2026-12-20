@@ -1,0 +1,5 @@
+﻿Motor;Editor propuesto;Salida;Estado
+PLC-ST;Editor fuente y declaración de variables, consola de eventos y watch;ST / PLCopen XML / simulación;Propuesto
+PLC-ST-SCL;Editor de SCL genérico y perfil Siemens;Fuente / IR / simulación;Propuesto
+PLC-ST-C;Perfil del compilador MatIEC;C / ejecución virtual;Propuesto
+PLC-ST-LLVM;Perfil RuSTy;IR / binario aislado;Propuesto

@@ -1,0 +1,37 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+LOG-001;001;Logo;LOG-VM;LOG-VM;LOG-VM;001.- Logo;Logo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-001.json;Logo;pendiente_validacion
+LOG-002;002;Atari LOGO;LOG-VM;LOG-VM;LOG-VM;002.- Atari LOGO;Atari LOGO.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-002.json;Logo;pendiente_validacion
+LOG-003;003;IBM Logo;LOG-VM;LOG-VM;LOG-VM;003.- IBM Logo;IBM Logo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-003.json;Logo;pendiente_validacion
+LOG-004;004;Acornsoft Logo;LOG-VM;LOG-VM;LOG-VM;004.- Acornsoft Logo;Acornsoft Logo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-004.json;Logo;pendiente_validacion
+LOG-005;005;3D Logo;LOG-VM;LOG-VM;LOG-VM;005.- 3D Logo;3D Logo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-005.json;Logo;pendiente_validacion
+LOG-006;006;NetLogo;LOG-VM;LOG-VM;LOG-VM;006.- NetLogo;NetLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-006.json;Logo;pendiente_validacion
+LOG-007;007;StarLogo;LOG-VM;LOG-VM;LOG-VM;007.- StarLogo;StarLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-007.json;Logo;pendiente_validacion
+LOG-008;008;UCBLogo;LOG-VM;LOG-VM;LOG-VM;008.- UCBLogo;UCBLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-008.json;Logo;pendiente_validacion
+LOG-009;009;Apple Logo;LOG-VM;LOG-VM;LOG-VM;009.- Apple Logo;Apple Logo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-009.json;Logo;pendiente_validacion
+LOG-010;010;Apple Logo II;LOG-VM;LOG-VM;LOG-VM;010.- Apple Logo II;Apple Logo II.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-010.json;Logo;pendiente_validacion
+LOG-011;011;Terrapin Logo;LOG-VM;LOG-VM;LOG-VM;011.- Terrapin Logo;Terrapin Logo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-011.json;Logo;pendiente_validacion
+LOG-012;012;TI Logo;LOG-VM;LOG-VM;LOG-VM;012.- TI Logo;TI Logo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-012.json;Logo;pendiente_validacion
+LOG-013;013;TI Logo II;LOG-VM;LOG-VM;LOG-VM;013.- TI Logo II;TI Logo II.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-013.json;Logo;pendiente_validacion
+LOG-014;014;Commodore Logo;LOG-VM;LOG-VM;LOG-VM;014.- Commodore Logo;Commodore Logo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-014.json;Logo;pendiente_validacion
+LOG-015;015;MSWLogo;LOG-VM;LOG-VM;LOG-VM;015.- MSWLogo;MSWLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-015.json;Logo;pendiente_validacion
+LOG-016;016;FMSLogo;LOG-VM;LOG-VM;LOG-VM;016.- FMSLogo;FMSLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-016.json;Logo;pendiente_validacion
+LOG-017;017;LCSI LogoWriter;LOG-VM;LOG-VM;LOG-VM;017.- LCSI LogoWriter;LCSI LogoWriter.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-017.json;Logo;pendiente_validacion
+LOG-018;018;MicroWorlds;LOG-VM;LOG-VM;LOG-VM;018.- MicroWorlds;MicroWorlds.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-018.json;Logo;pendiente_validacion
+LOG-019;019;MicroWorlds EX;LOG-VM;LOG-VM;LOG-VM;019.- MicroWorlds EX;MicroWorlds EX.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-019.json;Logo;pendiente_validacion
+LOG-020;020;MicroWorlds Pro;LOG-VM;LOG-VM;LOG-VM;020.- MicroWorlds Pro;MicroWorlds Pro.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-020.json;Logo;pendiente_validacion
+LOG-021;021;PC Logo;LOG-VM;LOG-VM;LOG-VM;021.- PC Logo;PC Logo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-021.json;Logo;pendiente_validacion
+LOG-022;022;WinLogo;LOG-VM;LOG-VM;LOG-VM;022.- WinLogo;WinLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-022.json;Logo;pendiente_validacion
+LOG-023;023;XLogo;LOG-VM;LOG-VM;LOG-VM;023.- XLogo;XLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-023.json;Logo;pendiente_validacion
+LOG-024;024;aUCBLogo;LOG-VM;LOG-VM;LOG-VM;024.- aUCBLogo;aUCBLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-024.json;Logo;pendiente_validacion
+LOG-025;025;KTurtle;LOG-VM;LOG-VM;LOG-VM;025.- KTurtle;KTurtle.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-025.json;Logo;pendiente_validacion
+LOG-026;026;Turtle Art;LOG-VM;LOG-VM;LOG-VM;026.- Turtle Art;Turtle Art.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-026.json;Logo;pendiente_validacion
+LOG-027;027;StarLogo TNG;LOG-VM;LOG-VM;LOG-VM;027.- StarLogo TNG;StarLogo TNG.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-027.json;Logo;pendiente_validacion
+LOG-028;028;StarLogo Nova;LOG-VM;LOG-VM;LOG-VM;028.- StarLogo Nova;StarLogo Nova.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-028.json;Logo;pendiente_validacion
+LOG-029;029;LibreLogo;LOG-VM;LOG-VM;LOG-VM;029.- LibreLogo;LibreLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-029.json;Logo;pendiente_validacion
+LOG-030;030;Logo for BBC Micro;LOG-VM;LOG-VM;LOG-VM;030.- Logo for BBC Micro;Logo for BBC Micro.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-030.json;Logo;pendiente_validacion
+LOG-031;031;Logo for ZX Spectrum;LOG-VM;LOG-VM;LOG-VM;031.- Logo for ZX Spectrum;Logo for ZX Spectrum.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-031.json;Logo;pendiente_validacion
+LOG-032;032;PicoLogo;LOG-VM;LOG-VM;LOG-VM;032.- PicoLogo;PicoLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-032.json;Logo;pendiente_validacion
+LOG-033;033;ACSLogo;LOG-VM;LOG-VM;LOG-VM;033.- ACSLogo;ACSLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-033.json;Logo;pendiente_validacion
+LOG-034;034;Elica;LOG-VM;LOG-VM;LOG-VM;034.- Elica;Elica.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-034.json;Logo;pendiente_validacion
+LOG-035;035;Imagine Logo;LOG-VM;LOG-VM;LOG-VM;035.- Imagine Logo;Imagine Logo.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-035.json;Logo;pendiente_validacion
+LOG-036;036;Logo for Amiga;LOG-VM;LOG-VM;LOG-VM;036.- Logo for Amiga;Logo for Amiga.png;creada_desde_inventario;Motor/Datos/Configuraciones/LOG-036.json;Logo;pendiente_validacion

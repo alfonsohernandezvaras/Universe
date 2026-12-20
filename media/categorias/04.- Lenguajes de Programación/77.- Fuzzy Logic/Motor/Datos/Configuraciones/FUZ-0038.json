@@ -1,0 +1,12 @@
+{
+  "id": "FUZ-0038",
+  "categoria_id": "77",
+  "motor": "FUZ-02",
+  "entorno": "FUZ-02",
+  "renderizador": "FUZ-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Máquina virtual",
+  "parametros": {},
+  "soporte": "Inferencia lógica gradual",
+  "dependencias_candidatas": []
+}

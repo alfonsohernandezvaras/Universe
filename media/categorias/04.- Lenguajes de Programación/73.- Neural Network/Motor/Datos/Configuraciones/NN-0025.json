@@ -1,0 +1,12 @@
+{
+  "id": "NN-0025",
+  "categoria_id": "73",
+  "motor": "NN-03",
+  "entorno": "NN-03",
+  "renderizador": "NN-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Formato / DSL",
+  "parametros": {},
+  "soporte": "Importador grafo / IR",
+  "dependencias_candidatas": []
+}

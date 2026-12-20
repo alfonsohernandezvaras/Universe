@@ -1,0 +1,12 @@
+{
+  "id": "MOD-092",
+  "categoria_id": "55",
+  "motor": "MOD-EQ",
+  "entorno": "MOD-EQ",
+  "renderizador": "MOD-EQ",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Modelica",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "GP-0020",
+  "categoria_id": "76",
+  "motor": "GP-04",
+  "entorno": "GP-04",
+  "renderizador": "GP-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Framework",
+  "parametros": {},
+  "soporte": "Regresión simbólica",
+  "dependencias_candidatas": []
+}

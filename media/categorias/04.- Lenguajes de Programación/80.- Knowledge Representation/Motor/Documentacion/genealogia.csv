@@ -1,0 +1,62 @@
+﻿Origen;Destino;Relación;Fuente
+Knowledge Representation;KL-ONE;"Afinidad técnica; no implica descendencia directa";https://cursosextensao.usp.br/pluginfile.php/969483/mod_resource/content/1/Knowledge%20Representation%20and%20The%20Semantic%20Web%20An%20Historical%20Overviewof%20Influences%20on%20Emerging%20Tool.pdf
+Knowledge Representation;NIKL;"Afinidad técnica; no implica descendencia directa";https://cursosextensao.usp.br/pluginfile.php/969483/mod_resource/content/1/Knowledge%20Representation%20and%20The%20Semantic%20Web%20An%20Historical%20Overviewof%20Influences%20on%20Emerging%20Tool.pdf
+Knowledge Representation;Loom;"Afinidad técnica; no implica descendencia directa";https://cursosextensao.usp.br/pluginfile.php/969483/mod_resource/content/1/Knowledge%20Representation%20and%20The%20Semantic%20Web%20An%20Historical%20Overviewof%20Influences%20on%20Emerging%20Tool.pdf
+Knowledge Representation;KRS(L);"Afinidad técnica; no implica descendencia directa";https://cursosextensao.usp.br/pluginfile.php/969483/mod_resource/content/1/Knowledge%20Representation%20and%20The%20Semantic%20Web%20An%20Historical%20Overviewof%20Influences%20on%20Emerging%20Tool.pdf
+Knowledge Representation;OIL;"Afinidad técnica; no implica descendencia directa";https://cursosextensao.usp.br/pluginfile.php/969483/mod_resource/content/1/Knowledge%20Representation%20and%20The%20Semantic%20Web%20An%20Historical%20Overviewof%20Influences%20on%20Emerging%20Tool.pdf
+Knowledge Representation;DAML;"Afinidad técnica; no implica descendencia directa";https://cursosextensao.usp.br/pluginfile.php/969483/mod_resource/content/1/Knowledge%20Representation%20and%20The%20Semantic%20Web%20An%20Historical%20Overviewof%20Influences%20on%20Emerging%20Tool.pdf
+DAML / OIL;DAML+OIL;Relación técnica documentada;https://cursosextensao.usp.br/pluginfile.php/969483/mod_resource/content/1/Knowledge%20Representation%20and%20The%20Semantic%20Web%20An%20Historical%20Overviewof%20Influences%20on%20Emerging%20Tool.pdf
+Knowledge Representation;SHOE;"Afinidad técnica; no implica descendencia directa";https://cursosextensao.usp.br/pluginfile.php/969483/mod_resource/content/1/Knowledge%20Representation%20and%20The%20Semantic%20Web%20An%20Historical%20Overviewof%20Influences%20on%20Emerging%20Tool.pdf
+Knowledge Representation;RDF;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/TR/rdf11-concepts/
+RDF;RDFS;Relación técnica documentada;https://www.w3.org/TR/rdf11-concepts/
+Knowledge Representation;OWL;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/OWL/
+OWL;OWL 2;Relación técnica documentada;https://www.w3.org/OWL/
+OWL;OWL Lite;Relación técnica documentada;https://www.w3.org/OWL/
+OWL;OWL DL;Relación técnica documentada;https://www.w3.org/OWL/
+OWL;OWL Full;Relación técnica documentada;https://www.w3.org/OWL/
+OWL 2;OWL 2 EL;Relación técnica documentada;https://www.w3.org/TR/owl2-overview/
+OWL 2;OWL 2 QL;Relación técnica documentada;https://www.w3.org/TR/owl2-overview/
+OWL 2;OWL 2 RL;Relación técnica documentada;https://www.w3.org/TR/owl2-overview/
+Knowledge Representation;KIF;"Afinidad técnica; no implica descendencia directa";https://link.springer.com/article/10.1007/s13218-020-00686-3
+Knowledge Representation;Common Logic;"Afinidad técnica; no implica descendencia directa";https://link.springer.com/article/10.1007/s13218-020-00686-3
+Common Logic;CLIF;Relación propuesta;
+Common Logic;CGIF;Relación propuesta;
+Knowledge Representation;CycL;"Afinidad técnica; no implica descendencia directa";https://paginas.fe.up.pt/~niadr/PUBLICATIONS/LIACC_publications_2011_12/pdf/TD7_PhD_PHA.pdf
+KIF;Ontolingua;Relación técnica documentada;https://paginas.fe.up.pt/~niadr/PUBLICATIONS/LIACC_publications_2011_12/pdf/TD7_PhD_PHA.pdf
+Knowledge Representation;OCML;"Afinidad técnica; no implica descendencia directa";https://paginas.fe.up.pt/~niadr/PUBLICATIONS/LIACC_publications_2011_12/pdf/TD7_PhD_PHA.pdf
+Knowledge Representation;F-logic;"Afinidad técnica; no implica descendencia directa";https://link.springer.com/article/10.1007/s13218-020-00686-3
+Knowledge Representation;OKBC;"Afinidad técnica; no implica descendencia directa";https://paginas.fe.up.pt/~niadr/PUBLICATIONS/LIACC_publications_2011_12/pdf/TD7_PhD_PHA.pdf
+Knowledge Representation;SWRL;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;RIF;"Afinidad técnica; no implica descendencia directa";
+RIF;RIF BLD;Relación propuesta;
+RIF;RIF PRD;Relación propuesta;
+RIF;RIF Core;Relación propuesta;
+Knowledge Representation;SPARQL;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/TR/rdf11-concepts/
+SPARQL;SPARQL 1.1;Relación técnica documentada;https://www.w3.org/TR/rdf11-concepts/
+RDF;Turtle;Relación técnica documentada;https://www.w3.org/TR/turtle/
+RDF;N-Triples;Relación técnica documentada;https://www.w3.org/TR/n-triples/
+RDF;N-Quads;Relación técnica documentada;https://www.w3.org/TR/rdf11-concepts/
+RDF;TriG;Relación técnica documentada;https://www.w3.org/TR/rdf11-concepts/
+RDF;RDF/XML;Relación técnica documentada;https://www.w3.org/TR/turtle/
+RDF;JSON-LD;Relación técnica documentada;https://www.w3.org/TR/rdf11-concepts/
+RDF;RDF/JSON;Relación técnica documentada;https://www.w3.org/TR/rdf-json/
+Knowledge Representation;Notation3;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;SHACL;"Afinidad técnica; no implica descendencia directa";https://www.w3.org/TR/shacl/
+SHACL;SHACL Core;Relación técnica documentada;https://www.w3.org/TR/shacl/
+SHACL;SHACL-SPARQL;Relación técnica documentada;https://www.w3.org/TR/shacl/
+Knowledge Representation;ShEx;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;SKOS;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;Manchester OWL Syntax;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;OWL Functional Syntax;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;KRSS;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;Conceptual Graphs;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;FrameNet;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;PowerLoom;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;Flora-2;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;ErgoAI;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;RuleML;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;LegalRuleML;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;SBVR;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;KRL;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;FRL;"Afinidad técnica; no implica descendencia directa";
+Knowledge Representation;KRYPTON;"Afinidad técnica; no implica descendencia directa";

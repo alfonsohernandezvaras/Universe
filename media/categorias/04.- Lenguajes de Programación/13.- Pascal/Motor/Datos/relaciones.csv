@@ -1,0 +1,121 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+PASCAL-001;001;Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;001.- Pascal;Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-001.json;Pascal;pendiente_validacion
+PASCAL-002;002;Sequential Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;002.- Sequential Pascal;Sequential Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-002.json;Pascal;pendiente_validacion
+PASCAL-003;003;Concurrent Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;003.- Concurrent Pascal;Concurrent Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-003.json;Pascal;pendiente_validacion
+PASCAL-004;004;Pascal-S;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;004.- Pascal-S;Pascal-S.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-004.json;Pascal;pendiente_validacion
+PASCAL-005;005;Path Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;005.- Path Pascal;Path Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-005.json;Pascal;pendiente_validacion
+PASCAL-006;006;UCSD Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;006.- UCSD Pascal;UCSD Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-006.json;Pascal;pendiente_validacion
+PASCAL-007;007;Pascal Plus;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;007.- Pascal Plus;Pascal Plus.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-007.json;Pascal;pendiente_validacion
+PASCAL-008;008;Atari Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;008.- Atari Pascal;Atari Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-008.json;Pascal;pendiente_validacion
+PASCAL-009;009;PASCAL-I;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;009.- PASCAL-I;PASCAL-I.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-009.json;Pascal;pendiente_validacion
+PASCAL-010;010;Clascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;010.- Clascal;Clascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-010.json;Pascal;pendiente_validacion
+PASCAL-011;011;Pascal-SC;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;011.- Pascal-SC;Pascal-SC.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-011.json;Pascal;pendiente_validacion
+PASCAL-012;012;MATRIX PASCAL;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;012.- MATRIX PASCAL;MATRIX PASCAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-012.json;Pascal;pendiente_validacion
+PASCAL-013;013;Turbo Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;013.- Turbo Pascal;Turbo Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-013.json;Pascal;pendiente_validacion
+PASCAL-014;014;HP-PASCAL;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;014.- HP-PASCAL;HP-PASCAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-014.json;Pascal;pendiente_validacion
+PASCAL-015;015;Parallel Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;015.- Parallel Pascal;Parallel Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-015.json;Pascal;pendiente_validacion
+PASCAL-016;016;Object Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;016.- Object Pascal;Object Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-016.json;Object Pascal;pendiente_validacion
+PASCAL-017;017;Extended Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;017.- Extended Pascal;Extended Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-017.json;Pascal;pendiente_validacion
+PASCAL-018;018;PASCAL/MT+;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;018.- PASCAL-MT+;PASCAL-MT+.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-018.json;Pascal;pendiente_validacion
+PASCAL-019;019;Turbo Pascal OOP;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;019.- Turbo Pascal OOP;Turbo Pascal OOP.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-019.json;Object Pascal;pendiente_validacion
+PASCAL-020;020;Delphi;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;020.- Delphi;Delphi.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-020.json;Object Pascal;pendiente_validacion
+PASCAL-021;021;Delphi Prism;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;021.- Delphi Prism;Delphi Prism.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-021.json;Object Pascal;pendiente_validacion
+PASCAL-022;022;IP Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;022.- IP Pascal;IP Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-022.json;Pascal;pendiente_validacion
+PASCAL-023;023;Microsoft Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;023.- Microsoft Pascal;Microsoft Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-023.json;Pascal;pendiente_validacion
+PASCAL-024;024;Pascal Script;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;024.- Pascal Script;Pascal Script.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-024.json;Pascal;pendiente_validacion
+PASCAL-025;025;Pascal-FC;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;025.- Pascal-FC;Pascal-FC.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-025.json;Pascal;pendiente_validacion
+PASCAL-026;026;Pic Micro Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;026.- Pic Micro Pascal;Pic Micro Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-026.json;Pascal;pendiente_validacion
+PASCAL-027;027;QuickPascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;027.- QuickPascal;QuickPascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-027.json;Pascal;pendiente_validacion
+PASCAL-028;028;Smart Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;028.- Smart Pascal;Smart Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-028.json;Object Pascal;pendiente_validacion
+PASCAL-029;029;Pascal-XSC;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;029.- Pascal-XSC;Pascal-XSC.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-029.json;Pascal;pendiente_validacion
+PASCAL-030;030;SuperPascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;030.- SuperPascal;SuperPascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-030.json;Pascal;pendiente_validacion
+PASCAL-031;031;Free Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;031.- Free Pascal;Free Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-031.json;Object Pascal;pendiente_validacion
+PASCAL-032;032;Vector PASCAL;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;032.- Vector PASCAL;Vector PASCAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-032.json;Pascal;pendiente_validacion
+PASCAL-033;033;Kylix;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;033.- Kylix;Kylix.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-033.json;Pascal;pendiente_validacion
+PASCAL-034;034;PascalABC.NET;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;034.- PascalABC.NET;PascalABC.NET.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-034.json;Object Pascal;pendiente_validacion
+PASCAL-035;035;ISO 7185 Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;035.- ISO 7185 Pascal;ISO 7185 Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-035.json;Pascal;pendiente_validacion
+PASCAL-036;036;ISO 10206 Extended Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;036.- ISO 10206 Extended Pascal;ISO 10206 Extended Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-036.json;Pascal;pendiente_validacion
+PASCAL-037;037;Pascal-P;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;037.- Pascal-P;Pascal-P.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-037.json;Pascal;pendiente_validacion
+PASCAL-038;038;Pascal-P2;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;038.- Pascal-P2;Pascal-P2.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-038.json;Pascal;pendiente_validacion
+PASCAL-039;039;Pascal-P4;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;039.- Pascal-P4;Pascal-P4.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-039.json;Pascal;pendiente_validacion
+PASCAL-040;040;Pascal-P5;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;040.- Pascal-P5;Pascal-P5.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-040.json;Pascal;pendiente_validacion
+PASCAL-041;041;Pascal-P6;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;041.- Pascal-P6;Pascal-P6.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-041.json;Pascal;pendiente_validacion
+PASCAL-042;042;Pascal/8000;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;042.- Pascal-8000;Pascal-8000.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-042.json;Pascal;pendiente_validacion
+PASCAL-043;043;Pascal/VS;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;043.- Pascal-VS;Pascal-VS.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-043.json;Pascal;pendiente_validacion
+PASCAL-044;044;VS Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;044.- VS Pascal;VS Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-044.json;Pascal;pendiente_validacion
+PASCAL-045;045;IBM Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;045.- IBM Pascal;IBM Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-045.json;Pascal;pendiente_validacion
+PASCAL-046;046;VAX Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;046.- VAX Pascal;VAX Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-046.json;Pascal;pendiente_validacion
+PASCAL-047;047;DEC Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;047.- DEC Pascal;DEC Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-047.json;Pascal;pendiente_validacion
+PASCAL-048;048;HP Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;048.- HP Pascal;HP Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-048.json;Pascal;pendiente_validacion
+PASCAL-049;049;Apollo Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;049.- Apollo Pascal;Apollo Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-049.json;Pascal;pendiente_validacion
+PASCAL-050;050;Sun Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;050.- Sun Pascal;Sun Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-050.json;Pascal;pendiente_validacion
+PASCAL-051;051;Oregon Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;051.- Oregon Pascal;Oregon Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-051.json;Pascal;pendiente_validacion
+PASCAL-052;052;JRT Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;052.- JRT Pascal;JRT Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-052.json;Pascal;pendiente_validacion
+PASCAL-053;053;MT+ Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;053.- MT+ Pascal;MT+ Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-053.json;Pascal;pendiente_validacion
+PASCAL-054;054;Poly Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;054.- Poly Pascal;Poly Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-054.json;Pascal;pendiente_validacion
+PASCAL-055;055;Compas Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;055.- Compas Pascal;Compas Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-055.json;Pascal;pendiente_validacion
+PASCAL-056;056;Blue Label Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;056.- Blue Label Pascal;Blue Label Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-056.json;Pascal;pendiente_validacion
+PASCAL-057;057;Hisoft Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;057.- Hisoft Pascal;Hisoft Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-057.json;Pascal;pendiente_validacion
+PASCAL-058;058;Oxford Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;058.- Oxford Pascal;Oxford Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-058.json;Pascal;pendiente_validacion
+PASCAL-059;059;Pure Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;059.- Pure Pascal;Pure Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-059.json;Pascal;pendiente_validacion
+PASCAL-060;060;ST Pascal Plus;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;060.- ST Pascal Plus;ST Pascal Plus.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-060.json;Pascal;pendiente_validacion
+PASCAL-061;061;OSS Personal Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;061.- OSS Personal Pascal;OSS Personal Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-061.json;Pascal;pendiente_validacion
+PASCAL-062;062;Alice Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;062.- Alice Pascal;Alice Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-062.json;Pascal;pendiente_validacion
+PASCAL-063;063;Lisa Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;063.- Lisa Pascal;Lisa Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-063.json;Pascal;pendiente_validacion
+PASCAL-064;064;Macintosh Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;064.- Macintosh Pascal;Macintosh Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-064.json;Pascal;pendiente_validacion
+PASCAL-065;065;THINK Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;065.- THINK Pascal;THINK Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-065.json;Pascal;pendiente_validacion
+PASCAL-066;066;Lightspeed Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;066.- Lightspeed Pascal;Lightspeed Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-066.json;Pascal;pendiente_validacion
+PASCAL-067;067;MPW Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;067.- MPW Pascal;MPW Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-067.json;Pascal;pendiente_validacion
+PASCAL-068;068;Metrowerks Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;068.- Metrowerks Pascal;Metrowerks Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-068.json;Pascal;pendiente_validacion
+PASCAL-069;069;Borland Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;069.- Borland Pascal;Borland Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-069.json;Pascal;pendiente_validacion
+PASCAL-070;070;Turbo Pascal for Windows;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;070.- Turbo Pascal for Windows;Turbo Pascal for Windows.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-070.json;Pascal;pendiente_validacion
+PASCAL-071;071;Delphi 1;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;071.- Delphi 1;Delphi 1.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-071.json;Object Pascal;pendiente_validacion
+PASCAL-072;072;Delphi 2;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;072.- Delphi 2;Delphi 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-072.json;Object Pascal;pendiente_validacion
+PASCAL-073;073;Delphi 3;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;073.- Delphi 3;Delphi 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-073.json;Object Pascal;pendiente_validacion
+PASCAL-074;074;Delphi 4;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;074.- Delphi 4;Delphi 4.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-074.json;Object Pascal;pendiente_validacion
+PASCAL-075;075;Delphi 5;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;075.- Delphi 5;Delphi 5.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-075.json;Object Pascal;pendiente_validacion
+PASCAL-076;076;Delphi 6;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;076.- Delphi 6;Delphi 6.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-076.json;Object Pascal;pendiente_validacion
+PASCAL-077;077;Delphi 7;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;077.- Delphi 7;Delphi 7.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-077.json;Object Pascal;pendiente_validacion
+PASCAL-078;078;Delphi 8;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;078.- Delphi 8;Delphi 8.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-078.json;Object Pascal;pendiente_validacion
+PASCAL-079;079;Delphi 2005;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;079.- Delphi 2005;Delphi 2005.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-079.json;Object Pascal;pendiente_validacion
+PASCAL-080;080;Delphi 2006;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;080.- Delphi 2006;Delphi 2006.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-080.json;Object Pascal;pendiente_validacion
+PASCAL-081;081;Delphi 2007;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;081.- Delphi 2007;Delphi 2007.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-081.json;Object Pascal;pendiente_validacion
+PASCAL-082;082;Delphi 2009;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;082.- Delphi 2009;Delphi 2009.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-082.json;Object Pascal;pendiente_validacion
+PASCAL-083;083;Delphi 2010;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;083.- Delphi 2010;Delphi 2010.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-083.json;Object Pascal;pendiente_validacion
+PASCAL-084;084;Delphi XE;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;084.- Delphi XE;Delphi XE.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-084.json;Object Pascal;pendiente_validacion
+PASCAL-085;085;Delphi XE2;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;085.- Delphi XE2;Delphi XE2.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-085.json;Object Pascal;pendiente_validacion
+PASCAL-086;086;Delphi XE3;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;086.- Delphi XE3;Delphi XE3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-086.json;Object Pascal;pendiente_validacion
+PASCAL-087;087;Delphi XE4;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;087.- Delphi XE4;Delphi XE4.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-087.json;Object Pascal;pendiente_validacion
+PASCAL-088;088;Delphi XE5;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;088.- Delphi XE5;Delphi XE5.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-088.json;Object Pascal;pendiente_validacion
+PASCAL-089;089;Delphi XE6;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;089.- Delphi XE6;Delphi XE6.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-089.json;Object Pascal;pendiente_validacion
+PASCAL-090;090;Delphi XE7;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;090.- Delphi XE7;Delphi XE7.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-090.json;Object Pascal;pendiente_validacion
+PASCAL-091;091;Delphi XE8;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;091.- Delphi XE8;Delphi XE8.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-091.json;Object Pascal;pendiente_validacion
+PASCAL-092;092;Delphi 10 Seattle;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;092.- Delphi 10 Seattle;Delphi 10 Seattle.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-092.json;Object Pascal;pendiente_validacion
+PASCAL-093;093;Delphi 10.1 Berlin;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;093.- Delphi 10.1 Berlin;Delphi 10.1 Berlin.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-093.json;Object Pascal;pendiente_validacion
+PASCAL-094;094;Delphi 10.2 Tokyo;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;094.- Delphi 10.2 Tokyo;Delphi 10.2 Tokyo.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-094.json;Object Pascal;pendiente_validacion
+PASCAL-095;095;Delphi 10.3 Rio;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;095.- Delphi 10.3 Rio;Delphi 10.3 Rio.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-095.json;Object Pascal;pendiente_validacion
+PASCAL-096;096;Delphi 10.4 Sydney;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;096.- Delphi 10.4 Sydney;Delphi 10.4 Sydney.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-096.json;Object Pascal;pendiente_validacion
+PASCAL-097;097;Delphi 11 Alexandria;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;097.- Delphi 11 Alexandria;Delphi 11 Alexandria.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-097.json;Object Pascal;pendiente_validacion
+PASCAL-098;098;Delphi 12 Athens;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;098.- Delphi 12 Athens;Delphi 12 Athens.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-098.json;Object Pascal;pendiente_validacion
+PASCAL-099;099;GNU Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;099.- GNU Pascal;GNU Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-099.json;Pascal;pendiente_validacion
+PASCAL-100;100;Virtual Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;100.- Virtual Pascal;Virtual Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-100.json;Pascal;pendiente_validacion
+PASCAL-101;101;TMT Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;101.- TMT Pascal;TMT Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-101.json;Pascal;pendiente_validacion
+PASCAL-102;102;Speed Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;102.- Speed Pascal;Speed Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-102.json;Pascal;pendiente_validacion
+PASCAL-103;103;PaxCompiler;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;103.- PaxCompiler;PaxCompiler.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-103.json;Pascal;pendiente_validacion
+PASCAL-104;104;DWScript;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;104.- DWScript;DWScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-104.json;Pascal;pendiente_validacion
+PASCAL-105;105;RemObjects Oxygene;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;105.- RemObjects Oxygene;RemObjects Oxygene.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-105.json;Pascal;pendiente_validacion
+PASCAL-106;106;MIDletPascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;106.- MIDletPascal;MIDletPascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-106.json;Pascal;pendiente_validacion
+PASCAL-107;107;mikroPascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;107.- mikroPascal;mikroPascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-107.json;Pascal;pendiente_validacion
+PASCAL-108;108;mikroPascal PRO;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;108.- mikroPascal PRO;mikroPascal PRO.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-108.json;Pascal;pendiente_validacion
+PASCAL-109;109;Pro Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;109.- Pro Pascal;Pro Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-109.json;Pascal;pendiente_validacion
+PASCAL-110;110;Pocket Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;110.- Pocket Pascal;Pocket Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-110.json;Pascal;pendiente_validacion
+PASCAL-111;111;Pascal N-IDE;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;111.- Pascal N-IDE;Pascal N-IDE.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-111.json;Pascal;pendiente_validacion
+PASCAL-112;112;Pascal Script (RemObjects);PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;112.- Pascal Script (RemObjects);Pascal Script (RemObjects).png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-112.json;Pascal;pendiente_validacion
+PASCAL-113;113;Pas2JS;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;113.- Pas2JS;Pas2JS.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-113.json;Pascal;pendiente_validacion
+PASCAL-114;114;InstantFPC;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;114.- InstantFPC;InstantFPC.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-114.json;Pascal;pendiente_validacion
+PASCAL-115;115;Ultibo;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;115.- Ultibo;Ultibo.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-115.json;Pascal;pendiente_validacion
+PASCAL-116;116;Pascaline;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;116.- Pascaline;Pascaline.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-116.json;Pascal;pendiente_validacion
+PASCAL-117;117;Pascal++;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;117.- Pascal++;Pascal++.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-117.json;Pascal;pendiente_validacion
+PASCAL-118;118;P4 Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;118.- P4 Pascal;P4 Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-118.json;Pascal;pendiente_validacion
+PASCAL-119;119;P5 Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;119.- P5 Pascal;P5 Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-119.json;Pascal;pendiente_validacion
+PASCAL-120;120;P6 Pascal;PASCAL-CORE;PASCAL-CORE;PASCAL-CORE;120.- P6 Pascal;P6 Pascal.png;creada_desde_inventario;Motor/Datos/Configuraciones/PASCAL-120.json;Pascal;pendiente_validacion

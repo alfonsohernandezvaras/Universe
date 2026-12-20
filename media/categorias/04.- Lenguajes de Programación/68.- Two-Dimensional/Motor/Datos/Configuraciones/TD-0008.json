@@ -1,0 +1,12 @@
+{
+  "id": "TD-0008",
+  "categoria_id": "68",
+  "motor": "TD-02",
+  "entorno": "TD-02",
+  "renderizador": "TD-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje visual",
+  "parametros": {},
+  "soporte": "Motor 2D",
+  "dependencias_candidatas": []
+}

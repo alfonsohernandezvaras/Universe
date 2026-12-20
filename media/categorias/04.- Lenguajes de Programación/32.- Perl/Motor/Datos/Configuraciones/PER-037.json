@@ -1,0 +1,12 @@
+{
+  "id": "PER-037",
+  "categoria_id": "32",
+  "motor": "PER-VM",
+  "entorno": "PER-VM",
+  "renderizador": "PER-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Perl",
+  "parametros": {},
+  "soporte": "Por clasificar",
+  "dependencias_candidatas": []
+}

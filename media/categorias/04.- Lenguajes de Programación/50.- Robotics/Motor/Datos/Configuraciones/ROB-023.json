@@ -1,0 +1,12 @@
+{
+  "id": "ROB-023",
+  "categoria_id": "50",
+  "motor": "ROB-EDU",
+  "entorno": "ROB-EDU",
+  "renderizador": "ROB-EDU",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Robotics Languages",
+  "parametros": {},
+  "soporte": "Dialecto",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,65 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+ST-001;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-002;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-003;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-004;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-005;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-006;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-007;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-008;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-009;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-010;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-011;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-012;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-013;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-014;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-015;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-016;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-017;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-018;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-019;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-020;ST-VM;"Registro MASTER; tipo por verificar";;;;;sin_vinculo_propuesto
+ST-021;ST-VM;Versión histórica;;;;;sin_vinculo_propuesto
+ST-022;ST-VM;Versión histórica;;;;;sin_vinculo_propuesto
+ST-023;ST-VM;Versión histórica;;;;;sin_vinculo_propuesto
+ST-024;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-025;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-026;ST-VM;Dialecto web;;;;;sin_vinculo_propuesto
+ST-027;ST-VM;Implementación persistente;;;;;sin_vinculo_propuesto
+ST-028;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-029;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-030;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-031;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-032;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-033;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-034;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-035;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-036;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-037;ST-VM;Máquina virtual;;;;;sin_vinculo_propuesto
+ST-038;ST-VM;Entorno visual;;;;;sin_vinculo_propuesto
+ST-039;ST-VM;Implementación JVM;;;;;sin_vinculo_propuesto
+ST-040;ST-VM;Implementación;;;;;sin_vinculo_propuesto
+ST-041;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-042;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-043;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-044;ST-VM;"Entorno afín; clasificación pendiente";;;;;sin_vinculo_propuesto
+ST-045;ST-VM;"Lenguaje afín; clasificación pendiente";;;;;sin_vinculo_propuesto
+ST-046;ST-VM;"Lenguaje afín; clasificación pendiente";;;;;sin_vinculo_propuesto
+ST-047;ST-VM;Lenguaje afín;;;;;sin_vinculo_propuesto
+ST-048;ST-VM;Lenguaje afín;;;;;sin_vinculo_propuesto
+ST-049;ST-VM;Implementación JVM;;;;;sin_vinculo_propuesto
+ST-050;ST-VM;Entorno Squeak;;;;;sin_vinculo_propuesto
+ST-051;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-052;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-053;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-054;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-055;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-056;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-057;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-058;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-059;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-060;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-061;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-062;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-063;ST-VM;Versión;;;;;sin_vinculo_propuesto
+ST-064;ST-VM;Versión;;;;;sin_vinculo_propuesto

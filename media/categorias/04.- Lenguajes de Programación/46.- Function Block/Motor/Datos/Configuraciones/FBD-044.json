@@ -1,0 +1,12 @@
+{
+  "id": "FBD-044",
+  "categoria_id": "46",
+  "motor": "PLC-XML",
+  "entorno": "PLC-XML",
+  "renderizador": "PLC-XML",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Function Block Diagram (FBD)",
+  "parametros": {},
+  "soporte": "Formato de intercambio",
+  "dependencias_candidatas": []
+}

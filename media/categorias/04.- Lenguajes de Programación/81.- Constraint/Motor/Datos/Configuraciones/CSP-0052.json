@@ -1,0 +1,12 @@
+{
+  "id": "CSP-0052",
+  "categoria_id": "81",
+  "motor": "CSP-04",
+  "entorno": "CSP-04",
+  "renderizador": "CSP-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Traductor",
+  "parametros": {},
+  "soporte": "Traductor de modelos",
+  "dependencias_candidatas": []
+}

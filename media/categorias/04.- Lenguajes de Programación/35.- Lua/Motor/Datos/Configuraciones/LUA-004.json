@@ -1,0 +1,12 @@
+{
+  "id": "LUA-004",
+  "categoria_id": "35",
+  "motor": "LUA-VM",
+  "entorno": "LUA-VM",
+  "renderizador": "LUA-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lua",
+  "parametros": {},
+  "soporte": "Por clasificar",
+  "dependencias_candidatas": []
+}

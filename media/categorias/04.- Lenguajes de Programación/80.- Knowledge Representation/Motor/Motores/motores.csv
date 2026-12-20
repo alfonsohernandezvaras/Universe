@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+KRP-01;Grafo de triples, carga de datos y consultas por patrones con resultados visibles;Propuesto
+KRP-02;Ontología pequeña con clases, propiedades, herencia y comprobación de consistencia;Propuesto
+KRP-03;"Hechos y reglas de inferencia; mostrar justificación y cadena de deducción";Propuesto
+KRP-04;Serialización de grafos y validación de formas con informes de errores;Propuesto

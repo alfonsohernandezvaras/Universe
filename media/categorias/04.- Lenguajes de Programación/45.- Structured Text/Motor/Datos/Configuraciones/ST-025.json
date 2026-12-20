@@ -1,0 +1,12 @@
+{
+  "id": "ST-025",
+  "categoria_id": "45",
+  "motor": "PLC-ST-SCL",
+  "entorno": "PLC-ST-SCL",
+  "renderizador": "PLC-ST-SCL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Structured Text (ST)",
+  "parametros": {},
+  "soporte": "Dialecto",
+  "dependencias_candidatas": []
+}

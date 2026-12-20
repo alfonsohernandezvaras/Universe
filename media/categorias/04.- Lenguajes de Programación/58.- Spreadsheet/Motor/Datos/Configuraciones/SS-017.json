@@ -1,0 +1,12 @@
+{
+  "id": "SS-017",
+  "categoria_id": "58",
+  "motor": "SS-MACRO",
+  "entorno": "SS-MACRO",
+  "renderizador": "SS-MACRO",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Spreadsheet Programming",
+  "parametros": {},
+  "soporte": "Lenguaje relacionado",
+  "dependencias_candidatas": []
+}

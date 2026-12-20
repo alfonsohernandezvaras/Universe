@@ -1,0 +1,12 @@
+{
+  "id": "PPL-0056",
+  "categoria_id": "75",
+  "motor": "PPL-02",
+  "entorno": "PPL-02",
+  "renderizador": "PPL-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Entorno",
+  "parametros": {},
+  "soporte": "Inferencia lógica",
+  "dependencias_candidatas": []
+}

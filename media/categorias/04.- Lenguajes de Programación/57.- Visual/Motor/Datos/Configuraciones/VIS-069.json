@@ -1,0 +1,12 @@
+{
+  "id": "VIS-069",
+  "categoria_id": "57",
+  "motor": "VIS-BLOCK",
+  "entorno": "VIS-BLOCK",
+  "renderizador": "VIS-BLOCK",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Visual Programming",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

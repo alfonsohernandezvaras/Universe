@@ -1,0 +1,6 @@
+﻿ID;Motor;Alcance propuesto;Estado
+RV-01;RV-01;Editor y depurador adelante/atrás / Estado restaurado;Propuesto
+RV-02;RV-02;Editor funcional con verificación / Término / inversión;Propuesto
+RV-03;RV-03;Editor de grafo de flujo / Traza reversible;Propuesto
+RV-04;RV-04;Ensamblador, RAM y registros / Imagen / traza;Propuesto
+RV-05;RV-05;Panel 2D y control temporal / Rejilla / estado;Propuesto

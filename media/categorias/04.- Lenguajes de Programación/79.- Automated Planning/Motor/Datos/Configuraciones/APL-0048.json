@@ -1,0 +1,12 @@
+{
+  "id": "APL-0048",
+  "categoria_id": "79",
+  "motor": "APL-01",
+  "entorno": "APL-01",
+  "renderizador": "APL-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Planificador candidato",
+  "parametros": {},
+  "soporte": "Planificador clásico",
+  "dependencias_candidatas": []
+}

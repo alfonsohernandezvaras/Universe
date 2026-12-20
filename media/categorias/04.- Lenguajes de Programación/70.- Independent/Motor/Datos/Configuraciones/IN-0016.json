@@ -1,0 +1,12 @@
+{
+  "id": "IN-0016",
+  "categoria_id": "70",
+  "motor": "IN-04",
+  "entorno": "IN-04",
+  "renderizador": "IN-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / derivado xTalk",
+  "parametros": {},
+  "soporte": "Por perfil / motor específico",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,43 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+RUB-001;001;Mirah;RUB-VM;RUB-VM;RUB-VM;001.- Mirah;Mirah.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-001.json;Ruby;pendiente_validacion
+RUB-002;002;Ruby;RUB-VM;RUB-VM;RUB-VM;002.- Ruby;Ruby.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-002.json;Ruby;pendiente_validacion
+RUB-003;003;JRuby;RUB-VM;RUB-VM;RUB-VM;003.- JRuby;JRuby.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-003.json;Ruby;pendiente_validacion
+RUB-004;004;Embedded Crystal;RUB-VM;RUB-VM;RUB-VM;004.- Embedded Crystal;Embedded Crystal.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-004.json;Ruby;pendiente_validacion
+RUB-005;005;Ruby 1.0;RUB-VM;RUB-VM;RUB-VM;005.- Ruby 1.0;Ruby 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-005.json;Ruby;pendiente_validacion
+RUB-006;006;Ruby 1.2;RUB-VM;RUB-VM;RUB-VM;006.- Ruby 1.2;Ruby 1.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-006.json;Ruby;pendiente_validacion
+RUB-007;007;Ruby 1.4;RUB-VM;RUB-VM;RUB-VM;007.- Ruby 1.4;Ruby 1.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-007.json;Ruby;pendiente_validacion
+RUB-008;008;Ruby 1.6;RUB-VM;RUB-VM;RUB-VM;008.- Ruby 1.6;Ruby 1.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-008.json;Ruby;pendiente_validacion
+RUB-009;009;Ruby 1.8;RUB-VM;RUB-VM;RUB-VM;009.- Ruby 1.8;Ruby 1.8.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-009.json;Ruby;pendiente_validacion
+RUB-010;010;Ruby 1.9;RUB-VM;RUB-VM;RUB-VM;010.- Ruby 1.9;Ruby 1.9.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-010.json;Ruby;pendiente_validacion
+RUB-011;011;Ruby 2.0;RUB-VM;RUB-VM;RUB-VM;011.- Ruby 2.0;Ruby 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-011.json;Ruby;pendiente_validacion
+RUB-012;012;Ruby 2.1;RUB-VM;RUB-VM;RUB-VM;012.- Ruby 2.1;Ruby 2.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-012.json;Ruby;pendiente_validacion
+RUB-013;013;Ruby 2.2;RUB-VM;RUB-VM;RUB-VM;013.- Ruby 2.2;Ruby 2.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-013.json;Ruby;pendiente_validacion
+RUB-014;014;Ruby 2.3;RUB-VM;RUB-VM;RUB-VM;014.- Ruby 2.3;Ruby 2.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-014.json;Ruby;pendiente_validacion
+RUB-015;015;Ruby 2.4;RUB-VM;RUB-VM;RUB-VM;015.- Ruby 2.4;Ruby 2.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-015.json;Ruby;pendiente_validacion
+RUB-016;016;Ruby 2.5;RUB-VM;RUB-VM;RUB-VM;016.- Ruby 2.5;Ruby 2.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-016.json;Ruby;pendiente_validacion
+RUB-017;017;Ruby 2.6;RUB-VM;RUB-VM;RUB-VM;017.- Ruby 2.6;Ruby 2.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-017.json;Ruby;pendiente_validacion
+RUB-018;018;Ruby 2.7;RUB-VM;RUB-VM;RUB-VM;018.- Ruby 2.7;Ruby 2.7.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-018.json;Ruby;pendiente_validacion
+RUB-019;019;Ruby 3.0;RUB-VM;RUB-VM;RUB-VM;019.- Ruby 3.0;Ruby 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-019.json;Ruby;pendiente_validacion
+RUB-020;020;Ruby 3.1;RUB-VM;RUB-VM;RUB-VM;020.- Ruby 3.1;Ruby 3.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-020.json;Ruby;pendiente_validacion
+RUB-021;021;Ruby 3.2;RUB-VM;RUB-VM;RUB-VM;021.- Ruby 3.2;Ruby 3.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-021.json;Ruby;pendiente_validacion
+RUB-022;022;Ruby 3.3;RUB-VM;RUB-VM;RUB-VM;022.- Ruby 3.3;Ruby 3.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-022.json;Ruby;pendiente_validacion
+RUB-023;023;Ruby 3.4;RUB-VM;RUB-VM;RUB-VM;023.- Ruby 3.4;Ruby 3.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-023.json;Ruby;pendiente_validacion
+RUB-024;024;MRI Ruby;RUB-VM;RUB-VM;RUB-VM;024.- MRI Ruby;MRI Ruby.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-024.json;Ruby;pendiente_validacion
+RUB-025;025;YARV;RUB-VM;RUB-VM;RUB-VM;025.- YARV;YARV.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-025.json;Ruby;pendiente_validacion
+RUB-026;026;mruby;RUB-VM;RUB-VM;RUB-VM;026.- mruby;mruby.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-026.json;Ruby;pendiente_validacion
+RUB-027;027;Rubinius;RUB-VM;RUB-VM;RUB-VM;027.- Rubinius;Rubinius.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-027.json;Ruby;pendiente_validacion
+RUB-028;028;TruffleRuby;RUB-VM;RUB-VM;RUB-VM;028.- TruffleRuby;TruffleRuby.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-028.json;Ruby;pendiente_validacion
+RUB-029;029;MacRuby;RUB-VM;RUB-VM;RUB-VM;029.- MacRuby;MacRuby.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-029.json;Ruby;pendiente_validacion
+RUB-030;030;RubyMotion;RUB-VM;RUB-VM;RUB-VM;030.- RubyMotion;RubyMotion.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-030.json;Ruby;pendiente_validacion
+RUB-031;031;IronRuby;RUB-VM;RUB-VM;RUB-VM;031.- IronRuby;IronRuby.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-031.json;Ruby;pendiente_validacion
+RUB-032;032;MagLev;RUB-VM;RUB-VM;RUB-VM;032.- MagLev;MagLev.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-032.json;Ruby;pendiente_validacion
+RUB-033;033;Opal;RUB-VM;RUB-VM;RUB-VM;033.- Opal;Opal.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-033.json;Ruby;pendiente_validacion
+RUB-034;034;Natalie;RUB-VM;RUB-VM;RUB-VM;034.- Natalie;Natalie.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-034.json;Ruby;pendiente_validacion
+RUB-035;035;Artichoke;RUB-VM;RUB-VM;RUB-VM;035.- Artichoke;Artichoke.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-035.json;Ruby;pendiente_validacion
+RUB-036;036;Ruby Enterprise Edition;RUB-VM;RUB-VM;RUB-VM;036.- Ruby Enterprise Edition;Ruby Enterprise Edition.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-036.json;Ruby;pendiente_validacion
+RUB-037;037;Topaz;RUB-VM;RUB-VM;RUB-VM;037.- Topaz;Topaz.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-037.json;Ruby;pendiente_validacion
+RUB-038;038;Ruboto;RUB-VM;RUB-VM;RUB-VM;038.- Ruboto;Ruboto.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-038.json;Ruby;pendiente_validacion
+RUB-039;039;mruby/c;RUB-VM;RUB-VM;RUB-VM;039.- mruby-c;mruby-c.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-039.json;Ruby;pendiente_validacion
+RUB-040;040;DragonRuby;RUB-VM;RUB-VM;RUB-VM;040.- DragonRuby;DragonRuby.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-040.json;Ruby;pendiente_validacion
+RUB-041;041;Crystal;RUB-VM;RUB-VM;RUB-VM;041.- Crystal;Crystal.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-041.json;Ruby;pendiente_validacion
+RUB-042;042;Duby;RUB-VM;RUB-VM;RUB-VM;042.- Duby;Duby.png;creada_desde_inventario;Motor/Datos/Configuraciones/RUB-042.json;Ruby;pendiente_validacion

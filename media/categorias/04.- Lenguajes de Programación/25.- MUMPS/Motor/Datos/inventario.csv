@@ -1,0 +1,26 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+MUM-001;1966;MUMPS;MUMPS;Tipo por verificar;MUM-VM;MASTER;Pendiente;"Estimado!169; Estimado!3459; Estimado!3460; Estimado!3642; milenio 1.87!167";Verificar identidad, fecha, tipo y genealogía
+MUM-002;1977;ANS MUMPS;MUMPS;Tipo por verificar;MUM-VM;MASTER;Pendiente;Estimado!682;Verificar identidad, fecha, tipo y genealogía
+MUM-003;1990;Caché ObjectScript;MUMPS;Tipo por verificar;MUM-VM;MASTER;Pendiente;"Estimado!2164; Estimado!2165; Estimado!5386; Estimado!5785";Verificar identidad, fecha, tipo y genealogía
+MUM-004;1990;GT.M;MUMPS;Tipo por verificar;MUM-VM;MASTER;Pendiente;"Estimado!2942; Estimado!2943";Verificar identidad, fecha, tipo y genealogía
+MUM-005;1990;InterSystems Caché;MUMPS;Tipo por verificar;MUM-VM;MASTER;Pendiente;"Estimado!3097; Estimado!3098";Verificar identidad, fecha, tipo y genealogía
+MUM-006;1990;ObjectScript;MUMPS;Tipo por verificar;MUM-VM;MASTER;Pendiente;"Estimado!3785; Estimado!6156";Verificar identidad, fecha, tipo y genealogía
+MUM-007;;MUMPS-11;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-008;;MUMPS-15;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-009;;MUMPS-1984;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-010;;MUMPS-1990;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-011;;MUMPS-1995;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-012;;DSM;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-013;;ISM;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-014;;MSM;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-015;;M/SQL;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-016;;M21;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-017;;MUMPS V1;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-018;;YottaDB;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-019;;InterSystems IRIS;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-020;;M Global;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-021;;FreeM;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-022;;Reference Standard M;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-023;;MUMPS Database and Language;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-024;;Open M;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+MUM-025;;MiniM;MUMPS;Tipo por verificar;MUM-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía

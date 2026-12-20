@@ -1,0 +1,44 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+ERL-001;001;Erlang;ERL-BEAM;ERL-BEAM;ERL-BEAM;001.- Erlang;Erlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-001.json;Erlang;pendiente_validacion
+ERL-002;002;Core Erlang;ERL-BEAM;ERL-BEAM;ERL-BEAM;002.- Core Erlang;Core Erlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-002.json;Erlang;pendiente_validacion
+ERL-003;003;BEAM Bytecode;ERL-BEAM;ERL-BEAM;ERL-BEAM;003.- BEAM Bytecode;BEAM Bytecode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-003.json;Erlang;pendiente_validacion
+ERL-004;004;Elixir;ERL-BEAM;ERL-BEAM;ERL-BEAM;004.- Elixir;Elixir.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-004.json;Erlang;pendiente_validacion
+ERL-005;005;Gleam;ERL-BEAM;ERL-BEAM;ERL-BEAM;005.- Gleam;Gleam.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-005.json;Erlang;pendiente_validacion
+ERL-006;006;Alpaca;ERL-BEAM;ERL-BEAM;ERL-BEAM;006.- Alpaca;Alpaca.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-006.json;Erlang;pendiente_validacion
+ERL-007;007;LFE;ERL-BEAM;ERL-BEAM;ERL-BEAM;007.- LFE;LFE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-007.json;Erlang;pendiente_validacion
+ERL-008;008;Reia;ERL-BEAM;ERL-BEAM;ERL-BEAM;008.- Reia;Reia.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-008.json;Erlang;pendiente_validacion
+ERL-009;009;Hamler;ERL-BEAM;ERL-BEAM;ERL-BEAM;009.- Hamler;Hamler.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-009.json;Erlang;pendiente_validacion
+ERL-010;010;Joxa;ERL-BEAM;ERL-BEAM;ERL-BEAM;010.- Joxa;Joxa.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-010.json;Erlang;pendiente_validacion
+ERL-011;011;Efene;ERL-BEAM;ERL-BEAM;ERL-BEAM;011.- Efene;Efene.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-011.json;Erlang;pendiente_validacion
+ERL-012;012;Kapok;ERL-BEAM;ERL-BEAM;ERL-BEAM;012.- Kapok;Kapok.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-012.json;Erlang;pendiente_validacion
+ERL-013;013;Cure;ERL-BEAM;ERL-BEAM;ERL-BEAM;013.- Cure;Cure.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-013.json;Erlang;pendiente_validacion
+ERL-014;014;Cuneiform;ERL-BEAM;ERL-BEAM;ERL-BEAM;014.- Cuneiform;Cuneiform.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-014.json;Erlang;pendiente_validacion
+ERL-015;015;Elchemy;ERL-BEAM;ERL-BEAM;ERL-BEAM;015.- Elchemy;Elchemy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-015.json;Erlang;pendiente_validacion
+ERL-016;016;EML;ERL-BEAM;ERL-BEAM;ERL-BEAM;016.- EML;EML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-016.json;Erlang;pendiente_validacion
+ERL-017;017;Erty;ERL-BEAM;ERL-BEAM;ERL-BEAM;017.- Erty;Erty.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-017.json;Erlang;pendiente_validacion
+ERL-018;018;Fika;ERL-BEAM;ERL-BEAM;ERL-BEAM;018.- Fika;Fika.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-018.json;Erlang;pendiente_validacion
+ERL-019;019;Rufus;ERL-BEAM;ERL-BEAM;ERL-BEAM;019.- Rufus;Rufus.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-019.json;Erlang;pendiente_validacion
+ERL-020;020;Sesterl;ERL-BEAM;ERL-BEAM;ERL-BEAM;020.- Sesterl;Sesterl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-020.json;Erlang;pendiente_validacion
+ERL-021;021;Terp;ERL-BEAM;ERL-BEAM;ERL-BEAM;021.- Terp;Terp.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-021.json;Erlang;pendiente_validacion
+ERL-022;022;Bada;ERL-BEAM;ERL-BEAM;ERL-BEAM;022.- Bada;Bada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-022.json;Erlang;pendiente_validacion
+ERL-023;023;ER (BEAM);ERL-BEAM;ERL-BEAM;ERL-BEAM;023.- ER (BEAM);ER (BEAM).png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-023.json;Erlang;pendiente_validacion
+ERL-024;024;Erl2;ERL-BEAM;ERL-BEAM;ERL-BEAM;024.- Erl2;Erl2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-024.json;Erlang;pendiente_validacion
+ERL-025;025;Krarup;ERL-BEAM;ERL-BEAM;ERL-BEAM;025.- Krarup;Krarup.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-025.json;Erlang;pendiente_validacion
+ERL-026;026;Interfix;ERL-BEAM;ERL-BEAM;ERL-BEAM;026.- Interfix;Interfix.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-026.json;Erlang;pendiente_validacion
+ERL-027;027;Hoeg;ERL-BEAM;ERL-BEAM;ERL-BEAM;027.- Hoeg;Hoeg.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-027.json;Erlang;pendiente_validacion
+ERL-028;028;Grant_lang;ERL-BEAM;ERL-BEAM;ERL-BEAM;028.- Grant_lang;Grant_lang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-028.json;Erlang;pendiente_validacion
+ERL-029;029;Pooka;ERL-BEAM;ERL-BEAM;ERL-BEAM;029.- Pooka;Pooka.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-029.json;Erlang;pendiente_validacion
+ERL-030;030;Hirð;ERL-BEAM;ERL-BEAM;ERL-BEAM;030.- Hirð;Hirð.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-030.json;Erlang;pendiente_validacion
+ERL-031;031;Bondy;ERL-BEAM;ERL-BEAM;ERL-BEAM;031.- Bondy;Bondy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-031.json;Erlang;pendiente_validacion
+ERL-032;032;Caramel;ERL-BEAM;ERL-BEAM;ERL-BEAM;032.- Caramel;Caramel.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-032.json;Erlang;pendiente_validacion
+ERL-033;033;Clojerl;ERL-BEAM;ERL-BEAM;ERL-BEAM;033.- Clojerl;Clojerl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-033.json;Erlang;pendiente_validacion
+ERL-034;034;Erlscheme;ERL-BEAM;ERL-BEAM;ERL-BEAM;034.- Erlscheme;Erlscheme.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-034.json;Erlang;pendiente_validacion
+ERL-035;035;ErlML;ERL-BEAM;ERL-BEAM;ERL-BEAM;035.- ErlML;ErlML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-035.json;Erlang;pendiente_validacion
+ERL-036;036;Purerl;ERL-BEAM;ERL-BEAM;ERL-BEAM;036.- Purerl;Purerl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-036.json;Erlang;pendiente_validacion
+ERL-037;037;Idris2-Erlang;ERL-BEAM;ERL-BEAM;ERL-BEAM;037.- Idris2-Erlang;Idris2-Erlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-037.json;Erlang;pendiente_validacion
+ERL-038;038;Elm-BEAM;ERL-BEAM;ERL-BEAM;ERL-BEAM;038.- Elm-BEAM;Elm-BEAM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-038.json;Erlang;pendiente_validacion
+ERL-039;039;Fez;ERL-BEAM;ERL-BEAM;ERL-BEAM;039.- Fez;Fez.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-039.json;Erlang;pendiente_validacion
+ERL-040;040;ActorForth;ERL-BEAM;ERL-BEAM;ERL-BEAM;040.- ActorForth;ActorForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-040.json;Erlang;pendiente_validacion
+ERL-041;041;Luerl;ERL-BEAM;ERL-BEAM;ERL-BEAM;041.- Luerl;Luerl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-041.json;Erlang;pendiente_validacion
+ERL-042;042;Erlog;ERL-BEAM;ERL-BEAM;ERL-BEAM;042.- Erlog;Erlog.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-042.json;Erlang;pendiente_validacion
+ERL-043;043;EPHP;ERL-BEAM;ERL-BEAM;ERL-BEAM;043.- EPHP;EPHP.png;creada_desde_inventario;Motor/Datos/Configuraciones/ERL-043.json;Erlang;pendiente_validacion

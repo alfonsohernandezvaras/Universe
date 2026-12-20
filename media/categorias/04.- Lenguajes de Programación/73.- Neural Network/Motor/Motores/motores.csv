@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+NN-01;Grafo tensorial: operadores, formas, memoria y ejecución CPU;Propuesto
+NN-02;Neuronas dinámicas: integración temporal, eventos y plasticidad;Propuesto
+NN-03;Importación de formatos, IR y validación de operadores;Propuesto
+NN-04;Entrenamiento: derivación, gradientes, optimizadores y checkpoints;Propuesto

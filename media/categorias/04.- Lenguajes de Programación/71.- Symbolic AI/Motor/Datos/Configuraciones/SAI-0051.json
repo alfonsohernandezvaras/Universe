@@ -1,0 +1,12 @@
+{
+  "id": "SAI-0051",
+  "categoria_id": "71",
+  "motor": "SAI-03",
+  "entorno": "SAI-03",
+  "renderizador": "SAI-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Perfil",
+  "parametros": {},
+  "soporte": "Motor ontológico",
+  "dependencias_candidatas": []
+}

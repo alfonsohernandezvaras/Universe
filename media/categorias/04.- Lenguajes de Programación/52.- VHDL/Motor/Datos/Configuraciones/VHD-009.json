@@ -1,0 +1,12 @@
+{
+  "id": "VHD-009",
+  "categoria_id": "52",
+  "motor": "HDL-VERIFY",
+  "entorno": "HDL-VERIFY",
+  "renderizador": "HDL-VERIFY",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "VHDL",
+  "parametros": {},
+  "soporte": "Lenguaje relacionado",
+  "dependencias_candidatas": []
+}

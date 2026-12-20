@@ -1,0 +1,129 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+C16-001;001;C;M16-01;M16-01;M16-01;001.- C;C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-001.json;C y afines;pendiente_validacion
+C16-002;002;Objective-C;M16-01;M16-01;M16-01;002.- Objective-C;Objective-C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-002.json;Objective-C;pendiente_validacion
+C16-003;003;C++;M16-02;M16-02;M16-02;003.- C++;C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-003.json;C++;pendiente_validacion
+C16-004;004;Concurrent C++;M16-02;M16-02;M16-02;004.- Concurrent C++;Concurrent C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-004.json;C++;pendiente_validacion
+C16-005;005;Alef;M16-01;M16-01;M16-01;005.- Alef;Alef.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-005.json;C y afines;pendiente_validacion
+C16-006;006;C--;M16-01;M16-01;M16-01;006.- C--;C--.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-006.json;C y afines;pendiente_validacion
+C16-007;007;C Intermediate Language;M16-01;M16-01;M16-01;007.- C Intermediate Language;C Intermediate Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-007.json;C y afines;pendiente_validacion
+C16-008;008;C*;M16-01;M16-01;M16-01;008.- C-;C-.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-008.json;C y afines;pendiente_validacion
+C16-009;009;C++/CLI;M16-02;M16-02;M16-02;009.- C++-CLI;C++-CLI.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-009.json;C++;pendiente_validacion
+C16-010;010;C++/CX;M16-02;M16-02;M16-02;010.- C++-CX;C++-CX.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-010.json;C++;pendiente_validacion
+C16-011;011;C2;M16-01;M16-01;M16-01;011.- C2;C2.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-011.json;C y afines;pendiente_validacion
+C16-012;012;C3;M16-01;M16-01;M16-01;012.- C3;C3.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-012.json;C y afines;pendiente_validacion
+C16-013;013;Carbon;M16-01;M16-01;M16-01;013.- Carbon;Carbon.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-013.json;C y afines;pendiente_validacion
+C16-014;014;Ch;M16-01;M16-01;M16-01;014.- Ch;Ch.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-014.json;C y afines;pendiente_validacion
+C16-015;015;Checked C;M16-01;M16-01;M16-01;015.- Checked C;Checked C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-015.json;C y afines;pendiente_validacion
+C16-016;016;Cilk;M16-01;M16-01;M16-01;016.- Cilk;Cilk.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-016.json;C y afines;pendiente_validacion
+C16-017;017;CUDA;M16-01;M16-01;M16-01;017.- CUDA;CUDA.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-017.json;C y afines;pendiente_validacion
+C16-018;018;Cyclone;M16-01;M16-01;M16-01;018.- Cyclone;Cyclone.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-018.json;C y afines;pendiente_validacion
+C16-019;019;Cython;M16-01;M16-01;M16-01;019.- Cython;Cython.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-019.json;C y afines;pendiente_validacion
+C16-020;020;D;M16-01;M16-01;M16-01;020.- D;D.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-020.json;C y afines;pendiente_validacion
+C16-021;021;Embedded C;M16-01;M16-01;M16-01;021.- Embedded C;Embedded C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-021.json;C y afines;pendiente_validacion
+C16-022;022;Limbo;M16-01;M16-01;M16-01;022.- Limbo;Limbo.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-022.json;C y afines;pendiente_validacion
+C16-023;023;nesC;M16-01;M16-01;M16-01;023.- nesC;nesC.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-023.json;C y afines;pendiente_validacion
+C16-024;024;Objective-C++;M16-02;M16-02;M16-02;024.- Objective-C++;Objective-C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-024.json;C++;pendiente_validacion
+C16-025;025;OpenCL;M16-01;M16-01;M16-01;025.- OpenCL;OpenCL.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-025.json;C y afines;pendiente_validacion
+C16-026;026;Split-C;M16-01;M16-01;M16-01;026.- Split-C;Split-C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-026.json;C y afines;pendiente_validacion
+C16-027;027;Turbo C++;M16-02;M16-02;M16-02;027.- Turbo C++;Turbo C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-027.json;C++;pendiente_validacion
+C16-028;028;Unified Parallel C;M16-01;M16-01;M16-01;028.- Unified Parallel C;Unified Parallel C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-028.json;C y afines;pendiente_validacion
+C16-029;029;Vala;M16-01;M16-01;M16-01;029.- Vala;Vala.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-029.json;C y afines;pendiente_validacion
+C16-030;030;Zig;M16-01;M16-01;M16-01;030.- Zig;Zig.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-030.json;C y afines;pendiente_validacion
+C16-031;031;C flat;M16-01;M16-01;M16-01;031.- C flat;C flat.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-031.json;C y afines;pendiente_validacion
+C16-032;032;SAC programming language;M16-01;M16-01;M16-01;032.- SAC programming language;SAC programming language.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-032.json;C y afines;pendiente_validacion
+C16-033;033;c-talk;M16-01;M16-01;M16-01;033.- c-talk;c-talk.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-033.json;C y afines;pendiente_validacion
+C16-034;034;Managed Extensions for C++;M16-02;M16-02;M16-02;034.- Managed Extensions for C++;Managed Extensions for C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-034.json;C++;pendiente_validacion
+C16-035;035;c-smile;M16-01;M16-01;M16-01;035.- c-smile;c-smile.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-035.json;C y afines;pendiente_validacion
+C16-036;036;Cilk++;M16-02;M16-02;M16-02;036.- Cilk++;Cilk++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-036.json;C++;pendiente_validacion
+C16-037;037;Cilk Plus;M16-01;M16-01;M16-01;037.- Cilk Plus;Cilk Plus.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-037.json;C y afines;pendiente_validacion
+C16-038;038;Go;M16-01;M16-01;M16-01;038.- Go;Go.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-038.json;C y afines;pendiente_validacion
+C16-039;039;Rust;M16-01;M16-01;M16-01;039.- Rust;Rust.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-039.json;C y afines;pendiente_validacion
+C16-040;040;C with Classes;M16-01;M16-01;M16-01;040.- C with Classes;C with Classes.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-040.json;C y afines;pendiente_validacion
+C16-041;041;K&R C;M16-01;M16-01;M16-01;041.- K&R C;K&R C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-041.json;C y afines;pendiente_validacion
+C16-042;042;ANSI C (C89/C90);M16-01;M16-01;M16-01;042.- ANSI C (C89-C90);ANSI C (C89-C90).png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-042.json;C y afines;pendiente_validacion
+C16-043;043;C95;M16-01;M16-01;M16-01;043.- C95;C95.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-043.json;C y afines;pendiente_validacion
+C16-044;044;C99;M16-01;M16-01;M16-01;044.- C99;C99.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-044.json;C y afines;pendiente_validacion
+C16-045;045;C11;M16-01;M16-01;M16-01;045.- C11;C11.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-045.json;C y afines;pendiente_validacion
+C16-046;046;C17/C18;M16-01;M16-01;M16-01;046.- C17-C18;C17-C18.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-046.json;C y afines;pendiente_validacion
+C16-047;047;C23;M16-01;M16-01;M16-01;047.- C23;C23.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-047.json;C y afines;pendiente_validacion
+C16-048;048;C++98;M16-02;M16-02;M16-02;048.- C++98;C++98.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-048.json;C++;pendiente_validacion
+C16-049;049;C++03;M16-02;M16-02;M16-02;049.- C++03;C++03.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-049.json;C++;pendiente_validacion
+C16-050;050;C++11;M16-02;M16-02;M16-02;050.- C++11;C++11.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-050.json;C++;pendiente_validacion
+C16-051;051;C++14;M16-02;M16-02;M16-02;051.- C++14;C++14.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-051.json;C++;pendiente_validacion
+C16-052;052;C++17;M16-02;M16-02;M16-02;052.- C++17;C++17.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-052.json;C++;pendiente_validacion
+C16-053;053;C++20;M16-02;M16-02;M16-02;053.- C++20;C++20.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-053.json;C++;pendiente_validacion
+C16-054;054;C++23;M16-02;M16-02;M16-02;054.- C++23;C++23.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-054.json;C++;pendiente_validacion
+C16-055;055;Objective-C 2.0;M16-01;M16-01;M16-01;055.- Objective-C 2.0;Objective-C 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-055.json;Objective-C;pendiente_validacion
+C16-056;056;Small-C;M16-01;M16-01;M16-01;056.- Small-C;Small-C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-056.json;C y afines;pendiente_validacion
+C16-057;057;Tiny C Compiler;M16-01;M16-01;M16-01;057.- Tiny C Compiler;Tiny C Compiler.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-057.json;C y afines;pendiente_validacion
+C16-058;058;Portable C Compiler;M16-01;M16-01;M16-01;058.- Portable C Compiler;Portable C Compiler.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-058.json;C y afines;pendiente_validacion
+C16-059;059;GCC C;M16-01;M16-01;M16-01;059.- GCC C;GCC C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-059.json;C y afines;pendiente_validacion
+C16-060;060;Clang C;M16-01;M16-01;M16-01;060.- Clang C;Clang C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-060.json;C y afines;pendiente_validacion
+C16-061;061;Microsoft C;M16-01;M16-01;M16-01;061.- Microsoft C;Microsoft C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-061.json;C y afines;pendiente_validacion
+C16-062;062;Microsoft Visual C++;M16-02;M16-02;M16-02;062.- Microsoft Visual C++;Microsoft Visual C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-062.json;C++;pendiente_validacion
+C16-063;063;Borland C++;M16-02;M16-02;M16-02;063.- Borland C++;Borland C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-063.json;C++;pendiente_validacion
+C16-064;064;Turbo C;M16-01;M16-01;M16-01;064.- Turbo C;Turbo C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-064.json;C y afines;pendiente_validacion
+C16-065;065;Watcom C/C++;M16-02;M16-02;M16-02;065.- Watcom C-C++;Watcom C-C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-065.json;C++;pendiente_validacion
+C16-066;066;Open Watcom C/C++;M16-02;M16-02;M16-02;066.- Open Watcom C-C++;Open Watcom C-C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-066.json;C++;pendiente_validacion
+C16-067;067;LCC;M16-01;M16-01;M16-01;067.- LCC;LCC.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-067.json;C y afines;pendiente_validacion
+C16-068;068;SDCC;M16-01;M16-01;M16-01;068.- SDCC;SDCC.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-068.json;C y afines;pendiente_validacion
+C16-069;069;Pelles C;M16-01;M16-01;M16-01;069.- Pelles C;Pelles C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-069.json;C y afines;pendiente_validacion
+C16-070;070;DICE C;M16-01;M16-01;M16-01;070.- DICE C;DICE C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-070.json;C y afines;pendiente_validacion
+C16-071;071;Aztec C;M16-01;M16-01;M16-01;071.- Aztec C;Aztec C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-071.json;C y afines;pendiente_validacion
+C16-072;072;Lattice C;M16-01;M16-01;M16-01;072.- Lattice C;Lattice C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-072.json;C y afines;pendiente_validacion
+C16-073;073;HI-TECH C;M16-01;M16-01;M16-01;073.- HI-TECH C;HI-TECH C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-073.json;C y afines;pendiente_validacion
+C16-074;074;Keil C51;M16-01;M16-01;M16-01;074.- Keil C51;Keil C51.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-074.json;C y afines;pendiente_validacion
+C16-075;075;Keil C166;M16-01;M16-01;M16-01;075.- Keil C166;Keil C166.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-075.json;C y afines;pendiente_validacion
+C16-076;076;IAR C;M16-01;M16-01;M16-01;076.- IAR C;IAR C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-076.json;C y afines;pendiente_validacion
+C16-077;077;CCS C;M16-01;M16-01;M16-01;077.- CCS C;CCS C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-077.json;C y afines;pendiente_validacion
+C16-078;078;mikroC;M16-01;M16-01;M16-01;078.- mikroC;mikroC.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-078.json;C y afines;pendiente_validacion
+C16-079;079;XC8;M16-01;M16-01;M16-01;079.- XC8;XC8.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-079.json;C y afines;pendiente_validacion
+C16-080;080;XC16;M16-01;M16-01;M16-01;080.- XC16;XC16.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-080.json;C y afines;pendiente_validacion
+C16-081;081;XC32;M16-01;M16-01;M16-01;081.- XC32;XC32.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-081.json;C y afines;pendiente_validacion
+C16-082;082;avr-gcc;M16-01;M16-01;M16-01;082.- avr-gcc;avr-gcc.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-082.json;C y afines;pendiente_validacion
+C16-083;083;DJGPP;M16-01;M16-01;M16-01;083.- DJGPP;DJGPP.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-083.json;C y afines;pendiente_validacion
+C16-084;084;Cfront;M16-01;M16-01;M16-01;084.- Cfront;Cfront.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-084.json;C y afines;pendiente_validacion
+C16-085;085;Comeau C++;M16-02;M16-02;M16-02;085.- Comeau C++;Comeau C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-085.json;C++;pendiente_validacion
+C16-086;086;Digital Mars C++;M16-02;M16-02;M16-02;086.- Digital Mars C++;Digital Mars C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-086.json;C++;pendiente_validacion
+C16-087;087;Intel C++;M16-02;M16-02;M16-02;087.- Intel C++;Intel C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-087.json;C++;pendiente_validacion
+C16-088;088;IBM XL C/C++;M16-02;M16-02;M16-02;088.- IBM XL C-C++;IBM XL C-C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-088.json;C++;pendiente_validacion
+C16-089;089;HP aC++;M16-02;M16-02;M16-02;089.- HP aC++;HP aC++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-089.json;C++;pendiente_validacion
+C16-090;090;Sun Studio C/C++;M16-02;M16-02;M16-02;090.- Sun Studio C-C++;Sun Studio C-C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-090.json;C++;pendiente_validacion
+C16-091;091;CINT;M16-01;M16-01;M16-01;091.- CINT;CINT.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-091.json;C y afines;pendiente_validacion
+C16-092;092;Cling;M16-01;M16-01;M16-01;092.- Cling;Cling.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-092.json;C y afines;pendiente_validacion
+C16-093;093;C++Builder;M16-02;M16-02;M16-02;093.- C++Builder;C++Builder.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-093.json;C++;pendiente_validacion
+C16-094;094;Embedded C++;M16-02;M16-02;M16-02;094.- Embedded C++;Embedded C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-094.json;C++;pendiente_validacion
+C16-095;095;C++ AMP;M16-02;M16-02;M16-02;095.- C++ AMP;C++ AMP.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-095.json;C++;pendiente_validacion
+C16-096;096;OpenCL C;M16-01;M16-01;M16-01;096.- OpenCL C;OpenCL C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-096.json;C y afines;pendiente_validacion
+C16-097;097;C++ for OpenCL;M16-02;M16-02;M16-02;097.- C++ for OpenCL;C++ for OpenCL.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-097.json;C++;pendiente_validacion
+C16-098;098;CUDA C++;M16-02;M16-02;M16-02;098.- CUDA C++;CUDA C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-098.json;C++;pendiente_validacion
+C16-099;099;HIP C++;M16-02;M16-02;M16-02;099.- HIP C++;HIP C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-099.json;C++;pendiente_validacion
+C16-100;100;SYCL;M16-01;M16-01;M16-01;100.- SYCL;SYCL.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-100.json;C y afines;pendiente_validacion
+C16-101;101;ISPC;M16-01;M16-01;M16-01;101.- ISPC;ISPC.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-101.json;C y afines;pendiente_validacion
+C16-102;102;Brook;M16-01;M16-01;M16-01;102.- Brook;Brook.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-102.json;C y afines;pendiente_validacion
+C16-103;103;Brook+;M16-01;M16-01;M16-01;103.- Brook+;Brook+.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-103.json;C y afines;pendiente_validacion
+C16-104;104;C∀;M16-01;M16-01;M16-01;104.- C∀;C∀.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-104.json;C y afines;pendiente_validacion
+C16-105;105;CCured;M16-01;M16-01;M16-01;105.- CCured;CCured.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-105.json;C y afines;pendiente_validacion
+C16-106;106;Deputy;M16-01;M16-01;M16-01;106.- Deputy;Deputy.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-106.json;C y afines;pendiente_validacion
+C16-107;107;C0;M16-01;M16-01;M16-01;107.- C0;C0.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-107.json;C y afines;pendiente_validacion
+C16-108;108;CompCert C;M16-01;M16-01;M16-01;108.- CompCert C;CompCert C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-108.json;C y afines;pendiente_validacion
+C16-109;109;eBPF C;M16-01;M16-01;M16-01;109.- eBPF C;eBPF C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-109.json;C y afines;pendiente_validacion
+C16-110;110;RenderScript C;M16-01;M16-01;M16-01;110.- RenderScript C;RenderScript C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-110.json;C y afines;pendiente_validacion
+C16-111;111;C++/WinRT;M16-02;M16-02;M16-02;111.- C++-WinRT;C++-WinRT.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-111.json;C++;pendiente_validacion
+C16-112;112;UPC++;M16-02;M16-02;M16-02;112.- UPC++;UPC++.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-112.json;C++;pendiente_validacion
+C16-113;113;Cilk-5;M16-01;M16-01;M16-01;113.- Cilk-5;Cilk-5.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-113.json;C y afines;pendiente_validacion
+C16-114;114;OpenCilk;M16-01;M16-01;M16-01;114.- OpenCilk;OpenCilk.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-114.json;C y afines;pendiente_validacion
+C16-115;115;Concurrent C;M16-01;M16-01;M16-01;115.- Concurrent C;Concurrent C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-115.json;C y afines;pendiente_validacion
+C16-116;116;C-Linda;M16-01;M16-01;M16-01;116.- C-Linda;C-Linda.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-116.json;C y afines;pendiente_validacion
+C16-117;117;GNU Objective-C;M16-01;M16-01;M16-01;117.- GNU Objective-C;GNU Objective-C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-117.json;C y afines;pendiente_validacion
+C16-118;118;Objective-C GNUstep;M16-01;M16-01;M16-01;118.- Objective-C GNUstep;Objective-C GNUstep.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-118.json;Objective-C;pendiente_validacion
+C16-119;119;Apple Objective-C;M16-01;M16-01;M16-01;119.- Apple Objective-C;Apple Objective-C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-119.json;C y afines;pendiente_validacion
+C16-120;120;Objective-C++ Clang;M16-02;M16-02;M16-02;120.- Objective-C++ Clang;Objective-C++ Clang.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-120.json;C++;pendiente_validacion
+C16-121;121;C++ for Arduino;M16-02;M16-02;M16-02;121.- C++ for Arduino;C++ for Arduino.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-121.json;C++;pendiente_validacion
+C16-122;122;Arduino Wiring;M16-01;M16-01;M16-01;122.- Arduino Wiring;Arduino Wiring.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-122.json;C y afines;pendiente_validacion
+C16-123;123;Wiring;M16-01;M16-01;M16-01;123.- Wiring;Wiring.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-123.json;C y afines;pendiente_validacion
+C16-124;124;RobotC;M16-01;M16-01;M16-01;124.- RobotC;RobotC.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-124.json;C y afines;pendiente_validacion
+C16-125;125;NXC;M16-01;M16-01;M16-01;125.- NXC;NXC.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-125.json;C y afines;pendiente_validacion
+C16-126;126;Lite-C;M16-01;M16-01;M16-01;126.- Lite-C;Lite-C.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-126.json;C y afines;pendiente_validacion
+C16-127;127;AngelScript;M16-01;M16-01;M16-01;127.- AngelScript;AngelScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-127.json;C y afines;pendiente_validacion
+C16-128;128;Squirrel;M16-01;M16-01;M16-01;128.- Squirrel;Squirrel.png;creada_desde_inventario;Motor/Datos/Configuraciones/C16-128.json;C y afines;pendiente_validacion

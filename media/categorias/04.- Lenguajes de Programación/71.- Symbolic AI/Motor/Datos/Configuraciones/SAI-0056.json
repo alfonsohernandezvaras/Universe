@@ -1,0 +1,12 @@
+{
+  "id": "SAI-0056",
+  "categoria_id": "71",
+  "motor": "SAI-01",
+  "entorno": "SAI-01",
+  "renderizador": "SAI-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje de especificación",
+  "parametros": {},
+  "soporte": "Intérprete simbólico",
+  "dependencias_candidatas": []
+}

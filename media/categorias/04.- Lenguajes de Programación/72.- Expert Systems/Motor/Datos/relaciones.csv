@@ -1,0 +1,49 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+ES-0001;001;OPS5;ES-01;ES-01;ES-01;001.- OPS5;OPS5.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0001.json;Lenguaje base;pendiente_validacion
+ES-0002;002;OPS4;ES-01;ES-01;ES-01;002.- OPS4;OPS4.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0002.json;Lenguaje / variante;pendiente_validacion
+ES-0003;003;OPS5+;ES-01;ES-01;ES-01;003.- OPS5+;OPS5+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0003.json;Variante;pendiente_validacion
+ES-0004;004;OPS83;ES-01;ES-01;ES-01;004.- OPS83;OPS83.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0004.json;Lenguaje / variante;pendiente_validacion
+ES-0005;005;C5;ES-01;ES-01;ES-01;005.- C5;C5.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0005.json;Lenguaje / candidato;pendiente_validacion
+ES-0006;006;CLIPS;ES-01;ES-01;ES-01;006.- CLIPS;CLIPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0006.json;Lenguaje base;pendiente_validacion
+ES-0007;007;Jess;ES-01;ES-01;ES-01;007.- Jess;Jess.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0007.json;Lenguaje / entorno;pendiente_validacion
+ES-0008;008;Drools Rule Language;ES-01;ES-01;ES-01;008.- Drools Rule Language;Drools Rule Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0008.json;Lenguaje de reglas;pendiente_validacion
+ES-0009;009;DMN;ES-03;ES-03;ES-03;009.- DMN;DMN.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0009.json;Notación de decisiones;pendiente_validacion
+ES-0010;010;FEEL;ES-03;ES-03;ES-03;010.- FEEL;FEEL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0010.json;Lenguaje de expresiones;pendiente_validacion
+ES-0011;011;EMYCIN;ES-02;ES-02;ES-02;011.- EMYCIN;EMYCIN.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0011.json;Shell;pendiente_validacion
+ES-0012;012;Personal Consultant Plus;ES-02;ES-02;ES-02;012.- Personal Consultant Plus;Personal Consultant Plus.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0012.json;Shell;pendiente_validacion
+ES-0013;013;EXPERT;ES-02;ES-02;ES-02;013.- EXPERT;EXPERT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0013.json;Shell;pendiente_validacion
+ES-0014;014;SMR;ES-02;ES-02;ES-02;014.- SMR;SMR.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0014.json;Shell;pendiente_validacion
+ES-0015;015;KEE;ES-02;ES-02;ES-02;015.- KEE;KEE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0015.json;Shell;pendiente_validacion
+ES-0016;016;Acquaint;ES-02;ES-02;ES-02;016.- Acquaint;Acquaint.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0016.json;Shell;pendiente_validacion
+ES-0017;017;DELFI;ES-02;ES-02;ES-02;017.- DELFI;DELFI.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0017.json;Shell;pendiente_validacion
+ES-0018;018;Goldworks;ES-02;ES-02;ES-02;018.- Goldworks;Goldworks.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0018.json;Shell;pendiente_validacion
+ES-0019;019;Pro.M.D.;ES-02;ES-02;ES-02;019.- Pro.M.D;Pro.M.D.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0019.json;Shell;pendiente_validacion
+ES-0020;020;NEXPERT Object;ES-02;ES-02;ES-02;020.- NEXPERT Object;NEXPERT Object.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0020.json;Shell;pendiente_validacion
+ES-0021;021;ART;ES-02;ES-02;ES-02;021.- ART;ART.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0021.json;Shell;pendiente_validacion
+ES-0022;022;Knowledge Craft;ES-02;ES-02;ES-02;022.- Knowledge Craft;Knowledge Craft.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0022.json;Shell;pendiente_validacion
+ES-0023;023;EXSYS;ES-02;ES-02;ES-02;023.- EXSYS;EXSYS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0023.json;Shell;pendiente_validacion
+ES-0024;024;VP-Expert;ES-02;ES-02;ES-02;024.- VP-Expert;VP-Expert.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0024.json;Shell;pendiente_validacion
+ES-0025;025;GURU;ES-02;ES-02;ES-02;025.- GURU;GURU.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0025.json;Shell;pendiente_validacion
+ES-0026;026;Kappa-PC;ES-02;ES-02;ES-02;026.- Kappa-PC;Kappa-PC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0026.json;Shell;pendiente_validacion
+ES-0027;027;M.4;ES-02;ES-02;ES-02;027.- M.4;M.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0027.json;Shell;pendiente_validacion
+ES-0028;028;JRules;ES-03;ES-03;ES-03;028.- JRules;JRules.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0028.json;Lenguaje / entorno;pendiente_validacion
+ES-0029;029;BAL;ES-03;ES-03;ES-03;029.- BAL;BAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0029.json;Lenguaje de reglas;pendiente_validacion
+ES-0030;030;Rete;ES-01;ES-01;ES-01;030.- Rete;Rete.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0030.json;Algoritmo;pendiente_validacion
+ES-0031;031;Rete II;ES-01;ES-01;ES-01;031.- Rete II;Rete II.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0031.json;Algoritmo;pendiente_validacion
+ES-0032;032;FuzzyCLIPS;ES-01;ES-01;ES-01;032.- FuzzyCLIPS;FuzzyCLIPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0032.json;Variante;pendiente_validacion
+ES-0033;033;COOL (CLIPS);ES-01;ES-01;ES-01;033.- COOL (CLIPS);COOL (CLIPS).png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0033.json;Sublenguaje;pendiente_validacion
+ES-0034;034;Jena Rules;ES-01;ES-01;ES-01;034.- Jena Rules;Jena Rules.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0034.json;Lenguaje de reglas;pendiente_validacion
+ES-0035;035;RuleML;ES-01;ES-01;ES-01;035.- RuleML;RuleML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0035.json;Lenguaje de reglas;pendiente_validacion
+ES-0036;036;Reaction RuleML;ES-01;ES-01;ES-01;036.- Reaction RuleML;Reaction RuleML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0036.json;Variante;pendiente_validacion
+ES-0037;037;LegalRuleML;ES-01;ES-01;ES-01;037.- LegalRuleML;LegalRuleML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0037.json;Lenguaje de reglas;pendiente_validacion
+ES-0038;038;DTRules;ES-03;ES-03;ES-03;038.- DTRules;DTRules.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0038.json;Lenguaje / entorno;pendiente_validacion
+ES-0039;039;OpenL Tablets;ES-01;ES-01;ES-01;039.- OpenL Tablets;OpenL Tablets.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0039.json;Entorno / notación;pendiente_validacion
+ES-0040;040;NRules;ES-01;ES-01;ES-01;040.- NRules;NRules.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0040.json;Framework / DSL;pendiente_validacion
+ES-0041;041;Easy Rules;ES-01;ES-01;ES-01;041.- Easy Rules;Easy Rules.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0041.json;Framework;pendiente_validacion
+ES-0042;042;Durable Rules;ES-01;ES-01;ES-01;042.- Durable Rules;Durable Rules.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0042.json;Framework / DSL;pendiente_validacion
+ES-0043;043;XCON;ES-01;ES-01;ES-01;043.- XCON;XCON.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0043.json;Aplicación histórica;pendiente_validacion
+ES-0044;044;MYCIN;ES-02;ES-02;ES-02;044.- MYCIN;MYCIN.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0044.json;Aplicación histórica;pendiente_validacion
+ES-0045;045;DENDRAL;ES-01;ES-01;ES-01;045.- DENDRAL;DENDRAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0045.json;Aplicación histórica;pendiente_validacion
+ES-0046;046;PRR;ES-01;ES-01;ES-01;046.- PRR;PRR.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0046.json;Notación de reglas;pendiente_validacion
+ES-0047;047;PRR Core;ES-01;ES-01;ES-01;047.- PRR Core;PRR Core.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0047.json;Perfil;pendiente_validacion
+ES-0048;048;PRR OCL;ES-01;ES-01;ES-01;048.- PRR OCL;PRR OCL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ES-0048.json;Perfil;pendiente_validacion

@@ -1,0 +1,12 @@
+{
+  "id": "IL-014",
+  "categoria_id": "48",
+  "motor": "PLC-XML",
+  "entorno": "PLC-XML",
+  "renderizador": "PLC-XML",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Instruction List (IL)",
+  "parametros": {},
+  "soporte": "Formato de intercambio",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ROB-110",
+  "categoria_id": "50",
+  "motor": "ROB-TASK",
+  "entorno": "ROB-TASK",
+  "renderizador": "ROB-TASK",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Robotics Languages",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

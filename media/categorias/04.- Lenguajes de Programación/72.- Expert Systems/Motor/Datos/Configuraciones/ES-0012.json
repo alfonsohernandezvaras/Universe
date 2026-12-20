@@ -1,0 +1,12 @@
+{
+  "id": "ES-0012",
+  "categoria_id": "72",
+  "motor": "ES-02",
+  "entorno": "ES-02",
+  "renderizador": "ES-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shell",
+  "parametros": {},
+  "soporte": "Shell de inferencia",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,58 @@
+﻿Origen;Destino;Relación;Fuente
+Zinc;MiniZinc;Relación técnica documentada;https://docs.minizinc.org/en/stable/spec.html
+MiniZinc;FlatZinc;Relación técnica documentada;https://nnethercote.github.io/pubs/minizinc2007.pdf
+Constraint Programming;Zinc;"Afinidad técnica; no implica descendencia directa";https://link.springer.com/article/10.1007/s10601-026-09405-5
+Constraint Programming;ECLiPSe;"Afinidad técnica; no implica descendencia directa";https://www.eclipseclp.org/features.html
+Constraint Programming;CLP(R);"Afinidad técnica; no implica descendencia directa";https://cs.brown.edu/research/pubs/pdfs/1997/VanHentenryck-1997-CPS.pdf
+Constraint Programming;CLP(FD);"Afinidad técnica; no implica descendencia directa";https://cs.brown.edu/research/pubs/pdfs/1997/VanHentenryck-1997-CPS.pdf
+Constraint Programming;CLP(Q);"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;CLP(B);"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;CLP(PB);"Afinidad técnica; no implica descendencia directa";https://cse.unl.edu/~choueiry/F02-421-821/Documents/Milano.pdf
+Prolog;Prolog III;Relación técnica documentada;https://cs.brown.edu/research/pubs/pdfs/1997/VanHentenryck-1997-CPS.pdf
+Prolog;Prolog II;Relación técnica documentada;https://eclipseclp.org/reports/handbook/node30.html
+Constraint Programming;CHIP;"Afinidad técnica; no implica descendencia directa";https://cs.brown.edu/research/pubs/pdfs/1997/VanHentenryck-1997-CPS.pdf
+Constraint Programming;CAL;"Afinidad técnica; no implica descendencia directa";https://cs.brown.edu/research/pubs/pdfs/1997/VanHentenryck-1997-CPS.pdf
+Constraint Programming;GDCC;"Afinidad técnica; no implica descendencia directa";https://cs.brown.edu/research/pubs/pdfs/1997/VanHentenryck-1997-CPS.pdf
+Constraint Programming;CHARME;"Afinidad técnica; no implica descendencia directa";https://cs.brown.edu/research/pubs/pdfs/1997/VanHentenryck-1997-CPS.pdf
+Constraint Programming;2LP;"Afinidad técnica; no implica descendencia directa";https://cs.brown.edu/research/pubs/pdfs/1997/VanHentenryck-1997-CPS.pdf
+Constraint Programming;HELIOS;"Afinidad técnica; no implica descendencia directa";https://cs.brown.edu/research/pubs/pdfs/1997/VanHentenryck-1997-CPS.pdf
+Constraint Programming;AKL;"Afinidad técnica; no implica descendencia directa";https://cs.brown.edu/research/pubs/pdfs/1997/VanHentenryck-1997-CPS.pdf
+Constraint Programming;Oz;"Afinidad técnica; no implica descendencia directa";https://cse.unl.edu/~choueiry/F02-421-821/Documents/Milano.pdf
+Constraint Programming;Ciao;"Afinidad técnica; no implica descendencia directa";https://cse.unl.edu/~choueiry/F02-421-821/Documents/Milano.pdf
+Constraint Programming;ALPS;"Afinidad técnica; no implica descendencia directa";https://eclipseclp.org/reports/handbook/node30.html
+Constraint Programming;CHR;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/topics/computer-science/distributed-programming
+Constraint Programming;cc(FD);"Afinidad técnica; no implica descendencia directa";https://ece.northeastern.edu/fac-ece/kokar/publications/JIMS.pdf
+Constraint Programming;CCP;"Afinidad técnica; no implica descendencia directa";https://www.sciencedirect.com/topics/computer-science/distributed-programming
+Constraint Programming;Janus;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;Picat;"Afinidad técnica; no implica descendencia directa";https://www.constraint.org/en/tools/
+Constraint Programming;B-Prolog;"Afinidad técnica; no implica descendencia directa";https://www.constraint.org/en/tools/
+Constraint Programming;Curry;"Afinidad técnica; no implica descendencia directa";https://www.constraint.org/en/tools/
+Constraint Programming;Essence;"Afinidad técnica; no implica descendencia directa";https://github.com/conjure-cp/conjure/blob/main/docs/introduction.rst
+Essence;Essence Prime;Relación técnica documentada;https://github.com/conjure-cp/conjure/blob/main/docs/introduction.rst
+Constraint Programming;Conjure;"Afinidad técnica; no implica descendencia directa";https://github.com/conjure-cp/conjure/blob/main/docs/introduction.rst
+Constraint Programming;Savile Row;"Afinidad técnica; no implica descendencia directa";https://github.com/conjure-cp/conjure/blob/main/docs/introduction.rst
+Constraint Programming;XCSP3;"Afinidad técnica; no implica descendencia directa";https://xcsp.org/
+XCSP3;XCSP3-core;Relación técnica documentada;https://xcsp.org/
+XCSP3;PyCSP3;Relación técnica documentada;https://xcsp.org/
+Constraint Programming;XCSP 2.1;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;OPL;"Afinidad técnica; no implica descendencia directa";https://link.springer.com/article/10.1007/s10601-026-09405-5
+Constraint Programming;Comet;"Afinidad técnica; no implica descendencia directa";https://link.springer.com/article/10.1007/s10601-026-09405-5
+Constraint Programming;AMPL;"Afinidad técnica; no implica descendencia directa";https://link.springer.com/article/10.1007/s10601-026-09405-5
+Constraint Programming;MiniSearch;"Afinidad técnica; no implica descendencia directa";https://www.a4cp.org/sites/default/files/pierre_talbot_-_spacetime_programming_a_synchronous_language_for_constraint_search.pdf
+Constraint Programming;Gecode;"Afinidad técnica; no implica descendencia directa";https://www.gecode.org/projects
+Constraint Programming;Minion;"Afinidad técnica; no implica descendencia directa";https://www.constraint.org/en/tools/
+Constraint Programming;MiniCP;"Afinidad técnica; no implica descendencia directa";https://www.constraint.org/en/tools/
+Constraint Programming;Choco;"Afinidad técnica; no implica descendencia directa";https://nnethercote.github.io/pubs/minizinc2007.pdf
+Constraint Programming;ILOG Solver;"Afinidad técnica; no implica descendencia directa";https://cs.brown.edu/research/pubs/pdfs/1997/VanHentenryck-1997-CPS.pdf
+Oz;Mozart;Relación técnica documentada;https://www.constraint.org/en/tools/
+Constraint Programming;JaCoP;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;OR-Tools CP-SAT;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;IBM CP Optimizer;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;Chuffed;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;Sugar;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;BEE;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;Numberjack;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;CPMpy;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;Z3Py;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;SICStus Prolog CLPFD;"Afinidad técnica; no implica descendencia directa";
+Constraint Programming;SWI-Prolog CLPFD;"Afinidad técnica; no implica descendencia directa";

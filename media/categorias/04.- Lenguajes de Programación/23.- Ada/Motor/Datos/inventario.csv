@@ -1,0 +1,34 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+ADA-001;1980;Ada;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;"Estimado!858; Estimado!859; Estimado!860; Estimado!5343";Verificar identidad, fecha, tipo y genealogía
+ADA-002;1980;Ada 80;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;"Estimado!861; Estimado!1804; Estimado!1805";Verificar identidad, fecha, tipo y genealogía
+ADA-003;1983;Ada 83;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;"Estimado!1075; Estimado!1076; Estimado!1077";Verificar identidad, fecha, tipo y genealogía
+ADA-004;1988;Ada 9X;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;Estimado!1543;Verificar identidad, fecha, tipo y genealogía
+ADA-005;1995;Ada 95;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;"Estimado!5265; Estimado!5344; Estimado!5345";Verificar identidad, fecha, tipo y genealogía
+ADA-006;2005;Ada 2005;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;"Estimado!6594; Estimado!6739; Estimado!6740";Verificar identidad, fecha, tipo y genealogía
+ADA-007;2012;Ada 2012;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;"Estimado!7143; Estimado!7144";Verificar identidad, fecha, tipo y genealogía
+ADA-008;2022;Ada 2022;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;"Estimado!1802; Estimado!1803";Verificar identidad, fecha, tipo y genealogía
+ADA-009;1988;SPARK;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;"Estimado!1619; Estimado!4476";Verificar identidad, fecha, tipo y genealogía
+ADA-010;1980;Charrette Ada;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;Estimado!885;Verificar identidad, fecha, tipo y genealogía
+ADA-011;1981;PDL/Ada;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;Estimado!1011;Verificar identidad, fecha, tipo y genealogía
+ADA-012;1990;Ada/TL;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;Estimado!1806;Verificar identidad, fecha, tipo y genealogía
+ADA-013;1995;Classic-Ada;Ada;Tipo por verificar;ADA-VM;MASTER;Pendiente;Estimado!5394;Verificar identidad, fecha, tipo y genealogía
+ADA-014;;Ada 95 Annex E;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-015;;SPARK 83;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-016;;SPARK 95;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-017;;SPARK 2005;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-018;;SPARK 2014;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-019;;GNAT;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-020;;GNAT Pro;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-021;;GNAT LLVM;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-022;;Janus/Ada;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-023;;ObjectAda;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-024;;Apex Ada;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-025;;Green Hills Ada;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-026;;DDC-I Ada;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-027;;Alsys Ada;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-028;;Meridian Ada;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-029;;Verdix Ada;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-030;;AdaMagic;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-031;;Ada/Ed;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-032;;GNAT for AVR;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía
+ADA-033;;Ada Web Server;Ada;Tipo por verificar;ADA-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha, tipo y genealogía

@@ -1,0 +1,12 @@
+{
+  "id": "SS-004",
+  "categoria_id": "58",
+  "motor": "SS-CELL",
+  "entorno": "SS-CELL",
+  "renderizador": "SS-CELL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Spreadsheet Programming",
+  "parametros": {},
+  "soporte": "Dialecto",
+  "dependencias_candidatas": []
+}

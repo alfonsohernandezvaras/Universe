@@ -1,0 +1,39 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+PHP-001;1990;Hack;PHP;Por clasificar;PHP-VM;MASTER;Pendiente;"Estimado!2952; Estimado!7382";Verificar identidad, tipo y fecha
+PHP-002;1990;Php4delphi;PHP;Por clasificar;PHP-VM;MASTER;Pendiente;"Estimado!3921; Estimado!3922";Verificar identidad, tipo y fecha
+PHP-003;1995;PHP;PHP;Por clasificar;PHP-VM;MASTER;Pendiente;"Estimado!5574; Estimado!5575; Estimado!5576";Verificar identidad, tipo y fecha
+PHP-004;;PHP/FI;PHP;Por clasificar;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-005;;PHP/FI 2.0;PHP;Por clasificar;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-006;;PHP 3;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-007;;PHP 4;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-008;;PHP 5;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-009;;PHP 5.3;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-010;;PHP 5.4;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-011;;PHP 5.5;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-012;;PHP 5.6;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-013;;PHP 7.0;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-014;;PHP 7.1;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-015;;PHP 7.2;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-016;;PHP 7.3;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-017;;PHP 7.4;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-018;;PHP 8.0;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-019;;PHP 8.1;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-020;;PHP 8.2;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-021;;PHP 8.3;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-022;;PHP 8.4;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-023;;PHP 8.5;PHP;Versión;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-024;;HHVM;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-025;;HipHop for PHP;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-026;;Phalanger;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-027;;PeachPie;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-028;;Quercus;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-029;;P8;PHP;Por clasificar;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-030;;PH7;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-031;;KPHP;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-032;;HippyVM;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-033;;JPHP;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-034;;PicoPHP;PHP;Por clasificar;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-035;;PHP-CPP;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-036;;Zend Engine;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-037;;Zend Engine 2;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+PHP-038;;Zend Engine 3;PHP;Implementación / herramienta;PHP-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha

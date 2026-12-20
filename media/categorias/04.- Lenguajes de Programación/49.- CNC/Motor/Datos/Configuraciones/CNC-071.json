@@ -1,0 +1,12 @@
+{
+  "id": "CNC-071",
+  "categoria_id": "49",
+  "motor": "CNC-G",
+  "entorno": "CNC-G",
+  "renderizador": "CNC-G",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "G-code",
+  "parametros": {},
+  "soporte": "Perfil normativo",
+  "dependencias_candidatas": []
+}

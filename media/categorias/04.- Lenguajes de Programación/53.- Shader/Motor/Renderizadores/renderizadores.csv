@@ -1,0 +1,10 @@
+﻿ID;Motor;Alcance propuesto;Estado
+SH-CORE;SH-CORE;;Propuesto
+SH-GL;SH-GL;Editor fuente y viewport de prueba / Fuente / imagen;Propuesto
+SH-HL;SH-HL;Editor HLSL con perfiles de destino / Fuente / IR;Propuesto
+SH-CG;SH-CG;;Propuesto
+SH-WG;SH-WG;Editor WebGPU y panel de recursos / Shader / render;Propuesto
+SH-MSL;SH-MSL;;Propuesto
+SH-OFF;SH-OFF;Editor material y escena neutral / Imagen / traza;Propuesto
+SH-IR;SH-IR;Inspector de IR y reporte de conversión / IR / shader trasladado;Propuesto
+SH-FX;SH-FX;;Propuesto

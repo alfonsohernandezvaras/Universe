@@ -1,0 +1,4 @@
+﻿ID;Motor;Alcance propuesto;Estado
+Q-GATE;Q-GATE;Editor QASM y circuito / Probabilidades / traza;Propuesto
+Q-HYBRID;Q-HYBRID;Editor híbrido / Resultados clásicos y mediciones;Propuesto
+Q-FORMAL;Q-FORMAL;Editor de términos y grafos / Representación formal;Propuesto

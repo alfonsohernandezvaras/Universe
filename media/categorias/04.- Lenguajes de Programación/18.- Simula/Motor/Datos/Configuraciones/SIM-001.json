@@ -1,0 +1,12 @@
+{
+  "id": "SIM-001",
+  "categoria_id": "18",
+  "motor": "M18-01",
+  "entorno": "M18-01",
+  "renderizador": "M18-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Simula",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

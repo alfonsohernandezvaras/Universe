@@ -1,0 +1,4 @@
+﻿ID;Alcance;Estado
+OISC-01;SUBLEQ y derivados: memoria, resta, saltos y E/S;Propuesto
+OISC-02;"RSSB; acumulador y salto según semántica";Propuesto
+OISC-03;Descriptor parametrizable de instrucción única, transporte, bits y saltos;Propuesto

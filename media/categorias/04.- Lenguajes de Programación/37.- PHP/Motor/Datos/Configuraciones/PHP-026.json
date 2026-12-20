@@ -1,0 +1,12 @@
+{
+  "id": "PHP-026",
+  "categoria_id": "37",
+  "motor": "PHP-VM",
+  "entorno": "PHP-VM",
+  "renderizador": "PHP-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "PHP",
+  "parametros": {},
+  "soporte": "Implementación / herramienta",
+  "dependencias_candidatas": []
+}

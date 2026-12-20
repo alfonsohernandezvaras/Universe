@@ -1,0 +1,12 @@
+{
+  "id": "SAI-0042",
+  "categoria_id": "71",
+  "motor": "SAI-04",
+  "entorno": "SAI-04",
+  "renderizador": "SAI-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje de comunicación",
+  "parametros": {},
+  "soporte": "Motor de agentes",
+  "dependencias_candidatas": []
+}

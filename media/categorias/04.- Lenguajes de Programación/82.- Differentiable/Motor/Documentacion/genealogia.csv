@@ -1,0 +1,59 @@
+﻿Origen;Destino;Relación;Fuente
+Taichi;DiffTaichi;Relación técnica documentada;https://arxiv.org/abs/1910.00935
+Differentiable Programming;Dex;"Afinidad técnica; no implica descendencia directa";https://github.com/google-research/dex-lang
+Swift;Differentiable Swift;Relación técnica documentada;https://github.com/differentiable-swift
+Slang;Slang differentiable;Relación técnica documentada;https://docs.shader-slang.org/en/latest/external/slang/docs/user-guide/07-autodiff.html
+Differentiable Programming;Enzyme;"Afinidad técnica; no implica descendencia directa";https://enzyme.mit.edu/
+Enzyme;Enzyme.jl;Relación técnica documentada;https://enzyme.mit.edu/julia/stable/
+Differentiable Programming;DiffSharp;"Afinidad técnica; no implica descendencia directa";https://diffsharp.github.io/DiffSharp/
+Differentiable Programming;Zygote.jl;"Afinidad técnica; no implica descendencia directa";https://juliapackages.com/p/zygote
+Differentiable Programming;Tangent;"Afinidad técnica; no implica descendencia directa";https://proceedings.neurips.cc/paper_files/paper/2018/hash/748d6b6ed8e13f857ceaa6cfbdca14b8-Abstract.html
+Differentiable Programming;ADOL-C;"Afinidad técnica; no implica descendencia directa";https://coin-or.github.io/ADOL-C/
+Differentiable Programming;CoDiPack;"Afinidad técnica; no implica descendencia directa";https://scicomp.rptu.de/codi/index.html
+Differentiable Programming;JAX;"Afinidad técnica; no implica descendencia directa";https://docs.jax.dev/en/latest/automatic-differentiation.html
+Differentiable Programming;Autograd (Python);"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;PyTorch autograd;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;TensorFlow GradientTape;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;ForwardDiff.jl;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;ReverseDiff.jl;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Tracker.jl;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Diffractor.jl;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;ChainRules.jl;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Flux.jl;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Lux.jl;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Tapenade;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;ADIFOR;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;ADIC;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;TAF;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;OpenAD;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Mooncake.jl;"Afinidad técnica; no implica descendencia directa";https://github.com/chalk-lab/Mooncake.jl
+Differentiable Programming;CppAD;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Adept;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Sacado;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Stan Math;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;FADBAD++;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;dco/c++;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;ADMB;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;TMB;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Myia;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Lantern;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;VLAD;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Stalin∇;"Afinidad técnica; no implica descendencia directa";
+Futhark;Futhark AD;Relación técnica documentada;https://www.futhark-lang.org/docs/prelude/doc/prelude/ad.html
+Differentiable Programming;Dr.Jit;"Afinidad técnica; no implica descendencia directa";https://drjit.readthedocs.io/_/downloads/en/latest/pdf/
+Differentiable Programming;Mitsuba 3;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Halide AD;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Warp;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Brax;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;JAX MD;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Diffrax;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;torchdiffeq;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;DiffEqFlux.jl;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;CasADi;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Ceres Jet;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Aesara;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Theano;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;PyTensor;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;Relay;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;tinygrad;"Afinidad técnica; no implica descendencia directa";
+Differentiable Programming;micrograd;"Afinidad técnica; no implica descendencia directa";

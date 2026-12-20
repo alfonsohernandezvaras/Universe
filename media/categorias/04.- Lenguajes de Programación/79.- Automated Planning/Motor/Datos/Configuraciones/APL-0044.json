@@ -1,0 +1,12 @@
+{
+  "id": "APL-0044",
+  "categoria_id": "79",
+  "motor": "APL-01",
+  "entorno": "APL-01",
+  "renderizador": "APL-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Dialecto candidato",
+  "parametros": {},
+  "soporte": "Planificador clásico",
+  "dependencias_candidatas": []
+}

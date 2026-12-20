@@ -1,0 +1,12 @@
+{
+  "id": "FNG-0002",
+  "categoria_id": "61",
+  "motor": "FUNGE-2D",
+  "entorno": "FUNGE-2D",
+  "renderizador": "FUNGE-2D",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Befunge Based",
+  "parametros": {},
+  "soporte": "Versión histórica",
+  "dependencias_candidatas": []
+}

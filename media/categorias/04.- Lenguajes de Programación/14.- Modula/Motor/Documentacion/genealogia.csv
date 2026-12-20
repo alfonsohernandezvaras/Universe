@@ -1,0 +1,4 @@
+﻿Origen;Destino;Relación;Fuente
+Modula;Modula-2;Sucesor;Pendiente
+Modula-2;Modula-2+;Extensión;Pendiente
+Modula-2+;Modula-3;Antecedente;Pendiente

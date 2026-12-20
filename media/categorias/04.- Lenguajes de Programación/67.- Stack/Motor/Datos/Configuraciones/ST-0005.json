@@ -1,0 +1,12 @@
+{
+  "id": "ST-0005",
+  "categoria_id": "67",
+  "motor": "ST-03",
+  "entorno": "ST-03",
+  "renderizador": "ST-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje de descripción / programación",
+  "parametros": {},
+  "soporte": "VM de pila",
+  "dependencias_candidatas": []
+}

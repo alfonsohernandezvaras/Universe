@@ -1,0 +1,12 @@
+{
+  "id": "PPL-0043",
+  "categoria_id": "75",
+  "motor": "PPL-01",
+  "entorno": "PPL-01",
+  "renderizador": "PPL-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Framework / DSL",
+  "parametros": {},
+  "soporte": "Muestreador probabilístico",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SNO-006",
+  "categoria_id": "27",
+  "motor": "SNO-VM",
+  "entorno": "SNO-VM",
+  "renderizador": "SNO-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "SNOBOL",
+  "parametros": {},
+  "soporte": "Versión",
+  "dependencias_candidatas": []
+}

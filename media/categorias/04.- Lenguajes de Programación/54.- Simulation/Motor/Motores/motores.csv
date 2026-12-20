@@ -1,0 +1,8 @@
+﻿ID;Alcance;Estado
+SIM-DES;Cola de eventos, reloj virtual, entidades, recursos, colas, distribuciones y semillas;Propuesto
+SIM-ODE;"Integración numérica de sistemas continuos, eventos y precisión; compartir solver con Modelica";Propuesto
+SIM-SD;"Stocks, flows, delays y ecuaciones; salida series temporales";Propuesto
+SIM-ABM;Agentes, espacio, reglas y planificación reproducible;Propuesto
+SIM-NET;"Topología, canales, mensajes y estadísticas; sobre eventos discretos";Propuesto
+SIM-BLOCK;Grafo de señales, bloques discretos y continuos;Propuesto
+SIM-HYBRID;"Coordinación de eventos e integradores; adaptadores por candidato";Propuesto

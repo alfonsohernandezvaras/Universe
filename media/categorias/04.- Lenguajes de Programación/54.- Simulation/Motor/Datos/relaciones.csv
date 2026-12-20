@@ -1,0 +1,158 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+SIM-001;001;GSP (General Simulation Program);SIM-DES;SIM-DES;SIM-DES;001.- GSP (General Simulation Program);GSP (General Simulation Program).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-001.json;Simulation Languages;pendiente_validacion
+SIM-002;002;GPSS;SIM-DES;SIM-DES;SIM-DES;002.- GPSS;GPSS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-002.json;Simulation Languages;pendiente_validacion
+SIM-003;003;GASP;SIM-DES;SIM-DES;SIM-DES;003.- GASP;GASP.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-003.json;Simulation Languages;pendiente_validacion
+SIM-004;004;SIMSCRIPT;SIM-DES;SIM-DES;SIM-DES;004.- SIMSCRIPT;SIMSCRIPT.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-004.json;Simulation Languages;pendiente_validacion
+SIM-005;005;DYNAMO (MIT);SIM-SD;SIM-SD;SIM-SD;005.- DYNAMO (MIT);DYNAMO (MIT).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-005.json;Simulation Languages;pendiente_validacion
+SIM-006;006;CSL (Control and Simulation Language);SIM-DES;SIM-DES;SIM-DES;006.- CSL (Control and Simulation Language);CSL (Control and Simulation Language).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-006.json;Simulation Languages;pendiente_validacion
+SIM-007;007;SLAM;SIM-DES;SIM-DES;SIM-DES;007.- SLAM;SLAM.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-007.json;Simulation Languages;pendiente_validacion
+SIM-008;008;SLAM II;SIM-DES;SIM-DES;SIM-DES;008.- SLAM II;SLAM II.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-008.json;Simulation Languages;pendiente_validacion
+SIM-009;009;SIMAN;SIM-DES;SIM-DES;SIM-DES;009.- SIMAN;SIMAN.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-009.json;Simulation Languages;pendiente_validacion
+SIM-010;010;ACSL;SIM-ODE;SIM-ODE;SIM-ODE;010.- ACSL;ACSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-010.json;Simulation Languages;pendiente_validacion
+SIM-011;011;MIMIC;SIM-ODE;SIM-ODE;SIM-ODE;011.- MIMIC;MIMIC.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-011.json;Simulation Languages;pendiente_validacion
+SIM-012;012;CSMP;SIM-ODE;SIM-ODE;SIM-ODE;012.- CSMP;CSMP.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-012.json;Simulation Languages;pendiente_validacion
+SIM-013;013;CSMP III;SIM-ODE;SIM-ODE;SIM-ODE;013.- CSMP III;CSMP III.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-013.json;Simulation Languages;pendiente_validacion
+SIM-014;014;DSL/90;SIM-ODE;SIM-ODE;SIM-ODE;014.- DSL-90;DSL-90.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-014.json;Simulation Languages;pendiente_validacion
+SIM-015;015;SCi Continuous System Simulation Language;SIM-ODE;SIM-ODE;SIM-ODE;015.- SCi Continuous System Simulation Language;SCi Continuous System Simulation Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-015.json;Simulation Languages;pendiente_validacion
+SIM-016;016;NetLogo;SIM-ABM;SIM-ABM;SIM-ABM;016.- NetLogo;NetLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-016.json;Simulation Languages;pendiente_validacion
+SIM-017;017;StarLogo;SIM-ABM;SIM-ABM;SIM-ABM;017.- StarLogo;StarLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-017.json;Simulation Languages;pendiente_validacion
+SIM-018;018;OMNeT++ NED;SIM-NET;SIM-NET;SIM-NET;018.- OMNeT++ NED;OMNeT++ NED.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-018.json;Simulation Languages;pendiente_validacion
+SIM-019;019;OMNeT++ MSG;SIM-NET;SIM-NET;SIM-NET;019.- OMNeT++ MSG;OMNeT++ MSG.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-019.json;Simulation Languages;pendiente_validacion
+SIM-020;020;Simulink;SIM-BLOCK;SIM-BLOCK;SIM-BLOCK;020.- Simulink;Simulink.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-020.json;Simulation Languages;pendiente_validacion
+SIM-021;021;STELLA (system dynamics);SIM-SD;SIM-SD;SIM-SD;021.- STELLA (system dynamics);STELLA (system dynamics).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-021.json;Simulation Languages;pendiente_validacion
+SIM-022;022;GPSS II;SIM-DES;SIM-DES;SIM-DES;022.- GPSS II;GPSS II.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-022.json;Simulation Languages;pendiente_validacion
+SIM-023;023;GPSS III;SIM-DES;SIM-DES;SIM-DES;023.- GPSS III;GPSS III.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-023.json;Simulation Languages;pendiente_validacion
+SIM-024;024;GASP II;SIM-DES;SIM-DES;SIM-DES;024.- GASP II;GASP II.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-024.json;Simulation Languages;pendiente_validacion
+SIM-025;025;SIMSCRIPT II;SIM-DES;SIM-DES;SIM-DES;025.- SIMSCRIPT II;SIMSCRIPT II.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-025.json;Simulation Languages;pendiente_validacion
+SIM-026;026;SIMSCRIPT II.5;SIM-DES;SIM-DES;SIM-DES;026.- SIMSCRIPT II.5;SIMSCRIPT II.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-026.json;Simulation Languages;pendiente_validacion
+SIM-027;027;GPSS/NORDEN;SIM-DES;SIM-DES;SIM-DES;027.- GPSS-NORDEN;GPSS-NORDEN.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-027.json;Simulation Languages;pendiente_validacion
+SIM-028;028;NGPSS;SIM-DES;SIM-DES;SIM-DES;028.- NGPSS;NGPSS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-028.json;Simulation Languages;pendiente_validacion
+SIM-029;029;GPSS V6000;SIM-DES;SIM-DES;SIM-DES;029.- GPSS V6000;GPSS V6000.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-029.json;Simulation Languages;pendiente_validacion
+SIM-030;030;GPDS;SIM-DES;SIM-DES;SIM-DES;030.- GPDS;GPDS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-030.json;Simulation Languages;pendiente_validacion
+SIM-031;031;GPSS 1100;SIM-DES;SIM-DES;SIM-DES;031.- GPSS 1100;GPSS 1100.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-031.json;Simulation Languages;pendiente_validacion
+SIM-032;032;GPSS/H;SIM-DES;SIM-DES;SIM-DES;032.- GPSS-H;GPSS-H.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-032.json;Simulation Languages;pendiente_validacion
+SIM-033;033;C-SIMSCRIPT;SIM-DES;SIM-DES;SIM-DES;033.- C-SIMSCRIPT;C-SIMSCRIPT.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-033.json;Simulation Languages;pendiente_validacion
+SIM-034;034;ECSS;SIM-DES;SIM-DES;SIM-DES;034.- ECSS;ECSS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-034.json;Simulation Languages;pendiente_validacion
+SIM-035;035;CSP II;SIM-DES;SIM-DES;SIM-DES;035.- CSP II;CSP II.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-035.json;Simulation Languages;pendiente_validacion
+SIM-036;036;GASP IV;SIM-DES;SIM-DES;SIM-DES;036.- GASP IV;GASP IV.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-036.json;Simulation Languages;pendiente_validacion
+SIM-037;037;GASP PL/I;SIM-DES;SIM-DES;SIM-DES;037.- GASP PL-I;GASP PL-I.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-037.json;Simulation Languages;pendiente_validacion
+SIM-038;038;OPS-3;SIM-DES;SIM-DES;SIM-DES;038.- OPS-3;OPS-3.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-038.json;Simulation Languages;pendiente_validacion
+SIM-039;039;OPS-4;SIM-DES;SIM-DES;SIM-DES;039.- OPS-4;OPS-4.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-039.json;Simulation Languages;pendiente_validacion
+SIM-040;040;ECSL;SIM-DES;SIM-DES;SIM-DES;040.- ECSL;ECSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-040.json;Simulation Languages;pendiente_validacion
+SIM-041;041;SIMPAC;SIM-DES;SIM-DES;SIM-DES;041.- SIMPAC;SIMPAC.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-041.json;Simulation Languages;pendiente_validacion
+SIM-042;042;SOL (Simulation Oriented Language);SIM-DES;SIM-DES;SIM-DES;042.- SOL (Simulation Oriented Language);SOL (Simulation Oriented Language).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-042.json;Simulation Languages;pendiente_validacion
+SIM-043;043;MILITRAN;SIM-DES;SIM-DES;SIM-DES;043.- MILITRAN;MILITRAN.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-043.json;Simulation Languages;pendiente_validacion
+SIM-044;044;BOSS;SIM-DES;SIM-DES;SIM-DES;044.- BOSS;BOSS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-044.json;Simulation Languages;pendiente_validacion
+SIM-045;045;Q-GERT;SIM-DES;SIM-DES;SIM-DES;045.- Q-GERT;Q-GERT.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-045.json;Simulation Languages;pendiente_validacion
+SIM-046;046;Arena;SIM-DES;SIM-DES;SIM-DES;046.- Arena;Arena.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-046.json;Simulation Languages;pendiente_validacion
+SIM-047;047;AnyLogic;SIM-DES;SIM-DES;SIM-DES;047.- AnyLogic;AnyLogic.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-047.json;Simulation Languages;pendiente_validacion
+SIM-048;048;SIMUL8;SIM-DES;SIM-DES;SIM-DES;048.- SIMUL8;SIMUL8.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-048.json;Simulation Languages;pendiente_validacion
+SIM-049;049;Vensim;SIM-SD;SIM-SD;SIM-SD;049.- Vensim;Vensim.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-049.json;Simulation Languages;pendiente_validacion
+SIM-050;050;MicroSaint;SIM-DES;SIM-DES;SIM-DES;050.- MicroSaint;MicroSaint.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-050.json;Simulation Languages;pendiente_validacion
+SIM-051;051;WITNESS;SIM-DES;SIM-DES;SIM-DES;051.- WITNESS;WITNESS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-051.json;Simulation Languages;pendiente_validacion
+SIM-052;052;GPSS/360;SIM-DES;SIM-DES;SIM-DES;052.- GPSS-360;GPSS-360.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-052.json;Simulation Languages;pendiente_validacion
+SIM-053;053;GPSS FORTRAN;SIM-DES;SIM-DES;SIM-DES;053.- GPSS FORTRAN;GPSS FORTRAN.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-053.json;Simulation Languages;pendiente_validacion
+SIM-054;054;GPSS/85;SIM-DES;SIM-DES;SIM-DES;054.- GPSS-85;GPSS-85.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-054.json;Simulation Languages;pendiente_validacion
+SIM-055;055;APL-GPSS;SIM-DES;SIM-DES;SIM-DES;055.- APL-GPSS;APL-GPSS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-055.json;Simulation Languages;pendiente_validacion
+SIM-056;056;GPSS World;SIM-DES;SIM-DES;SIM-DES;056.- GPSS World;GPSS World.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-056.json;Simulation Languages;pendiente_validacion
+SIM-057;057;GPSS PC;SIM-DES;SIM-DES;SIM-DES;057.- GPSS PC;GPSS PC.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-057.json;Simulation Languages;pendiente_validacion
+SIM-058;058;GPSS Studio;SIM-DES;SIM-DES;SIM-DES;058.- GPSS Studio;GPSS Studio.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-058.json;Simulation Languages;pendiente_validacion
+SIM-059;059;SIMSCRIPT III;SIM-DES;SIM-DES;SIM-DES;059.- SIMSCRIPT III;SIMSCRIPT III.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-059.json;Simulation Languages;pendiente_validacion
+SIM-060;060;SIMAN IV;SIM-DES;SIM-DES;SIM-DES;060.- SIMAN IV;SIMAN IV.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-060.json;Simulation Languages;pendiente_validacion
+SIM-061;061;SIMAN V;SIM-DES;SIM-DES;SIM-DES;061.- SIMAN V;SIMAN V.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-061.json;Simulation Languages;pendiente_validacion
+SIM-062;062;GASP III;SIM-DES;SIM-DES;SIM-DES;062.- GASP III;GASP III.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-062.json;Simulation Languages;pendiente_validacion
+SIM-063;063;GASP V;SIM-DES;SIM-DES;SIM-DES;063.- GASP V;GASP V.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-063.json;Simulation Languages;pendiente_validacion
+SIM-064;064;DYNAMO II;SIM-ODE;SIM-ODE;SIM-ODE;064.- DYNAMO II;DYNAMO II.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-064.json;Simulation Languages;pendiente_validacion
+SIM-065;065;DYNAMO III;SIM-ODE;SIM-ODE;SIM-ODE;065.- DYNAMO III;DYNAMO III.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-065.json;Simulation Languages;pendiente_validacion
+SIM-066;066;Professional DYNAMO;SIM-ODE;SIM-ODE;SIM-ODE;066.- Professional DYNAMO;Professional DYNAMO.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-066.json;Simulation Languages;pendiente_validacion
+SIM-067;067;MIDAS (simulation candidate);SIM-ODE;SIM-ODE;SIM-ODE;067.- MIDAS (simulation candidate);MIDAS (simulation candidate).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-067.json;Simulation Languages;pendiente_validacion
+SIM-068;068;OSL/2;SIM-ODE;SIM-ODE;SIM-ODE;068.- OSL-2;OSL-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-068.json;Simulation Languages;pendiente_validacion
+SIM-069;069;Continuous System Simulation Language (CSSL);SIM-ODE;SIM-ODE;SIM-ODE;069.- Continuous System Simulation Language (CSSL);Continuous System Simulation Language (CSSL).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-069.json;Simulation Languages;pendiente_validacion
+SIM-070;070;CSSL IV;SIM-ODE;SIM-ODE;SIM-ODE;070.- CSSL IV;CSSL IV.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-070.json;Simulation Languages;pendiente_validacion
+SIM-071;071;MIMIC 2;SIM-ODE;SIM-ODE;SIM-ODE;071.- MIMIC 2;MIMIC 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-071.json;Simulation Languages;pendiente_validacion
+SIM-072;072;TUTSIM;SIM-ODE;SIM-ODE;SIM-ODE;072.- TUTSIM;TUTSIM.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-072.json;Simulation Languages;pendiente_validacion
+SIM-073;073;DESS;SIM-ODE;SIM-ODE;SIM-ODE;073.- DESS;DESS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-073.json;Simulation Languages;pendiente_validacion
+SIM-074;074;DESIRE;SIM-ODE;SIM-ODE;SIM-ODE;074.- DESIRE;DESIRE.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-074.json;Simulation Languages;pendiente_validacion
+SIM-075;075;ACSLX;SIM-ODE;SIM-ODE;SIM-ODE;075.- ACSLX;ACSLX.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-075.json;Simulation Languages;pendiente_validacion
+SIM-076;076;CSSL-90;SIM-ODE;SIM-ODE;SIM-ODE;076.- CSSL-90;CSSL-90.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-076.json;Simulation Languages;pendiente_validacion
+SIM-077;077;ESL (simulation);SIM-ODE;SIM-ODE;SIM-ODE;077.- ESL (simulation);ESL (simulation).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-077.json;Simulation Languages;pendiente_validacion
+SIM-078;078;EASY5;SIM-ODE;SIM-ODE;SIM-ODE;078.- EASY5;EASY5.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-078.json;Simulation Languages;pendiente_validacion
+SIM-079;079;BOND (bond graph simulation);SIM-ODE;SIM-ODE;SIM-ODE;079.- BOND (bond graph simulation);BOND (bond graph simulation).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-079.json;Simulation Languages;pendiente_validacion
+SIM-080;080;20-sim;SIM-ODE;SIM-ODE;SIM-ODE;080.- 20-sim;20-sim.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-080.json;Simulation Languages;pendiente_validacion
+SIM-081;081;EcosimPro EL;SIM-ODE;SIM-ODE;SIM-ODE;081.- EcosimPro EL;EcosimPro EL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-081.json;Simulation Languages;pendiente_validacion
+SIM-082;082;gPROMS;SIM-ODE;SIM-ODE;SIM-ODE;082.- gPROMS;gPROMS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-082.json;Simulation Languages;pendiente_validacion
+SIM-083;083;ASCEND;SIM-ODE;SIM-ODE;SIM-ODE;083.- ASCEND;ASCEND.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-083.json;Simulation Languages;pendiente_validacion
+SIM-084;084;SPICE netlist;SIM-ODE;SIM-ODE;SIM-ODE;084.- SPICE netlist;SPICE netlist.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-084.json;Simulation Languages;pendiente_validacion
+SIM-085;085;SimPy;SIM-DES;SIM-DES;SIM-DES;085.- SimPy;SimPy.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-085.json;Simulation Languages;pendiente_validacion
+SIM-086;086;SimJulia;SIM-DES;SIM-DES;SIM-DES;086.- SimJulia;SimJulia.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-086.json;Simulation Languages;pendiente_validacion
+SIM-087;087;SimSharp;SIM-DES;SIM-DES;SIM-DES;087.- SimSharp;SimSharp.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-087.json;Simulation Languages;pendiente_validacion
+SIM-088;088;salabim;SIM-DES;SIM-DES;SIM-DES;088.- salabim;salabim.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-088.json;Simulation Languages;pendiente_validacion
+SIM-089;089;Ciw;SIM-DES;SIM-DES;SIM-DES;089.- Ciw;Ciw.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-089.json;Simulation Languages;pendiente_validacion
+SIM-090;090;JaamSim;SIM-DES;SIM-DES;SIM-DES;090.- JaamSim;JaamSim.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-090.json;Simulation Languages;pendiente_validacion
+SIM-091;091;SimEvents;SIM-DES;SIM-DES;SIM-DES;091.- SimEvents;SimEvents.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-091.json;Simulation Languages;pendiente_validacion
+SIM-092;092;SimTalk;SIM-DES;SIM-DES;SIM-DES;092.- SimTalk;SimTalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-092.json;Simulation Languages;pendiente_validacion
+SIM-093;093;SimTalk 2.0;SIM-DES;SIM-DES;SIM-DES;093.- SimTalk 2.0;SimTalk 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-093.json;Simulation Languages;pendiente_validacion
+SIM-094;094;Plant Simulation;SIM-DES;SIM-DES;SIM-DES;094.- Plant Simulation;Plant Simulation.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-094.json;Simulation Languages;pendiente_validacion
+SIM-095;095;Simio;SIM-DES;SIM-DES;SIM-DES;095.- Simio;Simio.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-095.json;Simulation Languages;pendiente_validacion
+SIM-096;096;ExtendSim;SIM-DES;SIM-DES;SIM-DES;096.- ExtendSim;ExtendSim.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-096.json;Simulation Languages;pendiente_validacion
+SIM-097;097;AutoMod;SIM-DES;SIM-DES;SIM-DES;097.- AutoMod;AutoMod.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-097.json;Simulation Languages;pendiente_validacion
+SIM-098;098;ProModel;SIM-DES;SIM-DES;SIM-DES;098.- ProModel;ProModel.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-098.json;Simulation Languages;pendiente_validacion
+SIM-099;099;FlexSim;SIM-DES;SIM-DES;SIM-DES;099.- FlexSim;FlexSim.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-099.json;Simulation Languages;pendiente_validacion
+SIM-100;100;SIMPROCESS;SIM-DES;SIM-DES;SIM-DES;100.- SIMPROCESS;SIMPROCESS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-100.json;Simulation Languages;pendiente_validacion
+SIM-101;101;SLX;SIM-DES;SIM-DES;SIM-DES;101.- SLX;SLX.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-101.json;Simulation Languages;pendiente_validacion
+SIM-102;102;SIMPLE++;SIM-DES;SIM-DES;SIM-DES;102.- SIMPLE++;SIMPLE++.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-102.json;Simulation Languages;pendiente_validacion
+SIM-103;103;MODSIM II;SIM-DES;SIM-DES;SIM-DES;103.- MODSIM II;MODSIM II.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-103.json;Simulation Languages;pendiente_validacion
+SIM-104;104;MODSIM III;SIM-DES;SIM-DES;SIM-DES;104.- MODSIM III;MODSIM III.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-104.json;Simulation Languages;pendiente_validacion
+SIM-105;105;CSIM;SIM-DES;SIM-DES;SIM-DES;105.- CSIM;CSIM.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-105.json;Simulation Languages;pendiente_validacion
+SIM-106;106;DESMO-J;SIM-DES;SIM-DES;SIM-DES;106.- DESMO-J;DESMO-J.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-106.json;Simulation Languages;pendiente_validacion
+SIM-107;107;ns-2 OTcl;SIM-NET;SIM-NET;SIM-NET;107.- ns-2 OTcl;ns-2 OTcl.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-107.json;Simulation Languages;pendiente_validacion
+SIM-108;108;ns-3;SIM-NET;SIM-NET;SIM-NET;108.- ns-3;ns-3.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-108.json;Simulation Languages;pendiente_validacion
+SIM-109;109;OPNET Modeler;SIM-NET;SIM-NET;SIM-NET;109.- OPNET Modeler;OPNET Modeler.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-109.json;Simulation Languages;pendiente_validacion
+SIM-110;110;DEVS;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;110.- DEVS;DEVS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-110.json;Simulation Languages;pendiente_validacion
+SIM-111;111;Parallel DEVS;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;111.- Parallel DEVS;Parallel DEVS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-111.json;Simulation Languages;pendiente_validacion
+SIM-112;112;Cell-DEVS;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;112.- Cell-DEVS;Cell-DEVS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-112.json;Simulation Languages;pendiente_validacion
+SIM-113;113;CD++;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;113.- CD++;CD++.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-113.json;Simulation Languages;pendiente_validacion
+SIM-114;114;PowerDEVS;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;114.- PowerDEVS;PowerDEVS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-114.json;Simulation Languages;pendiente_validacion
+SIM-115;115;PyDEVS;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;115.- PyDEVS;PyDEVS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-115.json;Simulation Languages;pendiente_validacion
+SIM-116;116;xDEVS;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;116.- xDEVS;xDEVS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-116.json;Simulation Languages;pendiente_validacion
+SIM-117;117;DEVSimPy;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;117.- DEVSimPy;DEVSimPy.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-117.json;Simulation Languages;pendiente_validacion
+SIM-118;118;VLE;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;118.- VLE;VLE.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-118.json;Simulation Languages;pendiente_validacion
+SIM-119;119;QSS;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;119.- QSS;QSS.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-119.json;Simulation Languages;pendiente_validacion
+SIM-120;120;QSS Solver;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;120.- QSS Solver;QSS Solver.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-120.json;Simulation Languages;pendiente_validacion
+SIM-121;121;DEVS-Suite;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;121.- DEVS-Suite;DEVS-Suite.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-121.json;Simulation Languages;pendiente_validacion
+SIM-122;122;Ptolemy II;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;122.- Ptolemy II;Ptolemy II.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-122.json;Simulation Languages;pendiente_validacion
+SIM-123;123;Ptolemy MoML;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;123.- Ptolemy MoML;Ptolemy MoML.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-123.json;Simulation Languages;pendiente_validacion
+SIM-124;124;SST;SIM-NET;SIM-NET;SIM-NET;124.- SST;SST.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-124.json;Simulation Languages;pendiente_validacion
+SIM-125;125;System Dynamics XML (XMILE);SIM-SD;SIM-SD;SIM-SD;125.- System Dynamics XML (XMILE);System Dynamics XML (XMILE).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-125.json;Simulation Languages;pendiente_validacion
+SIM-126;126;Powersim;SIM-SD;SIM-SD;SIM-SD;126.- Powersim;Powersim.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-126.json;Simulation Languages;pendiente_validacion
+SIM-127;127;Insight Maker;SIM-SD;SIM-SD;SIM-SD;127.- Insight Maker;Insight Maker.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-127.json;Simulation Languages;pendiente_validacion
+SIM-128;128;Stella Architect;SIM-SD;SIM-SD;SIM-SD;128.- Stella Architect;Stella Architect.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-128.json;Simulation Languages;pendiente_validacion
+SIM-129;129;Minsky;SIM-SD;SIM-SD;SIM-SD;129.- Minsky;Minsky.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-129.json;Simulation Languages;pendiente_validacion
+SIM-130;130;PySD;SIM-SD;SIM-SD;SIM-SD;130.- PySD;PySD.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-130.json;Simulation Languages;pendiente_validacion
+SIM-131;131;Vensim equation language;SIM-SD;SIM-SD;SIM-SD;131.- Vensim equation language;Vensim equation language.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-131.json;Simulation Languages;pendiente_validacion
+SIM-132;132;Repast Simphony;SIM-ABM;SIM-ABM;SIM-ABM;132.- Repast Simphony;Repast Simphony.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-132.json;Simulation Languages;pendiente_validacion
+SIM-133;133;Repast HPC;SIM-ABM;SIM-ABM;SIM-ABM;133.- Repast HPC;Repast HPC.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-133.json;Simulation Languages;pendiente_validacion
+SIM-134;134;MASON;SIM-ABM;SIM-ABM;SIM-ABM;134.- MASON;MASON.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-134.json;Simulation Languages;pendiente_validacion
+SIM-135;135;Mesa (Python agent simulation framework);SIM-ABM;SIM-ABM;SIM-ABM;135.- Mesa (Python agent simulation framework);Mesa (Python agent simulation framework).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-135.json;Simulation Languages;pendiente_validacion
+SIM-136;136;GAMA GAML;SIM-ABM;SIM-ABM;SIM-ABM;136.- GAMA GAML;GAMA GAML.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-136.json;Simulation Languages;pendiente_validacion
+SIM-137;137;StarLogo TNG;SIM-ABM;SIM-ABM;SIM-ABM;137.- StarLogo TNG;StarLogo TNG.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-137.json;Simulation Languages;pendiente_validacion
+SIM-138;138;AgentSheets;SIM-ABM;SIM-ABM;SIM-ABM;138.- AgentSheets;AgentSheets.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-138.json;Simulation Languages;pendiente_validacion
+SIM-139;139;AgentCubes;SIM-ABM;SIM-ABM;SIM-ABM;139.- AgentCubes;AgentCubes.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-139.json;Simulation Languages;pendiente_validacion
+SIM-140;140;NetLogo 3D;SIM-ABM;SIM-ABM;SIM-ABM;140.- NetLogo 3D;NetLogo 3D.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-140.json;Simulation Languages;pendiente_validacion
+SIM-141;141;NetLogo Web;SIM-ABM;SIM-ABM;SIM-ABM;141.- NetLogo Web;NetLogo Web.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-141.json;Simulation Languages;pendiente_validacion
+SIM-142;142;Breve;SIM-ABM;SIM-ABM;SIM-ABM;142.- Breve;Breve.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-142.json;Simulation Languages;pendiente_validacion
+SIM-143;143;Swarm;SIM-ABM;SIM-ABM;SIM-ABM;143.- Swarm;Swarm.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-143.json;Simulation Languages;pendiente_validacion
+SIM-144;144;FLAME GPU;SIM-ABM;SIM-ABM;SIM-ABM;144.- FLAME GPU;FLAME GPU.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-144.json;Simulation Languages;pendiente_validacion
+SIM-145;145;OpenABM;SIM-ABM;SIM-ABM;SIM-ABM;145.- OpenABM;OpenABM.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-145.json;Simulation Languages;pendiente_validacion
+SIM-146;146;Simscape language;SIM-BLOCK;SIM-BLOCK;SIM-BLOCK;146.- Simscape language;Simscape language.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-146.json;Simulation Languages;pendiente_validacion
+SIM-147;147;Simscape Multibody;SIM-BLOCK;SIM-BLOCK;SIM-BLOCK;147.- Simscape Multibody;Simscape Multibody.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-147.json;Simulation Languages;pendiente_validacion
+SIM-148;148;Xcos;SIM-BLOCK;SIM-BLOCK;SIM-BLOCK;148.- Xcos;Xcos.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-148.json;Simulation Languages;pendiente_validacion
+SIM-149;149;Scicos;SIM-BLOCK;SIM-BLOCK;SIM-BLOCK;149.- Scicos;Scicos.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-149.json;Simulation Languages;pendiente_validacion
+SIM-150;150;Sundials;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;150.- Sundials;Sundials.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-150.json;Simulation Languages;pendiente_validacion
+SIM-151;151;OpenDynamics Engine;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;151.- OpenDynamics Engine;OpenDynamics Engine.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-151.json;Simulation Languages;pendiente_validacion
+SIM-152;152;Bullet Physics;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;152.- Bullet Physics;Bullet Physics.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-152.json;Simulation Languages;pendiente_validacion
+SIM-153;153;MuJoCo MJCF;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;153.- MuJoCo MJCF;MuJoCo MJCF.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-153.json;Simulation Languages;pendiente_validacion
+SIM-154;154;SDF (Simulation Description Format);SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;154.- SDF (Simulation Description Format);SDF (Simulation Description Format).png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-154.json;Simulation Languages;pendiente_validacion
+SIM-155;155;URDF;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;155.- URDF;URDF.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-155.json;Simulation Languages;pendiente_validacion
+SIM-156;156;Gazebo SDF;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;156.- Gazebo SDF;Gazebo SDF.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-156.json;Simulation Languages;pendiente_validacion
+SIM-157;157;Chrono;SIM-HYBRID;SIM-HYBRID;SIM-HYBRID;157.- Chrono;Chrono.png;creada_desde_inventario;Motor/Datos/Configuraciones/SIM-157.json;Simulation Languages;pendiente_validacion

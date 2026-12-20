@@ -1,0 +1,33 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+CS-001;2000;C#;C#;Lenguaje base;CS-CLR;MASTER;Documentado;"Estimado!6091; Estimado!6092; Estimado!6093; https://learn.microsoft.com/dotnet/csharp/language-reference/language-specification";"Anuncio inicial; versión 1.0 posterior | Año(s) master: 2000"
+CS-002;2002;C# 1.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-003;2003;C# 1.2;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-004;2005;C# 2.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-005;2007;C# 3.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-006;2010;C# 4.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-007;2012;C# 5.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-008;2015;C# 6.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-009;2017;C# 7.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-010;2017;C# 7.1;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-011;2017;C# 7.2;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-012;2018;C# 7.3;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-013;2019;C# 8.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-014;2020;C# 9.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-015;2021;C# 10.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-016;2022;C# 11.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-017;2023;C# 12.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-018;2024;C# 13.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-019;2025;C# 14.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7;"Perfil de sintaxis; runtime según destino"
+CS-020;;C# 15.0;C#;Versión;CS-CLR;Nuevo candidato;Documentado;https://learn.microsoft.com/dotnet/csharp/language-reference/language-versioning;Verificar estado y disponibilidad del SDK
+CS-021;2004;Spec#;C#;Dialecto;CS-CLR;MASTER;Documentado;"Estimado!5638; Estimado!6576; https://www.microsoft.com/en-us/research/project/spec/";Contratos y no-nulos | Año(s) master: 1995, 2004
+CS-022;;Sing#;C#;Dialecto;CS-CLR;MASTER;Pendiente;"Estimado!6573; Estimado!6574; Estimado!6646; Verificación individual pendiente";Dialectos de investigación para Singularity | Año(s) master: 2004, 2005 | Fecha sin validar
+CS-023;;Polyphonic C#;C#;Dialecto;CS-CLR;MASTER;Pendiente;"Estimado!6297; Estimado!6298; Verificación individual pendiente";Concurrencia y patrones de sincronización | Año(s) master: 2001 | Fecha sin validar
+CS-024;;Cω;C#;Dialecto;CS-CLR;MASTER;Documentado;"Estimado!6521; Estimado!6522; https://www.microsoft.com/en-us/research/project/comega/introduction/";Extensión experimental | Año(s) master: 2004 | Fecha sin validar
+CS-025;;Enhanced C#;C#;Dialecto;CS-CLR;Nuevo candidato;Pendiente;Verificación individual pendiente;Identidad y especificación por verificar
+CS-026;;Nemerle;C#;Lenguaje relacionado;CS-CLR;MASTER;Pendiente;"Estimado!3677; Estimado!6473; Verificación individual pendiente";"Afinidad con C# y CLR; familia principal por confirmar | Año(s) master: 1990, 2003 | Fecha sin validar"
+CS-027;;Vala;C#;Lenguaje relacionado;CS-NATIVE;MASTER;Documentado;"Estimado!4771; Estimado!6729; https://vala.dev/about/";"Sintaxis inspirada en C#; compila a C | Año(s) master: 1990, 2006 | Fecha sin validar"
+CS-028;;Razor;C#;DSL;CS-WEB;MASTER;Pendiente;"Estimado!3029; Estimado!3030; Estimado!7038; Verificación individual pendiente";"Plantillas web; familia primaria por revisar | Año(s) master: 1990, 2010 | Fecha sin validar"
+CS-029;;CS-Script;C#;Implementación;CS-CLR;MASTER;Pendiente;"Estimado!6520; Verificación individual pendiente";"Motor de scripting C#; no lenguaje independiente | Año(s) master: 2004 | Fecha sin validar"
+CS-030;;scriptcs;C#;Implementación;CS-CLR;Nuevo candidato;Pendiente;Verificación individual pendiente;"Entorno C# de scripting; no lenguaje independiente"
+CS-031;;C# Script (.csx);C#;Dialecto;CS-CLR;Nuevo candidato;Pendiente;Verificación individual pendiente;Modo script Roslyn
+CS-032;;CIL;C#;Intermedio;CS-CLR;MASTER;Pendiente;"Estimado!2260; Estimado!2334; Estimado!2335; Estimado!6097; Verificación individual pendiente";"Bytecode CLI; referencia para motor; familia primaria por revisar | Año(s) master: 1990, 2000 | Fecha sin validar"

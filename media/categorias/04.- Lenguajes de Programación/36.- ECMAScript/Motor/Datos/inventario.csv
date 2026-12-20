@@ -1,0 +1,55 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+ECS-001;1990;ActionScript;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!1797; Estimado!5884; Estimado!5885";Verificar identidad, tipo y fecha
+ECS-002;1990;CoffeeScript;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!2317; Estimado!6918";Verificar identidad, tipo y fecha
+ECS-003;1990;ECMAScript;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!2572; Estimado!5423; Estimado!5805";Verificar identidad, tipo y fecha
+ECS-004;1990;JavaScript for Automation;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!3157; Estimado!3158";Verificar identidad, tipo y fecha
+ECS-005;1990;JScript;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!3202; Estimado!5719";Verificar identidad, tipo y fecha
+ECS-006;1990;JScript .NET;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!3203; Estimado!3204";Verificar identidad, tipo y fecha
+ECS-007;1990;Literate CoffeeScript;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!3399; Estimado!7289";Verificar identidad, tipo y fecha
+ECS-008;1990;LiveScript;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!3407; Estimado!7095";Verificar identidad, tipo y fecha
+ECS-009;1990;Qt Script;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!4161; Estimado!4162";Verificar identidad, tipo y fecha
+ECS-010;1995;JavaScript;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!5485; Estimado!5486";Verificar identidad, tipo y fecha
+ECS-011;2011;JS++;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!7085; Estimado!7086";Verificar identidad, tipo y fecha
+ECS-012;2012;TypeScript;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;"Estimado!7233; Estimado!7449";Verificar identidad, tipo y fecha
+ECS-013;2019;Static Typescript;ECMAScript;Por clasificar;ECS-VM;MASTER;Pendiente;Estimado!7948;Verificar identidad, tipo y fecha
+ECS-014;;ECMAScript 1;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-015;;ECMAScript 2;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-016;;ECMAScript 3;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-017;;ECMAScript 5;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-018;;ECMAScript 5.1;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-019;;ECMAScript 2015;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-020;;ECMAScript 2016;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-021;;ECMAScript 2017;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-022;;ECMAScript 2018;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-023;;ECMAScript 2019;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-024;;ECMAScript 2020;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-025;;ECMAScript 2021;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-026;;ECMAScript 2022;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-027;;ECMAScript 2023;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-028;;ECMAScript 2024;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-029;;ECMAScript 2025;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-030;;ActionScript 1.0;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-031;;ActionScript 2.0;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-032;;ActionScript 3.0;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-033;;CoffeeScript 2;ECMAScript;Versión;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-034;;Coco;ECMAScript;Por clasificar;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-035;;IcedCoffeeScript;ECMAScript;Por clasificar;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-036;;AssemblyScript;ECMAScript;Por clasificar;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-037;;HOP;ECMAScript;Por clasificar;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-038;;ExtendScript;ECMAScript;Por clasificar;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-039;;ECMAScript for XML;ECMAScript;Por clasificar;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-040;;E4X;ECMAScript;Por clasificar;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-041;;Nashorn;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-042;;Rhino;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-043;;SpiderMonkey;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-044;;JavaScriptCore;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-045;;V8;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-046;;Chakra;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-047;;QuickJS;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-048;;Duktape;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-049;;JerryScript;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-050;;MuJS;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-051;;Espruino;ECMAScript;Por clasificar;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-052;;Moddable XS;ECMAScript;Por clasificar;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-053;;Hermes;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha
+ECS-054;;Boa;ECMAScript;Implementación / herramienta;ECS-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, tipo y fecha

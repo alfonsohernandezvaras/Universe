@@ -1,0 +1,10 @@
+﻿ID;Motor;Alcance propuesto;Estado
+IN-00;IN-00;Ficha técnica y selección de motor por familia / Sin ejecución hasta validar;Propuesto
+IN-01;IN-01;Editor INTERCAL y depurador / Consola / traza;Propuesto
+IN-02;IN-02;Editor y memoria ternaria / Estado / consola;Propuesto
+IN-03;IN-03;Terminal algebraico y editor de líneas / Valores / texto;Propuesto
+IN-04;IN-04;Editor de scripts, objetos y eventos / Eventos / salida;Propuesto
+IN-05;IN-05;Editor de reglas narrativas y prueba / Ficción interactiva textual;Propuesto
+IN-06;IN-06;Editor de señales y eventos / Traza / colas;Propuesto
+IN-07;IN-07;Editor de expresiones bidimensional / Resultado;Propuesto
+IN-08;IN-08;Editor por especificación / Variable;Propuesto

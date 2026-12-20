@@ -1,0 +1,69 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+PPL-0001;001;BUGS;PPL-01;PPL-01;PPL-01;001.- BUGS;BUGS.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0001.json;Lenguaje base;pendiente_validacion
+PPL-0002;002;WinBUGS;PPL-01;PPL-01;PPL-01;002.- WinBUGS;WinBUGS.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0002.json;Entorno / variante;pendiente_validacion
+PPL-0003;003;OpenBUGS;PPL-01;PPL-01;PPL-01;003.- OpenBUGS;OpenBUGS.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0003.json;Entorno / variante;pendiente_validacion
+PPL-0004;004;JAGS;PPL-01;PPL-01;PPL-01;004.- JAGS;JAGS.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0004.json;Lenguaje / entorno;pendiente_validacion
+PPL-0005;005;Stan;PPL-01;PPL-01;PPL-01;005.- Stan;Stan.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0005.json;Lenguaje;pendiente_validacion
+PPL-0006;006;SlicStan;PPL-01;PPL-01;PPL-01;006.- SlicStan;SlicStan.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0006.json;Lenguaje candidato;pendiente_validacion
+PPL-0007;007;Church;PPL-01;PPL-01;PPL-01;007.- Church;Church.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0007.json;Lenguaje;pendiente_validacion
+PPL-0008;008;Anglican;PPL-01;PPL-01;PPL-01;008.- Anglican;Anglican.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0008.json;DSL embebido;pendiente_validacion
+PPL-0009;009;Venture;PPL-01;PPL-01;PPL-01;009.- Venture;Venture.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0009.json;Lenguaje;pendiente_validacion
+PPL-0010;010;WebPPL;PPL-01;PPL-01;PPL-01;010.- WebPPL;WebPPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0010.json;DSL embebido;pendiente_validacion
+PPL-0011;011;BLOG;PPL-01;PPL-01;PPL-01;011.- BLOG;BLOG.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0011.json;Lenguaje;pendiente_validacion
+PPL-0012;012;ProbLog;PPL-02;PPL-02;PPL-02;012.- ProbLog;ProbLog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0012.json;Lenguaje;pendiente_validacion
+PPL-0013;013;PRISM;PPL-01;PPL-01;PPL-01;013.- PRISM;PRISM.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0013.json;Lenguaje;pendiente_validacion
+PPL-0014;014;PITA;PPL-02;PPL-02;PPL-02;014.- PITA;PITA.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0014.json;Framework / extensión;pendiente_validacion
+PPL-0015;015;cplint;PPL-02;PPL-02;PPL-02;015.- cplint;cplint.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0015.json;Framework / extensión;pendiente_validacion
+PPL-0016;016;LPAD;PPL-02;PPL-02;PPL-02;016.- LPAD;LPAD.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0016.json;Formalismo;pendiente_validacion
+PPL-0017;017;CP-logic;PPL-02;PPL-02;PPL-02;017.- CP-logic;CP-logic.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0017.json;Formalismo;pendiente_validacion
+PPL-0018;018;P-log;PPL-02;PPL-02;PPL-02;018.- P-log;P-log.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0018.json;Lenguaje candidato;pendiente_validacion
+PPL-0019;019;Dice;PPL-01;PPL-01;PPL-01;019.- Dice;Dice.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0019.json;Lenguaje candidato;pendiente_validacion
+PPL-0020;020;SPPL;PPL-01;PPL-01;PPL-01;020.- SPPL;SPPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0020.json;Lenguaje;pendiente_validacion
+PPL-0021;021;IBAL;PPL-01;PPL-01;PPL-01;021.- IBAL;IBAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0021.json;Lenguaje;pendiente_validacion
+PPL-0022;022;Figaro;PPL-01;PPL-01;PPL-01;022.- Figaro;Figaro.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0022.json;DSL embebido;pendiente_validacion
+PPL-0023;023;Hakaru;PPL-01;PPL-01;PPL-01;023.- Hakaru;Hakaru.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0023.json;Lenguaje;pendiente_validacion
+PPL-0024;024;Augur;PPL-01;PPL-01;PPL-01;024.- Augur;Augur.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0024.json;Lenguaje / sistema;pendiente_validacion
+PPL-0025;025;R2;PPL-01;PPL-01;PPL-01;025.- R2;R2.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0025.json;Lenguaje / sistema;pendiente_validacion
+PPL-0026;026;PSI;PPL-01;PPL-01;PPL-01;026.- PSI;PSI.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0026.json;Lenguaje / sistema;pendiente_validacion
+PPL-0027;027;Probabilistic-C;PPL-01;PPL-01;PPL-01;027.- Probabilistic-C;Probabilistic-C.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0027.json;Dialecto C;pendiente_validacion
+PPL-0028;028;Turing.jl;PPL-01;PPL-01;PPL-01;028.- Turing.jl;Turing.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0028.json;DSL embebido;pendiente_validacion
+PPL-0029;029;Gen (Julia);PPL-01;PPL-01;PPL-01;029.- Gen (Julia);Gen (Julia).png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0029.json;DSL / framework;pendiente_validacion
+PPL-0030;030;BayesDB;PPL-03;PPL-03;PPL-03;030.- BayesDB;BayesDB.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0030.json;Sistema / lenguaje;pendiente_validacion
+PPL-0031;031;BQL (BayesDB);PPL-03;PPL-03;PPL-03;031.- BQL (BayesDB);BQL (BayesDB).png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0031.json;Lenguaje de consulta;pendiente_validacion
+PPL-0032;032;Biips;PPL-01;PPL-01;PPL-01;032.- Biips;Biips.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0032.json;Entorno / DSL;pendiente_validacion
+PPL-0033;033;LibBi;PPL-01;PPL-01;PPL-01;033.- LibBi;LibBi.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0033.json;Lenguaje / entorno;pendiente_validacion
+PPL-0034;034;Birch;PPL-01;PPL-01;PPL-01;034.- Birch;Birch.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0034.json;Lenguaje;pendiente_validacion
+PPL-0035;035;HANSEI;PPL-01;PPL-01;PPL-01;035.- HANSEI;HANSEI.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0035.json;DSL / biblioteca;pendiente_validacion
+PPL-0036;036;KMP;PPL-01;PPL-01;PPL-01;036.- KMP;KMP.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0036.json;Lenguaje candidato;pendiente_validacion
+PPL-0037;037;Infer.NET;PPL-03;PPL-03;PPL-03;037.- Infer.NET;Infer.NET.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0037.json;Framework / DSL;pendiente_validacion
+PPL-0038;038;FACTORIE;PPL-03;PPL-03;PPL-03;038.- FACTORIE;FACTORIE.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0038.json;Framework / DSL;pendiente_validacion
+PPL-0039;039;Dimple;PPL-03;PPL-03;PPL-03;039.- Dimple;Dimple.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0039.json;Framework;pendiente_validacion
+PPL-0040;040;Pyro;PPL-01;PPL-01;PPL-01;040.- Pyro;Pyro.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0040.json;DSL embebido;pendiente_validacion
+PPL-0041;041;NumPyro;PPL-01;PPL-01;PPL-01;041.- NumPyro;NumPyro.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0041.json;DSL / framework;pendiente_validacion
+PPL-0042;042;Edward;PPL-01;PPL-01;PPL-01;042.- Edward;Edward.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0042.json;Framework / DSL;pendiente_validacion
+PPL-0043;043;Edward2;PPL-01;PPL-01;PPL-01;043.- Edward2;Edward2.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0043.json;Framework / DSL;pendiente_validacion
+PPL-0044;044;PyMC;PPL-01;PPL-01;PPL-01;044.- PyMC;PyMC.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0044.json;Framework / DSL;pendiente_validacion
+PPL-0045;045;PyMC3;PPL-01;PPL-01;PPL-01;045.- PyMC3;PyMC3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0045.json;Versión;pendiente_validacion
+PPL-0046;046;PyMC4;PPL-01;PPL-01;PPL-01;046.- PyMC4;PyMC4.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0046.json;Proyecto / variante;pendiente_validacion
+PPL-0047;047;TensorFlow Probability;PPL-01;PPL-01;PPL-01;047.- TensorFlow Probability;TensorFlow Probability.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0047.json;Framework;pendiente_validacion
+PPL-0048;048;ProbTorch;PPL-01;PPL-01;PPL-01;048.- ProbTorch;ProbTorch.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0048.json;DSL / framework;pendiente_validacion
+PPL-0049;049;Bean Machine;PPL-01;PPL-01;PPL-01;049.- Bean Machine;Bean Machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0049.json;DSL / framework;pendiente_validacion
+PPL-0050;050;PyProb;PPL-01;PPL-01;PPL-01;050.- PyProb;PyProb.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0050.json;Framework;pendiente_validacion
+PPL-0051;051;Gamble;PPL-01;PPL-01;PPL-01;051.- Gamble;Gamble.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0051.json;DSL embebido;pendiente_validacion
+PPL-0052;052;Picture;PPL-01;PPL-01;PPL-01;052.- Picture;Picture.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0052.json;Lenguaje candidato;pendiente_validacion
+PPL-0053;053;RankPL;PPL-01;PPL-01;PPL-01;053.- RankPL;RankPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0053.json;Lenguaje candidato;pendiente_validacion
+PPL-0054;054;PWhile;PPL-01;PPL-01;PPL-01;054.- PWhile;PWhile.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0054.json;Lenguaje candidato;pendiente_validacion
+PPL-0055;055;Dyna;PPL-01;PPL-01;PPL-01;055.- Dyna;Dyna.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0055.json;Lenguaje candidato;pendiente_validacion
+PPL-0056;056;Alchemy;PPL-02;PPL-02;PPL-02;056.- Alchemy;Alchemy.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0056.json;Entorno;pendiente_validacion
+PPL-0057;057;Tuffy;PPL-02;PPL-02;PPL-02;057.- Tuffy;Tuffy.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0057.json;Entorno;pendiente_validacion
+PPL-0058;058;ProbCog;PPL-01;PPL-01;PPL-01;058.- ProbCog;ProbCog.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0058.json;Entorno;pendiente_validacion
+PPL-0059;059;ProBT;PPL-01;PPL-01;PPL-01;059.- ProBT;ProBT.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0059.json;Framework;pendiente_validacion
+PPL-0060;060;Lea;PPL-01;PPL-01;PPL-01;060.- Lea;Lea.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0060.json;Biblioteca;pendiente_validacion
+PPL-0061;061;pomegranate;PPL-01;PPL-01;PPL-01;061.- pomegranate;pomegranate.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0061.json;Biblioteca;pendiente_validacion
+PPL-0062;062;greta;PPL-01;PPL-01;PPL-01;062.- greta;greta.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0062.json;Framework / DSL;pendiente_validacion
+PPL-0063;063;bayesloop;PPL-01;PPL-01;PPL-01;063.- bayesloop;bayesloop.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0063.json;Biblioteca;pendiente_validacion
+PPL-0064;064;CuPPL;PPL-01;PPL-01;PPL-01;064.- CuPPL;CuPPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0064.json;Lenguaje candidato;pendiente_validacion
+PPL-0065;065;Analytica;PPL-03;PPL-03;PPL-03;065.- Analytica;Analytica.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0065.json;Lenguaje / entorno;pendiente_validacion
+PPL-0066;066;CPProb;PPL-01;PPL-01;PPL-01;066.- CPProb;CPProb.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0066.json;Lenguaje / sistema;pendiente_validacion
+PPL-0067;067;Troll;PPL-01;PPL-01;PPL-01;067.- Troll;Troll.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0067.json;DSL candidato;pendiente_validacion
+PPL-0068;068;Church online;PPL-01;PPL-01;PPL-01;068.- Church online;Church online.png;creada_desde_inventario;Motor/Datos/Configuraciones/PPL-0068.json;Entorno;pendiente_validacion

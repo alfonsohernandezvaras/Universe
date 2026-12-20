@@ -1,0 +1,12 @@
+{
+  "id": "CSP-0039",
+  "categoria_id": "81",
+  "motor": "CSP-03",
+  "entorno": "CSP-03",
+  "renderizador": "CSP-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje de modelado",
+  "parametros": {},
+  "soporte": "Motor de optimización",
+  "dependencias_candidatas": []
+}

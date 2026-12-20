@@ -1,0 +1,36 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+TCL-001;1988;Tcl;Tcl;Lenguaje base;TCL-CORE;MASTER;Documentado;"Estimado!1624; Estimado!4599; Estimado!4600; Estimado!4601; https://en.wikipedia.org/wiki/Tcl_(programming_language)";"Base de comandos y sustitución; año de origen aproximado | Año(s) master: 1988, 1990"
+TCL-002;;Tcl 7.0;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-003;;Tcl 7.3;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-004;;Tcl 7.4;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-005;;Tcl 7.5;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-006;;Tcl 7.6;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-007;1997;Tcl 8.0;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-008;1999;Tcl 8.1;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-009;1999;Tcl 8.2;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-010;;Tcl 8.3;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-011;2002;Tcl 8.4;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-012;2007;Tcl 8.5;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-013;2012;Tcl 8.6;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-014;2024;Tcl 9.0;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk;"Perfil histórico; confirmar API y módulos requeridos"
+TCL-015;2026;Tcl 9.1;Tcl;Versión;TCL-CORE;Nuevo candidato;Documentado;https://en.wikipedia.org/wiki/Tcl_(programming_language);"Perfil histórico; confirmar API y módulos requeridos"
+TCL-016;;Incr Tcl;Tcl;Dialecto;TCL-CORE;MASTER;Documentado;"Estimado!5121; Estimado!5122; https://www.tcl-lang.org/software/tclpro/doc/TclProUsersGuide13.pdf";Clases y objetos | Año(s) master: 1992 | Fecha sin validar
+TCL-017;2000;XOTcl;Tcl;Dialecto;TCL-CORE;MASTER;Documentado;"Estimado!4924; Estimado!6217; https://www.xotcl.org/";Extensión orientada a objetos | Año(s) master: 1990, 2000
+TCL-018;1995;OTcl;Tcl;Dialecto;TCL-CORE;Nuevo candidato;Documentado;https://core.tcl-lang.org/jenglish/gutter/packages/otcl.html;MIT Object Tcl
+TCL-019;;NX (Next Scripting Language);Tcl;Dialecto;TCL-CORE;Nuevo candidato;Documentado;https://next-scripting.org/xowiki/;OO basado en Tcl/NSF
+TCL-020;2012;TclOO;Tcl;Extensión;TCL-CORE;Nuevo candidato;Documentado;https://www.tcl-lang.org/software/tcltk/8.6.tml;Modelo de objetos integrado desde 8.6
+TCL-021;;TclX;Tcl;Extensión;TCL-CORE;MASTER;Documentado;"Estimado!4602; Estimado!4603; https://www.tcl-lang.org/software/tclpro/doc/TclProUsersGuide13.pdf";"Extended Tcl; comandos de sistema | Año(s) master: 1990 | Fecha sin validar"
+TCL-022;;Expect;Tcl;Extensión;TCL-EXPECT;MASTER;Documentado;"Estimado!2658; Estimado!2659; https://wiki.tcl-lang.org/page/Expect";"Automatización interactiva; simulador de terminal separado | Año(s) master: 1990 | Fecha sin validar"
+TCL-023;;PL/Tcl;Tcl;Extensión;TCL-DB;MASTER;Documentado;"Estimado!3966; Estimado!3967; https://www.postgresql.org/docs/12/pltcl.html";"Procedimientos PostgreSQL; adaptador DB | Año(s) master: 1990 | Fecha sin validar"
+TCL-024;;PL/TclU;Tcl;Extensión;TCL-DB;Nuevo candidato;Documentado;https://www.postgresql.org/files/documentation/pdf/7.2/programmer-7.2-US.pdf;"Variante no restringida; no ejecutar comandos reales sin aislamiento"
+TCL-025;;Jim Tcl;Tcl;Implementación;TCL-EMBED;MASTER;Documentado;"Estimado!3176; Estimado!3177; https://jim.tcl.tk/home/doc/www/www/index.html";Subconjunto Tcl y extensiones propias | Año(s) master: 1990 | Fecha sin validar
+TCL-026;;Jacl;Tcl;Implementación;TCL-JVM;MASTER;Documentado;"Estimado!5816; https://jtcl-project.github.io/jtcl/";Intérprete histórico en Java | Año(s) master: 1997 | Fecha sin validar
+TCL-027;;JTcl;Tcl;Implementación;TCL-JVM;Nuevo candidato;Documentado;https://jtcl-project.github.io/jtcl/;"Derivado de Jacl; compatibilidad Tcl 8.4"
+TCL-028;;ObjectTcl;Tcl;Dialecto;TCL-CORE;Nuevo candidato;Pendiente;Verificación individual pendiente;"Extensión OO histórica; no fusionar con OTcl sin pruebas"
+TCL-029;;Tcl-DP;Tcl;Extensión;TCL-CORE;Nuevo candidato;Pendiente;Verificación individual pendiente;Comandos de programación distribuida
+TCL-030;;TclBlend;Tcl;Implementación;TCL-JVM;Nuevo candidato;Pendiente;Verificación individual pendiente;"Puente Tcl-Java; comprobar versión"
+TCL-031;;TclPro;Tcl;Herramienta;TCL-CORE;Nuevo candidato;Documentado;https://www.tcl-lang.org/software/tclpro/doc/TclProUsersGuide13.pdf;"Suite de desarrollo; no lenguaje independiente"
+TCL-032;;ActiveTcl;Tcl;Distribución;TCL-CORE;Nuevo candidato;Documentado;https://www.xotcl.org/;Distribución con extensiones
+TCL-033;;Tclkit;Tcl;Distribución;TCL-CORE;Nuevo candidato;Pendiente;Verificación individual pendiente;"Empaquetado de scripts; no dialecto"
+TCL-034;;Tk;Tcl;Extensión;TCL-TK;Nuevo candidato;Documentado;https://www.tcl-lang.org/software/tcltk/choose.html;"Toolkit gráfico; motor de renderizado separado"
+TCL-035;;Incr Tk;Tcl;Extensión;TCL-TK;MASTER;Documentado;"Estimado!5125; Estimado!5126; https://www.tcl-lang.org/software/tclpro/doc/TclProUsersGuide13.pdf";"Megawidgets; no lenguaje independiente | Año(s) master: 1992 | Fecha sin validar"

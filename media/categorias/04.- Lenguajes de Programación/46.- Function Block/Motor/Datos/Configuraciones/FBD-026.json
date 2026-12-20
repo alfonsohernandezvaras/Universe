@@ -1,0 +1,12 @@
+{
+  "id": "FBD-026",
+  "categoria_id": "46",
+  "motor": "PLC-CFC",
+  "entorno": "PLC-CFC",
+  "renderizador": "PLC-CFC",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Function Block Diagram (FBD)",
+  "parametros": {},
+  "soporte": "Perfil de implementación",
+  "dependencias_candidatas": []
+}

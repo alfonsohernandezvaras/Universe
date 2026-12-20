@@ -1,0 +1,12 @@
+{
+  "id": "APL-039",
+  "categoria_id": "11",
+  "motor": "APL-J",
+  "entorno": "APL-J",
+  "renderizador": "APL-J",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "J",
+  "parametros": {},
+  "soporte": "Versión",
+  "dependencias_candidatas": []
+}

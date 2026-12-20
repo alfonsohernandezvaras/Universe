@@ -1,0 +1,65 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+ST-001;1972;Smalltalk;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;"Estimado!465; Estimado!4440";Año original no verificado
+ST-002;1976;Smalltalk-76;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!669;Año original no verificado
+ST-003;1979;Rosetta SMALLTALK;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!842;Año original no verificado
+ST-004;1980;Distributed Smalltalk;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!899;Año original no verificado
+ST-005;1980;Smalltalk-80;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!957;Año original no verificado
+ST-006;1985;VisualWorks;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!1344;Año original no verificado
+ST-007;1986;Smalltalk/V;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!1433;Año original no verificado
+ST-008;1987;Little Smalltalk;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;"Estimado!1502; Estimado!3403";Año original no verificado
+ST-009;1987;Self;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;"Estimado!1522; Estimado!4366";Año original no verificado
+ST-010;1990;Cuis Smalltalk;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;"Estimado!2408; Estimado!2409";Año original no verificado
+ST-011;2006;Newspeak;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;"Estimado!3698; Estimado!6693";Año original no verificado
+ST-012;2008;Pharo;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;"Estimado!3919; Estimado!6872";Año original no verificado
+ST-013;1996;Squeak;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;"Estimado!4504; Estimado!5755";Año original no verificado
+ST-014;1994;Strongtalk;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;"Estimado!4536; Estimado!5326";Año original no verificado
+ST-015;1992;Visual Smalltalk Enterprise;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!5163;Año original no verificado
+ST-016;1994;Smalltalk MT;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!5324;Año original no verificado
+ST-017;1995;Pocket Smalltalk;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!5581;Año original no verificado
+ST-018;2007;Smalltalk YX;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!6805;Año original no verificado
+ST-019;2016;Bistro Smalltalk;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!7568;Año original no verificado
+ST-020;2018;Hoot Smalltalk;Smalltalk / afines;"Registro MASTER; tipo por verificar";ST-VM;MASTER;Pendiente;Estimado!7793;Año original no verificado
+ST-021;1972;Smalltalk-72;Smalltalk / afines;Versión histórica;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-022;1974;Smalltalk-74;Smalltalk / afines;Versión histórica;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-023;1978;Smalltalk-78;Smalltalk / afines;Versión histórica;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-024;;GNU Smalltalk;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-025;;Dolphin Smalltalk;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-026;;Amber Smalltalk;Smalltalk / afines;Dialecto web;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-027;;GemStone/S;Smalltalk / afines;Implementación persistente;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-028;;VA Smalltalk;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-029;;IBM VisualAge Smalltalk;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-030;;ObjectStudio;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-031;;Smalltalk/X;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-032;;SmalltalkAgents;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-033;;Smalltalk Express;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-034;;Smalltalk/V DOS;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-035;;Smalltalk/V Windows;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-036;;Smalltalk/V Mac;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-037;;SqueakJS;Smalltalk / afines;Máquina virtual;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-038;;Squeak Etoys;Smalltalk / afines;Entorno visual;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-039;;Redline Smalltalk;Smalltalk / afines;Implementación JVM;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-040;;TruffleSqueak;Smalltalk / afines;Implementación;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-041;;Little Smalltalk 2;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-042;;Little Smalltalk 3;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-043;;Little Smalltalk 4;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-044;;Lively Kernel;Smalltalk / afines;"Entorno afín; clasificación pendiente";ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-045;;Grace;Smalltalk / afines;"Lenguaje afín; clasificación pendiente";ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-046;;Agora;Smalltalk / afines;"Lenguaje afín; clasificación pendiente";ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-047;;Slate;Smalltalk / afines;Lenguaje afín;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-048;;Fancy;Smalltalk / afines;Lenguaje afín;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-049;;Bistro Smalltalk;Smalltalk / afines;Implementación JVM;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-050;;Caffeine;Smalltalk / afines;Entorno Squeak;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-051;1996;Squeak 1.0;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-052;;Pharo 1.0;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-053;;Pharo 2.0;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-054;;Pharo 3.0;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-055;;Pharo 4.0;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-056;;Pharo 5.0;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-057;;Pharo 6.0;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-058;;Pharo 7.0;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-059;;Pharo 8.0;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-060;;Pharo 9.0;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-061;;Pharo 10;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-062;;Pharo 11;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-063;;Pharo 12;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ST-064;;Pharo 13;Smalltalk / afines;Versión;ST-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía

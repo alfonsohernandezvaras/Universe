@@ -1,0 +1,12 @@
+{
+  "id": "MUM-024",
+  "categoria_id": "25",
+  "motor": "MUM-VM",
+  "entorno": "MUM-VM",
+  "renderizador": "MUM-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "MUMPS",
+  "parametros": {},
+  "soporte": "Tipo por verificar",
+  "dependencias_candidatas": []
+}

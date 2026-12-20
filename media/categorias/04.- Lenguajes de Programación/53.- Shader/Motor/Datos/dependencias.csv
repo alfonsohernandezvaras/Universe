@@ -1,0 +1,107 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+SH-001;SH-GL;Lenguaje base;;;;;sin_vinculo_propuesto
+SH-002;SH-HL;Lenguaje base;;;;;sin_vinculo_propuesto
+SH-003;SH-CG;Lenguaje base;;;;;sin_vinculo_propuesto
+SH-004;SH-FX;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+SH-005;SH-WG;Lenguaje base;;;;;sin_vinculo_propuesto
+SH-006;SH-MSL;Lenguaje base;;;;;sin_vinculo_propuesto
+SH-007;SH-OFF;Lenguaje base;;;;;sin_vinculo_propuesto
+SH-008;SH-OFF;Lenguaje base;;;;;sin_vinculo_propuesto
+SH-009;SH-IR;Intermedio;;;;;sin_vinculo_propuesto
+SH-010;SH-IR;Intermedio;;;;;sin_vinculo_propuesto
+SH-011;SH-IR;Intermedio;;;;;sin_vinculo_propuesto
+SH-012;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-013;SH-CG;Implementación;;;;;sin_vinculo_propuesto
+SH-014;SH-CG;Implementación;;;;;sin_vinculo_propuesto
+SH-015;SH-OFF;Perfil de producto;;;;;sin_vinculo_propuesto
+SH-016;SH-OFF;Perfil de producto;;;;;sin_vinculo_propuesto
+SH-017;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-018;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-019;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-020;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-021;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-022;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-023;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-024;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-025;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-026;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-027;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-028;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-029;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-030;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-031;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-032;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-033;SH-GL;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-034;SH-HL;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-035;SH-HL;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-036;SH-HL;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-037;SH-HL;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-038;SH-HL;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-039;SH-HL;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-040;SH-IR;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-041;SH-IR;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-042;SH-IR;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-043;SH-IR;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-044;SH-IR;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-045;SH-IR;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-046;SH-IR;Perfil normativo;;;;;sin_vinculo_propuesto
+SH-047;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-048;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-049;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-050;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-051;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-052;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-053;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-054;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-055;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-056;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-057;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-058;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-059;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-060;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-061;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-062;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-063;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-064;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-065;SH-IR;Perfil de ejecución;;;;;sin_vinculo_propuesto
+SH-066;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-067;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-068;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-069;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-070;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-071;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-072;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-073;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-074;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-075;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-076;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-077;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-078;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-079;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-080;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-081;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-082;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-083;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-084;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-085;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-086;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-087;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-088;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-089;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-090;SH-FX;Afinidad / revisar;;;;;sin_vinculo_propuesto
+SH-091;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-092;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-093;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-094;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-095;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-096;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-097;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-098;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-099;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-100;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-101;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-102;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-103;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-104;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-105;SH-IR;Implementación;;;;;sin_vinculo_propuesto
+SH-106;SH-IR;Implementación;;;;;sin_vinculo_propuesto

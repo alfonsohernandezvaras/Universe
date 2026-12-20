@@ -1,0 +1,12 @@
+{
+  "id": "CS-022",
+  "categoria_id": "39",
+  "motor": "CS-CLR",
+  "entorno": "CS-CLR",
+  "renderizador": "CS-CLR",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "C#",
+  "parametros": {},
+  "soporte": "Dialecto",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,8 @@
+﻿ID;Motor;Alcance propuesto;Estado
+PLC-RUNTIME;PLC-RUNTIME;;Propuesto
+PLC-IL;PLC-IL;Editor de instrucciones con tabla de símbolos y monitor / Fuente / IR / simulación;Propuesto
+PLC-IL-AWL;PLC-IL-AWL;Editor textual original y traducción de nemónicos / Fuente / simulación;Propuesto
+PLC-IL-S5;PLC-IL-S5;;Propuesto
+PLC-IL-MEL;PLC-IL-MEL;Vista de lista con trazas de redes / Fuente / simulación;Propuesto
+PLC-IL-OM;PLC-IL-OM;;Propuesto
+PLC-XML;PLC-XML;;Propuesto

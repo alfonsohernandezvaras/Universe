@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+LLM-01;"Intérprete de plantillas, variables y prompts; respuestas de prueba reproducibles sin conexión";Propuesto
+LLM-02;Validador de salidas estructuradas y gramáticas con respuestas sintéticas;Propuesto
+LLM-03;"Motor de flujos con estado, pasos y herramientas ficticias; mostrar traza local";Propuesto
+LLM-04;"Adaptador opcional a modelo local autorizado; por defecto respuestas simuladas y sin llamadas externas";Propuesto

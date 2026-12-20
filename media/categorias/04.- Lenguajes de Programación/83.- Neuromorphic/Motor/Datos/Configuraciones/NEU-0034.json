@@ -1,0 +1,12 @@
+{
+  "id": "NEU-0034",
+  "categoria_id": "83",
+  "motor": "NEU-04",
+  "entorno": "NEU-04",
+  "renderizador": "NEU-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Backend",
+  "parametros": {},
+  "soporte": "Motor de eventos",
+  "dependencias_candidatas": []
+}

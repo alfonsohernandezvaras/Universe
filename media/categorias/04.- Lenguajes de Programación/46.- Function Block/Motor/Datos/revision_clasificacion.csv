@@ -1,0 +1,8 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+FBD-006;Siemens STEP 7 / TIA Portal FBD;Siemens STEP 7 - TIA Portal FBD;;;revisar;Adaptación para ruta Windows
+FBD-008;Schneider Unity Pro / Control Expert FBD;Schneider Unity Pro - Control Expert FBD;;;revisar;Adaptación para ruta Windows
+FBD-019;Eaton easySoft / easyE4 FBD;Eaton easySoft - easyE4 FBD;;;revisar;Adaptación para ruta Windows
+FBD-037;Foxboro I/A Series Control Blocks;Foxboro I-A Series Control Blocks;;;revisar;Adaptación para ruta Windows
+FBD-040;Mitsubishi FBD/LD (perfil FBD);Mitsubishi FBD-LD (perfil FBD);;;revisar;Adaptación para ruta Windows
+FBD-042;IEC 61499 Basic FB / ECC;IEC 61499 Basic FB - ECC;;;revisar;Adaptación para ruta Windows
+FBD-043;Eclipse 4diac IDE / FORTE;Eclipse 4diac IDE - FORTE;;;revisar;Adaptación para ruta Windows

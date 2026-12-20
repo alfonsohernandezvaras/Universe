@@ -1,0 +1,7 @@
+﻿ID;Alcance;Estado
+TCL-CORE;"Parser de palabras, llaves, sustituciones y comandos; intérprete Tcl por versión";Propuesto
+TCL-TK;Render gráfico Tk y eventos;Propuesto
+TCL-EXPECT;PTY y terminal virtual aislado;Propuesto
+TCL-DB;"API PostgreSQL simulada; sin acceso real por defecto";Propuesto
+TCL-EMBED;Subconjunto Jim y comandos específicos;Propuesto
+TCL-JVM;Adaptador Jacl/JTcl sobre JVM;Propuesto

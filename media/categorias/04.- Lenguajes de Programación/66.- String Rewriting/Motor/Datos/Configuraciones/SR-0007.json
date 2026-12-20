@@ -1,0 +1,12 @@
+{
+  "id": "SR-0007",
+  "categoria_id": "66",
+  "motor": "SR-04",
+  "entorno": "SR-04",
+  "renderizador": "SR-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje",
+  "parametros": {},
+  "soporte": "Motor de reglas",
+  "dependencias_candidatas": []
+}

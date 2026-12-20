@@ -1,0 +1,6 @@
+﻿ID;Motor;Alcance propuesto;Estado
+SR-01;SR-01;Editor de reglas, estado inicial y pasos / Cadena / traza;Propuesto
+SR-02;SR-02;Editor de reglas ordenadas / Cadena final;Propuesto
+SR-03;SR-03;Editor de producción y cola / Estado / traza;Propuesto
+SR-04;SR-04;Editor de patrones y funciones / Expresión final;Propuesto
+SR-05;SR-05;Editor regex / scripts / Texto transformado;Propuesto

@@ -1,0 +1,5 @@
+﻿Motor;Editor propuesto;Salida;Estado
+LC-01;Editor de expresiones lambda y trazas de reducción;AST / forma normal;Propuesto
+LC-02;Editor de combinadores y bitstreams;Forma normal / E/S;Propuesto
+LC-03;Editor tipado y verificador;Tipos y metas;Propuesto
+LC-04;Editor con estados SECD;Pila y entornos;Propuesto

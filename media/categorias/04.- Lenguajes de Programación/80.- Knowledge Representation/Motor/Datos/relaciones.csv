@@ -1,0 +1,62 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+KRP-0001;001;KL-ONE;KRP-02;KRP-02;KRP-02;001.- KL-ONE;KL-ONE.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0001.json;Lenguaje de representación;pendiente_validacion
+KRP-0002;002;NIKL;KRP-02;KRP-02;KRP-02;002.- NIKL;NIKL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0002.json;Lenguaje de representación;pendiente_validacion
+KRP-0003;003;Loom;KRP-01;KRP-01;KRP-01;003.- Loom;Loom.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0003.json;Lenguaje y sistema;pendiente_validacion
+KRP-0004;004;KRS(L);KRP-01;KRP-01;KRP-01;004.- KRS(L);KRS(L).png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0004.json;Lenguaje de representación;pendiente_validacion
+KRP-0005;005;OIL;KRP-03;KRP-03;KRP-03;005.- OIL;OIL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0005.json;Lenguaje ontológico;pendiente_validacion
+KRP-0006;006;DAML;KRP-03;KRP-03;KRP-03;006.- DAML;DAML.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0006.json;Lenguaje ontológico;pendiente_validacion
+KRP-0007;007;DAML+OIL;KRP-03;KRP-03;KRP-03;007.- DAML+OIL;DAML+OIL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0007.json;Lenguaje ontológico;pendiente_validacion
+KRP-0008;008;SHOE;KRP-03;KRP-03;KRP-03;008.- SHOE;SHOE.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0008.json;Lenguaje ontológico;pendiente_validacion
+KRP-0009;009;RDF;KRP-01;KRP-01;KRP-01;009.- RDF;RDF.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0009.json;Modelo de datos;pendiente_validacion
+KRP-0010;010;RDFS;KRP-02;KRP-02;KRP-02;010.- RDFS;RDFS.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0010.json;Lenguaje de vocabulario;pendiente_validacion
+KRP-0011;011;OWL;KRP-03;KRP-03;KRP-03;011.- OWL;OWL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0011.json;Lenguaje ontológico;pendiente_validacion
+KRP-0012;012;OWL 2;KRP-01;KRP-01;KRP-01;012.- OWL 2;OWL 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0012.json;Versión;pendiente_validacion
+KRP-0013;013;OWL Lite;KRP-01;KRP-01;KRP-01;013.- OWL Lite;OWL Lite.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0013.json;Perfil;pendiente_validacion
+KRP-0014;014;OWL DL;KRP-01;KRP-01;KRP-01;014.- OWL DL;OWL DL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0014.json;Perfil;pendiente_validacion
+KRP-0015;015;OWL Full;KRP-01;KRP-01;KRP-01;015.- OWL Full;OWL Full.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0015.json;Perfil;pendiente_validacion
+KRP-0016;016;OWL 2 EL;KRP-02;KRP-02;KRP-02;016.- OWL 2 EL;OWL 2 EL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0016.json;Perfil;pendiente_validacion
+KRP-0017;017;OWL 2 QL;KRP-01;KRP-01;KRP-01;017.- OWL 2 QL;OWL 2 QL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0017.json;Perfil;pendiente_validacion
+KRP-0018;018;OWL 2 RL;KRP-03;KRP-03;KRP-03;018.- OWL 2 RL;OWL 2 RL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0018.json;Perfil;pendiente_validacion
+KRP-0019;019;KIF;KRP-03;KRP-03;KRP-03;019.- KIF;KIF.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0019.json;Lenguaje lógico;pendiente_validacion
+KRP-0020;020;Common Logic;KRP-03;KRP-03;KRP-03;020.- Common Logic;Common Logic.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0020.json;Lenguaje lógico;pendiente_validacion
+KRP-0021;021;CLIF;KRP-04;KRP-04;KRP-04;021.- CLIF;CLIF.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0021.json;Sintaxis;pendiente_validacion
+KRP-0022;022;CGIF;KRP-04;KRP-04;KRP-04;022.- CGIF;CGIF.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0022.json;Sintaxis;pendiente_validacion
+KRP-0023;023;CycL;KRP-03;KRP-03;KRP-03;023.- CycL;CycL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0023.json;Lenguaje lógico;pendiente_validacion
+KRP-0024;024;Ontolingua;KRP-03;KRP-03;KRP-03;024.- Ontolingua;Ontolingua.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0024.json;Lenguaje ontológico;pendiente_validacion
+KRP-0025;025;OCML;KRP-03;KRP-03;KRP-03;025.- OCML;OCML.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0025.json;Lenguaje ontológico;pendiente_validacion
+KRP-0026;026;F-logic;KRP-03;KRP-03;KRP-03;026.- F-logic;F-logic.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0026.json;Lenguaje lógico;pendiente_validacion
+KRP-0027;027;OKBC;KRP-04;KRP-04;KRP-04;027.- OKBC;OKBC.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0027.json;Protocolo;pendiente_validacion
+KRP-0028;028;SWRL;KRP-03;KRP-03;KRP-03;028.- SWRL;SWRL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0028.json;Lenguaje de reglas;pendiente_validacion
+KRP-0029;029;RIF;KRP-03;KRP-03;KRP-03;029.- RIF;RIF.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0029.json;Familia de lenguajes;pendiente_validacion
+KRP-0030;030;RIF BLD;KRP-03;KRP-03;KRP-03;030.- RIF BLD;RIF BLD.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0030.json;Dialecto;pendiente_validacion
+KRP-0031;031;RIF PRD;KRP-03;KRP-03;KRP-03;031.- RIF PRD;RIF PRD.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0031.json;Dialecto;pendiente_validacion
+KRP-0032;032;RIF Core;KRP-01;KRP-01;KRP-01;032.- RIF Core;RIF Core.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0032.json;Subconjunto;pendiente_validacion
+KRP-0033;033;SPARQL;KRP-01;KRP-01;KRP-01;033.- SPARQL;SPARQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0033.json;Lenguaje de consulta;pendiente_validacion
+KRP-0034;034;SPARQL 1.1;KRP-01;KRP-01;KRP-01;034.- SPARQL 1.1;SPARQL 1.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0034.json;Versión;pendiente_validacion
+KRP-0035;035;Turtle;KRP-04;KRP-04;KRP-04;035.- Turtle;Turtle.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0035.json;Sintaxis;pendiente_validacion
+KRP-0036;036;N-Triples;KRP-04;KRP-04;KRP-04;036.- N-Triples;N-Triples.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0036.json;Formato;pendiente_validacion
+KRP-0037;037;N-Quads;KRP-04;KRP-04;KRP-04;037.- N-Quads;N-Quads.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0037.json;Formato;pendiente_validacion
+KRP-0038;038;TriG;KRP-04;KRP-04;KRP-04;038.- TriG;TriG.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0038.json;Formato;pendiente_validacion
+KRP-0039;039;RDF/XML;KRP-04;KRP-04;KRP-04;039.- RDF-XML;RDF-XML.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0039.json;Formato;pendiente_validacion
+KRP-0040;040;JSON-LD;KRP-04;KRP-04;KRP-04;040.- JSON-LD;JSON-LD.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0040.json;Formato;pendiente_validacion
+KRP-0041;041;RDF/JSON;KRP-04;KRP-04;KRP-04;041.- RDF-JSON;RDF-JSON.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0041.json;Formato;pendiente_validacion
+KRP-0042;042;Notation3;KRP-03;KRP-03;KRP-03;042.- Notation3;Notation3.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0042.json;Lenguaje de reglas;pendiente_validacion
+KRP-0043;043;SHACL;KRP-04;KRP-04;KRP-04;043.- SHACL;SHACL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0043.json;Lenguaje de validación;pendiente_validacion
+KRP-0044;044;SHACL Core;KRP-01;KRP-01;KRP-01;044.- SHACL Core;SHACL Core.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0044.json;Subconjunto;pendiente_validacion
+KRP-0045;045;SHACL-SPARQL;KRP-01;KRP-01;KRP-01;045.- SHACL-SPARQL;SHACL-SPARQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0045.json;Extensión;pendiente_validacion
+KRP-0046;046;ShEx;KRP-04;KRP-04;KRP-04;046.- ShEx;ShEx.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0046.json;Lenguaje de validación;pendiente_validacion
+KRP-0047;047;SKOS;KRP-02;KRP-02;KRP-02;047.- SKOS;SKOS.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0047.json;Vocabulario;pendiente_validacion
+KRP-0048;048;Manchester OWL Syntax;KRP-04;KRP-04;KRP-04;048.- Manchester OWL Syntax;Manchester OWL Syntax.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0048.json;Sintaxis;pendiente_validacion
+KRP-0049;049;OWL Functional Syntax;KRP-04;KRP-04;KRP-04;049.- OWL Functional Syntax;OWL Functional Syntax.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0049.json;Sintaxis;pendiente_validacion
+KRP-0050;050;KRSS;KRP-04;KRP-04;KRP-04;050.- KRSS;KRSS.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0050.json;Sintaxis;pendiente_validacion
+KRP-0051;051;Conceptual Graphs;KRP-02;KRP-02;KRP-02;051.- Conceptual Graphs;Conceptual Graphs.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0051.json;Formalismo;pendiente_validacion
+KRP-0052;052;FrameNet;KRP-02;KRP-02;KRP-02;052.- FrameNet;FrameNet.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0052.json;Recurso lingüístico;pendiente_validacion
+KRP-0053;053;PowerLoom;KRP-03;KRP-03;KRP-03;053.- PowerLoom;PowerLoom.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0053.json;Lenguaje y sistema;pendiente_validacion
+KRP-0054;054;Flora-2;KRP-03;KRP-03;KRP-03;054.- Flora-2;Flora-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0054.json;Lenguaje lógico;pendiente_validacion
+KRP-0055;055;ErgoAI;KRP-03;KRP-03;KRP-03;055.- ErgoAI;ErgoAI.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0055.json;Lenguaje y sistema;pendiente_validacion
+KRP-0056;056;RuleML;KRP-03;KRP-03;KRP-03;056.- RuleML;RuleML.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0056.json;Lenguaje de marcado;pendiente_validacion
+KRP-0057;057;LegalRuleML;KRP-03;KRP-03;KRP-03;057.- LegalRuleML;LegalRuleML.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0057.json;Lenguaje de marcado;pendiente_validacion
+KRP-0058;058;SBVR;KRP-03;KRP-03;KRP-03;058.- SBVR;SBVR.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0058.json;Lenguaje de especificación;pendiente_validacion
+KRP-0059;059;KRL;KRP-02;KRP-02;KRP-02;059.- KRL;KRL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0059.json;Lenguaje de representación;pendiente_validacion
+KRP-0060;060;FRL;KRP-02;KRP-02;KRP-02;060.- FRL;FRL.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0060.json;Lenguaje de representación;pendiente_validacion
+KRP-0061;061;KRYPTON;KRP-01;KRP-01;KRP-01;061.- KRYPTON;KRYPTON.png;creada_desde_inventario;Motor/Datos/Configuraciones/KRP-0061.json;Lenguaje y sistema;pendiente_validacion

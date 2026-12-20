@@ -1,0 +1,12 @@
+{
+  "id": "SH-071",
+  "categoria_id": "53",
+  "motor": "SH-FX",
+  "entorno": "SH-FX",
+  "renderizador": "SH-FX",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shader Languages",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

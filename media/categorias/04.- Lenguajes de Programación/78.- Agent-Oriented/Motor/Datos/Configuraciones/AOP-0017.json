@@ -1,0 +1,12 @@
+{
+  "id": "AOP-0017",
+  "categoria_id": "78",
+  "motor": "AOP-04",
+  "entorno": "AOP-04",
+  "renderizador": "AOP-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje",
+  "parametros": {},
+  "soporte": "Motor de acciones",
+  "dependencias_candidatas": []
+}

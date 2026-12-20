@@ -1,0 +1,12 @@
+{
+  "id": "APL-0052",
+  "categoria_id": "79",
+  "motor": "APL-03",
+  "entorno": "APL-03",
+  "renderizador": "APL-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Planificador candidato",
+  "parametros": {},
+  "soporte": "Planificador temporal",
+  "dependencias_candidatas": []
+}

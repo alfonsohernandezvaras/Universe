@@ -1,0 +1,61 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+FORTH-001;1970;Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A345:B345;Fecha y clasificación por verificar
+FORTH-002;1980;51forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A855:B855;Fecha y clasificación por verificar
+FORTH-003;1989;holonforth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A1687:B1687;Fecha y clasificación por verificar
+FORTH-004;1990;colorForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A2328:B2328;Fecha y clasificación por verificar
+FORTH-005;1990;Pforth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A3917:B3917;Fecha y clasificación por verificar
+FORTH-006;1991;Gforth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A5006:B5006;Fecha y clasificación por verificar
+FORTH-007;1995;Multi-User Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A5549:B5549;Fecha y clasificación por verificar
+FORTH-008;2000;retroforth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A6175:B6175;Fecha y clasificación por verificar
+FORTH-009;2008;stoneknifeforth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A6887:B6887;Fecha y clasificación por verificar
+FORTH-010;2009;oforth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A6950:B6950;Fecha y clasificación por verificar
+FORTH-011;2013;reforth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A7318:B7318;Fecha y clasificación por verificar
+FORTH-012;2018;preforth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A7825:B7825;Fecha y clasificación por verificar
+FORTH-013;2022;SuperForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;MASTER;Pendiente verificación;Estimado!A8093:B8093;Fecha y clasificación por verificar
+FORTH-014;;Forth-77;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-015;;Forth-79;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-016;;Forth-83;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-017;;ANS Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-018;;Forth 2012;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-019;;fig-FORTH;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-020;;polyFORTH;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-021;;FORTH Inc. SwiftForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-022;;SwiftX;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-023;;Win32Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-024;;VFX Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-025;;MPE PowerForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-026;;bigFORTH;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-027;;MINOS Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-028;;F-PC;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-029;;F83;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-030;;F68K;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-031;;Forthmacs;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-032;;Open Firmware Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-033;;OpenBIOS Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-034;;IEEE 1275 FCode;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-035;;eForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-036;;CamelForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-037;;amForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-038;;FlashForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-039;;Mecrisp-Stellaris;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-040;;Mecrisp;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-041;;Tachyon Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-042;;PropForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-043;;machineForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-044;;arrayForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-045;;zeptoforth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-046;;uForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-047;;4tH;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-048;;ficl;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-049;;SP-Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-050;;kForth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-051;;PFE;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-052;;DX-Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-053;;ForthScript;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-054;;Jupiter ACE Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-055;;Sinclair Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-056;;Atari Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-057;;Apple Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-058;;Commodore Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-059;;TI Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar
+FORTH-060;;HCC Forth;Forth;Lenguaje / implementación por precisar;FORTH-CORE;Nuevo candidato;Pendiente verificación;"Conocimiento histórico; fuente no consultada";Fecha y clasificación por verificar

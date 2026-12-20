@@ -1,0 +1,43 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+FUZ-0001;001;FCL;FUZ-01;FUZ-01;FUZ-01;001.- FCL;FCL.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0001.json;Lenguaje base;pendiente_validacion
+FUZ-0002;002;FML;FUZ-03;FUZ-03;FUZ-03;002.- FML;FML.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0002.json;Lenguaje de marcado;pendiente_validacion
+FUZ-0003;003;FuzzyCLIPS;FUZ-01;FUZ-01;FUZ-01;003.- FuzzyCLIPS;FuzzyCLIPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0003.json;Dialecto;pendiente_validacion
+FUZ-0004;004;FuzzyProlog;FUZ-02;FUZ-02;FUZ-02;004.- FuzzyProlog;FuzzyProlog.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0004.json;Dialecto;pendiente_validacion
+FUZ-0005;005;Bousi~Prolog;FUZ-02;FUZ-02;FUZ-02;005.- Bousi~Prolog;Bousi~Prolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0005.json;Lenguaje;pendiente_validacion
+FUZ-0006;006;FASILL;FUZ-02;FUZ-02;FUZ-02;006.- FASILL;FASILL.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0006.json;Lenguaje;pendiente_validacion
+FUZ-0007;007;FLOPER;FUZ-02;FUZ-02;FUZ-02;007.- FLOPER;FLOPER.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0007.json;Entorno;pendiente_validacion
+FUZ-0008;008;RFuzzy;FUZ-02;FUZ-02;FUZ-02;008.- RFuzzy;RFuzzy.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0008.json;DSL sobre Prolog;pendiente_validacion
+FUZ-0009;009;FuzzyXPath;FUZ-04;FUZ-04;FUZ-04;009.- FuzzyXPath;FuzzyXPath.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0009.json;Dialecto;pendiente_validacion
+FUZ-0010;010;FuzzyXQuery;FUZ-04;FUZ-04;FUZ-04;010.- FuzzyXQuery;FuzzyXQuery.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0010.json;Dialecto;pendiente_validacion
+FUZ-0011;011;FQUERY;FUZ-04;FUZ-04;FUZ-04;011.- FQUERY;FQUERY.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0011.json;Lenguaje de consulta;pendiente_validacion
+FUZ-0012;012;SQLf;FUZ-04;FUZ-04;FUZ-04;012.- SQLf;SQLf.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0012.json;Dialecto SQL;pendiente_validacion
+FUZ-0013;013;f-SPARQL;FUZ-04;FUZ-04;FUZ-04;013.- f-SPARQL;f-SPARQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0013.json;Dialecto SPARQL;pendiente_validacion
+FUZ-0014;014;XFSML;FUZ-03;FUZ-03;FUZ-03;014.- XFSML;XFSML.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0014.json;Lenguaje de marcado;pendiente_validacion
+FUZ-0015;015;QXMLSum;FUZ-04;FUZ-04;FUZ-04;015.- QXMLSum;QXMLSum.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0015.json;Sistema de consulta;pendiente_validacion
+FUZ-0016;016;Fuzzy OWL2;FUZ-02;FUZ-02;FUZ-02;016.- Fuzzy OWL2;Fuzzy OWL2.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0016.json;Notación ontológica;pendiente_validacion
+FUZ-0017;017;fuzzyDL;FUZ-02;FUZ-02;FUZ-02;017.- fuzzyDL;fuzzyDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0017.json;Lenguaje / entorno;pendiente_validacion
+FUZ-0018;018;FiRE;FUZ-02;FUZ-02;FUZ-02;018.- FiRE;FiRE.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0018.json;Razonador candidato;pendiente_validacion
+FUZ-0019;019;jFuzzyLogic;FUZ-01;FUZ-01;FUZ-01;019.- jFuzzyLogic;jFuzzyLogic.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0019.json;Biblioteca;pendiente_validacion
+FUZ-0020;020;JFML;FUZ-03;FUZ-03;FUZ-03;020.- JFML;JFML.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0020.json;Biblioteca;pendiente_validacion
+FUZ-0021;021;Py4JFML;FUZ-03;FUZ-03;FUZ-03;021.- Py4JFML;Py4JFML.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0021.json;API Python;pendiente_validacion
+FUZ-0022;022;FuzzyJ;FUZ-01;FUZ-01;FUZ-01;022.- FuzzyJ;FuzzyJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0022.json;Biblioteca;pendiente_validacion
+FUZ-0023;023;FuzzyJess;FUZ-01;FUZ-01;FUZ-01;023.- FuzzyJess;FuzzyJess.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0023.json;Extensión candidata;pendiente_validacion
+FUZ-0024;024;FuzzyTECH;FUZ-01;FUZ-01;FUZ-01;024.- FuzzyTECH;FuzzyTECH.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0024.json;Entorno;pendiente_validacion
+FUZ-0025;025;Xfuzzy;FUZ-01;FUZ-01;FUZ-01;025.- Xfuzzy;Xfuzzy.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0025.json;Entorno;pendiente_validacion
+FUZ-0026;026;XFL;FUZ-01;FUZ-01;FUZ-01;026.- XFL;XFL.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0026.json;Lenguaje candidato;pendiente_validacion
+FUZ-0027;027;XFL3;FUZ-01;FUZ-01;FUZ-01;027.- XFL3;XFL3.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0027.json;Versión candidata;pendiente_validacion
+FUZ-0028;028;Fuzzy Logic Toolbox;FUZ-01;FUZ-01;FUZ-01;028.- Fuzzy Logic Toolbox;Fuzzy Logic Toolbox.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0028.json;Entorno;pendiente_validacion
+FUZ-0029;029;MATLAB FIS;FUZ-03;FUZ-03;FUZ-03;029.- MATLAB FIS;MATLAB FIS.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0029.json;Formato de modelo;pendiente_validacion
+FUZ-0030;030;Simulink Fuzzy Logic Controller;FUZ-01;FUZ-01;FUZ-01;030.- Simulink Fuzzy Logic Controller;Simulink Fuzzy Logic Controller.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0030.json;Bloque / herramienta;pendiente_validacion
+FUZ-0031;031;FuzzyLite;FUZ-01;FUZ-01;FUZ-01;031.- FuzzyLite;FuzzyLite.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0031.json;Biblioteca;pendiente_validacion
+FUZ-0032;032;FuzzyLite FLL;FUZ-03;FUZ-03;FUZ-03;032.- FuzzyLite FLL;FuzzyLite FLL.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0032.json;Formato / DSL;pendiente_validacion
+FUZ-0033;033;pyfuzzylite;FUZ-01;FUZ-01;FUZ-01;033.- pyfuzzylite;pyfuzzylite.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0033.json;Biblioteca;pendiente_validacion
+FUZ-0034;034;scikit-fuzzy;FUZ-01;FUZ-01;FUZ-01;034.- scikit-fuzzy;scikit-fuzzy.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0034.json;Biblioteca;pendiente_validacion
+FUZ-0035;035;fuzzywuzzy;FUZ-01;FUZ-01;FUZ-01;035.- fuzzywuzzy;fuzzywuzzy.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0035.json;Biblioteca candidata;pendiente_validacion
+FUZ-0036;036;Fuzzy Datalog;FUZ-02;FUZ-02;FUZ-02;036.- Fuzzy Datalog;Fuzzy Datalog.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0036.json;Formalismo candidato;pendiente_validacion
+FUZ-0037;037;Multi-adjoint logic programming;FUZ-02;FUZ-02;FUZ-02;037.- Multi-adjoint logic programming;Multi-adjoint logic programming.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0037.json;Formalismo;pendiente_validacion
+FUZ-0038;038;Similarity WAM;FUZ-02;FUZ-02;FUZ-02;038.- Similarity WAM;Similarity WAM.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0038.json;Máquina virtual;pendiente_validacion
+FUZ-0039;039;Mamdani FIS;FUZ-01;FUZ-01;FUZ-01;039.- Mamdani FIS;Mamdani FIS.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0039.json;Modelo de inferencia;pendiente_validacion
+FUZ-0040;040;Sugeno FIS;FUZ-01;FUZ-01;FUZ-01;040.- Sugeno FIS;Sugeno FIS.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0040.json;Modelo de inferencia;pendiente_validacion
+FUZ-0041;041;Type-2 fuzzy inference;FUZ-01;FUZ-01;FUZ-01;041.- Type-2 fuzzy inference;Type-2 fuzzy inference.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0041.json;Modelo de inferencia;pendiente_validacion
+FUZ-0042;042;Elementary fuzzy programming language;FUZ-01;FUZ-01;FUZ-01;042.- Elementary fuzzy programming language;Elementary fuzzy programming language.png;creada_desde_inventario;Motor/Datos/Configuraciones/FUZ-0042.json;Lenguaje candidato;pendiente_validacion

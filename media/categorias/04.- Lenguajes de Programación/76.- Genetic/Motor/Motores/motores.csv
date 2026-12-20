@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+GP-01;"VM de pilas tipadas para Push; ejecución paso a paso";Propuesto
+GP-02;Evolución de árboles y cromosomas: selección, mutación, cruce y fitness;Propuesto
+GP-03;"Mapeo de gramáticas, genotipos y grafos; visualizar generaciones";Propuesto
+GP-04;Simulación de frameworks de regresión simbólica y población reducida;Propuesto

@@ -1,0 +1,114 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+FNG-0001;FUNGE-2D;Lenguaje base;;;;;sin_vinculo_propuesto
+FNG-0002;FUNGE-2D;Versión histórica;;;;;sin_vinculo_propuesto
+FNG-0003;FUNGE-ND;Versión histórica;;;;;sin_vinculo_propuesto
+FNG-0004;FUNGE-ND;Familia / especificación;;;;;sin_vinculo_propuesto
+FNG-0005;FUNGE-ND;Dialecto 1D;;;;;sin_vinculo_propuesto
+FNG-0006;FUNGE-ND;Dialecto 2D;;;;;sin_vinculo_propuesto
+FNG-0007;FUNGE-ND;Dialecto 3D;;;;;sin_vinculo_propuesto
+FNG-0008;FUNGE-ND;Generalización nD;;;;;sin_vinculo_propuesto
+FNG-0009;FUNGE-2D;Derivado;;;;;sin_vinculo_propuesto
+FNG-0010;FUNGE-2D;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0011;FUNGE-2D;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0012;FUNGE-2D;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0013;FUNGE-2D;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0014;FUNGE-2D;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0015;FUNGE-ND;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0016;FUNGE-2D;Derivado;;;;;sin_vinculo_propuesto
+FNG-0017;FUNGE-2D;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0018;FUNGE-2D;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0019;FUNGE-2D;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0020;FUNGE-2D;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0021;FUNGE-2D;Lenguaje afín independiente;;;;;sin_vinculo_propuesto
+FNG-0022;FUNGE-2D;Lenguaje afín independiente;;;;;sin_vinculo_propuesto
+FNG-0023;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0024;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0025;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0026;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0027;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0028;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0029;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0030;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0031;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0032;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0033;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0034;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0035;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0036;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0037;FUNGE-TOOLS;Implementación / entorno;;;;;sin_vinculo_propuesto
+FNG-0038;FUNGE-TOOLS;Pruebas / compilador / aplicación;;;;;sin_vinculo_propuesto
+FNG-0039;FUNGE-TOOLS;Pruebas / compilador / aplicación;;;;;sin_vinculo_propuesto
+FNG-0040;FUNGE-TOOLS;Pruebas / compilador / aplicación;;;;;sin_vinculo_propuesto
+FNG-0041;FUNGE-TOOLS;Pruebas / compilador / aplicación;;;;;sin_vinculo_propuesto
+FNG-0042;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0043;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0044;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0045;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0046;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0047;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0048;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0049;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0050;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0051;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0052;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0053;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0054;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0055;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0056;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0057;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0058;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0059;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0060;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0061;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0062;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0063;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0064;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0065;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0066;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0067;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0068;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0069;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0070;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0071;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0072;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0073;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0074;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0075;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0076;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0077;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0078;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0079;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0080;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0081;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0082;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0083;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0084;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0085;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0086;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0087;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0088;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0089;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0090;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0091;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0092;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0093;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0094;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0095;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0096;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0097;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0098;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0099;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0100;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0101;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0102;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0103;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0104;FUNGE-FP;Extensión cargable (fingerprint);;;;;sin_vinculo_propuesto
+FNG-0105;FUNGE-2D;Híbrido / derivado de PATH;;;;;sin_vinculo_propuesto
+FNG-0106;FUNGE-ND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+FNG-0107;FUNGE-ND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+FNG-0108;FUNGE-2D;Lenguaje afín;;;;;sin_vinculo_propuesto
+FNG-0109;FUNGE-2D;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0110;FUNGE-2D;Lenguaje inspirado;;;;;sin_vinculo_propuesto
+FNG-0111;FUNGE-2D;Perfil de SNUSP;;;;;sin_vinculo_propuesto
+FNG-0112;FUNGE-2D;Perfil de SNUSP;;;;;sin_vinculo_propuesto
+FNG-0113;FUNGE-2D;Perfil de SNUSP;;;;;sin_vinculo_propuesto

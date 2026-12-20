@@ -1,0 +1,12 @@
+{
+  "id": "JAV-048",
+  "categoria_id": "38",
+  "motor": "JAVA-CLR",
+  "entorno": "JAVA-CLR",
+  "renderizador": "JAVA-CLR",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Java",
+  "parametros": {},
+  "soporte": "Dialecto",
+  "dependencias_candidatas": []
+}

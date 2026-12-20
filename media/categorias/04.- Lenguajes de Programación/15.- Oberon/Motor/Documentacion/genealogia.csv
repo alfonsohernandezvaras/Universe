@@ -1,0 +1,7 @@
+﻿Origen;Destino;Relación;Fuente
+Modula-2;Oberon;Antecedente;Pendiente
+Oberon;Oberon-2;Extensión;Pendiente
+Oberon-2;Component Pascal;Descendiente;Pendiente
+Oberon;Active Oberon;Extensión concurrente;Pendiente
+Active Oberon;Zonnon;"Influencia; verificar";Pendiente
+Oberon;Oberon-07;Revisión;Pendiente

@@ -1,0 +1,12 @@
+{
+  "id": "SH-004",
+  "categoria_id": "53",
+  "motor": "SH-FX",
+  "entorno": "SH-FX",
+  "renderizador": "SH-FX",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shader Languages",
+  "parametros": {},
+  "soporte": "Lenguaje relacionado",
+  "dependencias_candidatas": []
+}

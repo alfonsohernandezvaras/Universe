@@ -1,0 +1,26 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+MUM-001;001;MUMPS;MUM-VM;MUM-VM;MUM-VM;001.- MUMPS;MUMPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-001.json;MUMPS;pendiente_validacion
+MUM-002;002;ANS MUMPS;MUM-VM;MUM-VM;MUM-VM;002.- ANS MUMPS;ANS MUMPS.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-002.json;MUMPS;pendiente_validacion
+MUM-003;003;Caché ObjectScript;MUM-VM;MUM-VM;MUM-VM;003.- Caché ObjectScript;Caché ObjectScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-003.json;MUMPS;pendiente_validacion
+MUM-004;004;GT.M;MUM-VM;MUM-VM;MUM-VM;004.- GT.M;GT.M.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-004.json;MUMPS;pendiente_validacion
+MUM-005;005;InterSystems Caché;MUM-VM;MUM-VM;MUM-VM;005.- InterSystems Caché;InterSystems Caché.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-005.json;MUMPS;pendiente_validacion
+MUM-006;006;ObjectScript;MUM-VM;MUM-VM;MUM-VM;006.- ObjectScript;ObjectScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-006.json;MUMPS;pendiente_validacion
+MUM-007;007;MUMPS-11;MUM-VM;MUM-VM;MUM-VM;007.- MUMPS-11;MUMPS-11.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-007.json;MUMPS;pendiente_validacion
+MUM-008;008;MUMPS-15;MUM-VM;MUM-VM;MUM-VM;008.- MUMPS-15;MUMPS-15.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-008.json;MUMPS;pendiente_validacion
+MUM-009;009;MUMPS-1984;MUM-VM;MUM-VM;MUM-VM;009.- MUMPS-1984;MUMPS-1984.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-009.json;MUMPS;pendiente_validacion
+MUM-010;010;MUMPS-1990;MUM-VM;MUM-VM;MUM-VM;010.- MUMPS-1990;MUMPS-1990.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-010.json;MUMPS;pendiente_validacion
+MUM-011;011;MUMPS-1995;MUM-VM;MUM-VM;MUM-VM;011.- MUMPS-1995;MUMPS-1995.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-011.json;MUMPS;pendiente_validacion
+MUM-012;012;DSM;MUM-VM;MUM-VM;MUM-VM;012.- DSM;DSM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-012.json;MUMPS;pendiente_validacion
+MUM-013;013;ISM;MUM-VM;MUM-VM;MUM-VM;013.- ISM;ISM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-013.json;MUMPS;pendiente_validacion
+MUM-014;014;MSM;MUM-VM;MUM-VM;MUM-VM;014.- MSM;MSM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-014.json;MUMPS;pendiente_validacion
+MUM-015;015;M/SQL;MUM-VM;MUM-VM;MUM-VM;015.- M-SQL;M-SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-015.json;MUMPS;pendiente_validacion
+MUM-016;016;M21;MUM-VM;MUM-VM;MUM-VM;016.- M21;M21.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-016.json;MUMPS;pendiente_validacion
+MUM-017;017;MUMPS V1;MUM-VM;MUM-VM;MUM-VM;017.- MUMPS V1;MUMPS V1.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-017.json;MUMPS;pendiente_validacion
+MUM-018;018;YottaDB;MUM-VM;MUM-VM;MUM-VM;018.- YottaDB;YottaDB.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-018.json;MUMPS;pendiente_validacion
+MUM-019;019;InterSystems IRIS;MUM-VM;MUM-VM;MUM-VM;019.- InterSystems IRIS;InterSystems IRIS.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-019.json;MUMPS;pendiente_validacion
+MUM-020;020;M Global;MUM-VM;MUM-VM;MUM-VM;020.- M Global;M Global.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-020.json;MUMPS;pendiente_validacion
+MUM-021;021;FreeM;MUM-VM;MUM-VM;MUM-VM;021.- FreeM;FreeM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-021.json;MUMPS;pendiente_validacion
+MUM-022;022;Reference Standard M;MUM-VM;MUM-VM;MUM-VM;022.- Reference Standard M;Reference Standard M.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-022.json;MUMPS;pendiente_validacion
+MUM-023;023;MUMPS Database and Language;MUM-VM;MUM-VM;MUM-VM;023.- MUMPS Database and Language;MUMPS Database and Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-023.json;MUMPS;pendiente_validacion
+MUM-024;024;Open M;MUM-VM;MUM-VM;MUM-VM;024.- Open M;Open M.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-024.json;MUMPS;pendiente_validacion
+MUM-025;025;MiniM;MUM-VM;MUM-VM;MUM-VM;025.- MiniM;MiniM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MUM-025.json;MUMPS;pendiente_validacion

@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+VIS-BLOCK;"AST de bloques, tipos, control de flujo, eventos y ámbitos; generadores por destino.";Propuesto
+VIS-DATA;"Grafo de puertos y dependencias; scheduler por datos, ciclos y estado.";Propuesto
+VIS-FLOW;"Grafo de control y mensajes; paso a paso con registros y eventos.";Propuesto
+VIS-RULE;"Reglas gráficas, agentes y coincidencia de patrones; ejecución determinista configurable.";Propuesto

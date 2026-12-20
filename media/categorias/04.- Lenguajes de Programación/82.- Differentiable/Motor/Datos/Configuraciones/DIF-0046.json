@@ -1,0 +1,12 @@
+{
+  "id": "DIF-0046",
+  "categoria_id": "82",
+  "motor": "DIF-04",
+  "entorno": "DIF-04",
+  "renderizador": "DIF-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Framework",
+  "parametros": {},
+  "soporte": "Simulación diferenciable",
+  "dependencias_candidatas": []
+}

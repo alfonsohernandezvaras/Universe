@@ -1,0 +1,6 @@
+﻿ID;Alcance;Estado
+PLC-RUNTIME;Núcleo compartido: imagen E/S virtual, reloj, scan, tareas, tags, memoria, tipos y diagnóstico;Propuesto
+PLC-LD;Grafo rungs, rama, contactos y bobinas, estado de temporizadores y ejecución según perfil;Propuesto
+PLC-LD-984;"Adaptador histórico LL984; validar orden de recorrido con casos de prueba";Propuesto
+PLC-LD-MCU;"Compilación o simulación LDmicro; sólo HW virtual";Propuesto
+PLC-XML;"Importador/validador IEC 61131-10, IR compartido; marcar extensiones no soportadas";Propuesto

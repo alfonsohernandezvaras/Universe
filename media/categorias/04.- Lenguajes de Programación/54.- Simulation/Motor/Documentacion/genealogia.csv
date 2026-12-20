@@ -1,0 +1,158 @@
+﻿Origen;Destino;Relación;Fuente
+Simulation Languages;GSP (General Simulation Program);Lenguaje base;https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;GPSS;Lenguaje base;https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;GASP;Lenguaje base;https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;SIMSCRIPT;Lenguaje base;https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;DYNAMO (MIT);Lenguaje base;https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;CSL (Control and Simulation Language);"Influencia / compatibilidad; no descendencia necesaria";https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+GASP;SLAM;"Linaje según cronología académica; validar versión";https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+GASP;SLAM II;"Linaje según cronología académica; validar versión";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+GASP;SIMAN;"Linaje según cronología académica; validar versión";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;ACSL;Lenguaje base;https://www.confer.cz/clc/2017/download/2641-development-of-computer-simulation-and-its-use-for-the-needs-of-logistics.pdf
+Simulation Languages;MIMIC;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Simulation Languages;CSMP;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+CSMP;CSMP III;Evolución de versión;Pendiente
+Simulation Languages;DSL/90;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Simulation Languages;SCi Continuous System Simulation Language;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Simulation Languages;NetLogo;Lenguaje base;https://docs.netlogo.org/programming
+Simulation Languages;StarLogo;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Simulation Languages;OMNeT++ NED;Lenguaje base;https://doc.omnetpp.org/manual/index
+Simulation Languages;OMNeT++ MSG;"Influencia / compatibilidad; no descendencia necesaria";https://doc.omnetpp.org/manual/index
+Simulation Languages;Simulink;Perfil histórico de compatibilidad;https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;STELLA (system dynamics);Perfil histórico de compatibilidad;Pendiente
+GPSS;GPSS II;Evolución de versión;https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+GPSS;GPSS III;Evolución de versión;https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+GASP;GASP II;Evolución de versión;https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+SIMSCRIPT;SIMSCRIPT II;Evolución de versión;https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+SIMSCRIPT;SIMSCRIPT II.5;Evolución de versión;https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+GPSS;GPSS/NORDEN;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;NGPSS;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+GPSS;GPSS V6000;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;GPDS;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+GPSS;GPSS 1100;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+GPSS;GPSS/H;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;C-SIMSCRIPT;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;ECSS;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;CSP II;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+GASP;GASP IV;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+GASP;GASP PL/I;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;OPS-3;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;OPS-4;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;ECSL;"Influencia / compatibilidad; no descendencia necesaria";https://www.sce.carleton.ca/faculty/wainer/papers/refs/VSanz%20PhD%20Dissertation.pdf
+Simulation Languages;SIMPAC;"Influencia / compatibilidad; no descendencia necesaria";https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;SOL (Simulation Oriented Language);"Influencia / compatibilidad; no descendencia necesaria";https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;MILITRAN;"Influencia / compatibilidad; no descendencia necesaria";https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;BOSS;"Influencia / compatibilidad; no descendencia necesaria";https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;Q-GERT;"Influencia / compatibilidad; no descendencia necesaria";https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;Arena;Perfil histórico de compatibilidad;https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;AnyLogic;Perfil histórico de compatibilidad;https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;SIMUL8;Perfil histórico de compatibilidad;https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;Vensim;Perfil histórico de compatibilidad;https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;MicroSaint;Perfil histórico de compatibilidad;https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+Simulation Languages;WITNESS;Perfil histórico de compatibilidad;https://bura.brunel.ac.uk/bitstream/2438/11218/1/FulltextThesis.pdf
+GPSS;GPSS/360;"Afinidad; familia principal por revisar";Pendiente
+GPSS;GPSS FORTRAN;"Afinidad; familia principal por revisar";Pendiente
+GPSS;GPSS/85;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;APL-GPSS;"Afinidad; familia principal por revisar";Pendiente
+GPSS;GPSS World;"Afinidad; familia principal por revisar";Pendiente
+GPSS;GPSS PC;"Afinidad; familia principal por revisar";Pendiente
+GPSS;GPSS Studio;"Afinidad; familia principal por revisar";Pendiente
+SIMSCRIPT;SIMSCRIPT III;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SIMAN IV;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SIMAN V;"Afinidad; familia principal por revisar";Pendiente
+GASP;GASP III;"Afinidad; familia principal por revisar";Pendiente
+GASP;GASP V;"Afinidad; familia principal por revisar";Pendiente
+DYNAMO (MIT);DYNAMO II;"Afinidad; familia principal por revisar";Pendiente
+DYNAMO (MIT);DYNAMO III;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Professional DYNAMO;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;MIDAS (simulation candidate);"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;OSL/2;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Continuous System Simulation Language (CSSL);"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;CSSL IV;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;MIMIC 2;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;TUTSIM;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;DESS;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;DESIRE;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;ACSLX;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;CSSL-90;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;ESL (simulation);"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;EASY5;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;BOND (bond graph simulation);"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;20-sim;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;EcosimPro EL;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;gPROMS;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;ASCEND;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SPICE netlist;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SimPy;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SimJulia;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SimSharp;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;salabim;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Ciw;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;JaamSim;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SimEvents;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SimTalk;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SimTalk 2.0;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Plant Simulation;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Simio;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;ExtendSim;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;AutoMod;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;ProModel;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;FlexSim;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SIMPROCESS;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SLX;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SIMPLE++;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;MODSIM II;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;MODSIM III;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;CSIM;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;DESMO-J;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;ns-2 OTcl;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;ns-3;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;OPNET Modeler;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;DEVS;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Parallel DEVS;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Cell-DEVS;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;CD++;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;PowerDEVS;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;PyDEVS;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;xDEVS;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;DEVSimPy;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;VLE;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;QSS;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;QSS Solver;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;DEVS-Suite;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Ptolemy II;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Ptolemy MoML;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SST;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;System Dynamics XML (XMILE);"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Powersim;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Insight Maker;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Stella Architect;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Minsky;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;PySD;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Vensim equation language;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Repast Simphony;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Repast HPC;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;MASON;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Mesa (Python agent simulation framework);"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;GAMA GAML;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;StarLogo TNG;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;AgentSheets;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;AgentCubes;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;NetLogo 3D;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;NetLogo Web;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Breve;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Swarm;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;FLAME GPU;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;OpenABM;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Simscape language;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Simscape Multibody;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Xcos;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Scicos;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Sundials;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;OpenDynamics Engine;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Bullet Physics;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;MuJoCo MJCF;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;SDF (Simulation Description Format);"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;URDF;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Gazebo SDF;"Afinidad; familia principal por revisar";Pendiente
+Simulation Languages;Chrono;"Afinidad; familia principal por revisar";Pendiente

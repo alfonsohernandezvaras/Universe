@@ -1,0 +1,41 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+PER-001;001;Perl;PER-VM;PER-VM;PER-VM;001.- Perl;Perl.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-001.json;Perl;pendiente_validacion
+PER-002;002;PONIE;PER-VM;PER-VM;PER-VM;002.- PONIE;PONIE.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-002.json;Perl;pendiente_validacion
+PER-003;003;Raku;PER-VM;PER-VM;PER-VM;003.- Raku;Raku.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-003.json;Perl;pendiente_validacion
+PER-004;004;Perl Data Language;PER-VM;PER-VM;PER-VM;004.- Perl Data Language;Perl Data Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-004.json;Perl;pendiente_validacion
+PER-005;005;cperl;PER-VM;PER-VM;PER-VM;005.- cperl;cperl.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-005.json;Perl;pendiente_validacion
+PER-006;006;Perl 1;PER-VM;PER-VM;PER-VM;006.- Perl 1;Perl 1.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-006.json;Perl;pendiente_validacion
+PER-007;007;Perl 2;PER-VM;PER-VM;PER-VM;007.- Perl 2;Perl 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-007.json;Perl;pendiente_validacion
+PER-008;008;Perl 3;PER-VM;PER-VM;PER-VM;008.- Perl 3;Perl 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-008.json;Perl;pendiente_validacion
+PER-009;009;Perl 4;PER-VM;PER-VM;PER-VM;009.- Perl 4;Perl 4.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-009.json;Perl;pendiente_validacion
+PER-010;010;Perl 5;PER-VM;PER-VM;PER-VM;010.- Perl 5;Perl 5.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-010.json;Perl;pendiente_validacion
+PER-011;011;Perl 5.6;PER-VM;PER-VM;PER-VM;011.- Perl 5.6;Perl 5.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-011.json;Perl;pendiente_validacion
+PER-012;012;Perl 5.8;PER-VM;PER-VM;PER-VM;012.- Perl 5.8;Perl 5.8.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-012.json;Perl;pendiente_validacion
+PER-013;013;Perl 5.10;PER-VM;PER-VM;PER-VM;013.- Perl 5.10;Perl 5.10.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-013.json;Perl;pendiente_validacion
+PER-014;014;Perl 5.12;PER-VM;PER-VM;PER-VM;014.- Perl 5.12;Perl 5.12.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-014.json;Perl;pendiente_validacion
+PER-015;015;Perl 5.14;PER-VM;PER-VM;PER-VM;015.- Perl 5.14;Perl 5.14.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-015.json;Perl;pendiente_validacion
+PER-016;016;Perl 5.16;PER-VM;PER-VM;PER-VM;016.- Perl 5.16;Perl 5.16.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-016.json;Perl;pendiente_validacion
+PER-017;017;Perl 5.18;PER-VM;PER-VM;PER-VM;017.- Perl 5.18;Perl 5.18.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-017.json;Perl;pendiente_validacion
+PER-018;018;Perl 5.20;PER-VM;PER-VM;PER-VM;018.- Perl 5.20;Perl 5.20.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-018.json;Perl;pendiente_validacion
+PER-019;019;Perl 5.22;PER-VM;PER-VM;PER-VM;019.- Perl 5.22;Perl 5.22.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-019.json;Perl;pendiente_validacion
+PER-020;020;Perl 5.24;PER-VM;PER-VM;PER-VM;020.- Perl 5.24;Perl 5.24.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-020.json;Perl;pendiente_validacion
+PER-021;021;Perl 5.26;PER-VM;PER-VM;PER-VM;021.- Perl 5.26;Perl 5.26.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-021.json;Perl;pendiente_validacion
+PER-022;022;Perl 5.28;PER-VM;PER-VM;PER-VM;022.- Perl 5.28;Perl 5.28.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-022.json;Perl;pendiente_validacion
+PER-023;023;Perl 5.30;PER-VM;PER-VM;PER-VM;023.- Perl 5.30;Perl 5.30.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-023.json;Perl;pendiente_validacion
+PER-024;024;Perl 5.32;PER-VM;PER-VM;PER-VM;024.- Perl 5.32;Perl 5.32.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-024.json;Perl;pendiente_validacion
+PER-025;025;Perl 5.34;PER-VM;PER-VM;PER-VM;025.- Perl 5.34;Perl 5.34.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-025.json;Perl;pendiente_validacion
+PER-026;026;Perl 5.36;PER-VM;PER-VM;PER-VM;026.- Perl 5.36;Perl 5.36.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-026.json;Perl;pendiente_validacion
+PER-027;027;Perl 5.38;PER-VM;PER-VM;PER-VM;027.- Perl 5.38;Perl 5.38.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-027.json;Perl;pendiente_validacion
+PER-028;028;Perl 5.40;PER-VM;PER-VM;PER-VM;028.- Perl 5.40;Perl 5.40.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-028.json;Perl;pendiente_validacion
+PER-029;029;Perl 5.42;PER-VM;PER-VM;PER-VM;029.- Perl 5.42;Perl 5.42.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-029.json;Perl;pendiente_validacion
+PER-030;030;Rakudo;PER-VM;PER-VM;PER-VM;030.- Rakudo;Rakudo.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-030.json;Perl;pendiente_validacion
+PER-031;031;Niecza;PER-VM;PER-VM;PER-VM;031.- Niecza;Niecza.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-031.json;Perl;pendiente_validacion
+PER-032;032;Pugs;PER-VM;PER-VM;PER-VM;032.- Pugs;Pugs.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-032.json;Perl;pendiente_validacion
+PER-033;033;Perlito;PER-VM;PER-VM;PER-VM;033.- Perlito;Perlito.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-033.json;Perl;pendiente_validacion
+PER-034;034;RPerl;PER-VM;PER-VM;PER-VM;034.- RPerl;RPerl.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-034.json;Perl;pendiente_validacion
+PER-035;035;MicroPerl;PER-VM;PER-VM;PER-VM;035.- MicroPerl;MicroPerl.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-035.json;Perl;pendiente_validacion
+PER-036;036;Strawberry Perl;PER-VM;PER-VM;PER-VM;036.- Strawberry Perl;Strawberry Perl.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-036.json;Perl;pendiente_validacion
+PER-037;037;ActivePerl;PER-VM;PER-VM;PER-VM;037.- ActivePerl;ActivePerl.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-037.json;Perl;pendiente_validacion
+PER-038;038;IndigoPerl;PER-VM;PER-VM;PER-VM;038.- IndigoPerl;IndigoPerl.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-038.json;Perl;pendiente_validacion
+PER-039;039;TinyPerl;PER-VM;PER-VM;PER-VM;039.- TinyPerl;TinyPerl.png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-039.json;Perl;pendiente_validacion
+PER-040;040;Moe (Perl 5 implementation);PER-VM;PER-VM;PER-VM;040.- Moe (Perl 5 implementation);Moe (Perl 5 implementation).png;creada_desde_inventario;Motor/Datos/Configuraciones/PER-040.json;Perl;pendiente_validacion

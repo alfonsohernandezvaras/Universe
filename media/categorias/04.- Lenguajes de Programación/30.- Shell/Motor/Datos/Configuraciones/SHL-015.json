@@ -1,0 +1,12 @@
+{
+  "id": "SHL-015",
+  "categoria_id": "30",
+  "motor": "SHL-VM",
+  "entorno": "SHL-VM",
+  "renderizador": "SHL-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shell",
+  "parametros": {},
+  "soporte": "Por clasificar",
+  "dependencias_candidatas": []
+}

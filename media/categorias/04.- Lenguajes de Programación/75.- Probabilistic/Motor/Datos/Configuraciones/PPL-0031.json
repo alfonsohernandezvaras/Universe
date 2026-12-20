@@ -1,0 +1,12 @@
+{
+  "id": "PPL-0031",
+  "categoria_id": "75",
+  "motor": "PPL-03",
+  "entorno": "PPL-03",
+  "renderizador": "PPL-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje de consulta",
+  "parametros": {},
+  "soporte": "Grafo probabilístico",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,10 @@
+﻿ID;Alcance;Estado
+IN-00;"Registro de perfiles y especificaciones; no ejecutar por defecto sin motor validado";Propuesto
+IN-01;"Parser INTERCAL, operadores binarios y control; perfiles de dialecto";Propuesto
+IN-02;VM ternaria automodificante y configuraciones de tamaño;Propuesto
+IN-03;REPL algebraico, editor por líneas, intérprete JOSS/FOCAL;Propuesto
+IN-04;Runtime de mensajes/eventos y objetos xTalk;Propuesto
+IN-05;Compilador narrativo, objetos, reglas y motor de ficción interactiva;Propuesto
+IN-06;Simulador de señales, colas y trabajos PLEX;Propuesto
+IN-07;Parser notacional Plankalkül, tipos y expresiones;Propuesto
+IN-08;"Perfil individual esotérico; no asumir compatibilidad entre diseños";Propuesto

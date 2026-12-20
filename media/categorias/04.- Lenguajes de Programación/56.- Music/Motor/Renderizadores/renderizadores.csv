@@ -1,0 +1,5 @@
+﻿ID;Motor;Alcance propuesto;Estado
+MUS-DSP;MUS-DSP;Editor de instrumentos y osciloscopio / Audio WAV original / traza;Propuesto
+MUS-EVT;MUS-EVT;Editor de patrones, timeline y depurador / Eventos / audio;Propuesto
+MUS-PATCH;MUS-PATCH;Editor de nodos y cables original / Grafo / audio;Propuesto
+MUS-NOT;MUS-NOT;Editor textual, partitura y reproducción original / Notación / MIDI;Propuesto

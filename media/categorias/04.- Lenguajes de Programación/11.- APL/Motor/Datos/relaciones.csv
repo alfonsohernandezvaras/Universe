@@ -1,0 +1,56 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+APL-001;001;APL;APL-APL;APL-APL;APL-APL;001.- APL;APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-001.json;APL;pendiente_validacion
+APL-002;002;APL/Z80;APL-APL;APL-APL;APL-APL;002.- APL-Z80;APL-Z80.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-002.json;APL;pendiente_validacion
+APL-003;003;Nial;APL-Arrays;APL-Arrays;APL-Arrays;003.- Nial;Nial.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-003.json;Arrays;pendiente_validacion
+APL-004;004;APL2;APL-APL;APL-APL;APL-APL;004.- APL2;APL2.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-004.json;APL;pendiente_validacion
+APL-005;005;APL/HP;APL-APL;APL-APL;APL-APL;005.- APL-HP;APL-HP.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-005.json;APL;pendiente_validacion
+APL-006;006;A+;APL-APL;APL-APL;APL-APL;006.- A+;A+.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-006.json;APL;pendiente_validacion
+APL-007;007;A++ - Bell Labs;APL-APL;APL-APL;APL-APL;007.- A++ - Bell Labs;A++ - Bell Labs.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-007.json;APL;pendiente_validacion
+APL-008;008;A++;APL-APL;APL-APL;APL-APL;008.- A++;A++.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-008.json;APL;pendiente_validacion
+APL-009;009;April APL;APL-APL;APL-APL;APL-APL;009.- April APL;April APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-009.json;APL;pendiente_validacion
+APL-010;010;BQN;APL-Arrays;APL-Arrays;APL-Arrays;010.- BQN;BQN.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-010.json;Arrays;pendiente_validacion
+APL-011;011;dzaima APL;APL-APL;APL-APL;APL-APL;011.- dzaima APL;dzaima APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-011.json;APL;pendiente_validacion
+APL-012;012;J;APL-J;APL-J;APL-J;012.- J;J.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-012.json;J;pendiente_validacion
+APL-013;013;K;APL-K;APL-K;APL-K;013.- K;K.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-013.json;K;pendiente_validacion
+APL-014;014;NGN APL;APL-APL;APL-APL;APL-APL;014.- NGN APL;NGN APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-014.json;APL;pendiente_validacion
+APL-015;015;q;APL-K;APL-K;APL-K;015.- q;q.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-015.json;K;pendiente_validacion
+APL-016;016;Uiua;APL-Arrays;APL-Arrays;APL-Arrays;016.- Uiua;Uiua.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-016.json;Arrays;pendiente_validacion
+APL-017;017;Kona;APL-K;APL-K;APL-K;017.- Kona;Kona.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-017.json;K;pendiente_validacion
+APL-018;018;Klong;APL-K;APL-K;APL-K;018.- Klong;Klong.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-018.json;K;pendiente_validacion
+APL-019;019;Iverson notation;APL-APL;APL-APL;APL-APL;019.- Iverson notation;Iverson notation.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-019.json;APL;pendiente_validacion
+APL-020;020;APL\360;APL-APL;APL-APL;APL-APL;020.- APL-360;APL-360.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-020.json;APL;pendiente_validacion
+APL-021;021;APL\1130;APL-APL;APL-APL;APL-APL;021.- APL-1130;APL-1130.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-021.json;APL;pendiente_validacion
+APL-022;022;APL\SV;APL-APL;APL-APL;APL-APL;022.- APL-SV;APL-SV.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-022.json;APL;pendiente_validacion
+APL-023;023;VS APL;APL-APL;APL-APL;APL-APL;023.- VS APL;VS APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-023.json;APL;pendiente_validacion
+APL-024;024;SHARP APL;APL-APL;APL-APL;APL-APL;024.- SHARP APL;SHARP APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-024.json;APL;pendiente_validacion
+APL-025;025;Dyalog APL;APL-APL;APL-APL;APL-APL;025.- Dyalog APL;Dyalog APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-025.json;APL;pendiente_validacion
+APL-026;026;GNU APL;APL-APL;APL-APL;APL-APL;026.- GNU APL;GNU APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-026.json;APL;pendiente_validacion
+APL-027;027;APLX;APL-APL;APL-APL;APL-APL;027.- APLX;APLX.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-027.json;APL;pendiente_validacion
+APL-028;028;APL*PLUS;APL-APL;APL-APL;APL-APL;028.- APL-PLUS;APL-PLUS.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-028.json;APL;pendiente_validacion
+APL-029;029;APL*PLUS II;APL-APL;APL-APL;APL-APL;029.- APL-PLUS II;APL-PLUS II.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-029.json;APL;pendiente_validacion
+APL-030;030;APL*PLUS III;APL-APL;APL-APL;APL-APL;030.- APL-PLUS III;APL-PLUS III.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-030.json;APL;pendiente_validacion
+APL-031;031;APL/700;APL-APL;APL-APL;APL-APL;031.- APL-700;APL-700.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-031.json;APL;pendiente_validacion
+APL-032;032;APL/11;APL-APL;APL-APL;APL-APL;032.- APL-11;APL-11.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-032.json;APL;pendiente_validacion
+APL-033;033;APL/PC;APL-APL;APL-APL;APL-APL;033.- APL-PC;APL-PC.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-033.json;APL;pendiente_validacion
+APL-034;034;APLSE;APL-APL;APL-APL;APL-APL;034.- APLSE;APLSE.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-034.json;APL;pendiente_validacion
+APL-035;035;TryAPL;APL-APL;APL-APL;APL-APL;035.- TryAPL;TryAPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-035.json;APL;pendiente_validacion
+APL-036;036;Ivy;APL-APL;APL-APL;APL-APL;036.- Ivy;Ivy.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-036.json;APL;pendiente_validacion
+APL-037;037;Kap;APL-APL;APL-APL;APL-APL;037.- Kap;Kap.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-037.json;APL;pendiente_validacion
+APL-038;038;TinyAPL;APL-APL;APL-APL;APL-APL;038.- TinyAPL;TinyAPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-038.json;APL;pendiente_validacion
+APL-039;039;J6;APL-J;APL-J;APL-J;039.- J6;J6.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-039.json;J;pendiente_validacion
+APL-040;040;J9;APL-J;APL-J;APL-J;040.- J9;J9.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-040.json;J;pendiente_validacion
+APL-041;041;K2;APL-K;APL-K;APL-K;041.- K2;K2.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-041.json;K;pendiente_validacion
+APL-042;042;K3;APL-K;APL-K;APL-K;042.- K3;K3.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-042.json;K;pendiente_validacion
+APL-043;043;K4;APL-K;APL-K;APL-K;043.- K4;K4.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-043.json;K;pendiente_validacion
+APL-044;044;K5;APL-K;APL-K;APL-K;044.- K5;K5.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-044.json;K;pendiente_validacion
+APL-045;045;K6;APL-K;APL-K;APL-K;045.- K6;K6.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-045.json;K;pendiente_validacion
+APL-046;046;K7;APL-K;APL-K;APL-K;046.- K7;K7.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-046.json;K;pendiente_validacion
+APL-047;047;K9;APL-K;APL-K;APL-K;047.- K9;K9.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-047.json;K;pendiente_validacion
+APL-048;048;oK;APL-K;APL-K;APL-K;048.- oK;oK.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-048.json;K;pendiente_validacion
+APL-049;049;ngn/k;APL-K;APL-K;APL-K;049.- ngn-k;ngn-k.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-049.json;K;pendiente_validacion
+APL-050;050;KlongPy;APL-K;APL-K;APL-K;050.- KlongPy;KlongPy.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-050.json;K;pendiente_validacion
+APL-051;051;CBQN;APL-Arrays;APL-Arrays;APL-Arrays;051.- CBQN;CBQN.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-051.json;Arrays;pendiente_validacion
+APL-052;052;dzaima/BQN;APL-Arrays;APL-Arrays;APL-Arrays;052.- dzaima-BQN;dzaima-BQN.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-052.json;Arrays;pendiente_validacion
+APL-053;053;Q'Nial;APL-Arrays;APL-Arrays;APL-Arrays;053.- Q'Nial;Q'Nial.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-053.json;Arrays;pendiente_validacion
+APL-054;054;Futhark;APL-Arrays;APL-Arrays;APL-Arrays;054.- Futhark;Futhark.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-054.json;Arrays;pendiente_validacion
+APL-055;055;SaC;APL-Arrays;APL-Arrays;APL-Arrays;055.- SaC;SaC.png;creada_desde_inventario;Motor/Datos/Configuraciones/APL-055.json;Arrays;pendiente_validacion

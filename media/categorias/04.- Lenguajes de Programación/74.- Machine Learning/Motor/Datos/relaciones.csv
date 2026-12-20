@@ -1,0 +1,52 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+MLP-0001;001;DML (SystemML);MLP-01;MLP-01;MLP-01;001.- DML (SystemML);DML (SystemML).png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0001.json;Lenguaje DSL;pendiente_validacion
+MLP-0002;002;PyDML;MLP-01;MLP-01;MLP-01;002.- PyDML;PyDML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0002.json;Dialectos / DSL;pendiente_validacion
+MLP-0003;003;OptiML;MLP-01;MLP-01;MLP-01;003.- OptiML;OptiML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0003.json;DSL embebido;pendiente_validacion
+MLP-0004;004;MLbase;MLP-01;MLP-01;MLP-01;004.- MLbase;MLbase.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0004.json;Sistema / notación;pendiente_validacion
+MLP-0005;005;MLI;MLP-01;MLP-01;MLP-01;005.- MLI;MLI.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0005.json;API / DSL candidata;pendiente_validacion
+MLP-0006;006;SystemML;MLP-04;MLP-04;MLP-04;006.- SystemML;SystemML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0006.json;Entorno;pendiente_validacion
+MLP-0007;007;SystemDS;MLP-04;MLP-04;MLP-04;007.- SystemDS;SystemDS.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0007.json;Entorno;pendiente_validacion
+MLP-0008;008;SQLFlow;MLP-02;MLP-02;MLP-02;008.- SQLFlow;SQLFlow.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0008.json;Dialecto SQL;pendiente_validacion
+MLP-0009;009;BigQuery ML SQL;MLP-02;MLP-02;MLP-02;009.- BigQuery ML SQL;BigQuery ML SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0009.json;Dialecto SQL;pendiente_validacion
+MLP-0010;010;MindsDB SQL;MLP-02;MLP-02;MLP-02;010.- MindsDB SQL;MindsDB SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0010.json;Dialecto SQL;pendiente_validacion
+MLP-0011;011;PostgresML SQL;MLP-02;MLP-02;MLP-02;011.- PostgresML SQL;PostgresML SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0011.json;API SQL;pendiente_validacion
+MLP-0012;012;MADlib SQL;MLP-02;MLP-02;MLP-02;012.- MADlib SQL;MADlib SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0012.json;API SQL;pendiente_validacion
+MLP-0013;013;Redshift ML SQL;MLP-02;MLP-02;MLP-02;013.- Redshift ML SQL;Redshift ML SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0013.json;Extensión SQL;pendiente_validacion
+MLP-0014;014;Snowflake ML SQL;MLP-02;MLP-02;MLP-02;014.- Snowflake ML SQL;Snowflake ML SQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0014.json;API SQL;pendiente_validacion
+MLP-0015;015;PMML;MLP-03;MLP-03;MLP-03;015.- PMML;PMML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0015.json;Formato de modelos;pendiente_validacion
+MLP-0016;016;PFA;MLP-03;MLP-03;MLP-03;016.- PFA;PFA.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0016.json;Lenguaje de scoring;pendiente_validacion
+MLP-0017;017;ONNX;MLP-03;MLP-03;MLP-03;017.- ONNX;ONNX.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0017.json;Formato de modelos;pendiente_validacion
+MLP-0018;018;ML.NET;MLP-04;MLP-04;MLP-04;018.- ML.NET;ML.NET.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0018.json;Framework;pendiente_validacion
+MLP-0019;019;MLlib;MLP-04;MLP-04;MLP-04;019.- MLlib;MLlib.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0019.json;Framework;pendiente_validacion
+MLP-0020;020;scikit-learn;MLP-04;MLP-04;MLP-04;020.- scikit-learn;scikit-learn.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0020.json;Framework;pendiente_validacion
+MLP-0021;021;Weka;MLP-04;MLP-04;MLP-04;021.- Weka;Weka.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0021.json;Entorno;pendiente_validacion
+MLP-0022;022;ARFF;MLP-03;MLP-03;MLP-03;022.- ARFF;ARFF.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0022.json;Formato de datos;pendiente_validacion
+MLP-0023;023;Orange;MLP-04;MLP-04;MLP-04;023.- Orange;Orange.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0023.json;Entorno;pendiente_validacion
+MLP-0024;024;KNIME;MLP-04;MLP-04;MLP-04;024.- KNIME;KNIME.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0024.json;Entorno;pendiente_validacion
+MLP-0025;025;RapidMiner;MLP-04;MLP-04;MLP-04;025.- RapidMiner;RapidMiner.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0025.json;Entorno;pendiente_validacion
+MLP-0026;026;H2O Flow;MLP-04;MLP-04;MLP-04;026.- H2O Flow;H2O Flow.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0026.json;Entorno;pendiente_validacion
+MLP-0027;027;DAAL;MLP-04;MLP-04;MLP-04;027.- DAAL;DAAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0027.json;Framework;pendiente_validacion
+MLP-0028;028;oneDAL;MLP-04;MLP-04;MLP-04;028.- oneDAL;oneDAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0028.json;Framework;pendiente_validacion
+MLP-0029;029;Dask-ML;MLP-04;MLP-04;MLP-04;029.- Dask-ML;Dask-ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0029.json;Framework;pendiente_validacion
+MLP-0030;030;MLJ;MLP-04;MLP-04;MLP-04;030.- MLJ;MLJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0030.json;Framework;pendiente_validacion
+MLP-0031;031;MLJBase;MLP-04;MLP-04;MLP-04;031.- MLJBase;MLJBase.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0031.json;Framework;pendiente_validacion
+MLP-0032;032;Flux.jl;MLP-04;MLP-04;MLP-04;032.- Flux.jl;Flux.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0032.json;Framework;pendiente_validacion
+MLP-0033;033;MLJAR;MLP-04;MLP-04;MLP-04;033.- MLJAR;MLJAR.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0033.json;Framework;pendiente_validacion
+MLP-0034;034;CatBoost;MLP-04;MLP-04;MLP-04;034.- CatBoost;CatBoost.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0034.json;Framework;pendiente_validacion
+MLP-0035;035;LightGBM;MLP-04;MLP-04;MLP-04;035.- LightGBM;LightGBM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0035.json;Framework;pendiente_validacion
+MLP-0036;036;XGBoost;MLP-04;MLP-04;MLP-04;036.- XGBoost;XGBoost.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0036.json;Framework;pendiente_validacion
+MLP-0037;037;Vowpal Wabbit;MLP-03;MLP-03;MLP-03;037.- Vowpal Wabbit;Vowpal Wabbit.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0037.json;Entorno / CLI;pendiente_validacion
+MLP-0038;038;VW example format;MLP-03;MLP-03;MLP-03;038.- VW example format;VW example format.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0038.json;Formato de datos;pendiente_validacion
+MLP-0039;039;LIBSVM format;MLP-03;MLP-03;MLP-03;039.- LIBSVM format;LIBSVM format.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0039.json;Formato de datos;pendiente_validacion
+MLP-0040;040;LIBSVM;MLP-04;MLP-04;MLP-04;040.- LIBSVM;LIBSVM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0040.json;Framework;pendiente_validacion
+MLP-0041;041;LIBLINEAR;MLP-04;MLP-04;MLP-04;041.- LIBLINEAR;LIBLINEAR.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0041.json;Framework;pendiente_validacion
+MLP-0042;042;PyCaret;MLP-04;MLP-04;MLP-04;042.- PyCaret;PyCaret.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0042.json;Framework;pendiente_validacion
+MLP-0043;043;caret (R);MLP-04;MLP-04;MLP-04;043.- caret (R);caret (R).png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0043.json;Framework;pendiente_validacion
+MLP-0044;044;tidymodels;MLP-04;MLP-04;MLP-04;044.- tidymodels;tidymodels.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0044.json;Framework;pendiente_validacion
+MLP-0045;045;mlr3;MLP-04;MLP-04;MLP-04;045.- mlr3;mlr3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0045.json;Framework;pendiente_validacion
+MLP-0046;046;Auto-sklearn;MLP-04;MLP-04;MLP-04;046.- Auto-sklearn;Auto-sklearn.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0046.json;Framework;pendiente_validacion
+MLP-0047;047;TPOT;MLP-04;MLP-04;MLP-04;047.- TPOT;TPOT.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0047.json;Framework;pendiente_validacion
+MLP-0048;048;Wolfram Language ML;MLP-01;MLP-01;MLP-01;048.- Wolfram Language ML;Wolfram Language ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0048.json;API integrada;pendiente_validacion
+MLP-0049;049;SAS PROC HPSPLIT;MLP-01;MLP-01;MLP-01;049.- SAS PROC HPSPLIT;SAS PROC HPSPLIT.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0049.json;Procedimiento / DSL;pendiente_validacion
+MLP-0050;050;SPSS Modeler CLEM;MLP-01;MLP-01;MLP-01;050.- SPSS Modeler CLEM;SPSS Modeler CLEM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0050.json;DSL candidata;pendiente_validacion
+MLP-0051;051;MLflow;MLP-04;MLP-04;MLP-04;051.- MLflow;MLflow.png;creada_desde_inventario;Motor/Datos/Configuraciones/MLP-0051.json;Entorno;pendiente_validacion

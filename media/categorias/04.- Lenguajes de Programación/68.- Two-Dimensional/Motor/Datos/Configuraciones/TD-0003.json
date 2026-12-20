@@ -1,0 +1,12 @@
+{
+  "id": "TD-0003",
+  "categoria_id": "68",
+  "motor": "TD-03",
+  "entorno": "TD-03",
+  "renderizador": "TD-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje visual",
+  "parametros": {},
+  "soporte": "Motor 2D",
+  "dependencias_candidatas": []
+}

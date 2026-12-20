@@ -1,0 +1,39 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+S-001;001;S;S-R-EVAL;S-R-EVAL;S-R-EVAL;001.- S;S.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-001.json;S;pendiente_validacion
+S-002;002;S versión 1;S-R-EVAL;S-R-EVAL;S-R-EVAL;002.- S versión 1;S versión 1.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-002.json;S;pendiente_validacion
+S-003;003;S versión 2;S-R-EVAL;S-R-EVAL;S-R-EVAL;003.- S versión 2;S versión 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-003.json;S;pendiente_validacion
+S-004;004;S versión 3;S-R-EVAL;S-R-EVAL;S-R-EVAL;004.- S versión 3;S versión 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-004.json;S;pendiente_validacion
+S-005;005;S versión 4;S-R-EVAL;S-R-EVAL;S-R-EVAL;005.- S versión 4;S versión 4.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-005.json;S;pendiente_validacion
+S-006;006;S-PLUS;S-R-EVAL;S-R-EVAL;S-R-EVAL;006.- S-PLUS;S-PLUS.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-006.json;S;pendiente_validacion
+S-007;007;S-PLUS 3.x;S-R-EVAL;S-R-EVAL;S-R-EVAL;007.- S-PLUS 3.x;S-PLUS 3.x.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-007.json;S;pendiente_validacion
+S-008;008;S-PLUS 4.x;S-R-EVAL;S-R-EVAL;S-R-EVAL;008.- S-PLUS 4.x;S-PLUS 4.x.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-008.json;S;pendiente_validacion
+S-009;009;S-PLUS 5.x;S-R-EVAL;S-R-EVAL;S-R-EVAL;009.- S-PLUS 5.x;S-PLUS 5.x.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-009.json;S;pendiente_validacion
+S-010;010;R;S-R-EVAL;S-R-EVAL;S-R-EVAL;010.- R;R.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-010.json;S;pendiente_validacion
+S-011;011;R 1.0;S-R-EVAL;S-R-EVAL;S-R-EVAL;011.- R 1.0;R 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-011.json;S;pendiente_validacion
+S-012;012;R 2.0;S-R-EVAL;S-R-EVAL;S-R-EVAL;012.- R 2.0;R 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-012.json;S;pendiente_validacion
+S-013;013;R 3.0;S-R-EVAL;S-R-EVAL;S-R-EVAL;013.- R 3.0;R 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-013.json;S;pendiente_validacion
+S-014;014;R 3.1;S-R-EVAL;S-R-EVAL;S-R-EVAL;014.- R 3.1;R 3.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-014.json;S;pendiente_validacion
+S-015;015;R 3.2;S-R-EVAL;S-R-EVAL;S-R-EVAL;015.- R 3.2;R 3.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-015.json;S;pendiente_validacion
+S-016;016;R 3.3;S-R-EVAL;S-R-EVAL;S-R-EVAL;016.- R 3.3;R 3.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-016.json;S;pendiente_validacion
+S-017;017;R 3.4;S-R-EVAL;S-R-EVAL;S-R-EVAL;017.- R 3.4;R 3.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-017.json;S;pendiente_validacion
+S-018;018;R 3.5;S-R-EVAL;S-R-EVAL;S-R-EVAL;018.- R 3.5;R 3.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-018.json;S;pendiente_validacion
+S-019;019;R 3.6;S-R-EVAL;S-R-EVAL;S-R-EVAL;019.- R 3.6;R 3.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-019.json;S;pendiente_validacion
+S-020;020;R 4.0;S-R-EVAL;S-R-EVAL;S-R-EVAL;020.- R 4.0;R 4.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-020.json;S;pendiente_validacion
+S-021;021;R 4.1;S-R-EVAL;S-R-EVAL;S-R-EVAL;021.- R 4.1;R 4.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-021.json;S;pendiente_validacion
+S-022;022;R 4.2;S-R-EVAL;S-R-EVAL;S-R-EVAL;022.- R 4.2;R 4.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-022.json;S;pendiente_validacion
+S-023;023;R 4.3;S-R-EVAL;S-R-EVAL;S-R-EVAL;023.- R 4.3;R 4.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-023.json;S;pendiente_validacion
+S-024;024;R 4.4;S-R-EVAL;S-R-EVAL;S-R-EVAL;024.- R 4.4;R 4.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-024.json;S;pendiente_validacion
+S-025;025;R 4.5;S-R-EVAL;S-R-EVAL;S-R-EVAL;025.- R 4.5;R 4.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-025.json;S;pendiente_validacion
+S-026;026;R 4.6;S-R-EVAL;S-R-EVAL;S-R-EVAL;026.- R 4.6;R 4.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-026.json;S;pendiente_validacion
+S-027;027;pqR;S-R-EVAL;S-R-EVAL;S-R-EVAL;027.- pqR;pqR.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-027.json;S;pendiente_validacion
+S-028;028;Renjin;S-R-JVM;S-R-JVM;S-R-JVM;028.- Renjin;Renjin.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-028.json;S;pendiente_validacion
+S-029;029;FastR;S-R-JVM;S-R-JVM;S-R-JVM;029.- FastR;FastR.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-029.json;S;pendiente_validacion
+S-030;030;CXXR;S-R-EVAL;S-R-EVAL;S-R-EVAL;030.- CXXR;CXXR.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-030.json;S;pendiente_validacion
+S-031;031;Riposte;S-R-EVAL;S-R-EVAL;S-R-EVAL;031.- Riposte;Riposte.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-031.json;S;pendiente_validacion
+S-032;032;ORBIT;S-R-EVAL;S-R-EVAL;S-R-EVAL;032.- ORBIT;ORBIT.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-032.json;S;pendiente_validacion
+S-033;033;TERR;S-R-EVAL;S-R-EVAL;S-R-EVAL;033.- TERR;TERR.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-033.json;S;pendiente_validacion
+S-034;034;rho;S-R-EVAL;S-R-EVAL;S-R-EVAL;034.- rho;rho.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-034.json;S;pendiente_validacion
+S-035;035;Microsoft R Open;S-R-EVAL;S-R-EVAL;S-R-EVAL;035.- Microsoft R Open;Microsoft R Open.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-035.json;S;pendiente_validacion
+S-036;036;WebR;S-R-WASM;S-R-WASM;S-R-WASM;036.- WebR;WebR.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-036.json;S;pendiente_validacion
+S-037;037;R Formula Language;S-R-EVAL;S-R-EVAL;S-R-EVAL;037.- R Formula Language;R Formula Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-037.json;S;pendiente_validacion
+S-038;038;Rscript;S-R-EVAL;S-R-EVAL;S-R-EVAL;038.- Rscript;Rscript.png;creada_desde_inventario;Motor/Datos/Configuraciones/S-038.json;S;pendiente_validacion

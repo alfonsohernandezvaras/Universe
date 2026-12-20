@@ -1,0 +1,12 @@
+{
+  "id": "CA-0020",
+  "categoria_id": "64",
+  "motor": "CA-02",
+  "entorno": "CA-02",
+  "renderizador": "CA-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Modelo computacional",
+  "parametros": {},
+  "soporte": "Rejilla / grafo",
+  "dependencias_candidatas": []
+}

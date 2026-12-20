@@ -1,0 +1,39 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+PHP-001;001;Hack;PHP-VM;PHP-VM;PHP-VM;001.- Hack;Hack.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-001.json;PHP;pendiente_validacion
+PHP-002;002;Php4delphi;PHP-VM;PHP-VM;PHP-VM;002.- Php4delphi;Php4delphi.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-002.json;PHP;pendiente_validacion
+PHP-003;003;PHP;PHP-VM;PHP-VM;PHP-VM;003.- PHP;PHP.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-003.json;PHP;pendiente_validacion
+PHP-004;004;PHP/FI;PHP-VM;PHP-VM;PHP-VM;004.- PHP-FI;PHP-FI.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-004.json;PHP;pendiente_validacion
+PHP-005;005;PHP/FI 2.0;PHP-VM;PHP-VM;PHP-VM;005.- PHP-FI 2.0;PHP-FI 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-005.json;PHP;pendiente_validacion
+PHP-006;006;PHP 3;PHP-VM;PHP-VM;PHP-VM;006.- PHP 3;PHP 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-006.json;PHP;pendiente_validacion
+PHP-007;007;PHP 4;PHP-VM;PHP-VM;PHP-VM;007.- PHP 4;PHP 4.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-007.json;PHP;pendiente_validacion
+PHP-008;008;PHP 5;PHP-VM;PHP-VM;PHP-VM;008.- PHP 5;PHP 5.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-008.json;PHP;pendiente_validacion
+PHP-009;009;PHP 5.3;PHP-VM;PHP-VM;PHP-VM;009.- PHP 5.3;PHP 5.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-009.json;PHP;pendiente_validacion
+PHP-010;010;PHP 5.4;PHP-VM;PHP-VM;PHP-VM;010.- PHP 5.4;PHP 5.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-010.json;PHP;pendiente_validacion
+PHP-011;011;PHP 5.5;PHP-VM;PHP-VM;PHP-VM;011.- PHP 5.5;PHP 5.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-011.json;PHP;pendiente_validacion
+PHP-012;012;PHP 5.6;PHP-VM;PHP-VM;PHP-VM;012.- PHP 5.6;PHP 5.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-012.json;PHP;pendiente_validacion
+PHP-013;013;PHP 7.0;PHP-VM;PHP-VM;PHP-VM;013.- PHP 7.0;PHP 7.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-013.json;PHP;pendiente_validacion
+PHP-014;014;PHP 7.1;PHP-VM;PHP-VM;PHP-VM;014.- PHP 7.1;PHP 7.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-014.json;PHP;pendiente_validacion
+PHP-015;015;PHP 7.2;PHP-VM;PHP-VM;PHP-VM;015.- PHP 7.2;PHP 7.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-015.json;PHP;pendiente_validacion
+PHP-016;016;PHP 7.3;PHP-VM;PHP-VM;PHP-VM;016.- PHP 7.3;PHP 7.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-016.json;PHP;pendiente_validacion
+PHP-017;017;PHP 7.4;PHP-VM;PHP-VM;PHP-VM;017.- PHP 7.4;PHP 7.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-017.json;PHP;pendiente_validacion
+PHP-018;018;PHP 8.0;PHP-VM;PHP-VM;PHP-VM;018.- PHP 8.0;PHP 8.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-018.json;PHP;pendiente_validacion
+PHP-019;019;PHP 8.1;PHP-VM;PHP-VM;PHP-VM;019.- PHP 8.1;PHP 8.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-019.json;PHP;pendiente_validacion
+PHP-020;020;PHP 8.2;PHP-VM;PHP-VM;PHP-VM;020.- PHP 8.2;PHP 8.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-020.json;PHP;pendiente_validacion
+PHP-021;021;PHP 8.3;PHP-VM;PHP-VM;PHP-VM;021.- PHP 8.3;PHP 8.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-021.json;PHP;pendiente_validacion
+PHP-022;022;PHP 8.4;PHP-VM;PHP-VM;PHP-VM;022.- PHP 8.4;PHP 8.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-022.json;PHP;pendiente_validacion
+PHP-023;023;PHP 8.5;PHP-VM;PHP-VM;PHP-VM;023.- PHP 8.5;PHP 8.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-023.json;PHP;pendiente_validacion
+PHP-024;024;HHVM;PHP-VM;PHP-VM;PHP-VM;024.- HHVM;HHVM.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-024.json;PHP;pendiente_validacion
+PHP-025;025;HipHop for PHP;PHP-VM;PHP-VM;PHP-VM;025.- HipHop for PHP;HipHop for PHP.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-025.json;PHP;pendiente_validacion
+PHP-026;026;Phalanger;PHP-VM;PHP-VM;PHP-VM;026.- Phalanger;Phalanger.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-026.json;PHP;pendiente_validacion
+PHP-027;027;PeachPie;PHP-VM;PHP-VM;PHP-VM;027.- PeachPie;PeachPie.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-027.json;PHP;pendiente_validacion
+PHP-028;028;Quercus;PHP-VM;PHP-VM;PHP-VM;028.- Quercus;Quercus.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-028.json;PHP;pendiente_validacion
+PHP-029;029;P8;PHP-VM;PHP-VM;PHP-VM;029.- P8;P8.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-029.json;PHP;pendiente_validacion
+PHP-030;030;PH7;PHP-VM;PHP-VM;PHP-VM;030.- PH7;PH7.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-030.json;PHP;pendiente_validacion
+PHP-031;031;KPHP;PHP-VM;PHP-VM;PHP-VM;031.- KPHP;KPHP.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-031.json;PHP;pendiente_validacion
+PHP-032;032;HippyVM;PHP-VM;PHP-VM;PHP-VM;032.- HippyVM;HippyVM.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-032.json;PHP;pendiente_validacion
+PHP-033;033;JPHP;PHP-VM;PHP-VM;PHP-VM;033.- JPHP;JPHP.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-033.json;PHP;pendiente_validacion
+PHP-034;034;PicoPHP;PHP-VM;PHP-VM;PHP-VM;034.- PicoPHP;PicoPHP.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-034.json;PHP;pendiente_validacion
+PHP-035;035;PHP-CPP;PHP-VM;PHP-VM;PHP-VM;035.- PHP-CPP;PHP-CPP.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-035.json;PHP;pendiente_validacion
+PHP-036;036;Zend Engine;PHP-VM;PHP-VM;PHP-VM;036.- Zend Engine;Zend Engine.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-036.json;PHP;pendiente_validacion
+PHP-037;037;Zend Engine 2;PHP-VM;PHP-VM;PHP-VM;037.- Zend Engine 2;Zend Engine 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-037.json;PHP;pendiente_validacion
+PHP-038;038;Zend Engine 3;PHP-VM;PHP-VM;PHP-VM;038.- Zend Engine 3;Zend Engine 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/PHP-038.json;PHP;pendiente_validacion

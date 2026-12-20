@@ -1,0 +1,84 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+QNT-0001;001;QCL;Q-GATE;Q-GATE;Q-GATE;001.- QCL;QCL.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0001.json;Quantum Programming;pendiente_validacion
+QNT-0002;002;QPL;Q-FORMAL;Q-FORMAL;Q-FORMAL;002.- QPL;QPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0002.json;Quantum Programming;pendiente_validacion
+QNT-0003;003;QML;Q-FORMAL;Q-FORMAL;Q-FORMAL;003.- QML;QML.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0003.json;Quantum Programming;pendiente_validacion
+QNT-0004;004;Q#;Q-HYBRID;Q-HYBRID;Q-HYBRID;004.- Q#;Q#.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0004.json;Quantum Programming;pendiente_validacion
+QNT-0005;005;Silq;Q-HYBRID;Q-HYBRID;Q-HYBRID;005.- Silq;Silq.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0005.json;Quantum Programming;pendiente_validacion
+QNT-0006;006;OpenQASM;Q-GATE;Q-GATE;Q-GATE;006.- OpenQASM;OpenQASM.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0006.json;Quantum Programming;pendiente_validacion
+QNT-0007;007;OpenQASM 2;Q-GATE;Q-GATE;Q-GATE;007.- OpenQASM 2;OpenQASM 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0007.json;Quantum Programming;pendiente_validacion
+QNT-0008;008;OpenQASM 3;Q-HYBRID;Q-HYBRID;Q-HYBRID;008.- OpenQASM 3;OpenQASM 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0008.json;Quantum Programming;pendiente_validacion
+QNT-0009;009;Quil;Q-GATE;Q-GATE;Q-GATE;009.- Quil;Quil.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0009.json;Quantum Programming;pendiente_validacion
+QNT-0010;010;Quipper;Q-HYBRID;Q-HYBRID;Q-HYBRID;010.- Quipper;Quipper.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0010.json;Quantum Programming;pendiente_validacion
+QNT-0011;011;Proto-Quipper;Q-FORMAL;Q-FORMAL;Q-FORMAL;011.- Proto-Quipper;Proto-Quipper.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0011.json;Quantum Programming;pendiente_validacion
+QNT-0012;012;Proto-Quipper-S;Q-FORMAL;Q-FORMAL;Q-FORMAL;012.- Proto-Quipper-S;Proto-Quipper-S.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0012.json;Quantum Programming;pendiente_validacion
+QNT-0013;013;Qimaera;Q-HYBRID;Q-HYBRID;Q-HYBRID;013.- Qimaera;Qimaera.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0013.json;Quantum Programming;pendiente_validacion
+QNT-0014;014;Cirq;Q-GATE;Q-GATE;Q-GATE;014.- Cirq;Cirq.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0014.json;Quantum Programming;pendiente_validacion
+QNT-0015;015;Qiskit;Q-GATE;Q-GATE;Q-GATE;015.- Qiskit;Qiskit.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0015.json;Quantum Programming;pendiente_validacion
+QNT-0016;016;Qmod;Q-HYBRID;Q-HYBRID;Q-HYBRID;016.- Qmod;Qmod.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0016.json;Quantum Programming;pendiente_validacion
+QNT-0017;017;pyQuil;Q-GATE;Q-GATE;Q-GATE;017.- pyQuil;pyQuil.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0017.json;Quantum Programming;pendiente_validacion
+QNT-0018;018;PyZX;Q-FORMAL;Q-FORMAL;Q-FORMAL;018.- PyZX;PyZX.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0018.json;Quantum Programming;pendiente_validacion
+QNT-0019;019;A Lambda;Q-FORMAL;Q-FORMAL;Q-FORMAL;019.- A Lambda;A Lambda.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0019.json;Quantum Programming;pendiente_validacion
+QNT-0020;020;Chisel-Q;Q-FORMAL;Q-FORMAL;Q-FORMAL;020.- Chisel-Q;Chisel-Q.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0020.json;Quantum Programming;pendiente_validacion
+QNT-0021;021;Cove;Q-FORMAL;Q-FORMAL;Q-FORMAL;021.- Cove;Cove.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0021.json;Quantum Programming;pendiente_validacion
+QNT-0022;022;CQP;Q-FORMAL;Q-FORMAL;Q-FORMAL;022.- CQP;CQP.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0022.json;Quantum Programming;pendiente_validacion
+QNT-0023;023;cQPL;Q-FORMAL;Q-FORMAL;Q-FORMAL;023.- cQPL;cQPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0023.json;Quantum Programming;pendiente_validacion
+QNT-0024;024;FJQuantum;Q-FORMAL;Q-FORMAL;Q-FORMAL;024.- FJQuantum;FJQuantum.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0024.json;Quantum Programming;pendiente_validacion
+QNT-0025;025;IQu;Q-FORMAL;Q-FORMAL;Q-FORMAL;025.- IQu;IQu.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0025.json;Quantum Programming;pendiente_validacion
+QNT-0026;026;Jaqual;Q-FORMAL;Q-FORMAL;Q-FORMAL;026.- Jaqual;Jaqual.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0026.json;Quantum Programming;pendiente_validacion
+QNT-0027;027;LanQ;Q-FORMAL;Q-FORMAL;Q-FORMAL;027.- LanQ;LanQ.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0027.json;Quantum Programming;pendiente_validacion
+QNT-0028;028;NDQJava;Q-FORMAL;Q-FORMAL;Q-FORMAL;028.- NDQJava;NDQJava.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0028.json;Quantum Programming;pendiente_validacion
+QNT-0029;029;QCOR;Q-FORMAL;Q-FORMAL;Q-FORMAL;029.- QCOR;QCOR.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0029.json;Quantum Programming;pendiente_validacion
+QNT-0030;030;QFC;Q-FORMAL;Q-FORMAL;Q-FORMAL;030.- QFC;QFC.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0030.json;Quantum Programming;pendiente_validacion
+QNT-0031;031;qGCL;Q-FORMAL;Q-FORMAL;Q-FORMAL;031.- qGCL;qGCL.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0031.json;Quantum Programming;pendiente_validacion
+QNT-0032;032;Q language;Q-FORMAL;Q-FORMAL;Q-FORMAL;032.- Q language;Q language.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0032.json;Quantum Programming;pendiente_validacion
+QNT-0033;033;QPAlg;Q-FORMAL;Q-FORMAL;Q-FORMAL;033.- QPAlg;QPAlg.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0033.json;Quantum Programming;pendiente_validacion
+QNT-0034;034;QuaFL;Q-FORMAL;Q-FORMAL;Q-FORMAL;034.- QuaFL;QuaFL.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0034.json;Quantum Programming;pendiente_validacion
+QNT-0035;035;Quantum Lambda Calculi;Q-FORMAL;Q-FORMAL;Q-FORMAL;035.- Quantum Lambda Calculi;Quantum Lambda Calculi.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0035.json;Quantum Programming;pendiente_validacion
+QNT-0036;036;QuECT-I;Q-FORMAL;Q-FORMAL;Q-FORMAL;036.- QuECT-I;QuECT-I.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0036.json;Quantum Programming;pendiente_validacion
+QNT-0037;037;Qunity;Q-FORMAL;Q-FORMAL;Q-FORMAL;037.- Qunity;Qunity.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0037.json;Quantum Programming;pendiente_validacion
+QNT-0038;038;QWIRE;Q-FORMAL;Q-FORMAL;Q-FORMAL;038.- QWIRE;QWIRE.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0038.json;Quantum Programming;pendiente_validacion
+QNT-0039;039;Scaffold;Q-FORMAL;Q-FORMAL;Q-FORMAL;039.- Scaffold;Scaffold.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0039.json;Quantum Programming;pendiente_validacion
+QNT-0040;040;Q|SI;Q-HYBRID;Q-HYBRID;Q-HYBRID;040.- Q-SI;Q-SI.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0040.json;Quantum Programming;pendiente_validacion
+QNT-0041;041;Blackbird;Q-GATE;Q-GATE;Q-GATE;041.- Blackbird;Blackbird.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0041.json;Quantum Programming;pendiente_validacion
+QNT-0042;042;cQASM;Q-GATE;Q-GATE;Q-GATE;042.- cQASM;cQASM.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0042.json;Quantum Programming;pendiente_validacion
+QNT-0043;043;OpenQL;Q-GATE;Q-GATE;Q-GATE;043.- OpenQL;OpenQL.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0043.json;Quantum Programming;pendiente_validacion
+QNT-0044;044;QUA;Q-GATE;Q-GATE;Q-GATE;044.- QUA;QUA.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0044.json;Quantum Programming;pendiente_validacion
+QNT-0045;045;Forest;Q-HYBRID;Q-HYBRID;Q-HYBRID;045.- Forest;Forest.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0045.json;Quantum Programming;pendiente_validacion
+QNT-0046;046;ProjectQ;Q-HYBRID;Q-HYBRID;Q-HYBRID;046.- ProjectQ;ProjectQ.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0046.json;Quantum Programming;pendiente_validacion
+QNT-0047;047;QuantumOptics.jl;Q-HYBRID;Q-HYBRID;Q-HYBRID;047.- QuantumOptics.jl;QuantumOptics.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0047.json;Quantum Programming;pendiente_validacion
+QNT-0048;048;Strawberry Fields;Q-HYBRID;Q-HYBRID;Q-HYBRID;048.- Strawberry Fields;Strawberry Fields.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0048.json;Quantum Programming;pendiente_validacion
+QNT-0049;049;LIQUi|>;Q-HYBRID;Q-HYBRID;Q-HYBRID;049.- LIQUi--;LIQUi--.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0049.json;Quantum Programming;pendiente_validacion
+QNT-0050;050;QIR;Q-HYBRID;Q-HYBRID;Q-HYBRID;050.- QIR;QIR.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0050.json;Quantum Programming;pendiente_validacion
+QNT-0051;051;QIR Base Profile;Q-HYBRID;Q-HYBRID;Q-HYBRID;051.- QIR Base Profile;QIR Base Profile.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0051.json;Quantum Programming;pendiente_validacion
+QNT-0052;052;QIR Adaptive Profile;Q-HYBRID;Q-HYBRID;Q-HYBRID;052.- QIR Adaptive Profile;QIR Adaptive Profile.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0052.json;Quantum Programming;pendiente_validacion
+QNT-0053;053;QMASM;Q-HYBRID;Q-HYBRID;Q-HYBRID;053.- QMASM;QMASM.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0053.json;Quantum Programming;pendiente_validacion
+QNT-0054;054;QGL;Q-HYBRID;Q-HYBRID;Q-HYBRID;054.- QGL;QGL.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0054.json;Quantum Programming;pendiente_validacion
+QNT-0055;055;Qobj;Q-HYBRID;Q-HYBRID;Q-HYBRID;055.- Qobj;Qobj.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0055.json;Quantum Programming;pendiente_validacion
+QNT-0056;056;NetQASM;Q-HYBRID;Q-HYBRID;Q-HYBRID;056.- NetQASM;NetQASM.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0056.json;Quantum Programming;pendiente_validacion
+QNT-0057;057;eQASM;Q-HYBRID;Q-HYBRID;Q-HYBRID;057.- eQASM;eQASM.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0057.json;Quantum Programming;pendiente_validacion
+QNT-0058;058;XACC;Q-HYBRID;Q-HYBRID;Q-HYBRID;058.- XACC;XACC.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0058.json;Quantum Programming;pendiente_validacion
+QNT-0059;059;CUDA-Q;Q-HYBRID;Q-HYBRID;Q-HYBRID;059.- CUDA-Q;CUDA-Q.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0059.json;Quantum Programming;pendiente_validacion
+QNT-0060;060;Qpanda;Q-HYBRID;Q-HYBRID;Q-HYBRID;060.- Qpanda;Qpanda.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0060.json;Quantum Programming;pendiente_validacion
+QNT-0061;061;OriginIR;Q-HYBRID;Q-HYBRID;Q-HYBRID;061.- OriginIR;OriginIR.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0061.json;Quantum Programming;pendiente_validacion
+QNT-0062;062;Qrisp;Q-HYBRID;Q-HYBRID;Q-HYBRID;062.- Qrisp;Qrisp.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0062.json;Quantum Programming;pendiente_validacion
+QNT-0063;063;PennyLane;Q-HYBRID;Q-HYBRID;Q-HYBRID;063.- PennyLane;PennyLane.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0063.json;Quantum Programming;pendiente_validacion
+QNT-0064;064;Catalyst;Q-HYBRID;Q-HYBRID;Q-HYBRID;064.- Catalyst;Catalyst.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0064.json;Quantum Programming;pendiente_validacion
+QNT-0065;065;Qibo;Q-HYBRID;Q-HYBRID;Q-HYBRID;065.- Qibo;Qibo.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0065.json;Quantum Programming;pendiente_validacion
+QNT-0066;066;Qulacs;Q-HYBRID;Q-HYBRID;Q-HYBRID;066.- Qulacs;Qulacs.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0066.json;Quantum Programming;pendiente_validacion
+QNT-0067;067;QuTiP;Q-HYBRID;Q-HYBRID;Q-HYBRID;067.- QuTiP;QuTiP.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0067.json;Quantum Programming;pendiente_validacion
+QNT-0068;068;TensorCircuit;Q-HYBRID;Q-HYBRID;Q-HYBRID;068.- TensorCircuit;TensorCircuit.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0068.json;Quantum Programming;pendiente_validacion
+QNT-0069;069;Tequila;Q-HYBRID;Q-HYBRID;Q-HYBRID;069.- Tequila;Tequila.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0069.json;Quantum Programming;pendiente_validacion
+QNT-0070;070;Qadence;Q-HYBRID;Q-HYBRID;Q-HYBRID;070.- Qadence;Qadence.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0070.json;Quantum Programming;pendiente_validacion
+QNT-0071;071;Yao.jl;Q-HYBRID;Q-HYBRID;Q-HYBRID;071.- Yao.jl;Yao.jl.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0071.json;Quantum Programming;pendiente_validacion
+QNT-0072;072;QX Simulator;Q-HYBRID;Q-HYBRID;Q-HYBRID;072.- QX Simulator;QX Simulator.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0072.json;Quantum Programming;pendiente_validacion
+QNT-0073;073;QDK;Q-HYBRID;Q-HYBRID;Q-HYBRID;073.- QDK;QDK.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0073.json;Quantum Programming;pendiente_validacion
+QNT-0074;074;Qumin;Q-HYBRID;Q-HYBRID;Q-HYBRID;074.- Qumin;Qumin.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0074.json;Quantum Programming;pendiente_validacion
+QNT-0075;075;Twist;Q-HYBRID;Q-HYBRID;Q-HYBRID;075.- Twist;Twist.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0075.json;Quantum Programming;pendiente_validacion
+QNT-0076;076;Qbricks;Q-FORMAL;Q-FORMAL;Q-FORMAL;076.- Qbricks;Qbricks.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0076.json;Quantum Programming;pendiente_validacion
+QNT-0077;077;Qafny;Q-HYBRID;Q-HYBRID;Q-HYBRID;077.- Qafny;Qafny.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0077.json;Quantum Programming;pendiente_validacion
+QNT-0078;078;ZX-calculus;Q-HYBRID;Q-HYBRID;Q-HYBRID;078.- ZX-calculus;ZX-calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0078.json;Quantum Programming;pendiente_validacion
+QNT-0079;079;ZH-calculus;Q-HYBRID;Q-HYBRID;Q-HYBRID;079.- ZH-calculus;ZH-calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0079.json;Quantum Programming;pendiente_validacion
+QNT-0080;080;ZW-calculus;Q-HYBRID;Q-HYBRID;Q-HYBRID;080.- ZW-calculus;ZW-calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0080.json;Quantum Programming;pendiente_validacion
+QNT-0081;081;ZXH-calculus;Q-HYBRID;Q-HYBRID;Q-HYBRID;081.- ZXH-calculus;ZXH-calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0081.json;Quantum Programming;pendiente_validacion
+QNT-0082;082;SZC-calculus;Q-HYBRID;Q-HYBRID;Q-HYBRID;082.- SZC-calculus;SZC-calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0082.json;Quantum Programming;pendiente_validacion
+QNT-0083;083;Measurement Calculus;Q-HYBRID;Q-HYBRID;Q-HYBRID;083.- Measurement Calculus;Measurement Calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/QNT-0083.json;Quantum Programming;pendiente_validacion

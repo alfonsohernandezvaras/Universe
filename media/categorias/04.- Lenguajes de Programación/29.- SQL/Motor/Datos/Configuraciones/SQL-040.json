@@ -1,0 +1,12 @@
+{
+  "id": "SQL-040",
+  "categoria_id": "29",
+  "motor": "SQL-VM",
+  "entorno": "SQL-VM",
+  "renderizador": "SQL-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "SQL",
+  "parametros": {},
+  "soporte": "Por clasificar",
+  "dependencias_candidatas": []
+}

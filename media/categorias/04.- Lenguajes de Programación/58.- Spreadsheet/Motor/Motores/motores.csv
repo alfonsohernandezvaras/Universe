@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+SS-CELL;Parser de fórmulas, A1/R1C1, referencias absolutas y relativas, grafo dependencias, recálculo incremental, errores, arrays y tipos.;Propuesto
+SS-MACRO;"Runtime de automatización con modelo de objetos virtual; aislar macros importadas y desactivar acceso externo.";Propuesto
+SS-ETL;Evaluador funcional M, tablas, tipos, transformaciones sobre datos locales.;Propuesto
+SS-TAB;"Motor tabular de medidas, relaciones y contextos de fila/filtro; perfiles DAX y afines.";Propuesto

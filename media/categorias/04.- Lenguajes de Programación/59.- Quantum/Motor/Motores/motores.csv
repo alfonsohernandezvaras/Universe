@@ -1,0 +1,4 @@
+﻿ID;Alcance;Estado
+Q-GATE;Simulación vector de estado, compuertas, medición probabilística con semilla, límites de qubits.;Propuesto
+Q-HYBRID;Control clásico, circuito intermedio y enlace con simulador.;Propuesto
+Q-FORMAL;Tipos lineales, cálculos formales y representaciones de circuitos. No ejecutar sin semántica definida.;Propuesto

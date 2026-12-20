@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+FUNGE-2D;"Rejilla, puntero con dirección, pila y código modificable; perfiles por dialecto.";Propuesto
+FUNGE-ND;Espacio disperso n-dimensional, pilas, concurrencia determinista de prueba.;Propuesto
+FUNGE-FP;"Extensiones mediante opcodes cargables; restringir IO externo a simulación.";Propuesto
+FUNGE-TOOLS;Editor y entorno de pruebas por implementación.;Propuesto

@@ -1,0 +1,34 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+IL-001;PLC-IL;Lenguaje base;;;;;sin_vinculo_propuesto
+IL-002;PLC-IL-AWL;Dialecto;;;;;sin_vinculo_propuesto
+IL-003;PLC-IL-S5;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-004;PLC-IL-AWL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-005;PLC-IL-AWL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-006;PLC-IL-MEL;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+IL-007;PLC-IL-OM;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+IL-008;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-009;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-010;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-011;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-012;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-013;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-014;PLC-XML;Formato de intercambio;;;;;sin_vinculo_propuesto
+IL-015;PLC-IL;Perfil normativo;;;;;sin_vinculo_propuesto
+IL-016;PLC-IL;Perfil normativo;;;;;sin_vinculo_propuesto
+IL-017;PLC-IL;Perfil normativo;;;;;sin_vinculo_propuesto
+IL-018;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-019;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-020;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-021;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-022;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-023;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-024;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-025;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-026;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-027;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-028;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-029;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-030;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-031;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-032;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto
+IL-033;PLC-IL;Perfil de implementación;;;;;sin_vinculo_propuesto

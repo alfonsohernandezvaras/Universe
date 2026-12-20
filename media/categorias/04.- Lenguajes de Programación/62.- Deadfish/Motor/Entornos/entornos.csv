@@ -1,0 +1,4 @@
+﻿Motor;Editor propuesto;Salida;Estado
+DF-01;Editor ASCII y traza de acumulador;Texto / números;Propuesto
+DF-02;Editor por dialecto y depurador;Consola virtual;Propuesto
+DF-03;Editor Unicode con mapa de símbolos;Código intermedio;Propuesto

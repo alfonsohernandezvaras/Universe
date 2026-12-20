@@ -1,0 +1,12 @@
+{
+  "id": "ML-053",
+  "categoria_id": "21",
+  "motor": "ML-VM",
+  "entorno": "ML-VM",
+  "renderizador": "ML-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "ML / afines",
+  "parametros": {},
+  "soporte": "Tipo por verificar",
+  "dependencias_candidatas": []
+}

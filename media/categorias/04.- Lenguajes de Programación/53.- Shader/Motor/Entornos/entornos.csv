@@ -1,0 +1,6 @@
+﻿Motor;Editor propuesto;Salida;Estado
+SH-GL;Editor fuente y viewport de prueba;Fuente / imagen;Propuesto
+SH-WG;Editor WebGPU y panel de recursos;Shader / render;Propuesto
+SH-HL;Editor HLSL con perfiles de destino;Fuente / IR;Propuesto
+SH-OFF;Editor material y escena neutral;Imagen / traza;Propuesto
+SH-IR;Inspector de IR y reporte de conversión;IR / shader trasladado;Propuesto

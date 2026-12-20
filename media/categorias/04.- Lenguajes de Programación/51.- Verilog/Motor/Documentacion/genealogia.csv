@@ -1,0 +1,70 @@
+﻿Origen;Destino;Relación;Fuente
+Verilog;SystemVerilog;"Influencia / compatibilidad; no descendencia necesaria";https://verilator.org/guide/latest/overview.html
+Verilog;Verilog-A;Extensión / variante;https://www.accellera.org/downloads/standards/v-ams
+Verilog;Verilog-AMS;Extiende comandos/sintaxis;https://www.accellera.org/downloads/standards/v-ams
+Verilog;TL-Verilog;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+Verilog;Bluespec;"Influencia / compatibilidad; no descendencia necesaria";https://github.com/B-Lang-org/bsc
+Bluespec;Bluespec SystemVerilog (BSV);Extensión / variante;https://github.com/B-Lang-org/bsc
+Bluespec;Bluespec Haskell (BH);Extensión / variante;https://github.com/B-Lang-org/bsc
+Verilog;Chisel;"Influencia / compatibilidad; no descendencia necesaria";https://www.chisel-lang.org/docs/installation
+Verilog;Universal Verification Methodology (UVM);Biblioteca/metodología;https://www.accellera.org/downloads/standards/uvm
+Verilog;Icarus Verilog;Adaptador / compilador;https://github.com/senolgulgonul/verisim
+Verilog;Verilator;Adaptador / compilador;https://verilator.org/guide/latest/overview.html
+Verilog;Yosys;Adaptador / compilador;https://lab.chipxpert.in/
+Verilog;VeriSim;Adaptador / compilador;https://github.com/senolgulgonul/verisim
+Verilog;UVM IEEE 1800.2;"Edición/estándar; no lenguaje separado";https://www.accellera.org/downloads/standards/uvm
+Verilog;Verilog IEEE 1364-1995;"Edición/estándar; no lenguaje separado";https://verilator.org/guide/latest/overview.html
+Verilog;Verilog IEEE 1364-2001;"Edición/estándar; no lenguaje separado";https://verilator.org/guide/latest/overview.html
+Verilog;Verilog IEEE 1364-2005;"Edición/estándar; no lenguaje separado";https://verilator.org/guide/latest/overview.html
+SystemVerilog;SystemVerilog IEEE 1800-2005;"Edición/estándar; no lenguaje separado";https://verilator.org/guide/latest/overview.html
+SystemVerilog;SystemVerilog IEEE 1800-2009;"Edición/estándar; no lenguaje separado";https://verilator.org/guide/latest/overview.html
+SystemVerilog;SystemVerilog IEEE 1800-2012;"Edición/estándar; no lenguaje separado";https://verilator.org/guide/latest/overview.html
+SystemVerilog;SystemVerilog IEEE 1800-2017;"Edición/estándar; no lenguaje separado";https://verilator.org/guide/latest/overview.html
+SystemVerilog;SystemVerilog IEEE 1800-2023;"Edición/estándar; no lenguaje separado";https://verilator.org/guide/latest/overview.html
+Verilog;Verilog-AMS-2009;"Edición/estándar; no lenguaje separado";https://www.accellera.org/downloads/standards/v-ams
+Verilog;Verilog-AMS-2014;"Edición/estándar; no lenguaje separado";https://www.accellera.org/downloads/standards/v-ams
+Verilog;Verilog-AMS-2023;"Edición/estándar; no lenguaje separado";https://www.accellera.org/downloads/standards/v-ams
+Verilog;Verilog-XL;Adaptador / compilador;Pendiente
+Verilog;NC-Verilog;Adaptador / compilador;Pendiente
+Verilog;Cadence Xcelium;Adaptador / compilador;Pendiente
+Verilog;Synopsys VCS;Adaptador / compilador;Pendiente
+Verilog;Siemens Questa;Adaptador / compilador;Pendiente
+Verilog;ModelSim (Verilog);Adaptador / compilador;Pendiente
+Verilog;Aldec Riviera-PRO (Verilog);Adaptador / compilador;Pendiente
+Verilog;AMD Vivado XSim Verilog;Adaptador / compilador;Pendiente
+Verilog;Intel Quartus Verilog;Adaptador / compilador;Pendiente
+Verilog;Verilogger;Adaptador / compilador;Pendiente
+Verilog;CVC Verilog;Adaptador / compilador;Pendiente
+Verilog;Surelog;Adaptador / compilador;Pendiente
+Verilog;slang;Adaptador / compilador;Pendiente
+Verilog;sv2v;Adaptador / compilador;Pendiente
+Verilog;Verible;Adaptador / compilador;Pendiente
+Verilog;Pyverilog;Adaptador / compilador;Pendiente
+Verilog;Verilog-to-Routing;Adaptador / compilador;Pendiente
+Verilog;ODIN II;Adaptador / compilador;Pendiente
+Verilog;Yosys+Slang;Adaptador / compilador;Pendiente
+Verilog;Cocotb (Verilog);Adaptador / compilador;Pendiente
+Verilog;VVP;Adaptador / compilador;Pendiente
+Verilog;SandPiper;Adaptador / compilador;Pendiente
+Verilog;Makerchip;Adaptador / compilador;Pendiente
+Verilog;SystemVerilog Assertions (SVA);"Afinidad; clasificación provisional";Pendiente
+Verilog;OVM;"Afinidad; clasificación provisional";Pendiente
+Verilog;VMM;"Afinidad; clasificación provisional";Pendiente
+Verilog;e language (Specman);"Afinidad; clasificación provisional";Pendiente
+Verilog;SystemC;"Afinidad; clasificación provisional";Pendiente
+Verilog;MyHDL;"Afinidad; clasificación provisional";Pendiente
+Verilog;Migen;"Afinidad; clasificación provisional";Pendiente
+Verilog;Amaranth HDL;"Afinidad; clasificación provisional";Pendiente
+Verilog;nMigen;"Afinidad; clasificación provisional";Pendiente
+Verilog;SpinalHDL;"Afinidad; clasificación provisional";Pendiente
+Verilog;Silice;"Afinidad; clasificación provisional";Pendiente
+Verilog;Veriloggen;"Afinidad; clasificación provisional";Pendiente
+Verilog;PyMTL;"Afinidad; clasificación provisional";Pendiente
+Verilog;FIRRTL;"Afinidad; clasificación provisional";Pendiente
+Verilog;CIRCT;"Afinidad; clasificación provisional";Pendiente
+Verilog;Lava;"Afinidad; clasificación provisional";Pendiente
+Verilog;Hardcaml;"Afinidad; clasificación provisional";Pendiente
+Verilog;Clash;"Afinidad; clasificación provisional";Pendiente
+Verilog;Lucid HDL;"Afinidad; clasificación provisional";Pendiente
+Verilog;Verilog HDL (OVI pre-IEEE);"Afinidad; clasificación provisional";Pendiente
+Verilog;Verilog-2001 RTL synthesis subset;"Afinidad; clasificación provisional";Pendiente

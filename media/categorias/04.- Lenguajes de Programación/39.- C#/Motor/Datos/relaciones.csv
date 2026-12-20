@@ -1,0 +1,33 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+CS-001;001;C#;CS-CLR;CS-CLR;CS-CLR;001.- C#;C#.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-001.json;C#;pendiente_validacion
+CS-002;002;C# 1.0;CS-CLR;CS-CLR;CS-CLR;002.- C# 1.0;C# 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-002.json;C#;pendiente_validacion
+CS-003;003;C# 1.2;CS-CLR;CS-CLR;CS-CLR;003.- C# 1.2;C# 1.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-003.json;C#;pendiente_validacion
+CS-004;004;C# 2.0;CS-CLR;CS-CLR;CS-CLR;004.- C# 2.0;C# 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-004.json;C#;pendiente_validacion
+CS-005;005;C# 3.0;CS-CLR;CS-CLR;CS-CLR;005.- C# 3.0;C# 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-005.json;C#;pendiente_validacion
+CS-006;006;C# 4.0;CS-CLR;CS-CLR;CS-CLR;006.- C# 4.0;C# 4.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-006.json;C#;pendiente_validacion
+CS-007;007;C# 5.0;CS-CLR;CS-CLR;CS-CLR;007.- C# 5.0;C# 5.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-007.json;C#;pendiente_validacion
+CS-008;008;C# 6.0;CS-CLR;CS-CLR;CS-CLR;008.- C# 6.0;C# 6.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-008.json;C#;pendiente_validacion
+CS-009;009;C# 7.0;CS-CLR;CS-CLR;CS-CLR;009.- C# 7.0;C# 7.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-009.json;C#;pendiente_validacion
+CS-010;010;C# 7.1;CS-CLR;CS-CLR;CS-CLR;010.- C# 7.1;C# 7.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-010.json;C#;pendiente_validacion
+CS-011;011;C# 7.2;CS-CLR;CS-CLR;CS-CLR;011.- C# 7.2;C# 7.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-011.json;C#;pendiente_validacion
+CS-012;012;C# 7.3;CS-CLR;CS-CLR;CS-CLR;012.- C# 7.3;C# 7.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-012.json;C#;pendiente_validacion
+CS-013;013;C# 8.0;CS-CLR;CS-CLR;CS-CLR;013.- C# 8.0;C# 8.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-013.json;C#;pendiente_validacion
+CS-014;014;C# 9.0;CS-CLR;CS-CLR;CS-CLR;014.- C# 9.0;C# 9.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-014.json;C#;pendiente_validacion
+CS-015;015;C# 10.0;CS-CLR;CS-CLR;CS-CLR;015.- C# 10.0;C# 10.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-015.json;C#;pendiente_validacion
+CS-016;016;C# 11.0;CS-CLR;CS-CLR;CS-CLR;016.- C# 11.0;C# 11.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-016.json;C#;pendiente_validacion
+CS-017;017;C# 12.0;CS-CLR;CS-CLR;CS-CLR;017.- C# 12.0;C# 12.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-017.json;C#;pendiente_validacion
+CS-018;018;C# 13.0;CS-CLR;CS-CLR;CS-CLR;018.- C# 13.0;C# 13.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-018.json;C#;pendiente_validacion
+CS-019;019;C# 14.0;CS-CLR;CS-CLR;CS-CLR;019.- C# 14.0;C# 14.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-019.json;C#;pendiente_validacion
+CS-020;020;C# 15.0;CS-CLR;CS-CLR;CS-CLR;020.- C# 15.0;C# 15.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-020.json;C#;pendiente_validacion
+CS-021;021;Spec#;CS-CLR;CS-CLR;CS-CLR;021.- Spec#;Spec#.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-021.json;C#;pendiente_validacion
+CS-022;022;Sing#;CS-CLR;CS-CLR;CS-CLR;022.- Sing#;Sing#.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-022.json;C#;pendiente_validacion
+CS-023;023;Polyphonic C#;CS-CLR;CS-CLR;CS-CLR;023.- Polyphonic C#;Polyphonic C#.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-023.json;C#;pendiente_validacion
+CS-024;024;Cω;CS-CLR;CS-CLR;CS-CLR;024.- Cω;Cω.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-024.json;C#;pendiente_validacion
+CS-025;025;Enhanced C#;CS-CLR;CS-CLR;CS-CLR;025.- Enhanced C#;Enhanced C#.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-025.json;C#;pendiente_validacion
+CS-026;026;Nemerle;CS-CLR;CS-CLR;CS-CLR;026.- Nemerle;Nemerle.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-026.json;C#;pendiente_validacion
+CS-027;027;Vala;CS-NATIVE;CS-NATIVE;CS-NATIVE;027.- Vala;Vala.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-027.json;C#;pendiente_validacion
+CS-028;028;Razor;CS-WEB;CS-WEB;CS-WEB;028.- Razor;Razor.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-028.json;C#;pendiente_validacion
+CS-029;029;CS-Script;CS-CLR;CS-CLR;CS-CLR;029.- CS-Script;CS-Script.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-029.json;C#;pendiente_validacion
+CS-030;030;scriptcs;CS-CLR;CS-CLR;CS-CLR;030.- scriptcs;scriptcs.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-030.json;C#;pendiente_validacion
+CS-031;031;C# Script (.csx);CS-CLR;CS-CLR;CS-CLR;031.- C# Script (.csx);C# Script (.csx).png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-031.json;C#;pendiente_validacion
+CS-032;032;CIL;CS-CLR;CS-CLR;CS-CLR;032.- CIL;CIL.png;creada_desde_inventario;Motor/Datos/Configuraciones/CS-032.json;C#;pendiente_validacion

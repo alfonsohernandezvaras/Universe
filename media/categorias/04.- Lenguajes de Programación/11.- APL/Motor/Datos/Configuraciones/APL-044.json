@@ -1,0 +1,12 @@
+{
+  "id": "APL-044",
+  "categoria_id": "11",
+  "motor": "APL-K",
+  "entorno": "APL-K",
+  "renderizador": "APL-K",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "K",
+  "parametros": {},
+  "soporte": "Versión",
+  "dependencias_candidatas": []
+}

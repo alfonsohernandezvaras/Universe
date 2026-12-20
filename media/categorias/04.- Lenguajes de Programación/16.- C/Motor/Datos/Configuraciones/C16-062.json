@@ -1,0 +1,12 @@
+{
+  "id": "C16-062",
+  "categoria_id": "16",
+  "motor": "M16-02",
+  "entorno": "M16-02",
+  "renderizador": "M16-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "C++",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

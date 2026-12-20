@@ -1,0 +1,158 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+MUS-001;MUS-DSP;Familia histórica;;;;;sin_vinculo_propuesto
+MUS-002;MUS-DSP;Precursor;;;;;sin_vinculo_propuesto
+MUS-003;MUS-DSP;Versión;;;;;sin_vinculo_propuesto
+MUS-004;MUS-DSP;Versión;;;;;sin_vinculo_propuesto
+MUS-005;MUS-DSP;Versión;;;;;sin_vinculo_propuesto
+MUS-006;MUS-DSP;Versión;;;;;sin_vinculo_propuesto
+MUS-007;MUS-DSP;Dialecto;;;;;sin_vinculo_propuesto
+MUS-008;MUS-DSP;Dialecto;;;;;sin_vinculo_propuesto
+MUS-009;MUS-DSP;Dialecto;;;;;sin_vinculo_propuesto
+MUS-010;MUS-DSP;Dialecto;;;;;sin_vinculo_propuesto
+MUS-011;MUS-DSP;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-012;MUS-DSP;Lenguaje base;;;;;sin_vinculo_propuesto
+MUS-013;MUS-DSP;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-014;MUS-EVT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-015;MUS-DSP;Formato de intercambio;;;;;sin_vinculo_propuesto
+MUS-016;MUS-EVT;Lenguaje base;;;;;sin_vinculo_propuesto
+MUS-017;MUS-DSP;Implementación;;;;;sin_vinculo_propuesto
+MUS-018;MUS-DSP;Implementación;;;;;sin_vinculo_propuesto
+MUS-019;MUS-EVT;Implementación;;;;;sin_vinculo_propuesto
+MUS-020;MUS-EVT;Lenguaje base;;;;;sin_vinculo_propuesto
+MUS-021;MUS-EVT;Implementación;;;;;sin_vinculo_propuesto
+MUS-022;MUS-DSP;Implementación;;;;;sin_vinculo_propuesto
+MUS-023;MUS-DSP;Lenguaje base;;;;;sin_vinculo_propuesto
+MUS-024;MUS-PATCH;Lenguaje base;;;;;sin_vinculo_propuesto
+MUS-025;MUS-PATCH;Lenguaje base;;;;;sin_vinculo_propuesto
+MUS-026;MUS-PATCH;Perfil de producto;;;;;sin_vinculo_propuesto
+MUS-027;MUS-EVT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-028;MUS-EVT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-029;MUS-EVT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-030;MUS-NOT;Formato de intercambio;;;;;sin_vinculo_propuesto
+MUS-031;MUS-NOT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-032;MUS-DSP;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-033;MUS-DSP;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-034;MUS-EVT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-035;MUS-DSP;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-036;MUS-NOT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+MUS-037;MUS-NOT;Formato declarativo;;;;;sin_vinculo_propuesto
+MUS-038;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-039;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-040;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-041;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-042;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-043;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-044;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-045;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-046;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-047;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-048;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-049;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-050;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-051;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-052;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-053;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-054;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-055;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-056;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-057;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-058;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-059;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-060;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-061;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-062;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-063;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-064;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-065;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-066;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-067;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-068;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-069;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-070;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-071;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-072;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-073;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-074;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-075;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-076;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-077;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-078;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-079;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-080;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-081;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-082;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-083;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-084;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-085;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-086;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-087;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-088;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-089;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-090;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-091;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-092;MUS-NOT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-093;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-094;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-095;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-096;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-097;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-098;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-099;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-100;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-101;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-102;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-103;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-104;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-105;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-106;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-107;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-108;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-109;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-110;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-111;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-112;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-113;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-114;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-115;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-116;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-117;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-118;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-119;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-120;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-121;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-122;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-123;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-124;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-125;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-126;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-127;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-128;MUS-EVT;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-129;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-130;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-131;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-132;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-133;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-134;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-135;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-136;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-137;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-138;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-139;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-140;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-141;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-142;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-143;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-144;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-145;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-146;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-147;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-148;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-149;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-150;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-151;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-152;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-153;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-154;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-155;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-156;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto
+MUS-157;MUS-DSP;Afinidad / revisar;;;;;sin_vinculo_propuesto

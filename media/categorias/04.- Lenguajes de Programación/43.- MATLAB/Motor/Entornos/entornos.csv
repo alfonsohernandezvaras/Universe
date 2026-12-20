@@ -1,0 +1,5 @@
+﻿Motor;Editor propuesto;Salida;Estado
+MAT-CORE;Editor .m, consola, workspace y visor de gráficos;Script / MAT / resultados;Propuesto
+MAT-OCT;"Editor .m; perfil Octave, consola";Script / gráficos;Propuesto
+MAT-SCI;"Editor .sci/.sce; consola Scilab";Script / gráficos;Propuesto
+MAT-JULIA;Editor .jl y REPL;Script / resultados;Propuesto

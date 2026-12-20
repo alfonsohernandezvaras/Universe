@@ -1,0 +1,12 @@
+{
+  "id": "QNT-0035",
+  "categoria_id": "59",
+  "motor": "Q-FORMAL",
+  "entorno": "Q-FORMAL",
+  "renderizador": "Q-FORMAL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Quantum Programming",
+  "parametros": {},
+  "soporte": "Lenguaje / modelo por verificar",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ECS-042",
+  "categoria_id": "36",
+  "motor": "ECS-VM",
+  "entorno": "ECS-VM",
+  "renderizador": "ECS-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "ECMAScript",
+  "parametros": {},
+  "soporte": "Implementación / herramienta",
+  "dependencias_candidatas": []
+}

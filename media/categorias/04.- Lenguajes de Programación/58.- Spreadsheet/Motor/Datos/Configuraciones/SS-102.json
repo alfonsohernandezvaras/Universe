@@ -1,0 +1,12 @@
+{
+  "id": "SS-102",
+  "categoria_id": "58",
+  "motor": "SS-TAB",
+  "entorno": "SS-TAB",
+  "renderizador": "SS-TAB",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Spreadsheet Programming",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

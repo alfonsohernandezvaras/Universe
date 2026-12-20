@@ -1,0 +1,12 @@
+{
+  "id": "ES-0008",
+  "categoria_id": "72",
+  "motor": "ES-01",
+  "entorno": "ES-01",
+  "renderizador": "ES-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje de reglas",
+  "parametros": {},
+  "soporte": "Motor de producciones",
+  "dependencias_candidatas": []
+}

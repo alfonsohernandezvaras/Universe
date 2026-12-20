@@ -1,0 +1,12 @@
+{
+  "id": "CNC-029",
+  "categoria_id": "49",
+  "motor": "CNC-G",
+  "entorno": "CNC-G",
+  "renderizador": "CNC-G",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "G-code",
+  "parametros": {},
+  "soporte": "Dialecto",
+  "dependencias_candidatas": []
+}

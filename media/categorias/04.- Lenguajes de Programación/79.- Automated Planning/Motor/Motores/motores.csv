@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+APL-01;Planificador clásico: estados, acciones, precondiciones, efectos, búsqueda BFS/A* y visualización de plan;Propuesto
+APL-02;"Planificación HTN: descomposición de tareas en grafo; pasos y restricciones simples";Propuesto
+APL-03;Ejecución simulada de planificación temporal, acciones durativas y recursos de ejemplo;Propuesto
+APL-04;Planificación probabilística acotada: transiciones y recompensa, semilla fija;Propuesto

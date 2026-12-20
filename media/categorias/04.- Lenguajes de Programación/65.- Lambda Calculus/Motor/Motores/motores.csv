@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+LC-01;AST, sustitución sin captura, reducción alfa/beta/eta, de Bruijn, estrategias y codificaciones;Propuesto
+LC-02;"Reductor de combinadores SKI; aplicación, E/S y pereza por perfil";Propuesto
+LC-03;"Tipos, inferencia y comprobación de términos; extensiones de prueba";Propuesto
+LC-04;"Máquina SECD, entorno y cierre; perfiles funcionales";Propuesto

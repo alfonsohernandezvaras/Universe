@@ -1,0 +1,147 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+ROB-001;ROB-IND;Precursor;;;;;sin_vinculo_propuesto
+ROB-002;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-003;ROB-TASK;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+ROB-004;ROB-TASK;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+ROB-005;ROB-TASK;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+ROB-006;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-007;ROB-IND;Versión;;;;;sin_vinculo_propuesto
+ROB-008;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-009;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-010;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-011;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-012;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-013;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-014;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-015;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-016;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-017;ROB-IND;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-018;ROB-IND;Dialecto;;;;;sin_vinculo_propuesto
+ROB-019;ROB-IND;Dialecto;;;;;sin_vinculo_propuesto
+ROB-020;ROB-GRID;Lenguaje base;;;;;sin_vinculo_propuesto
+ROB-021;ROB-GRID;Dialecto;;;;;sin_vinculo_propuesto
+ROB-022;ROB-GRID;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+ROB-023;ROB-EDU;Dialecto;;;;;sin_vinculo_propuesto
+ROB-024;ROB-GRID;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+ROB-025;ROB-TASK;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+ROB-026;ROB-GRID;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+ROB-027;ROB-IND;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+ROB-028;ROB-IND;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+ROB-029;ROB-IO;Formato de intercambio;;;;;sin_vinculo_propuesto
+ROB-030;ROB-EDU;Perfil de implementación;;;;;sin_vinculo_propuesto
+ROB-031;ROB-EDU;Perfil de implementación;;;;;sin_vinculo_propuesto
+ROB-032;ROB-EDU;Perfil de implementación;;;;;sin_vinculo_propuesto
+ROB-033;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-034;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-035;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-036;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-037;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-038;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-039;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-040;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-041;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-042;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-043;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-044;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-045;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-046;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-047;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-048;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-049;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-050;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-051;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-052;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-053;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-054;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-055;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-056;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-057;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-058;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-059;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-060;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-061;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-062;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-063;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-064;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-065;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-066;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-067;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-068;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-069;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-070;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-071;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-072;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-073;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-074;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-075;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-076;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-077;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-078;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-079;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-080;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-081;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-082;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-083;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-084;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-085;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-086;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-087;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-088;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-089;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-090;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-091;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-092;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-093;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-094;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-095;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-096;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-097;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-098;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-099;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-100;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-101;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-102;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-103;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-104;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-105;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-106;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-107;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-108;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-109;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-110;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-111;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-112;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-113;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-114;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-115;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-116;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-117;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-118;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-119;ROB-TASK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-120;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-121;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-122;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-123;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-124;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-125;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-126;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-127;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-128;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-129;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-130;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-131;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-132;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-133;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-134;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-135;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-136;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-137;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-138;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-139;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-140;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-141;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-142;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-143;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-144;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-145;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto
+ROB-146;ROB-IND;Afinidad / revisar;;;;;sin_vinculo_propuesto

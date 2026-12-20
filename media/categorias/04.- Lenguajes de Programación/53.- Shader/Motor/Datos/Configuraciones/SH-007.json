@@ -1,0 +1,12 @@
+{
+  "id": "SH-007",
+  "categoria_id": "53",
+  "motor": "SH-OFF",
+  "entorno": "SH-OFF",
+  "renderizador": "SH-OFF",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shader Languages",
+  "parametros": {},
+  "soporte": "Lenguaje base",
+  "dependencias_candidatas": []
+}

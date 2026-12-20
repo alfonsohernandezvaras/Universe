@@ -1,0 +1,12 @@
+{
+  "id": "VHD-053",
+  "categoria_id": "52",
+  "motor": "HDL-VERIFY",
+  "entorno": "HDL-VERIFY",
+  "renderizador": "HDL-VERIFY",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "VHDL",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

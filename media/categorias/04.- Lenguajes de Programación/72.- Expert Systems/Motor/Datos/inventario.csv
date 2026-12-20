@@ -1,0 +1,49 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+ES-0001;1977;OPS5;Lenguaje base;Motor de producciones;ES-01;MASTER;Documentado / revisar clasificación;https://foldoc.org/OPS5;"Reglas de producción y memoria de trabajo; MASTER: Estimado!730, Estimado!3848"
+ES-0002;;OPS4;Lenguaje / variante;Motor de producciones;ES-01;Investigación;Documentado / revisar clasificación;https://foldoc.org/OPS5;"Precursor o variante de OPS; revisar cronología"
+ES-0003;;OPS5+;Variante;Motor de producciones;ES-01;Investigación;Documentado / revisar clasificación;https://foldoc.org/OPS5;Variante referenciada en FOLDOC
+ES-0004;;OPS83;Lenguaje / variante;Motor de producciones;ES-01;Investigación;Documentado / revisar clasificación;https://foldoc.org/OPS5;Variante referenciada en FOLDOC
+ES-0005;;C5;Lenguaje / candidato;Motor de producciones;ES-01;Investigación;Pendiente verificación;https://foldoc.org/OPS5;"Referencia relacionada; comprobar homónimos"
+ES-0006;1985;CLIPS;Lenguaje base;Motor de producciones;ES-01;MASTER;Documentado / revisar clasificación;https://clipsrules.net/;"Reglas, hechos y agenda; MASTER: Estimado!1263, Estimado!2280, Estimado!2281"
+ES-0007;1995;Jess;Lenguaje / entorno;Motor de producciones;ES-01;MASTER;Documentado / revisar clasificación;https://ip.sandia.gov/software/jess/;"Reglas de producción con acceso a Java; MASTER: Estimado!3167, Estimado!3168"
+ES-0008;1990;Drools Rule Language;Lenguaje de reglas;Motor de producciones;ES-01;MASTER;Pendiente verificación;https://docs.drools.org/latest/drools-docs/drools/language-reference/index.html;"Condiciones y acciones; año del MASTER sin confirmar; MASTER: Estimado!2536, Estimado!2537; revisar homónimo en extracción"
+ES-0009;;DMN;Notación de decisiones;Motor de decisión;ES-03;Investigación;Documentado / revisar clasificación;https://docs.drools.org/latest/drools-docs/drools/DMN/index.html;"Tablas de decisión; no lenguaje general; no asumir lenguaje independiente"
+ES-0010;2015;FEEL;Lenguaje de expresiones;Motor de decisión;ES-03;MASTER;Documentado / revisar clasificación;https://docs.drools.org/latest/drools-docs/drools/DMN/index.html;"Expresiones de DMN; año del MASTER sin confirmar; MASTER: Estimado!7477"
+ES-0011;;EMYCIN;Shell;Shell de inferencia;ES-02;Investigación;Documentado / revisar clasificación;https://repub.eur.nl/pub/40336/921111_WULKAN%2C%20Raymond%20Wilfred.pdf#page=14;"Shell de inferencia derivado de MYCIN; no asumir lenguaje independiente"
+ES-0012;;Personal Consultant Plus;Shell;Shell de inferencia;ES-02;Investigación;Documentado / revisar clasificación;https://repub.eur.nl/pub/40336/921111_WULKAN%2C%20Raymond%20Wilfred.pdf#page=14;"Entorno histórico de Texas Instruments; no asumir lenguaje independiente"
+ES-0013;;EXPERT;Shell;Shell de inferencia;ES-02;Investigación;Pendiente verificación;https://repub.eur.nl/pub/40336/921111_WULKAN%2C%20Raymond%20Wilfred.pdf#page=14;"Shell de Rutgers; homónimo; no asumir lenguaje independiente"
+ES-0014;;SMR;Shell;Shell de inferencia;ES-02;Investigación;Pendiente verificación;https://repub.eur.nl/pub/40336/921111_WULKAN%2C%20Raymond%20Wilfred.pdf#page=14;"Shell histórico de Israel Institute of Technology; no asumir lenguaje independiente"
+ES-0015;1984;KEE;Shell;Shell de inferencia;ES-02;MASTER;Documentado / revisar clasificación;https://repub.eur.nl/pub/40336/921111_WULKAN%2C%20Raymond%20Wilfred.pdf#page=14;"Marcos y reglas; año del MASTER sin confirmar; MASTER: Estimado!1173, Estimado!3240; no asumir lenguaje independiente"
+ES-0016;;Acquaint;Shell;Shell de inferencia;ES-02;Investigación;Documentado / revisar clasificación;https://repub.eur.nl/pub/40336/921111_WULKAN%2C%20Raymond%20Wilfred.pdf#page=14;"Shell histórico; no asumir lenguaje independiente"
+ES-0017;;DELFI;Shell;Shell de inferencia;ES-02;Investigación;Pendiente verificación;https://repub.eur.nl/pub/40336/921111_WULKAN%2C%20Raymond%20Wilfred.pdf#page=14;"Shell de Delft; no asumir lenguaje independiente"
+ES-0018;;Goldworks;Shell;Shell de inferencia;ES-02;Investigación;Documentado / revisar clasificación;https://repub.eur.nl/pub/40336/921111_WULKAN%2C%20Raymond%20Wilfred.pdf#page=14;"Entorno de sistemas expertos; no asumir lenguaje independiente"
+ES-0019;;Pro.M.D.;Shell;Shell de inferencia;ES-02;Investigación;Documentado / revisar clasificación;https://repub.eur.nl/pub/40336/921111_WULKAN%2C%20Raymond%20Wilfred.pdf#page=14;"Entorno basado en Prolog; no asumir lenguaje independiente"
+ES-0020;;NEXPERT Object;Shell;Shell de inferencia;ES-02;Investigación;Documentado / revisar clasificación;https://repub.eur.nl/pub/40336/921111_WULKAN%2C%20Raymond%20Wilfred.pdf#page=14;"Entorno de reglas y objetos; no asumir lenguaje independiente"
+ES-0021;;ART;Shell;Shell de inferencia;ES-02;Investigación;Pendiente verificación;https://graphsearch.epfl.ch/en/concept/46143;"Entorno influido por lenguajes Planner; revisar homónimo en extracción; no asumir lenguaje independiente"
+ES-0022;;Knowledge Craft;Shell;Shell de inferencia;ES-02;Investigación;Pendiente verificación;;"Herramientas de ingeniería del conocimiento; no asumir lenguaje independiente"
+ES-0023;;EXSYS;Shell;Shell de inferencia;ES-02;Investigación;Pendiente verificación;;"Sistema de reglas; verificar dialectos y versiones; no asumir lenguaje independiente"
+ES-0024;;VP-Expert;Shell;Shell de inferencia;ES-02;Investigación;Pendiente verificación;;"Entorno de PC para sistemas expertos; no asumir lenguaje independiente"
+ES-0025;;GURU;Shell;Shell de inferencia;ES-02;Investigación;Pendiente verificación;;"Entorno comercial; verificar homónimos; revisar homónimo en extracción; no asumir lenguaje independiente"
+ES-0026;;Kappa-PC;Shell;Shell de inferencia;ES-02;Investigación;Pendiente verificación;;"Entorno de reglas y objetos; no asumir lenguaje independiente"
+ES-0027;;M.4;Shell;Shell de inferencia;ES-02;Investigación;Pendiente verificación;;"Shell; no confundir macroprocesador M4; no asumir lenguaje independiente"
+ES-0028;;JRules;Lenguaje / entorno;Motor de decisión;ES-03;Investigación;Pendiente verificación;;Reglas de negocio
+ES-0029;;BAL;Lenguaje de reglas;Motor de decisión;ES-03;Investigación;Pendiente verificación;;"Reglas de negocio IBM ODM; revisar homónimo en extracción"
+ES-0030;;Rete;Algoritmo;Motor de producciones;ES-01;Investigación;Pendiente verificación;;"Motor de comparación incremental; no es lenguaje; no asumir lenguaje independiente"
+ES-0031;;Rete II;Algoritmo;Motor de producciones;ES-01;Investigación;Pendiente verificación;;"Variante de Rete; no es lenguaje; no asumir lenguaje independiente"
+ES-0032;1995;FuzzyCLIPS;Variante;Motor de producciones;ES-01;MASTER;Pendiente verificación;;"Extensión difusa de CLIPS; año del MASTER sin confirmar; MASTER: Estimado!5440"
+ES-0033;;COOL (CLIPS);Sublenguaje;Motor de producciones;ES-01;Investigación;Pendiente verificación;;Extensión orientada a objetos de CLIPS
+ES-0034;;Jena Rules;Lenguaje de reglas;Motor de producciones;ES-01;Investigación;Pendiente verificación;;Reglas para grafos RDF
+ES-0035;2002;RuleML;Lenguaje de reglas;Motor de producciones;ES-01;MASTER;Pendiente verificación;;"Markup de intercambio de reglas; año del MASTER sin confirmar; MASTER: Estimado!6396"
+ES-0036;;Reaction RuleML;Variante;Motor de producciones;ES-01;Investigación;Pendiente verificación;;Reglas reactivas en familia RuleML
+ES-0037;;LegalRuleML;Lenguaje de reglas;Motor de producciones;ES-01;Investigación;Pendiente verificación;;Representación de reglas jurídicas
+ES-0038;;DTRules;Lenguaje / entorno;Motor de decisión;ES-03;Investigación;Pendiente verificación;;Reglas de negocio basadas en tablas de decisión
+ES-0039;;OpenL Tablets;Entorno / notación;Motor de producciones;ES-01;Investigación;Pendiente verificación;;"Reglas tabulares; revisar sintaxis propia; no asumir lenguaje independiente"
+ES-0040;;NRules;Framework / DSL;Motor de producciones;ES-01;Investigación;Pendiente verificación;;"Reglas embebidas en C#; no lenguaje general; no asumir lenguaje independiente"
+ES-0041;;Easy Rules;Framework;Motor de producciones;ES-01;Investigación;Pendiente verificación;;"API Java; no lenguaje independiente; no asumir lenguaje independiente"
+ES-0042;;Durable Rules;Framework / DSL;Motor de producciones;ES-01;Investigación;Pendiente verificación;;"API de reglas y eventos; no lenguaje general; no asumir lenguaje independiente"
+ES-0043;;XCON;Aplicación histórica;Motor de producciones;ES-01;Investigación;Pendiente verificación;;"Sistema experto, no lenguaje; no asumir lenguaje independiente"
+ES-0044;;MYCIN;Aplicación histórica;Shell de inferencia;ES-02;Investigación;Pendiente verificación;;"Sistema experto médico, no lenguaje; no asumir lenguaje independiente"
+ES-0045;;DENDRAL;Aplicación histórica;Motor de producciones;ES-01;Investigación;Pendiente verificación;;"Sistema experto de química, no lenguaje; no asumir lenguaje independiente"
+ES-0046;2009;PRR;Notación de reglas;Motor de producciones;ES-01;MASTER;Documentado / revisar clasificación;https://www.omg.org/spec/PRR/;"Metamodelo de intercambio de reglas de producción; MASTER: Estimado!6707, Estimado!6708; no asumir lenguaje independiente"
+ES-0047;;PRR Core;Perfil;Motor de producciones;ES-01;Investigación;Documentado / revisar clasificación;https://www.omg.org/spec/PRR/;"Subconjunto normativo de PRR; no asumir lenguaje independiente"
+ES-0048;;PRR OCL;Perfil;Motor de producciones;ES-01;Investigación;Documentado / revisar clasificación;https://www.omg.org/spec/PRR/;"Subconjunto no normativo de PRR; no asumir lenguaje independiente"

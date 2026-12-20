@@ -1,0 +1,52 @@
+﻿Origen;Destino;Relación;Fuente
+Neural Network Programming;NEL;"Afinidad técnica; no implica descendencia directa";https://cdn.aaai.org/AAAI/1994/AAAI94-134.pdf
+Neural Network Programming;NSL;"Afinidad técnica; no implica descendencia directa";https://mitpress.mit.edu/9780262731492/the-neural-simulation-language/
+Neural Network Programming;ViNNSL;"Afinidad técnica; no implica descendencia directa";https://doi.org/10.1109/IJCNN.2008.4634053
+Neural Network Programming;NeuroML;"Afinidad técnica; no implica descendencia directa";https://docs.neuroml.org/
+NeuroML;NeuroML 2;Relación técnica documentada;https://docs.neuroml.org/
+Neural Network Programming;LEMS;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;NeuroMLlite;"Afinidad técnica; no implica descendencia directa";https://docs.neuroml.org/Userdocs/Software/Tools/PyNN.html
+Neural Network Programming;NESTML;"Afinidad técnica; no implica descendencia directa";https://nestml.readthedocs.io/en/latest/nestml_language.html
+Neural Network Programming;NMODL;"Afinidad técnica; no implica descendencia directa";https://pmc.ncbi.nlm.nih.gov/articles/PMC7924700/
+Neural Network Programming;hoc;"Afinidad técnica; no implica descendencia directa";https://pmc.ncbi.nlm.nih.gov/articles/PMC7924700/
+Neural Network Programming;GENESIS script language;"Afinidad técnica; no implica descendencia directa";https://pmc.ncbi.nlm.nih.gov/articles/PMC7924700/
+Neural Network Programming;SLI (NEST);"Afinidad técnica; no implica descendencia directa";https://pmc.ncbi.nlm.nih.gov/articles/PMC7924700/
+Neural Network Programming;PyNN;"Afinidad técnica; no implica descendencia directa";https://docs.neuroml.org/Userdocs/Software/Tools/PyNN.html
+Neural Network Programming;Brian equations;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;Nengo;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;GeNN;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;SpiNNaker PyNN;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;DeepDSL;"Afinidad técnica; no implica descendencia directa";https://arxiv.org/abs/1701.02284
+Neural Network Programming;Relax (TVM);"Afinidad técnica; no implica descendencia directa";https://tvm.apache.org/docs/deep_dive/relax/learning.html
+Neural Network Programming;Relay (TVM);"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;TensorIR;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;TVMScript;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;NNEF;"Afinidad técnica; no implica descendencia directa";https://www.khronos.org/nnef/
+Neural Network Programming;ONNX;"Afinidad técnica; no implica descendencia directa";https://www.khronos.org/nnef/
+Neural Network Programming;Caffe prototxt;"Afinidad técnica; no implica descendencia directa";https://www.khronos.org/nnef/
+Neural Network Programming;Caffe2 NetDef;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;Darknet cfg;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;CNTK BrainScript;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;TensorFlow GraphDef;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;TensorFlow Lite FlatBuffer;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;TorchScript;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;StableHLO;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;MHLO;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;TOSA;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;XLA HLO;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;MLIR linalg;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;Triton;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;Tensor Comprehensions;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;OptiML;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;Latte;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;Tiramisu;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;Halide;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;Keras;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;TensorFlow;"Afinidad técnica; no implica descendencia directa";https://arxiv.org/abs/1701.02284
+Neural Network Programming;PyTorch;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;Torch7;"Afinidad técnica; no implica descendencia directa";https://arxiv.org/abs/1701.02284
+Neural Network Programming;Caffe;"Afinidad técnica; no implica descendencia directa";https://arxiv.org/abs/1701.02284
+Neural Network Programming;CNTK;"Afinidad técnica; no implica descendencia directa";https://arxiv.org/abs/1701.02284
+Neural Network Programming;JAX;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;SNNS;"Afinidad técnica; no implica descendencia directa";
+Neural Network Programming;SNNS batchman;"Afinidad técnica; no implica descendencia directa";

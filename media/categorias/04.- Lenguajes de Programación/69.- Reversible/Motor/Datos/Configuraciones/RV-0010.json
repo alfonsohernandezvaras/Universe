@@ -1,0 +1,12 @@
+{
+  "id": "RV-0010",
+  "categoria_id": "69",
+  "motor": "RV-02",
+  "entorno": "RV-02",
+  "renderizador": "RV-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje funcional",
+  "parametros": {},
+  "soporte": "VM reversible",
+  "dependencias_candidatas": []
+}

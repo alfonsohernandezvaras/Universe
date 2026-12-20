@@ -1,0 +1,12 @@
+{
+  "id": "OBR-015",
+  "categoria_id": "15",
+  "motor": "M15-04",
+  "entorno": "M15-04",
+  "renderizador": "M15-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Component Pascal",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,66 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+MAT-001;001;MATLAB;MAT-CORE;MAT-CORE;MAT-CORE;001.- MATLAB;MATLAB.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-001.json;MATLAB;pendiente_validacion
+MAT-002;002;Classic MATLAB;MAT-CORE;MAT-CORE;MAT-CORE;002.- Classic MATLAB;Classic MATLAB.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-002.json;MATLAB;pendiente_validacion
+MAT-003;003;PC-MATLAB;MAT-CORE;MAT-CORE;MAT-CORE;003.- PC-MATLAB;PC-MATLAB.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-003.json;MATLAB;pendiente_validacion
+MAT-004;004;Pro-MATLAB;MAT-CORE;MAT-CORE;MAT-CORE;004.- Pro-MATLAB;Pro-MATLAB.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-004.json;MATLAB;pendiente_validacion
+MAT-005;005;MATLAB 4;MAT-CORE;MAT-CORE;MAT-CORE;005.- MATLAB 4;MATLAB 4.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-005.json;MATLAB;pendiente_validacion
+MAT-006;006;MATLAB 5;MAT-CORE;MAT-CORE;MAT-CORE;006.- MATLAB 5;MATLAB 5.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-006.json;MATLAB;pendiente_validacion
+MAT-007;007;MATLAB 6;MAT-CORE;MAT-CORE;MAT-CORE;007.- MATLAB 6;MATLAB 6.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-007.json;MATLAB;pendiente_validacion
+MAT-008;008;MATLAB 7;MAT-CORE;MAT-CORE;MAT-CORE;008.- MATLAB 7;MATLAB 7.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-008.json;MATLAB;pendiente_validacion
+MAT-009;009;MATLAB R2006a;MAT-CORE;MAT-CORE;MAT-CORE;009.- MATLAB R2006a;MATLAB R2006a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-009.json;MATLAB;pendiente_validacion
+MAT-010;010;MATLAB R2006b;MAT-CORE;MAT-CORE;MAT-CORE;010.- MATLAB R2006b;MATLAB R2006b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-010.json;MATLAB;pendiente_validacion
+MAT-011;011;MATLAB R2007a;MAT-CORE;MAT-CORE;MAT-CORE;011.- MATLAB R2007a;MATLAB R2007a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-011.json;MATLAB;pendiente_validacion
+MAT-012;012;MATLAB R2007b;MAT-CORE;MAT-CORE;MAT-CORE;012.- MATLAB R2007b;MATLAB R2007b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-012.json;MATLAB;pendiente_validacion
+MAT-013;013;MATLAB R2008a;MAT-CORE;MAT-CORE;MAT-CORE;013.- MATLAB R2008a;MATLAB R2008a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-013.json;MATLAB;pendiente_validacion
+MAT-014;014;MATLAB R2008b;MAT-CORE;MAT-CORE;MAT-CORE;014.- MATLAB R2008b;MATLAB R2008b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-014.json;MATLAB;pendiente_validacion
+MAT-015;015;MATLAB R2009a;MAT-CORE;MAT-CORE;MAT-CORE;015.- MATLAB R2009a;MATLAB R2009a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-015.json;MATLAB;pendiente_validacion
+MAT-016;016;MATLAB R2009b;MAT-CORE;MAT-CORE;MAT-CORE;016.- MATLAB R2009b;MATLAB R2009b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-016.json;MATLAB;pendiente_validacion
+MAT-017;017;MATLAB R2010a;MAT-CORE;MAT-CORE;MAT-CORE;017.- MATLAB R2010a;MATLAB R2010a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-017.json;MATLAB;pendiente_validacion
+MAT-018;018;MATLAB R2010b;MAT-CORE;MAT-CORE;MAT-CORE;018.- MATLAB R2010b;MATLAB R2010b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-018.json;MATLAB;pendiente_validacion
+MAT-019;019;MATLAB R2011a;MAT-CORE;MAT-CORE;MAT-CORE;019.- MATLAB R2011a;MATLAB R2011a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-019.json;MATLAB;pendiente_validacion
+MAT-020;020;MATLAB R2011b;MAT-CORE;MAT-CORE;MAT-CORE;020.- MATLAB R2011b;MATLAB R2011b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-020.json;MATLAB;pendiente_validacion
+MAT-021;021;MATLAB R2012a;MAT-CORE;MAT-CORE;MAT-CORE;021.- MATLAB R2012a;MATLAB R2012a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-021.json;MATLAB;pendiente_validacion
+MAT-022;022;MATLAB R2012b;MAT-CORE;MAT-CORE;MAT-CORE;022.- MATLAB R2012b;MATLAB R2012b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-022.json;MATLAB;pendiente_validacion
+MAT-023;023;MATLAB R2013a;MAT-CORE;MAT-CORE;MAT-CORE;023.- MATLAB R2013a;MATLAB R2013a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-023.json;MATLAB;pendiente_validacion
+MAT-024;024;MATLAB R2013b;MAT-CORE;MAT-CORE;MAT-CORE;024.- MATLAB R2013b;MATLAB R2013b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-024.json;MATLAB;pendiente_validacion
+MAT-025;025;MATLAB R2014a;MAT-CORE;MAT-CORE;MAT-CORE;025.- MATLAB R2014a;MATLAB R2014a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-025.json;MATLAB;pendiente_validacion
+MAT-026;026;MATLAB R2014b;MAT-CORE;MAT-CORE;MAT-CORE;026.- MATLAB R2014b;MATLAB R2014b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-026.json;MATLAB;pendiente_validacion
+MAT-027;027;MATLAB R2015a;MAT-CORE;MAT-CORE;MAT-CORE;027.- MATLAB R2015a;MATLAB R2015a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-027.json;MATLAB;pendiente_validacion
+MAT-028;028;MATLAB R2015b;MAT-CORE;MAT-CORE;MAT-CORE;028.- MATLAB R2015b;MATLAB R2015b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-028.json;MATLAB;pendiente_validacion
+MAT-029;029;MATLAB R2016a;MAT-CORE;MAT-CORE;MAT-CORE;029.- MATLAB R2016a;MATLAB R2016a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-029.json;MATLAB;pendiente_validacion
+MAT-030;030;MATLAB R2016b;MAT-CORE;MAT-CORE;MAT-CORE;030.- MATLAB R2016b;MATLAB R2016b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-030.json;MATLAB;pendiente_validacion
+MAT-031;031;MATLAB R2017a;MAT-CORE;MAT-CORE;MAT-CORE;031.- MATLAB R2017a;MATLAB R2017a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-031.json;MATLAB;pendiente_validacion
+MAT-032;032;MATLAB R2017b;MAT-CORE;MAT-CORE;MAT-CORE;032.- MATLAB R2017b;MATLAB R2017b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-032.json;MATLAB;pendiente_validacion
+MAT-033;033;MATLAB R2018a;MAT-CORE;MAT-CORE;MAT-CORE;033.- MATLAB R2018a;MATLAB R2018a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-033.json;MATLAB;pendiente_validacion
+MAT-034;034;MATLAB R2018b;MAT-CORE;MAT-CORE;MAT-CORE;034.- MATLAB R2018b;MATLAB R2018b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-034.json;MATLAB;pendiente_validacion
+MAT-035;035;MATLAB R2019a;MAT-CORE;MAT-CORE;MAT-CORE;035.- MATLAB R2019a;MATLAB R2019a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-035.json;MATLAB;pendiente_validacion
+MAT-036;036;MATLAB R2019b;MAT-CORE;MAT-CORE;MAT-CORE;036.- MATLAB R2019b;MATLAB R2019b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-036.json;MATLAB;pendiente_validacion
+MAT-037;037;MATLAB R2020a;MAT-CORE;MAT-CORE;MAT-CORE;037.- MATLAB R2020a;MATLAB R2020a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-037.json;MATLAB;pendiente_validacion
+MAT-038;038;MATLAB R2020b;MAT-CORE;MAT-CORE;MAT-CORE;038.- MATLAB R2020b;MATLAB R2020b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-038.json;MATLAB;pendiente_validacion
+MAT-039;039;MATLAB R2021a;MAT-CORE;MAT-CORE;MAT-CORE;039.- MATLAB R2021a;MATLAB R2021a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-039.json;MATLAB;pendiente_validacion
+MAT-040;040;MATLAB R2021b;MAT-CORE;MAT-CORE;MAT-CORE;040.- MATLAB R2021b;MATLAB R2021b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-040.json;MATLAB;pendiente_validacion
+MAT-041;041;MATLAB R2022a;MAT-CORE;MAT-CORE;MAT-CORE;041.- MATLAB R2022a;MATLAB R2022a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-041.json;MATLAB;pendiente_validacion
+MAT-042;042;MATLAB R2022b;MAT-CORE;MAT-CORE;MAT-CORE;042.- MATLAB R2022b;MATLAB R2022b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-042.json;MATLAB;pendiente_validacion
+MAT-043;043;MATLAB R2023a;MAT-CORE;MAT-CORE;MAT-CORE;043.- MATLAB R2023a;MATLAB R2023a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-043.json;MATLAB;pendiente_validacion
+MAT-044;044;MATLAB R2023b;MAT-CORE;MAT-CORE;MAT-CORE;044.- MATLAB R2023b;MATLAB R2023b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-044.json;MATLAB;pendiente_validacion
+MAT-045;045;MATLAB R2024a;MAT-CORE;MAT-CORE;MAT-CORE;045.- MATLAB R2024a;MATLAB R2024a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-045.json;MATLAB;pendiente_validacion
+MAT-046;046;MATLAB R2024b;MAT-CORE;MAT-CORE;MAT-CORE;046.- MATLAB R2024b;MATLAB R2024b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-046.json;MATLAB;pendiente_validacion
+MAT-047;047;MATLAB R2025a;MAT-CORE;MAT-CORE;MAT-CORE;047.- MATLAB R2025a;MATLAB R2025a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-047.json;MATLAB;pendiente_validacion
+MAT-048;048;MATLAB R2025b;MAT-CORE;MAT-CORE;MAT-CORE;048.- MATLAB R2025b;MATLAB R2025b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-048.json;MATLAB;pendiente_validacion
+MAT-049;049;MATLAB R2026a;MAT-CORE;MAT-CORE;MAT-CORE;049.- MATLAB R2026a;MATLAB R2026a.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-049.json;MATLAB;pendiente_validacion
+MAT-050;050;MATLAB R2026b;MAT-CORE;MAT-CORE;MAT-CORE;050.- MATLAB R2026b;MATLAB R2026b.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-050.json;MATLAB;pendiente_validacion
+MAT-051;051;GNU Octave;MAT-OCT;MAT-OCT;MAT-OCT;051.- GNU Octave;GNU Octave.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-051.json;MATLAB;pendiente_validacion
+MAT-052;052;Scilab;MAT-SCI;MAT-SCI;MAT-SCI;052.- Scilab;Scilab.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-052.json;MATLAB;pendiente_validacion
+MAT-053;053;FreeMat;MAT-CORE;MAT-CORE;MAT-CORE;053.- FreeMat;FreeMat.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-053.json;MATLAB;pendiente_validacion
+MAT-054;054;O-Matrix;MAT-CORE;MAT-CORE;MAT-CORE;054.- O-Matrix;O-Matrix.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-054.json;MATLAB;pendiente_validacion
+MAT-055;055;RLaB;MAT-CORE;MAT-CORE;MAT-CORE;055.- RLaB;RLaB.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-055.json;MATLAB;pendiente_validacion
+MAT-056;056;RLaBPlus;MAT-CORE;MAT-CORE;MAT-CORE;056.- RLaBPlus;RLaBPlus.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-056.json;MATLAB;pendiente_validacion
+MAT-057;057;LabVIEW MathScript;MAT-CORE;MAT-CORE;MAT-CORE;057.- LabVIEW MathScript;LabVIEW MathScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-057.json;MATLAB;pendiente_validacion
+MAT-058;058;MatX;MAT-CORE;MAT-CORE;MAT-CORE;058.- MatX;MatX.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-058.json;MATLAB;pendiente_validacion
+MAT-059;059;TeLa;MAT-CORE;MAT-CORE;MAT-CORE;059.- TeLa;TeLa.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-059.json;MATLAB;pendiente_validacion
+MAT-060;060;Julia;MAT-JULIA;MAT-JULIA;MAT-JULIA;060.- Julia;Julia.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-060.json;MATLAB;pendiente_validacion
+MAT-061;061;MATLAB Coder;MAT-CORE;MAT-CORE;MAT-CORE;061.- MATLAB Coder;MATLAB Coder.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-061.json;MATLAB;pendiente_validacion
+MAT-062;062;MATLAB HDL Coder;MAT-CORE;MAT-CORE;MAT-CORE;062.- MATLAB HDL Coder;MATLAB HDL Coder.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-062.json;MATLAB;pendiente_validacion
+MAT-063;063;Embedded MATLAB;MAT-CORE;MAT-CORE;MAT-CORE;063.- Embedded MATLAB;Embedded MATLAB.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-063.json;MATLAB;pendiente_validacion
+MAT-064;064;SMOP;MAT-CORE;MAT-CORE;MAT-CORE;064.- SMOP;SMOP.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-064.json;MATLAB;pendiente_validacion
+MAT-065;065;M2SCI;MAT-SCI;MAT-SCI;MAT-SCI;065.- M2SCI;M2SCI.png;creada_desde_inventario;Motor/Datos/Configuraciones/MAT-065.json;MATLAB;pendiente_validacion

@@ -1,0 +1,5 @@
+﻿Motor;Editor propuesto;Salida;Estado
+TD-01;Editor de cuadrícula y cursor paso a paso;Consola / traza;Propuesto
+TD-02;Editor de codels y visor de ejecución;Bitmap / pila;Propuesto
+TD-03;Editor de rutas y visualización de agentes;Eventos / traza;Propuesto
+TD-04;Panel memoria bidimensional;Estado de memoria;Propuesto

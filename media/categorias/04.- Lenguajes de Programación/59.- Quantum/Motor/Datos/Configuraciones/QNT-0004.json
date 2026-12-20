@@ -1,0 +1,12 @@
+{
+  "id": "QNT-0004",
+  "categoria_id": "59",
+  "motor": "Q-HYBRID",
+  "entorno": "Q-HYBRID",
+  "renderizador": "Q-HYBRID",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Quantum Programming",
+  "parametros": {},
+  "soporte": "Lenguaje base",
+  "dependencias_candidatas": []
+}

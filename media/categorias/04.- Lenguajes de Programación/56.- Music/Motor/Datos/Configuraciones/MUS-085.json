@@ -1,0 +1,12 @@
+{
+  "id": "MUS-085",
+  "categoria_id": "56",
+  "motor": "MUS-NOT",
+  "entorno": "MUS-NOT",
+  "renderizador": "MUS-NOT",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Music Programming",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

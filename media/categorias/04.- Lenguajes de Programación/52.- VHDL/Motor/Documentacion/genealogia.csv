@@ -1,0 +1,56 @@
+﻿Origen;Destino;Relación;Fuente
+VHDL;VHDL-AMS;Extiende comandos/sintaxis;https://standards.ieee.org/ieee/1076.1/5180/
+VHDL;GHDL;Adaptador / compilador;https://github.com/ghdl/ghdl
+VHDL;NVC VHDL simulator;Adaptador / compilador;https://www.nickg.me.uk/nvc/
+VHDL;GHDL-Yosys plugin;Adaptador / compilador;https://github.com/ghdl/ghdl
+VHDL-AMS;VHDL-AMS IEEE 1076.1-2017;"Edición/estándar; no lenguaje separado";https://standards.ieee.org/ieee/1076.1/5180/
+VHDL-AMS;VHDL-AMS IEC/IEEE 61691-6:2021;"Edición/estándar; no lenguaje separado";https://standards.ieee.org/ieee/61691-6/10627/
+VHDL-AMS;VHDL IEEE 1076.1-2007 (AMS);"Edición/estándar; no lenguaje separado";https://standards.ieee.org/ieee/1076.1/5180/
+VHDL;PSL for VHDL;"Influencia / compatibilidad; no descendencia necesaria";https://github.com/ghdl/ghdl
+VHDL;VHDL IEEE 1076-1987;"Edición/estándar; no lenguaje separado";https://github.com/ghdl/ghdl
+VHDL;VHDL IEEE 1076-1993;"Edición/estándar; no lenguaje separado";https://github.com/ghdl/ghdl
+VHDL;VHDL IEEE 1076-2002;"Edición/estándar; no lenguaje separado";https://github.com/ghdl/ghdl
+VHDL;VHDL IEEE 1076-2008;"Edición/estándar; no lenguaje separado";https://github.com/ghdl/ghdl
+VHDL;VHDL IEEE 1076-2019;"Edición/estándar; no lenguaje separado";https://github.com/ghdl/ghdl
+VHDL;VHDL IEEE 1076-2000;"Edición/estándar; no lenguaje separado";Pendiente
+VHDL-AMS;VHDL IEEE 1076.1-1999 (AMS);"Edición/estándar; no lenguaje separado";Pendiente
+VHDL;VHDL IEEE 1164 (std_logic);"Edición/estándar; no lenguaje separado";Pendiente
+VHDL;VHDL IEEE 1076.2 (math packages);"Edición/estándar; no lenguaje separado";Pendiente
+VHDL;VHDL IEEE 1076.3 (numeric packages);"Edición/estándar; no lenguaje separado";Pendiente
+VHDL;VHDL IEEE 1076.4 (VITAL);"Edición/estándar; no lenguaje separado";Pendiente
+VHDL;VHDL IEEE 1076.6 (RTL synthesis);"Edición/estándar; no lenguaje separado";Pendiente
+VHDL;VHDL IEEE 1076-202X (proyecto futuro);"Edición/estándar; no lenguaje separado";Pendiente
+VHDL;ModelSim (VHDL);Adaptador / compilador;Pendiente
+VHDL;Siemens Questa (VHDL);Adaptador / compilador;Pendiente
+VHDL;Aldec Active-HDL;Adaptador / compilador;Pendiente
+VHDL;Aldec Riviera-PRO (VHDL);Adaptador / compilador;Pendiente
+VHDL;AMD Vivado XSim VHDL;Adaptador / compilador;Pendiente
+VHDL;Intel Quartus VHDL;Adaptador / compilador;Pendiente
+VHDL;Cadence Xcelium VHDL;Adaptador / compilador;Pendiente
+VHDL;Synopsys VCS MX;Adaptador / compilador;Pendiente
+VHDL;Synopsys VHDL Compiler;Adaptador / compilador;Pendiente
+VHDL;Mentor Graphics VHDL simulator;Adaptador / compilador;Pendiente
+VHDL;VHDL Simili;Adaptador / compilador;Pendiente
+VHDL;FreeHDL;Adaptador / compilador;Pendiente
+VHDL;GHDL LLVM backend;Adaptador / compilador;Pendiente
+VHDL;GHDL GCC backend;Adaptador / compilador;Pendiente
+VHDL;GHDL mcode backend;Adaptador / compilador;Pendiente
+VHDL;GHDL VPI/VHPIDIRECT;Adaptador / compilador;Pendiente
+VHDL;Cocotb (VHDL);Adaptador / compilador;Pendiente
+VHDL-AMS;VHDL-AMS SystemVision;Adaptador / compilador;Pendiente
+VHDL-AMS;VHDL-AMS Saber;Adaptador / compilador;Pendiente
+VHDL-AMS;VHDL-AMS Simplorer;Adaptador / compilador;Pendiente
+VHDL-AMS;VHDL-AMS SMASH;Adaptador / compilador;Pendiente
+VHDL-AMS;VHDL-AMS hAMSter;Adaptador / compilador;Pendiente
+VHDL;VHDL-93 shared variables profile;"Afinidad; clasificación provisional";Pendiente
+VHDL;VHDL-2008 fixed point packages;"Afinidad; clasificación provisional";Pendiente
+VHDL;VHDL VITAL timing models;"Afinidad; clasificación provisional";Pendiente
+VHDL;OSVVM;"Afinidad; clasificación provisional";Pendiente
+VHDL;UVVM;"Afinidad; clasificación provisional";Pendiente
+VHDL;VUnit;"Afinidad; clasificación provisional";Pendiente
+VHDL;VHDL-2008 verification subset;"Afinidad; clasificación provisional";Pendiente
+VHDL;MyHDL to VHDL;"Afinidad; clasificación provisional";Pendiente
+VHDL;Clash to VHDL;"Afinidad; clasificación provisional";Pendiente
+VHDL;SpinalHDL VHDL backend;"Afinidad; clasificación provisional";Pendiente
+VHDL;Lava to VHDL;"Afinidad; clasificación provisional";Pendiente
+VHDL-AMS;VHDL-AMS analog-only subset;"Afinidad; clasificación provisional";Pendiente

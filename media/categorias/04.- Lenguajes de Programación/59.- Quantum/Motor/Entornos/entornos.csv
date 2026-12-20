@@ -1,0 +1,4 @@
+﻿Motor;Editor propuesto;Salida;Estado
+Q-GATE;Editor QASM y circuito;Probabilidades / traza;Propuesto
+Q-HYBRID;Editor híbrido;Resultados clásicos y mediciones;Propuesto
+Q-FORMAL;Editor de términos y grafos;Representación formal;Propuesto

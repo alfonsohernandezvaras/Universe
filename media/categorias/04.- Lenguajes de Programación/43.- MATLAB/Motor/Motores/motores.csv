@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+MAT-CORE;Parser M, matrices complejas, índices 1-based, funciones, workspace y renderizador 2D/3D;Propuesto
+MAT-OCT;"Adaptador GNU Octave; diferencias de sintaxis y dependencia de paquetes";Propuesto
+MAT-SCI;"Adaptador Scilab; traducción M2SCI y equivalencias";Propuesto
+MAT-JULIA;"Runtime Julia separado; reutilizar capa numérica donde sea compatible";Propuesto

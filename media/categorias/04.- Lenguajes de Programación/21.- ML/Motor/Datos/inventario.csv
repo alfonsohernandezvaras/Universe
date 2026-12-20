@@ -1,0 +1,61 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+ML-001;1970;ML;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!360; Estimado!499; Estimado!3587; milenio 1.87!358";Verificar identidad, fecha y genealogía
+ML-002;1978;HOPE;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!769; Estimado!3007";Verificar identidad, fecha y genealogía
+ML-003;1980;Lazy ML;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!917; Estimado!1116";Verificar identidad, fecha y genealogía
+ML-004;1980;SML;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!958; Estimado!4449";Verificar identidad, fecha y genealogía
+ML-005;1985;Caml;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!1254; Estimado!1255; Estimado!2184";Verificar identidad, fecha y genealogía
+ML-006;1985;Extended ML;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;Estimado!1278;Verificar identidad, fecha y genealogía
+ML-007;1986;Caml Light;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!1361; Estimado!2185; Estimado!2186";Verificar identidad, fecha y genealogía
+ML-008;1986;Mini-ML;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;Estimado!1399;Verificar identidad, fecha y genealogía
+ML-009;1990;Alice ML;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!1865; Estimado!6422";Verificar identidad, fecha y genealogía
+ML-010;1990;Concurrent ML;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!2353; Estimado!5189; Estimado!5793";Verificar identidad, fecha y genealogía
+ML-011;1990;Dependent ML;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!2485; Estimado!5799";Verificar identidad, fecha y genealogía
+ML-012;1990;F#;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!2673; Estimado!6612; Estimado!6763";Verificar identidad, fecha y genealogía
+ML-013;1990;F# (F sharp);ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!2674; Estimado!6613";Verificar identidad, fecha y genealogía
+ML-014;1990;JoCaml;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!3187; Estimado!5922";Verificar identidad, fecha y genealogía
+ML-015;1990;OCaml;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!3791; Estimado!5736";Verificar identidad, fecha y genealogía
+ML-016;1990;ReScript;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!4236; Estimado!8012";Verificar identidad, fecha y genealogía
+ML-017;1990;Standard ML;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!4517; Estimado!4518";Verificar identidad, fecha y genealogía
+ML-018;2002;Standard ML of New Jersey;ML / afines;Tipo por verificar;ML-VM;MASTER;Pendiente;"Estimado!6404; Estimado!6405";Verificar identidad, fecha y genealogía
+ML-019;;LCF ML;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-020;;Edinburgh ML;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-021;;Standard ML 1997;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-022;;SML/NJ;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-023;;Poly/ML;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-024;;MLton;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-025;;Moscow ML;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-026;;ML Kit;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-027;;HaMLet;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-028;;Caml Special Light;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-029;;OCaml 5;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-030;;F*;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-031;;ReasonML;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-032;;BuckleScript;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-033;;CakeML;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-034;;SML#;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-035;;MLj;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-036;;SML.NET;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-037;;SMLtoJs;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-038;;OCaml-Java;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-039;;OCamlJS;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-040;;MetaOCaml;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-041;;Links;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-042;;Ur/Web;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-043;;Eff;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-044;;Koka;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-045;;Manticore;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-046;;MLWorks;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-047;;SML/NJ 110;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-048;;OCaml 4;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-049;;OCaml 3;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-050;;OCaml 2;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-051;;OCaml 1;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-052;;F# 2.0;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-053;;F# 3.0;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-054;;F# 4.0;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-055;;F# 5.0;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-056;;F# 6.0;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-057;;F# 7.0;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-058;;F# 8.0;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-059;;F# 9.0;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía
+ML-060;;Hope+;ML / afines;Tipo por verificar;ML-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y genealogía

@@ -1,0 +1,4 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+PASCAL-018;PASCAL/MT+;PASCAL-MT+;;;revisar;Adaptación para ruta Windows
+PASCAL-042;Pascal/8000;Pascal-8000;;;revisar;Adaptación para ruta Windows
+PASCAL-043;Pascal/VS;Pascal-VS;;;revisar;Adaptación para ruta Windows

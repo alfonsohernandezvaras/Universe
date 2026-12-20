@@ -1,0 +1,12 @@
+{
+  "id": "SIM-073",
+  "categoria_id": "54",
+  "motor": "SIM-ODE",
+  "entorno": "SIM-ODE",
+  "renderizador": "SIM-ODE",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Simulation Languages",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

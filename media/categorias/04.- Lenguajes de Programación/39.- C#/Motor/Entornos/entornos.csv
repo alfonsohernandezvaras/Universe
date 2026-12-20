@@ -1,0 +1,4 @@
+﻿Motor;Editor propuesto;Salida;Estado
+CS-CLR;"Editor .cs/.csproj; Visual Studio compatible por época";DLL / EXE CLR;Propuesto
+CS-WEB;Editor de páginas y vista de navegador;HTML / ensamblado;Propuesto
+CS-NATIVE;"Editor Vala; compilador valac";C / binario nativo;Propuesto

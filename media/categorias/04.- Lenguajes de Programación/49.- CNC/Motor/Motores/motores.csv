@@ -1,0 +1,8 @@
+﻿ID;Alcance;Estado
+CNC-KIN;Modelo de posición, coordenadas, unidades, cinemática, tiempo y colisiones virtuales;Propuesto
+CNC-G;"Parser de bloques, estado modal y trayectoria neutral; adaptadores por control";Propuesto
+CNC-MACRO;Intérprete de variables, flujo, subprogramas y expresiones limitado por pasos;Propuesto
+CNC-APT;"Parser de geometría y generación de trayectoria neutral; postprocesador educativo";Propuesto
+CNC-CONV;Editor de operaciones conversacionales y transformación a IR;Propuesto
+CNC-ADD;Simulación de extrusión, capas, temperatura y comandos de firmware sin dispositivos;Propuesto
+CNC-FEATURE;Importador de modelos de operaciones y simulación virtual;Propuesto

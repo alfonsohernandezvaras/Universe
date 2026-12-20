@@ -1,0 +1,12 @@
+{
+  "id": "FUZ-0014",
+  "categoria_id": "77",
+  "motor": "FUZ-03",
+  "entorno": "FUZ-03",
+  "renderizador": "FUZ-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje de marcado",
+  "parametros": {},
+  "soporte": "Importador de modelos",
+  "dependencias_candidatas": []
+}

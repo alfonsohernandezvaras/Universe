@@ -1,0 +1,5 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+DF-0007;"Print ""deadfish""";Print -deadfish-;;;revisar;Adaptación para ruta Windows
+DF-0014;"Deadfish ""self-interpreter""";Deadfish -self-interpreter-;;;revisar;Adaptación para ruta Windows
+DF-0020;><x>;--x-;;;revisar;Adaptación para ruta Windows
+DF-0021;><x±∔>;--x±∔-;;;revisar;Adaptación para ruta Windows

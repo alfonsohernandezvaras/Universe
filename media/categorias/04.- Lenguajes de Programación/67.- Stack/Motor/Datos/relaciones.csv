@@ -1,0 +1,1129 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+ST-0001;001;Stack machine;ST-01;ST-01;ST-01;001.- Stack machine;Stack machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0001.json;Modelo computacional;pendiente_validacion
+ST-0002;002;Joy;ST-02;ST-02;ST-02;002.- Joy;Joy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0002.json;Lenguaje concatenativo;pendiente_validacion
+ST-0003;003;Factor;ST-02;ST-02;ST-02;003.- Factor;Factor.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0003.json;Lenguaje concatenativo;pendiente_validacion
+ST-0004;004;Cat;ST-02;ST-02;ST-02;004.- Cat;Cat.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0004.json;Lenguaje concatenativo;pendiente_validacion
+ST-0005;005;PostScript;ST-03;ST-03;ST-03;005.- PostScript;PostScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0005.json;Lenguaje de descripción / programación;pendiente_validacion
+ST-0006;006;RPL;ST-02;ST-02;ST-02;006.- RPL;RPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0006.json;Lenguaje concatenativo;pendiente_validacion
+ST-0007;007;stacklang;ST-01;ST-01;ST-01;007.- stacklang;stacklang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0007.json;Lenguaje;pendiente_validacion
+ST-0008;008;Stack-based;ST-01;ST-01;ST-01;008.- Stack-based;Stack-based.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0008.json;Lenguaje;pendiente_validacion
+ST-0009;009;Brain-Flak;ST-04;ST-04;ST-04;009.- Brain-Flak;Brain-Flak.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0009.json;Lenguaje / variante;pendiente_validacion
+ST-0010;010;ACL;ST-02;ST-02;ST-02;010.- ACL;ACL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0010.json;Candidato concatenativo;pendiente_validacion
+ST-0011;011;Ait;ST-02;ST-02;ST-02;011.- Ait;Ait.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0011.json;Candidato concatenativo;pendiente_validacion
+ST-0012;012;Aocla;ST-02;ST-02;ST-02;012.- Aocla;Aocla.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0012.json;Candidato concatenativo;pendiente_validacion
+ST-0013;013;Blue;ST-02;ST-02;ST-02;013.- Blue;Blue.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0013.json;Candidato concatenativo;pendiente_validacion
+ST-0014;014;Bo;ST-02;ST-02;ST-02;014.- Bo;Bo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0014.json;Candidato concatenativo;pendiente_validacion
+ST-0015;015;Callisto;ST-02;ST-02;ST-02;015.- Callisto;Callisto.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0015.json;Candidato concatenativo;pendiente_validacion
+ST-0016;016;Cognate;ST-02;ST-02;ST-02;016.- Cognate;Cognate.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0016.json;Candidato concatenativo;pendiente_validacion
+ST-0017;017;Concata;ST-02;ST-02;ST-02;017.- Concata;Concata.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0017.json;Candidato concatenativo;pendiente_validacion
+ST-0018;018;CoSy;ST-02;ST-02;ST-02;018.- CoSy;CoSy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0018.json;Candidato concatenativo;pendiente_validacion
+ST-0019;019;Deque;ST-02;ST-02;ST-02;019.- Deque;Deque.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0019.json;Candidato concatenativo;pendiente_validacion
+ST-0020;020;DSSP;ST-02;ST-02;ST-02;020.- DSSP;DSSP.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0020.json;Candidato concatenativo;pendiente_validacion
+ST-0021;021;dt;ST-02;ST-02;ST-02;021.- dt;dt.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0021.json;Candidato concatenativo;pendiente_validacion
+ST-0022;022;Elymas;ST-02;ST-02;ST-02;022.- Elymas;Elymas.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0022.json;Candidato concatenativo;pendiente_validacion
+ST-0023;023;Enchilada;ST-02;ST-02;ST-02;023.- Enchilada;Enchilada.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0023.json;Candidato concatenativo;pendiente_validacion
+ST-0024;024;ERIShell;ST-02;ST-02;ST-02;024.- ERIShell;ERIShell.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0024.json;Candidato concatenativo;pendiente_validacion
+ST-0025;025;ETAC;ST-02;ST-02;ST-02;025.- ETAC;ETAC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0025.json;Candidato concatenativo;pendiente_validacion
+ST-0026;026;F;ST-02;ST-02;ST-02;026.- F;F.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0026.json;Candidato concatenativo;pendiente_validacion
+ST-0027;027;Fiveth;ST-02;ST-02;ST-02;027.- Fiveth;Fiveth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0027.json;Candidato concatenativo;pendiente_validacion
+ST-0028;028;Fourth;ST-02;ST-02;ST-02;028.- Fourth;Fourth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0028.json;Candidato concatenativo;pendiente_validacion
+ST-0029;029;Freelang;ST-02;ST-02;ST-02;029.- Freelang;Freelang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0029.json;Candidato concatenativo;pendiente_validacion
+ST-0030;030;Gershwin;ST-02;ST-02;ST-02;030.- Gershwin;Gershwin.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0030.json;Candidato concatenativo;pendiente_validacion
+ST-0031;031;hex;ST-02;ST-02;ST-02;031.- hex;hex.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0031.json;Candidato concatenativo;pendiente_validacion
+ST-0032;032;iNet;ST-02;ST-02;ST-02;032.- iNet;iNet.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0032.json;Candidato concatenativo;pendiente_validacion
+ST-0033;033;kcats;ST-02;ST-02;ST-02;033.- kcats;kcats.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0033.json;Candidato concatenativo;pendiente_validacion
+ST-0034;034;Kitten;ST-02;ST-02;ST-02;034.- Kitten;Kitten.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0034.json;Candidato concatenativo;pendiente_validacion
+ST-0035;035;lang5;ST-02;ST-02;ST-02;035.- lang5;lang5.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0035.json;Candidato concatenativo;pendiente_validacion
+ST-0036;036;Lamplight;ST-02;ST-02;ST-02;036.- Lamplight;Lamplight.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0036.json;Candidato concatenativo;pendiente_validacion
+ST-0037;037;Listack;ST-02;ST-02;ST-02;037.- Listack;Listack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0037.json;Candidato concatenativo;pendiente_validacion
+ST-0038;038;LSE64;ST-02;ST-02;ST-02;038.- LSE64;LSE64.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0038.json;Candidato concatenativo;pendiente_validacion
+ST-0039;039;Lviv;ST-02;ST-02;ST-02;039.- Lviv;Lviv.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0039.json;Candidato concatenativo;pendiente_validacion
+ST-0040;040;Meow5;ST-02;ST-02;ST-02;040.- Meow5;Meow5.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0040.json;Candidato concatenativo;pendiente_validacion
+ST-0041;041;min;ST-02;ST-02;ST-02;041.- min;min.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0041.json;Candidato concatenativo;pendiente_validacion
+ST-0042;042;Mirth;ST-02;ST-02;ST-02;042.- Mirth;Mirth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0042.json;Candidato concatenativo;pendiente_validacion
+ST-0043;043;mjoy;ST-02;ST-02;ST-02;043.- mjoy;mjoy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0043.json;Candidato concatenativo;pendiente_validacion
+ST-0044;044;Mlatu;ST-02;ST-02;ST-02;044.- Mlatu;Mlatu.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0044.json;Candidato concatenativo;pendiente_validacion
+ST-0045;045;Ode;ST-02;ST-02;ST-02;045.- Ode;Ode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0045.json;Candidato concatenativo;pendiente_validacion
+ST-0046;046;OForth;ST-02;ST-02;ST-02;046.- OForth;OForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0046.json;Candidato concatenativo;pendiente_validacion
+ST-0047;047;Om;ST-02;ST-02;ST-02;047.- Om;Om.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0047.json;Candidato concatenativo;pendiente_validacion
+ST-0048;048;Onion;ST-02;ST-02;ST-02;048.- Onion;Onion.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0048.json;Candidato concatenativo;pendiente_validacion
+ST-0049;049;Onyx;ST-02;ST-02;ST-02;049.- Onyx;Onyx.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0049.json;Candidato concatenativo;pendiente_validacion
+ST-0050;050;!@$%^&*()+;ST-01;ST-01;ST-01;050.- !@$%^&-()+;!@$%^&-()+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0050.json;Lenguaje / candidato;pendiente_validacion
+ST-0051;051;!aoQ):;ST-01;ST-01;ST-01;051.- !aoQ)-;!aoQ)-.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0051.json;Lenguaje / candidato;pendiente_validacion
+ST-0052;052;$3COND;ST-01;ST-01;ST-01;052.- $3COND;$3COND.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0052.json;Lenguaje / candidato;pendiente_validacion
+ST-0053;053;'interbasic;ST-01;ST-01;ST-01;053.- 'interbasic;'interbasic.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0053.json;Lenguaje / candidato;pendiente_validacion
+ST-0054;054;'Python' is not recognized;ST-01;ST-01;ST-01;054.- 'Python' is not recognized;'Python' is not recognized.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0054.json;Lenguaje / candidato;pendiente_validacion
+ST-0055;055;(*);ST-01;ST-01;ST-01;055.- (-);(-).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0055.json;Lenguaje / candidato;pendiente_validacion
+ST-0056;056;(...) IS 2D!!;ST-01;ST-01;ST-01;056.- (...) IS 2D!!;(...) IS 2D!!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0056.json;Lenguaje / candidato;pendiente_validacion
+ST-0057;057;(ch34t) c0d3;ST-01;ST-01;ST-01;057.- (ch34t) c0d3;(ch34t) c0d3.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0057.json;Lenguaje / candidato;pendiente_validacion
+ST-0058;058;(min)mod;ST-01;ST-01;ST-01;058.- (min)mod;(min)mod.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0058.json;Lenguaje / candidato;pendiente_validacion
+ST-0059;059;(script());ST-01;ST-01;ST-01;059.- (script());(script()).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0059.json;Lenguaje / candidato;pendiente_validacion
+ST-0060;060;(WHATEVER WE NAME IT);ST-01;ST-01;ST-01;060.- (WHATEVER WE NAME IT);(WHATEVER WE NAME IT).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0060.json;Lenguaje / candidato;pendiente_validacion
+ST-0061;061;):;ST-01;ST-01;ST-01;061.- )-;)-.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0061.json;Lenguaje / candidato;pendiente_validacion
+ST-0062;062;*$@(^$)!;ST-01;ST-01;ST-01;062.- -$@(^$)!;-$@(^$)!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0062.json;Lenguaje / candidato;pendiente_validacion
+ST-0063;063;+Output;ST-01;ST-01;ST-01;063.- +Output;+Output.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0063.json;Lenguaje / candidato;pendiente_validacion
+ST-0064;064;",*""':;!?.+";ST-01;ST-01;ST-01;"064.- ,--'-;!-.+";",--'-;!-.+.png";creada_desde_inventario;Motor/Datos/Configuraciones/ST-0064.json;Lenguaje / candidato;pendiente_validacion
+ST-0065;065;,,,;ST-01;ST-01;ST-01;065.- ,,,;,,,.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0065.json;Lenguaje / candidato;pendiente_validacion
+ST-0066;066;--yay;ST-01;ST-01;ST-01;066.- --yay;--yay.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0066.json;Lenguaje / candidato;pendiente_validacion
+ST-0067;067;-25 bytes (O o);ST-01;ST-01;ST-01;067.- -25 bytes (O o);-25 bytes (O o).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0067.json;Lenguaje / candidato;pendiente_validacion
+ST-0068;068;-Output;ST-01;ST-01;ST-01;068.- -Output;-Output.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0068.json;Lenguaje / candidato;pendiente_validacion
+ST-0069;069;.not required;ST-01;ST-01;ST-01;069.- not required;not required.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0069.json;Lenguaje / candidato;pendiente_validacion
+ST-0070;070;/path;ST-01;ST-01;ST-01;070.- -path;-path.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0070.json;Lenguaje / candidato;pendiente_validacion
+ST-0071;071;05AB1E;ST-01;ST-01;ST-01;071.- 05AB1E;05AB1E.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0071.json;Lenguaje / candidato;pendiente_validacion
+ST-0072;072;0widthnonjoiner;ST-01;ST-01;ST-01;072.- 0widthnonjoiner;0widthnonjoiner.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0072.json;Lenguaje / candidato;pendiente_validacion
+ST-0073;073;0x29A;ST-01;ST-01;ST-01;073.- 0x29A;0x29A.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0073.json;Lenguaje / candidato;pendiente_validacion
+ST-0074;074;1;ST-01;ST-01;ST-01;074.- 1;1.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0074.json;Lenguaje / candidato;pendiente_validacion
+ST-0075;075;1 1;ST-01;ST-01;ST-01;075.- 1 1;1 1.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0075.json;Lenguaje / candidato;pendiente_validacion
+ST-0076;076;1+;ST-01;ST-01;ST-01;076.- 1+;1+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0076.json;Lenguaje / candidato;pendiente_validacion
+ST-0077;077;11CORTLANG;ST-01;ST-01;ST-01;077.- 11CORTLANG;11CORTLANG.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0077.json;Lenguaje / candidato;pendiente_validacion
+ST-0078;078;129;ST-01;ST-01;ST-01;078.- 129;129.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0078.json;Lenguaje / candidato;pendiente_validacion
+ST-0079;079;1Fish;ST-01;ST-01;ST-01;079.- 1Fish;1Fish.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0079.json;Lenguaje / candidato;pendiente_validacion
+ST-0080;080;2002-12-14;ST-01;ST-01;ST-01;080.- 2002-12-14;2002-12-14.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0080.json;Lenguaje / candidato;pendiente_validacion
+ST-0081;081;255;ST-01;ST-01;ST-01;081.- 255;255.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0081.json;Lenguaje / candidato;pendiente_validacion
+ST-0082;082;256;ST-01;ST-01;ST-01;082.- 256;256.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0082.json;Lenguaje / candidato;pendiente_validacion
+ST-0083;083;2dL;ST-01;ST-01;ST-01;083.- 2dL;2dL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0083.json;Lenguaje / candidato;pendiente_validacion
+ST-0084;084;2xNeg;ST-01;ST-01;ST-01;084.- 2xNeg;2xNeg.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0084.json;Lenguaje / candidato;pendiente_validacion
+ST-0085;085;3LEB;ST-01;ST-01;ST-01;085.- 3LEB;3LEB.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0085.json;Lenguaje / candidato;pendiente_validacion
+ST-0086;086;3x;ST-01;ST-01;ST-01;086.- 3x;3x.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0086.json;Lenguaje / candidato;pendiente_validacion
+ST-0087;087;4DL;ST-01;ST-01;ST-01;087.- 4DL;4DL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0087.json;Lenguaje / candidato;pendiente_validacion
+ST-0088;088;4KOWO-like esolang;ST-01;ST-01;ST-01;088.- 4KOWO-like esolang;4KOWO-like esolang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0088.json;Lenguaje / candidato;pendiente_validacion
+ST-0089;089;4s (Four Stacks);ST-01;ST-01;ST-01;089.- 4s (Four Stacks);4s (Four Stacks).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0089.json;Lenguaje / candidato;pendiente_validacion
+ST-0090;090;5;ST-01;ST-01;ST-01;090.- 5;5.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0090.json;Lenguaje / candidato;pendiente_validacion
+ST-0091;091;6 bits, 12 bytes;ST-01;ST-01;ST-01;091.- 6 bits, 12 bytes;6 bits, 12 bytes.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0091.json;Lenguaje / candidato;pendiente_validacion
+ST-0092;092;67;ST-01;ST-01;ST-01;092.- 67;67.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0092.json;Lenguaje / candidato;pendiente_validacion
+ST-0093;093;8ial;ST-01;ST-01;ST-01;093.- 8ial;8ial.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0093.json;Lenguaje / candidato;pendiente_validacion
+ST-0094;094;"9f87m4atttaaaou;";ST-01;ST-01;ST-01;"094.- 9f87m4atttaaaou;";"9f87m4atttaaaou;.png";creada_desde_inventario;Motor/Datos/Configuraciones/ST-0094.json;Lenguaje / candidato;pendiente_validacion
+ST-0095;095;";;;*++";ST-01;ST-01;ST-01;"095.- ;;;-++";";;;-++.png";creada_desde_inventario;Motor/Datos/Configuraciones/ST-0095.json;Lenguaje / candidato;pendiente_validacion
+ST-0096;096;=,-&~;ST-01;ST-01;ST-01;096.- =,-&~;=,-&~.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0096.json;Lenguaje / candidato;pendiente_validacion
+ST-0097;097;=?;ST-01;ST-01;ST-01;097.- =-;=-.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0097.json;Lenguaje / candidato;pendiente_validacion
+ST-0098;098;A Delusion of Control;ST-01;ST-01;ST-01;098.- A Delusion of Control;A Delusion of Control.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0098.json;Lenguaje / candidato;pendiente_validacion
+ST-0099;099;A Language Programmed While Listening to Godspeed You! Black Emperor;ST-01;ST-01;ST-01;099.- A Language Programmed While Listening to Godspee - ST-0099;A Language Programmed While Listening to Godspee - ST-0099.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0099.json;Lenguaje / candidato;pendiente_validacion
+ST-0100;100;A Question of Protocol;ST-01;ST-01;ST-01;100.- A Question of Protocol;A Question of Protocol.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0100.json;Lenguaje / candidato;pendiente_validacion
+ST-0101;101;A Slow Language;ST-01;ST-01;ST-01;101.- A Slow Language;A Slow Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0101.json;Lenguaje / candidato;pendiente_validacion
+ST-0102;102;A very minimal esolang with a very few amount of instructions;ST-01;ST-01;ST-01;102.- A very minimal esolang with a very few amount of instructions;A very minimal esolang with a very few amount of instructions.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0102.json;Lenguaje / candidato;pendiente_validacion
+ST-0103;103;A-SCP-M;ST-01;ST-01;ST-01;103.- A-SCP-M;A-SCP-M.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0103.json;Lenguaje / candidato;pendiente_validacion
+ST-0104;104;A-Skii;ST-01;ST-01;ST-01;104.- A-Skii;A-Skii.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0104.json;Lenguaje / candidato;pendiente_validacion
+ST-0105;105;A.R.T.I.C.L.E.;ST-01;ST-01;ST-01;105.- A.R.T.I.C.L.E;A.R.T.I.C.L.E.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0105.json;Lenguaje / candidato;pendiente_validacion
+ST-0106;106;A1;ST-01;ST-01;ST-01;106.- A1;A1.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0106.json;Lenguaje / candidato;pendiente_validacion
+ST-0107;107;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;ST-01;ST-01;ST-01;107.- AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0107.json;Lenguaje / candidato;pendiente_validacion
+ST-0108;108;ABPLWNL but with stack;ST-01;ST-01;ST-01;108.- ABPLWNL but with stack;ABPLWNL but with stack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0108.json;Lenguaje / candidato;pendiente_validacion
+ST-0109;109;Abstract;ST-01;ST-01;ST-01;109.- Abstract;Abstract.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0109.json;Lenguaje / candidato;pendiente_validacion
+ST-0110;110;Aceto;ST-01;ST-01;ST-01;110.- Aceto;Aceto.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0110.json;Lenguaje / candidato;pendiente_validacion
+ST-0111;111;Acrostic;ST-01;ST-01;ST-01;111.- Acrostic;Acrostic.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0111.json;Lenguaje / candidato;pendiente_validacion
+ST-0112;112;Adeco;ST-01;ST-01;ST-01;112.- Adeco;Adeco.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0112.json;Lenguaje / candidato;pendiente_validacion
+ST-0113;113;ADJUST;ST-01;ST-01;ST-01;113.- ADJUST;ADJUST.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0113.json;Lenguaje / candidato;pendiente_validacion
+ST-0114;114;ADxc;ST-01;ST-01;ST-01;114.- ADxc;ADxc.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0114.json;Lenguaje / candidato;pendiente_validacion
+ST-0115;115;AEL;ST-01;ST-01;ST-01;115.- AEL;AEL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0115.json;Lenguaje / candidato;pendiente_validacion
+ST-0116;116;After;ST-01;ST-01;ST-01;116.- After;After.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0116.json;Lenguaje / candidato;pendiente_validacion
+ST-0117;117;Afth;ST-01;ST-01;ST-01;117.- Afth;Afth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0117.json;Lenguaje / candidato;pendiente_validacion
+ST-0118;118;Afth64;ST-01;ST-01;ST-01;118.- Afth64;Afth64.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0118.json;Lenguaje / candidato;pendiente_validacion
+ST-0119;119;AFTL;ST-01;ST-01;ST-01;119.- AFTL;AFTL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0119.json;Lenguaje / candidato;pendiente_validacion
+ST-0120;120;Afz;ST-01;ST-01;ST-01;120.- Afz;Afz.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0120.json;Lenguaje / candidato;pendiente_validacion
+ST-0121;121;AGG;ST-01;ST-01;ST-01;121.- AGG;AGG.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0121.json;Lenguaje / candidato;pendiente_validacion
+ST-0122;122;AGSPL;ST-01;ST-01;ST-01;122.- AGSPL;AGSPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0122.json;Lenguaje / candidato;pendiente_validacion
+ST-0123;123;Airline Food;ST-01;ST-01;ST-01;123.- Airline Food;Airline Food.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0123.json;Lenguaje / candidato;pendiente_validacion
+ST-0124;124;Akdrfsbathnede knem;ST-01;ST-01;ST-01;124.- Akdrfsbathnede knem;Akdrfsbathnede knem.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0124.json;Lenguaje / candidato;pendiente_validacion
+ST-0125;125;ALAGUF;ST-01;ST-01;ST-01;125.- ALAGUF;ALAGUF.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0125.json;Lenguaje / candidato;pendiente_validacion
+ST-0126;126;Alex;ST-01;ST-01;ST-01;126.- Alex;Alex.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0126.json;Lenguaje / candidato;pendiente_validacion
+ST-0127;127;Alice;ST-01;ST-01;ST-01;127.- Alice;Alice.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0127.json;Lenguaje / candidato;pendiente_validacion
+ST-0128;128;ALIMBIHNN;ST-01;ST-01;ST-01;128.- ALIMBIHNN;ALIMBIHNN.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0128.json;Lenguaje / candidato;pendiente_validacion
+ST-0129;129;Aliquid;ST-01;ST-01;ST-01;129.- Aliquid;Aliquid.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0129.json;Lenguaje / candidato;pendiente_validacion
+ST-0130;130;AllChar;ST-01;ST-01;ST-01;130.- AllChar;AllChar.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0130.json;Lenguaje / candidato;pendiente_validacion
+ST-0131;131;ALLSCII;ST-01;ST-01;ST-01;131.- ALLSCII;ALLSCII.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0131.json;Lenguaje / candidato;pendiente_validacion
+ST-0132;132;Alphabet letters;ST-01;ST-01;ST-01;132.- Alphabet letters;Alphabet letters.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0132.json;Lenguaje / candidato;pendiente_validacion
+ST-0133;133;AlphaStack;ST-01;ST-01;ST-01;133.- AlphaStack;AlphaStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0133.json;Lenguaje / candidato;pendiente_validacion
+ST-0134;134;ALT-4;ST-01;ST-01;ST-01;134.- ALT-4;ALT-4.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0134.json;Lenguaje / candidato;pendiente_validacion
+ST-0135;135;AmBored;ST-01;ST-01;ST-01;135.- AmBored;AmBored.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0135.json;Lenguaje / candidato;pendiente_validacion
+ST-0136;136;AmBored++;ST-01;ST-01;ST-01;136.- AmBored++;AmBored++.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0136.json;Lenguaje / candidato;pendiente_validacion
+ST-0137;137;AmBored--;ST-01;ST-01;ST-01;137.- AmBored--;AmBored--.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0137.json;Lenguaje / candidato;pendiente_validacion
+ST-0138;138;Amino;ST-01;ST-01;ST-01;138.- Amino;Amino.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0138.json;Lenguaje / candidato;pendiente_validacion
+ST-0139;139;Amit;ST-01;ST-01;ST-01;139.- Amit;Amit.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0139.json;Lenguaje / candidato;pendiente_validacion
+ST-0140;140;Among Us;ST-01;ST-01;ST-01;140.- Among Us;Among Us.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0140.json;Lenguaje / candidato;pendiente_validacion
+ST-0141;141;Ampell;ST-01;ST-01;ST-01;141.- Ampell;Ampell.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0141.json;Lenguaje / candidato;pendiente_validacion
+ST-0142;142;Annihilator;ST-01;ST-01;ST-01;142.- Annihilator;Annihilator.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0142.json;Lenguaje / candidato;pendiente_validacion
+ST-0143;143;AnnoyingScript;ST-01;ST-01;ST-01;143.- AnnoyingScript;AnnoyingScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0143.json;Lenguaje / candidato;pendiente_validacion
+ST-0144;144;AnnoyStack;ST-01;ST-01;ST-01;144.- AnnoyStack;AnnoyStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0144.json;Lenguaje / candidato;pendiente_validacion
+ST-0145;145;AntiDupCall;ST-01;ST-01;ST-01;145.- AntiDupCall;AntiDupCall.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0145.json;Lenguaje / candidato;pendiente_validacion
+ST-0146;146;Ants;ST-01;ST-01;ST-01;146.- Ants;Ants.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0146.json;Lenguaje / candidato;pendiente_validacion
+ST-0147;147;AnyPL;ST-01;ST-01;ST-01;147.- AnyPL;AnyPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0147.json;Lenguaje / candidato;pendiente_validacion
+ST-0148;148;Apollo (PSTF);ST-01;ST-01;ST-01;148.- Apollo (PSTF);Apollo (PSTF).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0148.json;Lenguaje / candidato;pendiente_validacion
+ST-0149;149;Apysi;ST-01;ST-01;ST-01;149.- Apysi;Apysi.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0149.json;Lenguaje / candidato;pendiente_validacion
+ST-0150;150;Argh!;ST-01;ST-01;ST-01;150.- Argh!;Argh!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0150.json;Lenguaje / candidato;pendiente_validacion
+ST-0151;151;Arraything;ST-01;ST-01;ST-01;151.- Arraything;Arraything.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0151.json;Lenguaje / candidato;pendiente_validacion
+ST-0152;152;Arrows only;ST-01;ST-01;ST-01;152.- Arrows only;Arrows only.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0152.json;Lenguaje / candidato;pendiente_validacion
+ST-0153;153;Arsm;ST-01;ST-01;ST-01;153.- Arsm;Arsm.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0153.json;Lenguaje / candidato;pendiente_validacion
+ST-0154;154;Ascenic;ST-01;ST-01;ST-01;154.- Ascenic;Ascenic.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0154.json;Lenguaje / candidato;pendiente_validacion
+ST-0155;155;ASCIIORb;ST-01;ST-01;ST-01;155.- ASCIIORb;ASCIIORb.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0155.json;Lenguaje / candidato;pendiente_validacion
+ST-0156;156;Asm2bf;ST-01;ST-01;ST-01;156.- Asm2bf;Asm2bf.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0156.json;Lenguaje / candidato;pendiente_validacion
+ST-0157;157;At some land;ST-01;ST-01;ST-01;157.- At some land;At some land.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0157.json;Lenguaje / candidato;pendiente_validacion
+ST-0158;158;Auo;ST-01;ST-01;ST-01;158.- Auo;Auo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0158.json;Lenguaje / candidato;pendiente_validacion
+ST-0159;159;Axo;ST-01;ST-01;ST-01;159.- Axo;Axo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0159.json;Lenguaje / candidato;pendiente_validacion
+ST-0160;160;Aya;ST-01;ST-01;ST-01;160.- Aya;Aya.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0160.json;Lenguaje / candidato;pendiente_validacion
+ST-0161;161;Aɪ pʰiː eɪ;ST-01;ST-01;ST-01;161.- Aɪ pʰiː eɪ;Aɪ pʰiː eɪ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0161.json;Lenguaje / candidato;pendiente_validacion
+ST-0162;162;B;ST-01;ST-01;ST-01;162.- B;B.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0162.json;Lenguaje / candidato;pendiente_validacion
+ST-0163;163;B i n a r y;ST-01;ST-01;ST-01;163.- B i n a r y;B i n a r y.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0163.json;Lenguaje / candidato;pendiente_validacion
+ST-0164;164;Backhand;ST-01;ST-01;ST-01;164.- Backhand;Backhand.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0164.json;Lenguaje / candidato;pendiente_validacion
+ST-0165;165;Backpackr;ST-01;ST-01;ST-01;165.- Backpackr;Backpackr.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0165.json;Lenguaje / candidato;pendiente_validacion
+ST-0166;166;Backwords;ST-01;ST-01;ST-01;166.- Backwords;Backwords.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0166.json;Lenguaje / candidato;pendiente_validacion
+ST-0167;167;BAK;ST-01;ST-01;ST-01;167.- BAK;BAK.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0167.json;Lenguaje / candidato;pendiente_validacion
+ST-0168;168;Bantas;ST-01;ST-01;ST-01;168.- Bantas;Bantas.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0168.json;Lenguaje / candidato;pendiente_validacion
+ST-0169;169;Basic Stack;ST-01;ST-01;ST-01;169.- Basic Stack;Basic Stack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0169.json;Lenguaje / candidato;pendiente_validacion
+ST-0170;170;Basis;ST-01;ST-01;ST-01;170.- Basis;Basis.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0170.json;Lenguaje / candidato;pendiente_validacion
+ST-0171;171;Beatnik;ST-01;ST-01;ST-01;171.- Beatnik;Beatnik.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0171.json;Lenguaje / candidato;pendiente_validacion
+ST-0172;172;Beatnik Extended;ST-01;ST-01;ST-01;172.- Beatnik Extended;Beatnik Extended.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0172.json;Lenguaje / candidato;pendiente_validacion
+ST-0173;173;Bedtime;ST-01;ST-01;ST-01;173.- Bedtime;Bedtime.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0173.json;Lenguaje / candidato;pendiente_validacion
+ST-0174;174;Beebles;ST-01;ST-01;ST-01;174.- Beebles;Beebles.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0174.json;Lenguaje / candidato;pendiente_validacion
+ST-0175;175;Beef;ST-01;ST-01;ST-01;175.- Beef;Beef.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0175.json;Lenguaje / candidato;pendiente_validacion
+ST-0176;176;Beefydie;ST-01;ST-01;ST-01;176.- Beefydie;Beefydie.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0176.json;Lenguaje / candidato;pendiente_validacion
+ST-0177;177;BeeScript;ST-01;ST-01;ST-01;177.- BeeScript;BeeScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0177.json;Lenguaje / candidato;pendiente_validacion
+ST-0178;178;Beeswax;ST-01;ST-01;ST-01;178.- Beeswax;Beeswax.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0178.json;Lenguaje / candidato;pendiente_validacion
+ST-0179;179;Befalse;ST-01;ST-01;ST-01;179.- Befalse;Befalse.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0179.json;Lenguaje / candidato;pendiente_validacion
+ST-0180;180;Beforge;ST-01;ST-01;ST-01;180.- Beforge;Beforge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0180.json;Lenguaje / candidato;pendiente_validacion
+ST-0181;181;Befreege;ST-01;ST-01;ST-01;181.- Befreege;Befreege.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0181.json;Lenguaje / candidato;pendiente_validacion
+ST-0182;182;Bespoke;ST-01;ST-01;ST-01;182.- Bespoke;Bespoke.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0182.json;Lenguaje / candidato;pendiente_validacion
+ST-0183;183;Betul Betul BetulLang;ST-01;ST-01;ST-01;183.- Betul Betul BetulLang;Betul Betul BetulLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0183.json;Lenguaje / candidato;pendiente_validacion
+ST-0184;184;BF-PDA;ST-01;ST-01;ST-01;184.- BF-PDA;BF-PDA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0184.json;Lenguaje / candidato;pendiente_validacion
+ST-0185;185;BFI;ST-01;ST-01;ST-01;185.- BFI;BFI.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0185.json;Lenguaje / candidato;pendiente_validacion
+ST-0186;186;Bigspace;ST-01;ST-01;ST-01;186.- Bigspace;Bigspace.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0186.json;Lenguaje / candidato;pendiente_validacion
+ST-0187;187;BIITI;ST-01;ST-01;ST-01;187.- BIITI;BIITI.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0187.json;Lenguaje / candidato;pendiente_validacion
+ST-0188;188;Billow;ST-01;ST-01;ST-01;188.- Billow;Billow.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0188.json;Lenguaje / candidato;pendiente_validacion
+ST-0189;189;Bind;ST-01;ST-01;ST-01;189.- Bind;Bind.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0189.json;Lenguaje / candidato;pendiente_validacion
+ST-0190;190;Binerdy;ST-01;ST-01;ST-01;190.- Binerdy;Binerdy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0190.json;Lenguaje / candidato;pendiente_validacion
+ST-0191;191;Bipoint;ST-01;ST-01;ST-01;191.- Bipoint;Bipoint.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0191.json;Lenguaje / candidato;pendiente_validacion
+ST-0192;192;Birb;ST-01;ST-01;ST-01;192.- Birb;Birb.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0192.json;Lenguaje / candidato;pendiente_validacion
+ST-0193;193;Bitwise Cyclic Tack;ST-01;ST-01;ST-01;193.- Bitwise Cyclic Tack;Bitwise Cyclic Tack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0193.json;Lenguaje / candidato;pendiente_validacion
+ST-0194;194;Blackberry;ST-01;ST-01;ST-01;194.- Blackberry;Blackberry.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0194.json;Lenguaje / candidato;pendiente_validacion
+ST-0195;195;Blackspace;ST-01;ST-01;ST-01;195.- Blackspace;Blackspace.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0195.json;Lenguaje / candidato;pendiente_validacion
+ST-0196;196;Blank;ST-01;ST-01;ST-01;196.- Blank;Blank.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0196.json;Lenguaje / candidato;pendiente_validacion
+ST-0197;197;Blarb;ST-01;ST-01;ST-01;197.- Blarb;Blarb.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0197.json;Lenguaje / candidato;pendiente_validacion
+ST-0198;198;Bleph!;ST-01;ST-01;ST-01;198.- Bleph!;Bleph!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0198.json;Lenguaje / candidato;pendiente_validacion
+ST-0199;199;Bltch1ang;ST-01;ST-01;ST-01;199.- Bltch1ang;Bltch1ang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0199.json;Lenguaje / candidato;pendiente_validacion
+ST-0200;200;Bogus;ST-01;ST-01;ST-01;200.- Bogus;Bogus.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0200.json;Lenguaje / candidato;pendiente_validacion
+ST-0201;201;Bolaga;ST-01;ST-01;ST-01;201.- Bolaga;Bolaga.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0201.json;Lenguaje / candidato;pendiente_validacion
+ST-0202;202;BooleanFunge;ST-01;ST-01;ST-01;202.- BooleanFunge;BooleanFunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0202.json;Lenguaje / candidato;pendiente_validacion
+ST-0203;203;Boolet;ST-01;ST-01;ST-01;203.- Boolet;Boolet.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0203.json;Lenguaje / candidato;pendiente_validacion
+ST-0204;204;BOOMOP;ST-01;ST-01;ST-01;204.- BOOMOP;BOOMOP.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0204.json;Lenguaje / candidato;pendiente_validacion
+ST-0205;205;Boring Chef;ST-01;ST-01;ST-01;205.- Boring Chef;Boring Chef.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0205.json;Lenguaje / candidato;pendiente_validacion
+ST-0206;206;Borth;ST-01;ST-01;ST-01;206.- Borth;Borth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0206.json;Lenguaje / candidato;pendiente_validacion
+ST-0207;207;Boxes;ST-01;ST-01;ST-01;207.- Boxes;Boxes.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0207.json;Lenguaje / candidato;pendiente_validacion
+ST-0208;208;Br greater than;ST-01;ST-01;ST-01;208.- Br greater than;Br greater than.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0208.json;Lenguaje / candidato;pendiente_validacion
+ST-0209;209;Brace For Impact;ST-01;ST-01;ST-01;209.- Brace For Impact;Brace For Impact.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0209.json;Lenguaje / candidato;pendiente_validacion
+ST-0210;210;Brackit;ST-01;ST-01;ST-01;210.- Brackit;Brackit.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0210.json;Lenguaje / candidato;pendiente_validacion
+ST-0211;211;Braimmental;ST-01;ST-01;ST-01;211.- Braimmental;Braimmental.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0211.json;Lenguaje / candidato;pendiente_validacion
+ST-0212;212;Braincrypt;ST-01;ST-01;ST-01;212.- Braincrypt;Braincrypt.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0212.json;Lenguaje / candidato;pendiente_validacion
+ST-0213;213;Braingolf;ST-01;ST-01;ST-01;213.- Braingolf;Braingolf.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0213.json;Lenguaje / candidato;pendiente_validacion
+ST-0214;214;Brainknot;ST-01;ST-01;ST-01;214.- Brainknot;Brainknot.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0214.json;Lenguaje / candidato;pendiente_validacion
+ST-0215;215;Brainscrambler;ST-01;ST-01;ST-01;215.- Brainscrambler;Brainscrambler.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0215.json;Lenguaje / candidato;pendiente_validacion
+ST-0216;216;Brainstack;ST-01;ST-01;ST-01;216.- Brainstack;Brainstack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0216.json;Lenguaje / candidato;pendiente_validacion
+ST-0217;217;Brainstack(islptng);ST-01;ST-01;ST-01;217.- Brainstack(islptng);Brainstack(islptng).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0217.json;Lenguaje / candidato;pendiente_validacion
+ST-0218;218;Brainstuck;ST-01;ST-01;ST-01;218.- Brainstuck;Brainstuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0218.json;Lenguaje / candidato;pendiente_validacion
+ST-0219;219;Brainyay;ST-01;ST-01;ST-01;219.- Brainyay;Brainyay.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0219.json;Lenguaje / candidato;pendiente_validacion
+ST-0220;220;BRASCA;ST-01;ST-01;ST-01;220.- BRASCA;BRASCA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0220.json;Lenguaje / candidato;pendiente_validacion
+ST-0221;221;Briefscript;ST-01;ST-01;ST-01;221.- Briefscript;Briefscript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0221.json;Lenguaje / candidato;pendiente_validacion
+ST-0222;222;Bring to another;ST-01;ST-01;ST-01;222.- Bring to another;Bring to another.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0222.json;Lenguaje / candidato;pendiente_validacion
+ST-0223;223;Brit;ST-01;ST-01;ST-01;223.- Brit;Brit.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0223.json;Lenguaje / candidato;pendiente_validacion
+ST-0224;224;Broccoli;ST-01;ST-01;ST-01;224.- Broccoli;Broccoli.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0224.json;Lenguaje / candidato;pendiente_validacion
+ST-0225;225;Broken stack element;ST-01;ST-01;ST-01;225.- Broken stack element;Broken stack element.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0225.json;Lenguaje / candidato;pendiente_validacion
+ST-0226;226;Bruzzet;ST-01;ST-01;ST-01;226.- Bruzzet;Bruzzet.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0226.json;Lenguaje / candidato;pendiente_validacion
+ST-0227;227;BSM;ST-01;ST-01;ST-01;227.- BSM;BSM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0227.json;Lenguaje / candidato;pendiente_validacion
+ST-0228;228;Bullfrog;ST-01;ST-01;ST-01;228.- Bullfrog;Bullfrog.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0228.json;Lenguaje / candidato;pendiente_validacion
+ST-0229;229;Bur;ST-01;ST-01;ST-01;229.- Bur;Bur.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0229.json;Lenguaje / candidato;pendiente_validacion
+ST-0230;230;Burlesque;ST-01;ST-01;ST-01;230.- Burlesque;Burlesque.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0230.json;Lenguaje / candidato;pendiente_validacion
+ST-0231;231;Byllow;ST-01;ST-01;ST-01;231.- Byllow;Byllow.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0231.json;Lenguaje / candidato;pendiente_validacion
+ST-0232;232;ByT;ST-01;ST-01;ST-01;232.- ByT;ByT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0232.json;Lenguaje / candidato;pendiente_validacion
+ST-0233;233;C@;ST-01;ST-01;ST-01;233.- C@;C@.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0233.json;Lenguaje / candidato;pendiente_validacion
+ST-0234;234;C@++;ST-01;ST-01;ST-01;234.- C@++;C@++.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0234.json;Lenguaje / candidato;pendiente_validacion
+ST-0235;235;CAESAR;ST-01;ST-01;ST-01;235.- CAESAR;CAESAR.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0235.json;Lenguaje / candidato;pendiente_validacion
+ST-0236;236;Calculator;ST-01;ST-01;ST-01;236.- Calculator;Calculator.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0236.json;Lenguaje / candidato;pendiente_validacion
+ST-0237;237;Calculator.app;ST-01;ST-01;ST-01;237.- Calculator.app;Calculator.app.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0237.json;Lenguaje / candidato;pendiente_validacion
+ST-0238;238;Calculon;ST-01;ST-01;ST-01;238.- Calculon;Calculon.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0238.json;Lenguaje / candidato;pendiente_validacion
+ST-0239;239;Calcutape;ST-01;ST-01;ST-01;239.- Calcutape;Calcutape.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0239.json;Lenguaje / candidato;pendiente_validacion
+ST-0240;240;CalScript;ST-01;ST-01;ST-01;240.- CalScript;CalScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0240.json;Lenguaje / candidato;pendiente_validacion
+ST-0241;241;Campfire;ST-01;ST-01;ST-01;241.- Campfire;Campfire.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0241.json;Lenguaje / candidato;pendiente_validacion
+ST-0242;242;Cantor;ST-01;ST-01;ST-01;242.- Cantor;Cantor.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0242.json;Lenguaje / candidato;pendiente_validacion
+ST-0243;243;Capsule;ST-01;ST-01;ST-01;243.- Capsule;Capsule.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0243.json;Lenguaje / candidato;pendiente_validacion
+ST-0244;244;Captive;ST-01;ST-01;ST-01;244.- Captive;Captive.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0244.json;Lenguaje / candidato;pendiente_validacion
+ST-0245;245;Carriage;ST-01;ST-01;ST-01;245.- Carriage;Carriage.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0245.json;Lenguaje / candidato;pendiente_validacion
+ST-0246;246;Categorial;ST-01;ST-01;ST-01;246.- Categorial;Categorial.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0246.json;Lenguaje / candidato;pendiente_validacion
+ST-0247;247;CATHY;ST-01;ST-01;ST-01;247.- CATHY;CATHY.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0247.json;Lenguaje / candidato;pendiente_validacion
+ST-0248;248;Cerberus;ST-01;ST-01;ST-01;248.- Cerberus;Cerberus.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0248.json;Lenguaje / candidato;pendiente_validacion
+ST-0249;249;Cf;ST-01;ST-01;ST-01;249.- Cf;Cf.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0249.json;Lenguaje / candidato;pendiente_validacion
+ST-0250;250;Chainlang;ST-01;ST-01;ST-01;250.- Chainlang;Chainlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0250.json;Lenguaje / candidato;pendiente_validacion
+ST-0251;251;Charm;ST-01;ST-01;ST-01;251.- Charm;Charm.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0251.json;Lenguaje / candidato;pendiente_validacion
+ST-0252;252;Cheers;ST-01;ST-01;ST-01;252.- Cheers;Cheers.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0252.json;Lenguaje / candidato;pendiente_validacion
+ST-0253;253;Cheesecake;ST-01;ST-01;ST-01;253.- Cheesecake;Cheesecake.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0253.json;Lenguaje / candidato;pendiente_validacion
+ST-0254;254;Chef;ST-01;ST-01;ST-01;254.- Chef;Chef.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0254.json;Lenguaje / candidato;pendiente_validacion
+ST-0255;255;Chem;ST-01;ST-01;ST-01;255.- Chem;Chem.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0255.json;Lenguaje / candidato;pendiente_validacion
+ST-0256;256;Chicken;ST-01;ST-01;ST-01;256.- Chicken;Chicken.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0256.json;Lenguaje / candidato;pendiente_validacion
+ST-0257;257;Chomp;ST-01;ST-01;ST-01;257.- Chomp;Chomp.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0257.json;Lenguaje / candidato;pendiente_validacion
+ST-0258;258;Chops;ST-01;ST-01;ST-01;258.- Chops;Chops.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0258.json;Lenguaje / candidato;pendiente_validacion
+ST-0259;259;ChromaCode;ST-01;ST-01;ST-01;259.- ChromaCode;ChromaCode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0259.json;Lenguaje / candidato;pendiente_validacion
+ST-0260;260;Chronos;ST-01;ST-01;ST-01;260.- Chronos;Chronos.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0260.json;Lenguaje / candidato;pendiente_validacion
+ST-0261;261;Churro;ST-01;ST-01;ST-01;261.- Churro;Churro.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0261.json;Lenguaje / candidato;pendiente_validacion
+ST-0262;262;Cipher;ST-01;ST-01;ST-01;262.- Cipher;Cipher.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0262.json;Lenguaje / candidato;pendiente_validacion
+ST-0263;263;Cixl;ST-01;ST-01;ST-01;263.- Cixl;Cixl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0263.json;Lenguaje / candidato;pendiente_validacion
+ST-0264;264;CJam;ST-01;ST-01;ST-01;264.- CJam;CJam.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0264.json;Lenguaje / candidato;pendiente_validacion
+ST-0265;265;CJam-Flavored Underload;ST-01;ST-01;ST-01;265.- CJam-Flavored Underload;CJam-Flavored Underload.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0265.json;Lenguaje / candidato;pendiente_validacion
+ST-0266;266;CJKGolfer;ST-01;ST-01;ST-01;266.- CJKGolfer;CJKGolfer.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0266.json;Lenguaje / candidato;pendiente_validacion
+ST-0267;267;Clem;ST-01;ST-01;ST-01;267.- Clem;Clem.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0267.json;Lenguaje / candidato;pendiente_validacion
+ST-0268;268;COBOL;ST-01;ST-01;ST-01;268.- COBOL;COBOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0268.json;Lenguaje / candidato;pendiente_validacion
+ST-0269;269;Code your own instructions, lazyass;ST-01;ST-01;ST-01;269.- Code your own instructions, lazyass;Code your own instructions, lazyass.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0269.json;Lenguaje / candidato;pendiente_validacion
+ST-0270;270;Codename: CRAWL;ST-01;ST-01;ST-01;270.- Codename- CRAWL;Codename- CRAWL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0270.json;Lenguaje / candidato;pendiente_validacion
+ST-0271;271;Cogc;ST-01;ST-01;ST-01;271.- Cogc;Cogc.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0271.json;Lenguaje / candidato;pendiente_validacion
+ST-0272;272;Collabi;ST-01;ST-01;ST-01;272.- Collabi;Collabi.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0272.json;Lenguaje / candidato;pendiente_validacion
+ST-0273;273;Collern;ST-01;ST-01;ST-01;273.- Collern;Collern.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0273.json;Lenguaje / candidato;pendiente_validacion
+ST-0274;274;Color Dialog;ST-01;ST-01;ST-01;274.- Color Dialog;Color Dialog.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0274.json;Lenguaje / candidato;pendiente_validacion
+ST-0275;275;Color Scheme;ST-01;ST-01;ST-01;275.- Color Scheme;Color Scheme.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0275.json;Lenguaje / candidato;pendiente_validacion
+ST-0276;276;Combined() Task() Force();ST-01;ST-01;ST-01;276.- Combined() Task() Force();Combined() Task() Force().png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0276.json;Lenguaje / candidato;pendiente_validacion
+ST-0277;277;ComeFrom;ST-01;ST-01;ST-01;277.- ComeFrom;ComeFrom.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0277.json;Lenguaje / candidato;pendiente_validacion
+ST-0278;278;ComeFrom2;ST-01;ST-01;ST-01;278.- ComeFrom2;ComeFrom2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0278.json;Lenguaje / candidato;pendiente_validacion
+ST-0279;279;Commlang;ST-01;ST-01;ST-01;279.- Commlang;Commlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0279.json;Lenguaje / candidato;pendiente_validacion
+ST-0280;280;Comp;ST-01;ST-01;ST-01;280.- Comp;Comp.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0280.json;Lenguaje / candidato;pendiente_validacion
+ST-0281;281;Complack;ST-01;ST-01;ST-01;281.- Complack;Complack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0281.json;Lenguaje / candidato;pendiente_validacion
+ST-0282;282;Complode;ST-01;ST-01;ST-01;282.- Complode;Complode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0282.json;Lenguaje / candidato;pendiente_validacion
+ST-0283;283;Composite;ST-01;ST-01;ST-01;283.- Composite;Composite.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0283.json;Lenguaje / candidato;pendiente_validacion
+ST-0284;284;Comun;ST-01;ST-01;ST-01;284.- Comun;Comun.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0284.json;Lenguaje / candidato;pendiente_validacion
+ST-0285;285;Conditionalism;ST-01;ST-01;ST-01;285.- Conditionalism;Conditionalism.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0285.json;Lenguaje / candidato;pendiente_validacion
+ST-0286;286;Confusing;ST-01;ST-01;ST-01;286.- Confusing;Confusing.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0286.json;Lenguaje / candidato;pendiente_validacion
+ST-0287;287;Control Character;ST-01;ST-01;ST-01;287.- Control Character;Control Character.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0287.json;Lenguaje / candidato;pendiente_validacion
+ST-0288;288;COPIED!;ST-01;ST-01;ST-01;288.- COPIED!;COPIED!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0288.json;Lenguaje / candidato;pendiente_validacion
+ST-0289;289;COPY WITH @;ST-01;ST-01;ST-01;289.- COPY WITH @;COPY WITH @.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0289.json;Lenguaje / candidato;pendiente_validacion
+ST-0290;290;COSOL;ST-01;ST-01;ST-01;290.- COSOL;COSOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0290.json;Lenguaje / candidato;pendiente_validacion
+ST-0291;291;COSOL26;ST-01;ST-01;ST-01;291.- COSOL26;COSOL26.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0291.json;Lenguaje / candidato;pendiente_validacion
+ST-0292;292;Cotwo;ST-01;ST-01;ST-01;292.- Cotwo;Cotwo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0292.json;Lenguaje / candidato;pendiente_validacion
+ST-0293;293;Count;ST-01;ST-01;ST-01;293.- Count;Count.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0293.json;Lenguaje / candidato;pendiente_validacion
+ST-0294;294;Countercall;ST-01;ST-01;ST-01;294.- Countercall;Countercall.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0294.json;Lenguaje / candidato;pendiente_validacion
+ST-0295;295;CraftyFunge;ST-01;ST-01;ST-01;295.- CraftyFunge;CraftyFunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0295.json;Lenguaje / candidato;pendiente_validacion
+ST-0296;296;Crupe;ST-01;ST-01;ST-01;296.- Crupe;Crupe.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0296.json;Lenguaje / candidato;pendiente_validacion
+ST-0297;297;Cscalls;ST-01;ST-01;ST-01;297.- Cscalls;Cscalls.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0297.json;Lenguaje / candidato;pendiente_validacion
+ST-0298;298;CSL;ST-01;ST-01;ST-01;298.- CSL;CSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0298.json;Lenguaje / candidato;pendiente_validacion
+ST-0299;299;Ctions;ST-01;ST-01;ST-01;299.- Ctions;Ctions.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0299.json;Lenguaje / candidato;pendiente_validacion
+ST-0300;300;Ctonia;ST-01;ST-01;ST-01;300.- Ctonia;Ctonia.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0300.json;Lenguaje / candidato;pendiente_validacion
+ST-0301;301;Cube;ST-01;ST-01;ST-01;301.- Cube;Cube.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0301.json;Lenguaje / candidato;pendiente_validacion
+ST-0302;302;Cubed;ST-01;ST-01;ST-01;302.- Cubed;Cubed.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0302.json;Lenguaje / candidato;pendiente_validacion
+ST-0303;303;Cubix;ST-01;ST-01;ST-01;303.- Cubix;Cubix.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0303.json;Lenguaje / candidato;pendiente_validacion
+ST-0304;304;Cuemtdldbs;ST-01;ST-01;ST-01;304.- Cuemtdldbs;Cuemtdldbs.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0304.json;Lenguaje / candidato;pendiente_validacion
+ST-0305;305;Cycle;ST-01;ST-01;ST-01;305.- Cycle;Cycle.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0305.json;Lenguaje / candidato;pendiente_validacion
+ST-0306;306;CYOA;ST-01;ST-01;ST-01;306.- CYOA;CYOA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0306.json;Lenguaje / candidato;pendiente_validacion
+ST-0307;307;Cíonom;ST-01;ST-01;ST-01;307.- Cíonom;Cíonom.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0307.json;Lenguaje / candidato;pendiente_validacion
+ST-0308;308;D/Q;ST-01;ST-01;ST-01;308.- D-Q;D-Q.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0308.json;Lenguaje / candidato;pendiente_validacion
+ST-0309;309;Dashes;ST-01;ST-01;ST-01;309.- Dashes;Dashes.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0309.json;Lenguaje / candidato;pendiente_validacion
+ST-0310;310;Dathanna;ST-01;ST-01;ST-01;310.- Dathanna;Dathanna.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0310.json;Lenguaje / candidato;pendiente_validacion
+ST-0311;311;DBFV!;ST-01;ST-01;ST-01;311.- DBFV!;DBFV!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0311.json;Lenguaje / candidato;pendiente_validacion
+ST-0312;312;Dc;ST-01;ST-01;ST-01;312.- Dc;Dc.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0312.json;Lenguaje / candidato;pendiente_validacion
+ST-0313;313;DDuuaall;ST-01;ST-01;ST-01;313.- DDuuaall;DDuuaall.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0313.json;Lenguaje / candidato;pendiente_validacion
+ST-0314;314;Deadfish PDA;ST-01;ST-01;ST-01;314.- Deadfish PDA;Deadfish PDA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0314.json;Lenguaje / candidato;pendiente_validacion
+ST-0315;315;Decimal;ST-01;ST-01;ST-01;315.- Decimal;Decimal.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0315.json;Lenguaje / candidato;pendiente_validacion
+ST-0316;316;Deoxyribose;ST-01;ST-01;ST-01;316.- Deoxyribose;Deoxyribose.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0316.json;Lenguaje / candidato;pendiente_validacion
+ST-0317;317;Diabetes mellitus;ST-01;ST-01;ST-01;317.- Diabetes mellitus;Diabetes mellitus.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0317.json;Lenguaje / candidato;pendiente_validacion
+ST-0318;318;Difficult;ST-01;ST-01;ST-01;318.- Difficult;Difficult.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0318.json;Lenguaje / candidato;pendiente_validacion
+ST-0319;319;Diner;ST-01;ST-01;ST-01;319.- Diner;Diner.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0319.json;Lenguaje / candidato;pendiente_validacion
+ST-0320;320;Dip;ST-01;ST-01;ST-01;320.- Dip;Dip.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0320.json;Lenguaje / candidato;pendiente_validacion
+ST-0321;321;Dirac;ST-01;ST-01;ST-01;321.- Dirac;Dirac.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0321.json;Lenguaje / candidato;pendiente_validacion
+ST-0322;322;Direction;ST-01;ST-01;ST-01;322.- Direction;Direction.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0322.json;Lenguaje / candidato;pendiente_validacion
+ST-0323;323;Dirty;ST-01;ST-01;ST-01;323.- Dirty;Dirty.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0323.json;Lenguaje / candidato;pendiente_validacion
+ST-0324;324;Dish;ST-01;ST-01;ST-01;324.- Dish;Dish.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0324.json;Lenguaje / candidato;pendiente_validacion
+ST-0325;325;Ditch;ST-01;ST-01;ST-01;325.- Ditch;Ditch.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0325.json;Lenguaje / candidato;pendiente_validacion
+ST-0326;326;DJ Qarkegs - Above The Sky;ST-01;ST-01;ST-01;326.- DJ Qarkegs - Above The Sky;DJ Qarkegs - Above The Sky.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0326.json;Lenguaje / candidato;pendiente_validacion
+ST-0327;327;Do Minsk Family;ST-01;ST-01;ST-01;327.- Do Minsk Family;Do Minsk Family.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0327.json;Lenguaje / candidato;pendiente_validacion
+ST-0328;328;Do while true;ST-01;ST-01;ST-01;328.- Do while true;Do while true.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0328.json;Lenguaje / candidato;pendiente_validacion
+ST-0329;329;Dolfins grace;ST-01;ST-01;ST-01;329.- Dolfins grace;Dolfins grace.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0329.json;Lenguaje / candidato;pendiente_validacion
+ST-0330;330;DominoScript;ST-01;ST-01;ST-01;330.- DominoScript;DominoScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0330.json;Lenguaje / candidato;pendiente_validacion
+ST-0331;331;Dorklang;ST-01;ST-01;ST-01;331.- Dorklang;Dorklang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0331.json;Lenguaje / candidato;pendiente_validacion
+ST-0332;332;DotSF;ST-01;ST-01;ST-01;332.- DotSF;DotSF.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0332.json;Lenguaje / candidato;pendiente_validacion
+ST-0333;333;Dotter;ST-01;ST-01;ST-01;333.- Dotter;Dotter.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0333.json;Lenguaje / candidato;pendiente_validacion
+ST-0334;334;DQ;ST-01;ST-01;ST-01;334.- DQ;DQ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0334.json;Lenguaje / candidato;pendiente_validacion
+ST-0335;335;Dragostea din tei;ST-01;ST-01;ST-01;335.- Dragostea din tei;Dragostea din tei.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0335.json;Lenguaje / candidato;pendiente_validacion
+ST-0336;336;Dream Island;ST-01;ST-01;ST-01;336.- Dream Island;Dream Island.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0336.json;Lenguaje / candidato;pendiente_validacion
+ST-0337;337;Drift;ST-01;ST-01;ST-01;337.- Drift;Drift.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0337.json;Lenguaje / candidato;pendiente_validacion
+ST-0338;338;Drive-In Window TC;ST-01;ST-01;ST-01;338.- Drive-In Window TC;Drive-In Window TC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0338.json;Lenguaje / candidato;pendiente_validacion
+ST-0339;339;Drw;ST-01;ST-01;ST-01;339.- Drw;Drw.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0339.json;Lenguaje / candidato;pendiente_validacion
+ST-0340;340;DSL;ST-01;ST-01;ST-01;340.- DSL;DSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0340.json;Lenguaje / candidato;pendiente_validacion
+ST-0341;341;DStack;ST-01;ST-01;ST-01;341.- DStack;DStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0341.json;Lenguaje / candidato;pendiente_validacion
+ST-0342;342;Duck;ST-01;ST-01;ST-01;342.- Duck;Duck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0342.json;Lenguaje / candidato;pendiente_validacion
+ST-0343;343;DUP;ST-01;ST-01;ST-01;343.- DUP;DUP.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0343.json;Lenguaje / candidato;pendiente_validacion
+ST-0344;344;Dynamic Contraction System;ST-01;ST-01;ST-01;344.- Dynamic Contraction System;Dynamic Contraction System.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0344.json;Lenguaje / candidato;pendiente_validacion
+ST-0345;345;E (eeEee);ST-01;ST-01;ST-01;345.- E (eeEee);E (eeEee).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0345.json;Lenguaje / candidato;pendiente_validacion
+ST-0346;346;E q u a t i o n;ST-01;ST-01;ST-01;346.- E q u a t i o n;E q u a t i o n.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0346.json;Lenguaje / candidato;pendiente_validacion
+ST-0347;347;EchoLang (I rember);ST-01;ST-01;ST-01;347.- EchoLang (I rember);EchoLang (I rember).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0347.json;Lenguaje / candidato;pendiente_validacion
+ST-0348;348;Eek!;ST-01;ST-01;ST-01;348.- Eek!;Eek!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0348.json;Lenguaje / candidato;pendiente_validacion
+ST-0349;349;Electra;ST-01;ST-01;ST-01;349.- Electra;Electra.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0349.json;Lenguaje / candidato;pendiente_validacion
+ST-0350;350;Element;ST-01;ST-01;ST-01;350.- Element;Element.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0350.json;Lenguaje / candidato;pendiente_validacion
+ST-0351;351;ElemScript;ST-01;ST-01;ST-01;351.- ElemScript;ElemScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0351.json;Lenguaje / candidato;pendiente_validacion
+ST-0352;352;Elog;ST-01;ST-01;ST-01;352.- Elog;Elog.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0352.json;Lenguaje / candidato;pendiente_validacion
+ST-0353;353;Emd;ST-01;ST-01;ST-01;353.- Emd;Emd.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0353.json;Lenguaje / candidato;pendiente_validacion
+ST-0354;354;Emit;ST-01;ST-01;ST-01;354.- Emit;Emit.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0354.json;Lenguaje / candidato;pendiente_validacion
+ST-0355;355;Emmental;ST-01;ST-01;ST-01;355.- Emmental;Emmental.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0355.json;Lenguaje / candidato;pendiente_validacion
+ST-0356;356;EmojiCoder;ST-01;ST-01;ST-01;356.- EmojiCoder;EmojiCoder.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0356.json;Lenguaje / candidato;pendiente_validacion
+ST-0357;357;Emojifunge;ST-01;ST-01;ST-01;357.- Emojifunge;Emojifunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0357.json;Lenguaje / candidato;pendiente_validacion
+ST-0358;358;EmojiStack;ST-01;ST-01;ST-01;358.- EmojiStack;EmojiStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0358.json;Lenguaje / candidato;pendiente_validacion
+ST-0359;359;Emotinomicon;ST-01;ST-01;ST-01;359.- Emotinomicon;Emotinomicon.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0359.json;Lenguaje / candidato;pendiente_validacion
+ST-0360;360;En el café;ST-01;ST-01;ST-01;360.- En el café;En el café.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0360.json;Lenguaje / candidato;pendiente_validacion
+ST-0361;361;Enema;ST-01;ST-01;ST-01;361.- Enema;Enema.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0361.json;Lenguaje / candidato;pendiente_validacion
+ST-0362;362;English Binerdy;ST-01;ST-01;ST-01;362.- English Binerdy;English Binerdy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0362.json;Lenguaje / candidato;pendiente_validacion
+ST-0363;363;Eniuq;ST-01;ST-01;ST-01;363.- Eniuq;Eniuq.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0363.json;Lenguaje / candidato;pendiente_validacion
+ST-0364;364;Enjamb;ST-01;ST-01;ST-01;364.- Enjamb;Enjamb.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0364.json;Lenguaje / candidato;pendiente_validacion
+ST-0365;365;Entish;ST-01;ST-01;ST-01;365.- Entish;Entish.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0365.json;Lenguaje / candidato;pendiente_validacion
+ST-0366;366;EOOOL;ST-01;ST-01;ST-01;366.- EOOOL;EOOOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0366.json;Lenguaje / candidato;pendiente_validacion
+ST-0367;367;Epsilo;ST-01;ST-01;ST-01;367.- Epsilo;Epsilo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0367.json;Lenguaje / candidato;pendiente_validacion
+ST-0368;368;Equipage;ST-01;ST-01;ST-01;368.- Equipage;Equipage.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0368.json;Lenguaje / candidato;pendiente_validacion
+ST-0369;369;Eror;ST-01;ST-01;ST-01;369.- Eror;Eror.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0369.json;Lenguaje / candidato;pendiente_validacion
+ST-0370;370;Esolang spec;ST-01;ST-01;ST-01;370.- Esolang spec;Esolang spec.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0370.json;Lenguaje / candidato;pendiente_validacion
+ST-0371;371;EsoML;ST-01;ST-01;ST-01;371.- EsoML;EsoML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0371.json;Lenguaje / candidato;pendiente_validacion
+ST-0372;372;ESON;ST-01;ST-01;ST-01;372.- ESON;ESON.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0372.json;Lenguaje / candidato;pendiente_validacion
+ST-0373;373;Esoteric Sequence of Numbers;ST-01;ST-01;ST-01;373.- Esoteric Sequence of Numbers;Esoteric Sequence of Numbers.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0373.json;Lenguaje / candidato;pendiente_validacion
+ST-0374;374;ETA;ST-01;ST-01;ST-01;374.- ETA;ETA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0374.json;Lenguaje / candidato;pendiente_validacion
+ST-0375;375;Euclid;ST-01;ST-01;ST-01;375.- Euclid;Euclid.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0375.json;Lenguaje / candidato;pendiente_validacion
+ST-0376;376;Eval;ST-01;ST-01;ST-01;376.- Eval;Eval.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0376.json;Lenguaje / candidato;pendiente_validacion
+ST-0377;377;Everyday;ST-01;ST-01;ST-01;377.- Everyday;Everyday.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0377.json;Lenguaje / candidato;pendiente_validacion
+ST-0378;378;Eviledon;ST-01;ST-01;ST-01;378.- Eviledon;Eviledon.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0378.json;Lenguaje / candidato;pendiente_validacion
+ST-0379;379;EVM;ST-01;ST-01;ST-01;379.- EVM;EVM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0379.json;Lenguaje / candidato;pendiente_validacion
+ST-0380;380;Excellerated Short-Term Memory Loss;ST-01;ST-01;ST-01;380.- Excellerated Short-Term Memory Loss;Excellerated Short-Term Memory Loss.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0380.json;Lenguaje / candidato;pendiente_validacion
+ST-0381;381;EXDotSF;ST-01;ST-01;ST-01;381.- EXDotSF;EXDotSF.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0381.json;Lenguaje / candidato;pendiente_validacion
+ST-0382;382;Exechars;ST-01;ST-01;ST-01;382.- Exechars;Exechars.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0382.json;Lenguaje / candidato;pendiente_validacion
+ST-0383;383;Execode;ST-01;ST-01;ST-01;383.- Execode;Execode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0383.json;Lenguaje / candidato;pendiente_validacion
+ST-0384;384;Execoil;ST-01;ST-01;ST-01;384.- Execoil;Execoil.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0384.json;Lenguaje / candidato;pendiente_validacion
+ST-0385;385;Expload;ST-01;ST-01;ST-01;385.- Expload;Expload.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0385.json;Lenguaje / candidato;pendiente_validacion
+ST-0386;386;ExtendedFuck;ST-01;ST-01;ST-01;386.- ExtendedFuck;ExtendedFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0386.json;Lenguaje / candidato;pendiente_validacion
+ST-0387;387;Fackward;ST-01;ST-01;ST-01;387.- Fackward;Fackward.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0387.json;Lenguaje / candidato;pendiente_validacion
+ST-0388;388;Factory;ST-01;ST-01;ST-01;388.- Factory;Factory.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0388.json;Lenguaje / candidato;pendiente_validacion
+ST-0389;389;FAKE;ST-01;ST-01;ST-01;389.- FAKE;FAKE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0389.json;Lenguaje / candidato;pendiente_validacion
+ST-0390;390;Falsish;ST-01;ST-01;ST-01;390.- Falsish;Falsish.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0390.json;Lenguaje / candidato;pendiente_validacion
+ST-0391;391;FAR;ST-01;ST-01;ST-01;391.- FAR;FAR.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0391.json;Lenguaje / candidato;pendiente_validacion
+ST-0392;392;FAsm;ST-01;ST-01;ST-01;392.- FAsm;FAsm.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0392.json;Lenguaje / candidato;pendiente_validacion
+ST-0393;393;FilesAndFolders!;ST-01;ST-01;ST-01;393.- FilesAndFolders!;FilesAndFolders!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0393.json;Lenguaje / candidato;pendiente_validacion
+ST-0394;394;FILO;ST-01;ST-01;ST-01;394.- FILO;FILO.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0394.json;Lenguaje / candidato;pendiente_validacion
+ST-0395;395;Filth;ST-01;ST-01;ST-01;395.- Filth;Filth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0395.json;Lenguaje / candidato;pendiente_validacion
+ST-0396;396;Finder;ST-01;ST-01;ST-01;396.- Finder;Finder.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0396.json;Lenguaje / candidato;pendiente_validacion
+ST-0397;397;Fingerfuck;ST-01;ST-01;ST-01;397.- Fingerfuck;Fingerfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0397.json;Lenguaje / candidato;pendiente_validacion
+ST-0398;398;First.go;ST-01;ST-01;ST-01;398.- First.go;First.go.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0398.json;Lenguaje / candidato;pendiente_validacion
+ST-0399;399;Fish;ST-01;ST-01;ST-01;399.- Fish;Fish.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0399.json;Lenguaje / candidato;pendiente_validacion
+ST-0400;400;Fish Chips and Mushy Peas;ST-01;ST-01;ST-01;400.- Fish Chips and Mushy Peas;Fish Chips and Mushy Peas.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0400.json;Lenguaje / candidato;pendiente_validacion
+ST-0401;401;Fish Code;ST-01;ST-01;ST-01;401.- Fish Code;Fish Code.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0401.json;Lenguaje / candidato;pendiente_validacion
+ST-0402;402;FishScript;ST-01;ST-01;ST-01;402.- FishScript;FishScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0402.json;Lenguaje / candidato;pendiente_validacion
+ST-0403;403;Fishstacks;ST-01;ST-01;ST-01;403.- Fishstacks;Fishstacks.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0403.json;Lenguaje / candidato;pendiente_validacion
+ST-0404;404;Flatland;ST-01;ST-01;ST-01;404.- Flatland;Flatland.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0404.json;Lenguaje / candidato;pendiente_validacion
+ST-0405;405;FlinnScrip;ST-01;ST-01;ST-01;405.- FlinnScrip;FlinnScrip.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0405.json;Lenguaje / candidato;pendiente_validacion
+ST-0406;406;FlinnStack;ST-01;ST-01;ST-01;406.- FlinnStack;FlinnStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0406.json;Lenguaje / candidato;pendiente_validacion
+ST-0407;407;Floater;ST-01;ST-01;ST-01;407.- Floater;Floater.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0407.json;Lenguaje / candidato;pendiente_validacion
+ST-0408;408;FlogScript;ST-01;ST-01;ST-01;408.- FlogScript;FlogScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0408.json;Lenguaje / candidato;pendiente_validacion
+ST-0409;409;FLOW;ST-01;ST-01;ST-01;409.- FLOW;FLOW.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0409.json;Lenguaje / candidato;pendiente_validacion
+ST-0410;410;Flurry;ST-01;ST-01;ST-01;410.- Flurry;Flurry.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0410.json;Lenguaje / candidato;pendiente_validacion
+ST-0411;411;Flux (Esolangist);ST-01;ST-01;ST-01;411.- Flux (Esolangist);Flux (Esolangist).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0411.json;Lenguaje / candidato;pendiente_validacion
+ST-0412;412;Fob;ST-01;ST-01;ST-01;412.- Fob;Fob.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0412.json;Lenguaje / candidato;pendiente_validacion
+ST-0413;413;Fohc;ST-01;ST-01;ST-01;413.- Fohc;Fohc.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0413.json;Lenguaje / candidato;pendiente_validacion
+ST-0414;414;FOO;ST-01;ST-01;ST-01;414.- FOO;FOO.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0414.json;Lenguaje / candidato;pendiente_validacion
+ST-0415;415;Forever;ST-01;ST-01;ST-01;415.- Forever;Forever.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0415.json;Lenguaje / candidato;pendiente_validacion
+ST-0416;416;Forget;ST-01;ST-01;ST-01;416.- Forget;Forget.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0416.json;Lenguaje / candidato;pendiente_validacion
+ST-0417;417;Forget Me Not;ST-01;ST-01;ST-01;417.- Forget Me Not;Forget Me Not.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0417.json;Lenguaje / candidato;pendiente_validacion
+ST-0418;418;Forked;ST-01;ST-01;ST-01;418.- Forked;Forked.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0418.json;Lenguaje / candidato;pendiente_validacion
+ST-0419;419;ForkStack;ST-01;ST-01;ST-01;419.- ForkStack;ForkStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0419.json;Lenguaje / candidato;pendiente_validacion
+ST-0420;420;Forobj;ST-01;ST-01;ST-01;420.- Forobj;Forobj.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0420.json;Lenguaje / candidato;pendiente_validacion
+ST-0421;421;Fortob;ST-01;ST-01;ST-01;421.- Fortob;Fortob.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0421.json;Lenguaje / candidato;pendiente_validacion
+ST-0422;422;ForWhile;ST-01;ST-01;ST-01;422.- ForWhile;ForWhile.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0422.json;Lenguaje / candidato;pendiente_validacion
+ST-0423;423;Forþ;ST-01;ST-01;ST-01;423.- Forþ;Forþ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0423.json;Lenguaje / candidato;pendiente_validacion
+ST-0424;424;FOSCode;ST-01;ST-01;ST-01;424.- FOSCode;FOSCode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0424.json;Lenguaje / candidato;pendiente_validacion
+ST-0425;425;Frackit;ST-01;ST-01;ST-01;425.- Frackit;Frackit.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0425.json;Lenguaje / candidato;pendiente_validacion
+ST-0426;426;Freestajlo;ST-01;ST-01;ST-01;426.- Freestajlo;Freestajlo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0426.json;Lenguaje / candidato;pendiente_validacion
+ST-0427;427;Frums;ST-01;ST-01;ST-01;427.- Frums;Frums.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0427.json;Lenguaje / candidato;pendiente_validacion
+ST-0428;428;Ftack;ST-01;ST-01;ST-01;428.- Ftack;Ftack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0428.json;Lenguaje / candidato;pendiente_validacion
+ST-0429;429;FuckPutin;ST-01;ST-01;ST-01;429.- FuckPutin;FuckPutin.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0429.json;Lenguaje / candidato;pendiente_validacion
+ST-0430;430;Fugue;ST-01;ST-01;ST-01;430.- Fugue;Fugue.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0430.json;Lenguaje / candidato;pendiente_validacion
+ST-0431;431;Full Stack;ST-01;ST-01;ST-01;431.- Full Stack;Full Stack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0431.json;Lenguaje / candidato;pendiente_validacion
+ST-0432;432;Fumble;ST-01;ST-01;ST-01;432.- Fumble;Fumble.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0432.json;Lenguaje / candidato;pendiente_validacion
+ST-0433;433;Fun Craft;ST-01;ST-01;ST-01;433.- Fun Craft;Fun Craft.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0433.json;Lenguaje / candidato;pendiente_validacion
+ST-0434;434;Funcinton;ST-01;ST-01;ST-01;434.- Funcinton;Funcinton.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0434.json;Lenguaje / candidato;pendiente_validacion
+ST-0435;435;FUnctional staCK;ST-01;ST-01;ST-01;435.- FUnctional staCK;FUnctional staCK.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0435.json;Lenguaje / candidato;pendiente_validacion
+ST-0436;436;Funge-98;ST-01;ST-01;ST-01;436.- Funge-98;Funge-98.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0436.json;Lenguaje / candidato;pendiente_validacion
+ST-0437;437;FunnyLang;ST-01;ST-01;ST-01;437.- FunnyLang;FunnyLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0437.json;Lenguaje / candidato;pendiente_validacion
+ST-0438;438;FXYT;ST-01;ST-01;ST-01;438.- FXYT;FXYT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0438.json;Lenguaje / candidato;pendiente_validacion
+ST-0439;439;Galang!!;ST-01;ST-01;ST-01;439.- Galang!!;Galang!!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0439.json;Lenguaje / candidato;pendiente_validacion
+ST-0440;440;Gaot++;ST-01;ST-01;ST-01;440.- Gaot++;Gaot++.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0440.json;Lenguaje / candidato;pendiente_validacion
+ST-0441;441;Gar;ST-01;ST-01;ST-01;441.- Gar;Gar.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0441.json;Lenguaje / candidato;pendiente_validacion
+ST-0442;442;GASOIL;ST-01;ST-01;ST-01;442.- GASOIL;GASOIL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0442.json;Lenguaje / candidato;pendiente_validacion
+ST-0443;443;GAXT;ST-01;ST-01;ST-01;443.- GAXT;GAXT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0443.json;Lenguaje / candidato;pendiente_validacion
+ST-0444;444;Gecho;ST-01;ST-01;ST-01;444.- Gecho;Gecho.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0444.json;Lenguaje / candidato;pendiente_validacion
+ST-0445;445;Geom;ST-01;ST-01;ST-01;445.- Geom;Geom.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0445.json;Lenguaje / candidato;pendiente_validacion
+ST-0446;446;Geom++;ST-01;ST-01;ST-01;446.- Geom++;Geom++.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0446.json;Lenguaje / candidato;pendiente_validacion
+ST-0447;447;Ger;ST-01;ST-01;ST-01;447.- Ger;Ger.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0447.json;Lenguaje / candidato;pendiente_validacion
+ST-0448;448;Gibberish (programming language);ST-01;ST-01;ST-01;448.- Gibberish (programming language);Gibberish (programming language).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0448.json;Lenguaje / candidato;pendiente_validacion
+ST-0449;449;Gisa;ST-01;ST-01;ST-01;449.- Gisa;Gisa.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0449.json;Lenguaje / candidato;pendiente_validacion
+ST-0450;450;Glass;ST-01;ST-01;ST-01;450.- Glass;Glass.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0450.json;Lenguaje / candidato;pendiente_validacion
+ST-0451;451;Glutton;ST-01;ST-01;ST-01;451.- Glutton;Glutton.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0451.json;Lenguaje / candidato;pendiente_validacion
+ST-0452;452;Glypho;ST-01;ST-01;ST-01;452.- Glypho;Glypho.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0452.json;Lenguaje / candidato;pendiente_validacion
+ST-0453;453;GML;ST-01;ST-01;ST-01;453.- GML;GML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0453.json;Lenguaje / candidato;pendiente_validacion
+ST-0454;454;Goatoo;ST-01;ST-01;ST-01;454.- Goatoo;Goatoo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0454.json;Lenguaje / candidato;pendiente_validacion
+ST-0455;455;Gofe;ST-01;ST-01;ST-01;455.- Gofe;Gofe.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0455.json;Lenguaje / candidato;pendiente_validacion
+ST-0456;456;Golfrun;ST-01;ST-01;ST-01;456.- Golfrun;Golfrun.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0456.json;Lenguaje / candidato;pendiente_validacion
+ST-0457;457;GolfScratch;ST-01;ST-01;ST-01;457.- GolfScratch;GolfScratch.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0457.json;Lenguaje / candidato;pendiente_validacion
+ST-0458;458;Golfuck;ST-01;ST-01;ST-01;458.- Golfuck;Golfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0458.json;Lenguaje / candidato;pendiente_validacion
+ST-0459;459;Goofy Ahh Esolang;ST-01;ST-01;ST-01;459.- Goofy Ahh Esolang;Goofy Ahh Esolang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0459.json;Lenguaje / candidato;pendiente_validacion
+ST-0460;460;Grapheme;ST-01;ST-01;ST-01;460.- Grapheme;Grapheme.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0460.json;Lenguaje / candidato;pendiente_validacion
+ST-0461;461;Gravbox;ST-01;ST-01;ST-01;461.- Gravbox;Gravbox.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0461.json;Lenguaje / candidato;pendiente_validacion
+ST-0462;462;Greed;ST-01;ST-01;ST-01;462.- Greed;Greed.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0462.json;Lenguaje / candidato;pendiente_validacion
+ST-0463;463;Gregorovich;ST-01;ST-01;ST-01;463.- Gregorovich;Gregorovich.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0463.json;Lenguaje / candidato;pendiente_validacion
+ST-0464;464;Gridify;ST-01;ST-01;ST-01;464.- Gridify;Gridify.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0464.json;Lenguaje / candidato;pendiente_validacion
+ST-0465;465;Grocery List;ST-01;ST-01;ST-01;465.- Grocery List;Grocery List.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0465.json;Lenguaje / candidato;pendiente_validacion
+ST-0466;466;Grok;ST-01;ST-01;ST-01;466.- Grok;Grok.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0466.json;Lenguaje / candidato;pendiente_validacion
+ST-0467;467;Gs2;ST-01;ST-01;ST-01;467.- Gs2;Gs2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0467.json;Lenguaje / candidato;pendiente_validacion
+ST-0468;468;Guh;ST-01;ST-01;ST-01;468.- Guh;Guh.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0468.json;Lenguaje / candidato;pendiente_validacion
+ST-0469;469;H - Q -;ST-01;ST-01;ST-01;469.- H - Q -;H - Q -.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0469.json;Lenguaje / candidato;pendiente_validacion
+ST-0470;470;Haifuckqueue;ST-01;ST-01;ST-01;470.- Haifuckqueue;Haifuckqueue.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0470.json;Lenguaje / candidato;pendiente_validacion
+ST-0471;471;Halforth;ST-01;ST-01;ST-01;471.- Halforth;Halforth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0471.json;Lenguaje / candidato;pendiente_validacion
+ST-0472;472;Hanabi;ST-01;ST-01;ST-01;472.- Hanabi;Hanabi.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0472.json;Lenguaje / candidato;pendiente_validacion
+ST-0473;473;Hanoi;ST-01;ST-01;ST-01;473.- Hanoi;Hanoi.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0473.json;Lenguaje / candidato;pendiente_validacion
+ST-0474;474;Hanoi Love;ST-01;ST-01;ST-01;474.- Hanoi Love;Hanoi Love.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0474.json;Lenguaje / candidato;pendiente_validacion
+ST-0475;475;Har(d);ST-01;ST-01;ST-01;475.- Har(d);Har(d).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0475.json;Lenguaje / candidato;pendiente_validacion
+ST-0476;476;Hargfak;ST-01;ST-01;ST-01;476.- Hargfak;Hargfak.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0476.json;Lenguaje / candidato;pendiente_validacion
+ST-0477;477;Harmonii;ST-01;ST-01;ST-01;477.- Harmonii;Harmonii.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0477.json;Lenguaje / candidato;pendiente_validacion
+ST-0478;478;HARSH;ST-01;ST-01;ST-01;478.- HARSH;HARSH.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0478.json;Lenguaje / candidato;pendiente_validacion
+ST-0479;479;HASSL;ST-01;ST-01;ST-01;479.- HASSL;HASSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0479.json;Lenguaje / candidato;pendiente_validacion
+ST-0480;480;Hatter;ST-01;ST-01;ST-01;480.- Hatter;Hatter.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0480.json;Lenguaje / candidato;pendiente_validacion
+ST-0481;481;Headache (brainfuck derivative);ST-01;ST-01;ST-01;481.- Headache (brainfuck derivative);Headache (brainfuck derivative).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0481.json;Lenguaje / candidato;pendiente_validacion
+ST-0482;482;HeartForth;ST-01;ST-01;ST-01;482.- HeartForth;HeartForth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0482.json;Lenguaje / candidato;pendiente_validacion
+ST-0483;483;Heck;ST-01;ST-01;ST-01;483.- Heck;Heck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0483.json;Lenguaje / candidato;pendiente_validacion
+ST-0484;484;Helios;ST-01;ST-01;ST-01;484.- Helios;Helios.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0484.json;Lenguaje / candidato;pendiente_validacion
+ST-0485;485;Hexadecimal Stacking Pseudo-Assembly Language;ST-01;ST-01;ST-01;485.- Hexadecimal Stacking Pseudo-Assembly Language;Hexadecimal Stacking Pseudo-Assembly Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0485.json;Lenguaje / candidato;pendiente_validacion
+ST-0486;486;HI35;ST-01;ST-01;ST-01;486.- HI35;HI35.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0486.json;Lenguaje / candidato;pendiente_validacion
+ST-0487;487;Hollow;ST-01;ST-01;ST-01;487.- Hollow;Hollow.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0487.json;Lenguaje / candidato;pendiente_validacion
+ST-0488;488;HQ9^;ST-01;ST-01;ST-01;488.- HQ9^;HQ9^.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0488.json;Lenguaje / candidato;pendiente_validacion
+ST-0489;489;Hummingmusic;ST-01;ST-01;ST-01;489.- Hummingmusic;Hummingmusic.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0489.json;Lenguaje / candidato;pendiente_validacion
+ST-0490;490;HZ3funge;ST-01;ST-01;ST-01;490.- HZ3funge;HZ3funge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0490.json;Lenguaje / candidato;pendiente_validacion
+ST-0491;491;HZCode;ST-01;ST-01;ST-01;491.- HZCode;HZCode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0491.json;Lenguaje / candidato;pendiente_validacion
+ST-0492;492;HZfunge;ST-01;ST-01;ST-01;492.- HZfunge;HZfunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0492.json;Lenguaje / candidato;pendiente_validacion
+ST-0493;493;H̱;ST-01;ST-01;ST-01;493.- H̱;H̱.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0493.json;Lenguaje / candidato;pendiente_validacion
+ST-0494;494;H🌍++;ST-01;ST-01;ST-01;494.- H🌍++;H🌍++.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0494.json;Lenguaje / candidato;pendiente_validacion
+ST-0495;495;I hate your bf-derivative really I do;ST-01;ST-01;ST-01;495.- I hate your bf-derivative really I do;I hate your bf-derivative really I do.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0495.json;Lenguaje / candidato;pendiente_validacion
+ST-0496;496;IBNIZ;ST-01;ST-01;ST-01;496.- IBNIZ;IBNIZ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0496.json;Lenguaje / candidato;pendiente_validacion
+ST-0497;497;ICBINB;ST-01;ST-01;ST-01;497.- ICBINB;ICBINB.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0497.json;Lenguaje / candidato;pendiente_validacion
+ST-0498;498;IDK;ST-01;ST-01;ST-01;498.- IDK;IDK.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0498.json;Lenguaje / candidato;pendiente_validacion
+ST-0499;499;ImagePath;ST-01;ST-01;ST-01;499.- ImagePath;ImagePath.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0499.json;Lenguaje / candidato;pendiente_validacion
+ST-0500;500;Imitate;ST-01;ST-01;ST-01;500.- Imitate;Imitate.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0500.json;Lenguaje / candidato;pendiente_validacion
+ST-0501;501;Implicit;ST-01;ST-01;ST-01;501.- Implicit;Implicit.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0501.json;Lenguaje / candidato;pendiente_validacion
+ST-0502;502;Impossible Script;ST-01;ST-01;ST-01;502.- Impossible Script;Impossible Script.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0502.json;Lenguaje / candidato;pendiente_validacion
+ST-0503;503;Inc;ST-01;ST-01;ST-01;503.- Inc;Inc.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0503.json;Lenguaje / candidato;pendiente_validacion
+ST-0504;504;Incident;ST-01;ST-01;ST-01;504.- Incident;Incident.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0504.json;Lenguaje / candidato;pendiente_validacion
+ST-0505;505;Integer Stack Machine;ST-01;ST-01;ST-01;505.- Integer Stack Machine;Integer Stack Machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0505.json;Lenguaje / candidato;pendiente_validacion
+ST-0506;506;International Phonetic Esoteric Language;ST-01;ST-01;ST-01;506.- International Phonetic Esoteric Language;International Phonetic Esoteric Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0506.json;Lenguaje / candidato;pendiente_validacion
+ST-0507;507;Interstack;ST-01;ST-01;ST-01;507.- Interstack;Interstack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0507.json;Lenguaje / candidato;pendiente_validacion
+ST-0508;508;Intolerant;ST-01;ST-01;ST-01;508.- Intolerant;Intolerant.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0508.json;Lenguaje / candidato;pendiente_validacion
+ST-0509;509;Iogii;ST-01;ST-01;ST-01;509.- Iogii;Iogii.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0509.json;Lenguaje / candidato;pendiente_validacion
+ST-0510;510;"Ios sync with stdio(false);";ST-01;ST-01;ST-01;"510.- Ios sync with stdio(false);";"Ios sync with stdio(false);.png";creada_desde_inventario;Motor/Datos/Configuraciones/ST-0510.json;Lenguaje / candidato;pendiente_validacion
+ST-0511;511;IP;ST-01;ST-01;ST-01;511.- IP;IP.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0511.json;Lenguaje / candidato;pendiente_validacion
+ST-0512;512;It's 3D!;ST-01;ST-01;ST-01;512.- It's 3D!;It's 3D!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0512.json;Lenguaje / candidato;pendiente_validacion
+ST-0513;513;Ivory;ST-01;ST-01;ST-01;513.- Ivory;Ivory.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0513.json;Lenguaje / candidato;pendiente_validacion
+ST-0514;514;Ixth;ST-01;ST-01;ST-01;514.- Ixth;Ixth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0514.json;Lenguaje / candidato;pendiente_validacion
+ST-0515;515;Jackass;ST-01;ST-01;ST-01;515.- Jackass;Jackass.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0515.json;Lenguaje / candidato;pendiente_validacion
+ST-0516;516;Jello;ST-01;ST-01;ST-01;516.- Jello;Jello.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0516.json;Lenguaje / candidato;pendiente_validacion
+ST-0517;517;Jezik;ST-01;ST-01;ST-01;517.- Jezik;Jezik.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0517.json;Lenguaje / candidato;pendiente_validacion
+ST-0518;518;Jitejix;ST-01;ST-01;ST-01;518.- Jitejix;Jitejix.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0518.json;Lenguaje / candidato;pendiente_validacion
+ST-0519;519;JLOS;ST-01;ST-01;ST-01;519.- JLOS;JLOS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0519.json;Lenguaje / candidato;pendiente_validacion
+ST-0520;520;JollyScript;ST-01;ST-01;ST-01;520.- JollyScript;JollyScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0520.json;Lenguaje / candidato;pendiente_validacion
+ST-0521;521;Jumble;ST-01;ST-01;ST-01;521.- Jumble;Jumble.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0521.json;Lenguaje / candidato;pendiente_validacion
+ST-0522;522;Kardz;ST-01;ST-01;ST-01;522.- Kardz;Kardz.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0522.json;Lenguaje / candidato;pendiente_validacion
+ST-0523;523;Karma;ST-01;ST-01;ST-01;523.- Karma;Karma.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0523.json;Lenguaje / candidato;pendiente_validacion
+ST-0524;524;Kcidea;ST-01;ST-01;ST-01;524.- Kcidea;Kcidea.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0524.json;Lenguaje / candidato;pendiente_validacion
+ST-0525;525;Keg;ST-01;ST-01;ST-01;525.- Keg;Keg.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0525.json;Lenguaje / candidato;pendiente_validacion
+ST-0526;526;Kelxquoia;ST-01;ST-01;ST-01;526.- Kelxquoia;Kelxquoia.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0526.json;Lenguaje / candidato;pendiente_validacion
+ST-0527;527;KEMURI;ST-01;ST-01;ST-01;527.- KEMURI;KEMURI.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0527.json;Lenguaje / candidato;pendiente_validacion
+ST-0528;528;KeyVM;ST-01;ST-01;ST-01;528.- KeyVM;KeyVM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0528.json;Lenguaje / candidato;pendiente_validacion
+ST-0529;529;KillSwitch;ST-01;ST-01;ST-01;529.- KillSwitch;KillSwitch.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0529.json;Lenguaje / candidato;pendiente_validacion
+ST-0530;530;Kiosk;ST-01;ST-01;ST-01;530.- Kiosk;Kiosk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0530.json;Lenguaje / candidato;pendiente_validacion
+ST-0531;531;Kipple;ST-01;ST-01;ST-01;531.- Kipple;Kipple.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0531.json;Lenguaje / candidato;pendiente_validacion
+ST-0532;532;Kkipple;ST-01;ST-01;ST-01;532.- Kkipple;Kkipple.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0532.json;Lenguaje / candidato;pendiente_validacion
+ST-0533;533;Klein;ST-01;ST-01;ST-01;533.- Klein;Klein.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0533.json;Lenguaje / candidato;pendiente_validacion
+ST-0534;534;Kleinfunge;ST-01;ST-01;ST-01;534.- Kleinfunge;Kleinfunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0534.json;Lenguaje / candidato;pendiente_validacion
+ST-0535;535;KnightJump;ST-01;ST-01;ST-01;535.- KnightJump;KnightJump.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0535.json;Lenguaje / candidato;pendiente_validacion
+ST-0536;536;KofThatChickonBonkHeadAndEatITAfterDinnerWithTHeKids0rElseWEwIllDiE,S0PleseDoITForUSWhiLeWestillAreALIVEPLEASE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!;ST-01;ST-01;ST-01;536.- KofThatChickonBonkHeadAndEatITAfterDinnerWithTHe - ST-0536;KofThatChickonBonkHeadAndEatITAfterDinnerWithTHe - ST-0536.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0536.json;Lenguaje / candidato;pendiente_validacion
+ST-0537;537;Ksplang;ST-01;ST-01;ST-01;537.- Ksplang;Ksplang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0537.json;Lenguaje / candidato;pendiente_validacion
+ST-0538;538;Ku;ST-01;ST-01;ST-01;538.- Ku;Ku.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0538.json;Lenguaje / candidato;pendiente_validacion
+ST-0539;539;Kxgxyo;ST-01;ST-01;ST-01;539.- Kxgxyo;Kxgxyo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0539.json;Lenguaje / candidato;pendiente_validacion
+ST-0540;540;Labyrinth;ST-01;ST-01;ST-01;540.- Labyrinth;Labyrinth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0540.json;Lenguaje / candidato;pendiente_validacion
+ST-0541;541;Lambdastack;ST-01;ST-01;ST-01;541.- Lambdastack;Lambdastack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0541.json;Lenguaje / candidato;pendiente_validacion
+ST-0542;542;Langar.io;ST-01;ST-01;ST-01;542.- Langar.io;Langar.io.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0542.json;Lenguaje / candidato;pendiente_validacion
+ST-0543;543;LARSA;ST-01;ST-01;ST-01;543.- LARSA;LARSA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0543.json;Lenguaje / candidato;pendiente_validacion
+ST-0544;544;Lasagna;ST-01;ST-01;ST-01;544.- Lasagna;Lasagna.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0544.json;Lenguaje / candidato;pendiente_validacion
+ST-0545;545;Laundry shop;ST-01;ST-01;ST-01;545.- Laundry shop;Laundry shop.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0545.json;Lenguaje / candidato;pendiente_validacion
+ST-0546;546;LayerCake;ST-01;ST-01;ST-01;546.- LayerCake;LayerCake.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0546.json;Lenguaje / candidato;pendiente_validacion
+ST-0547;547;LayerUpon;ST-01;ST-01;ST-01;547.- LayerUpon;LayerUpon.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0547.json;Lenguaje / candidato;pendiente_validacion
+ST-0548;548;Lazy Prefix;ST-01;ST-01;ST-01;548.- Lazy Prefix;Lazy Prefix.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0548.json;Lenguaje / candidato;pendiente_validacion
+ST-0549;549;Legit;ST-01;ST-01;ST-01;549.- Legit;Legit.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0549.json;Lenguaje / candidato;pendiente_validacion
+ST-0550;550;Length;ST-01;ST-01;ST-01;550.- Length;Length.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0550.json;Lenguaje / candidato;pendiente_validacion
+ST-0551;551;Leocode;ST-01;ST-01;ST-01;551.- Leocode;Leocode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0551.json;Lenguaje / candidato;pendiente_validacion
+ST-0552;552;Lete;ST-01;ST-01;ST-01;552.- Lete;Lete.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0552.json;Lenguaje / candidato;pendiente_validacion
+ST-0553;553;Letterfuck;ST-01;ST-01;ST-01;553.- Letterfuck;Letterfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0553.json;Lenguaje / candidato;pendiente_validacion
+ST-0554;554;LinePaint;ST-01;ST-01;ST-01;554.- LinePaint;LinePaint.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0554.json;Lenguaje / candidato;pendiente_validacion
+ST-0555;555;ListLang;ST-01;ST-01;ST-01;555.- ListLang;ListLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0555.json;Lenguaje / candidato;pendiente_validacion
+ST-0556;556;Literally every golflang ever;ST-01;ST-01;ST-01;556.- Literally every golflang ever;Literally every golflang ever.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0556.json;Lenguaje / candidato;pendiente_validacion
+ST-0557;557;Literally every golflang ever/Esopage;ST-01;ST-01;ST-01;557.- Literally every golflang ever-Esopage;Literally every golflang ever-Esopage.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0557.json;Lenguaje / candidato;pendiente_validacion
+ST-0558;558;LJAPL;ST-01;ST-01;ST-01;558.- LJAPL;LJAPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0558.json;Lenguaje / candidato;pendiente_validacion
+ST-0559;559;LLvlN;ST-01;ST-01;ST-01;559.- LLvlN;LLvlN.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0559.json;Lenguaje / candidato;pendiente_validacion
+ST-0560;560;LLvlN++;ST-01;ST-01;ST-01;560.- LLvlN++;LLvlN++.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0560.json;Lenguaje / candidato;pendiente_validacion
+ST-0561;561;LLvlN-FLOAT;ST-01;ST-01;ST-01;561.- LLvlN-FLOAT;LLvlN-FLOAT.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0561.json;Lenguaje / candidato;pendiente_validacion
+ST-0562;562;LLvlN-mini;ST-01;ST-01;ST-01;562.- LLvlN-mini;LLvlN-mini.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0562.json;Lenguaje / candidato;pendiente_validacion
+ST-0563;563;LLvlN-Quantum;ST-01;ST-01;ST-01;563.- LLvlN-Quantum;LLvlN-Quantum.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0563.json;Lenguaje / candidato;pendiente_validacion
+ST-0564;564;LoadedFuck;ST-01;ST-01;ST-01;564.- LoadedFuck;LoadedFuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0564.json;Lenguaje / candidato;pendiente_validacion
+ST-0565;565;Log out;ST-01;ST-01;ST-01;565.- Log out;Log out.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0565.json;Lenguaje / candidato;pendiente_validacion
+ST-0566;566;LogStack;ST-01;ST-01;ST-01;566.- LogStack;LogStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0566.json;Lenguaje / candidato;pendiente_validacion
+ST-0567;567;LongFish;ST-01;ST-01;ST-01;567.- LongFish;LongFish.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0567.json;Lenguaje / candidato;pendiente_validacion
+ST-0568;568;Lorem Ipsum;ST-01;ST-01;ST-01;568.- Lorem Ipsum;Lorem Ipsum.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0568.json;Lenguaje / candidato;pendiente_validacion
+ST-0569;569;Lossia;ST-01;ST-01;ST-01;569.- Lossia;Lossia.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0569.json;Lenguaje / candidato;pendiente_validacion
+ST-0570;570;Lost;ST-01;ST-01;ST-01;570.- Lost;Lost.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0570.json;Lenguaje / candidato;pendiente_validacion
+ST-0571;571;LRIP;ST-01;ST-01;ST-01;571.- LRIP;LRIP.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0571.json;Lenguaje / candidato;pendiente_validacion
+ST-0572;572;LstackG;ST-01;ST-01;ST-01;572.- LstackG;LstackG.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0572.json;Lenguaje / candidato;pendiente_validacion
+ST-0573;573;LstackG+;ST-01;ST-01;ST-01;573.- LstackG+;LstackG+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0573.json;Lenguaje / candidato;pendiente_validacion
+ST-0574;574;Lunchable;ST-01;ST-01;ST-01;574.- Lunchable;Lunchable.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0574.json;Lenguaje / candidato;pendiente_validacion
+ST-0575;575;Ly;ST-01;ST-01;ST-01;575.- Ly;Ly.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0575.json;Lenguaje / candidato;pendiente_validacion
+ST-0576;576;Macmac;ST-01;ST-01;ST-01;576.- Macmac;Macmac.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0576.json;Lenguaje / candidato;pendiente_validacion
+ST-0577;577;MacroBeep;ST-01;ST-01;ST-01;577.- MacroBeep;MacroBeep.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0577.json;Lenguaje / candidato;pendiente_validacion
+ST-0578;578;Madbrain;ST-01;ST-01;ST-01;578.- Madbrain;Madbrain.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0578.json;Lenguaje / candidato;pendiente_validacion
+ST-0579;579;Made up grammar rules;ST-01;ST-01;ST-01;579.- Made up grammar rules;Made up grammar rules.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0579.json;Lenguaje / candidato;pendiente_validacion
+ST-0580;580;Maentwrog;ST-01;ST-01;ST-01;580.- Maentwrog;Maentwrog.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0580.json;Lenguaje / candidato;pendiente_validacion
+ST-0581;581;MagiStack;ST-01;ST-01;ST-01;581.- MagiStack;MagiStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0581.json;Lenguaje / candidato;pendiente_validacion
+ST-0582;582;Mail;ST-01;ST-01;ST-01;582.- Mail;Mail.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0582.json;Lenguaje / candidato;pendiente_validacion
+ST-0583;583;MakarafaC;ST-01;ST-01;ST-01;583.- MakarafaC;MakarafaC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0583.json;Lenguaje / candidato;pendiente_validacion
+ST-0584;584;Malfunge;ST-01;ST-01;ST-01;584.- Malfunge;Malfunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0584.json;Lenguaje / candidato;pendiente_validacion
+ST-0585;585;Manhattan;ST-01;ST-01;ST-01;585.- Manhattan;Manhattan.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0585.json;Lenguaje / candidato;pendiente_validacion
+ST-0586;586;Mascarpone;ST-01;ST-01;ST-01;586.- Mascarpone;Mascarpone.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0586.json;Lenguaje / candidato;pendiente_validacion
+ST-0587;587;Mascarpone Joust;ST-01;ST-01;ST-01;587.- Mascarpone Joust;Mascarpone Joust.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0587.json;Lenguaje / candidato;pendiente_validacion
+ST-0588;588;Masqualia;ST-01;ST-01;ST-01;588.- Masqualia;Masqualia.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0588.json;Lenguaje / candidato;pendiente_validacion
+ST-0589;589;Math&Matrix;ST-01;ST-01;ST-01;589.- Math&Matrix;Math&Matrix.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0589.json;Lenguaje / candidato;pendiente_validacion
+ST-0590;590;Mathlang;ST-01;ST-01;ST-01;590.- Mathlang;Mathlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0590.json;Lenguaje / candidato;pendiente_validacion
+ST-0591;591;MATL;ST-01;ST-01;ST-01;591.- MATL;MATL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0591.json;Lenguaje / candidato;pendiente_validacion
+ST-0592;592;MAWP;ST-01;ST-01;ST-01;592.- MAWP;MAWP.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0592.json;Lenguaje / candidato;pendiente_validacion
+ST-0593;593;Maybe;ST-01;ST-01;ST-01;593.- Maybe;Maybe.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0593.json;Lenguaje / candidato;pendiente_validacion
+ST-0594;594;MazeLang;ST-01;ST-01;ST-01;594.- MazeLang;MazeLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0594.json;Lenguaje / candidato;pendiente_validacion
+ST-0595;595;Mazerunner;ST-01;ST-01;ST-01;595.- Mazerunner;Mazerunner.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0595.json;Lenguaje / candidato;pendiente_validacion
+ST-0596;596;MCBlocks;ST-01;ST-01;ST-01;596.- MCBlocks;MCBlocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0596.json;Lenguaje / candidato;pendiente_validacion
+ST-0597;597;Mecrisp-Ternary;ST-01;ST-01;ST-01;597.- Mecrisp-Ternary;Mecrisp-Ternary.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0597.json;Lenguaje / candidato;pendiente_validacion
+ST-0598;598;MemeS;ST-01;ST-01;ST-01;598.- MemeS;MemeS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0598.json;Lenguaje / candidato;pendiente_validacion
+ST-0599;599;Memescript;ST-01;ST-01;ST-01;599.- Memescript;Memescript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0599.json;Lenguaje / candidato;pendiente_validacion
+ST-0600;600;Meowlang;ST-01;ST-01;ST-01;600.- Meowlang;Meowlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0600.json;Lenguaje / candidato;pendiente_validacion
+ST-0601;601;Mep;ST-01;ST-01;ST-01;601.- Mep;Mep.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0601.json;Lenguaje / candidato;pendiente_validacion
+ST-0602;602;Merriment;ST-01;ST-01;ST-01;602.- Merriment;Merriment.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0602.json;Lenguaje / candidato;pendiente_validacion
+ST-0603;603;MESON;ST-01;ST-01;ST-01;603.- MESON;MESON.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0603.json;Lenguaje / candidato;pendiente_validacion
+ST-0604;604;MetaInterpreter;ST-01;ST-01;ST-01;604.- MetaInterpreter;MetaInterpreter.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0604.json;Lenguaje / candidato;pendiente_validacion
+ST-0605;605;Mexico;ST-01;ST-01;ST-01;605.- Mexico;Mexico.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0605.json;Lenguaje / candidato;pendiente_validacion
+ST-0606;606;Mic;ST-01;ST-01;ST-01;606.- Mic;Mic.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0606.json;Lenguaje / candidato;pendiente_validacion
+ST-0607;607;Micro;ST-01;ST-01;ST-01;607.- Micro;Micro.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0607.json;Lenguaje / candidato;pendiente_validacion
+ST-0608;608;Microscript;ST-01;ST-01;ST-01;608.- Microscript;Microscript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0608.json;Lenguaje / candidato;pendiente_validacion
+ST-0609;609;MineFriff;ST-01;ST-01;ST-01;609.- MineFriff;MineFriff.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0609.json;Lenguaje / candidato;pendiente_validacion
+ST-0610;610;Mini-Flak;ST-01;ST-01;ST-01;610.- Mini-Flak;Mini-Flak.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0610.json;Lenguaje / candidato;pendiente_validacion
+ST-0611;611;Minigolf;ST-01;ST-01;ST-01;611.- Minigolf;Minigolf.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0611.json;Lenguaje / candidato;pendiente_validacion
+ST-0612;612;MiniPig;ST-01;ST-01;ST-01;612.- MiniPig;MiniPig.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0612.json;Lenguaje / candidato;pendiente_validacion
+ST-0613;613;Minkolang;ST-01;ST-01;ST-01;613.- Minkolang;Minkolang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0613.json;Lenguaje / candidato;pendiente_validacion
+ST-0614;614;Mint;ST-01;ST-01;ST-01;614.- Mint;Mint.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0614.json;Lenguaje / candidato;pendiente_validacion
+ST-0615;615;MIRROR;ST-01;ST-01;ST-01;615.- MIRROR;MIRROR.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0615.json;Lenguaje / candidato;pendiente_validacion
+ST-0616;616;Mixed;ST-01;ST-01;ST-01;616.- Mixed;Mixed.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0616.json;Lenguaje / candidato;pendiente_validacion
+ST-0617;617;MNNBFSL;ST-01;ST-01;ST-01;617.- MNNBFSL;MNNBFSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0617.json;Lenguaje / candidato;pendiente_validacion
+ST-0618;618;Moaiscript;ST-01;ST-01;ST-01;618.- Moaiscript;Moaiscript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0618.json;Lenguaje / candidato;pendiente_validacion
+ST-0619;619;Modulo;ST-01;ST-01;ST-01;619.- Modulo;Modulo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0619.json;Lenguaje / candidato;pendiente_validacion
+ST-0620;620;Moed;ST-01;ST-01;ST-01;620.- Moed;Moed.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0620.json;Lenguaje / candidato;pendiente_validacion
+ST-0621;621;Mogus;ST-01;ST-01;ST-01;621.- Mogus;Mogus.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0621.json;Lenguaje / candidato;pendiente_validacion
+ST-0622;622;Mojifunge;ST-01;ST-01;ST-01;622.- Mojifunge;Mojifunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0622.json;Lenguaje / candidato;pendiente_validacion
+ST-0623;623;Mom please get me so me zucchini from sho p;ST-01;ST-01;ST-01;623.- Mom please get me so me zucchini from sho p;Mom please get me so me zucchini from sho p.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0623.json;Lenguaje / candidato;pendiente_validacion
+ST-0624;624;MoreMathRPN;ST-01;ST-01;ST-01;624.- MoreMathRPN;MoreMathRPN.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0624.json;Lenguaje / candidato;pendiente_validacion
+ST-0625;625;MoreThanZero;ST-01;ST-01;ST-01;625.- MoreThanZero;MoreThanZero.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0625.json;Lenguaje / candidato;pendiente_validacion
+ST-0626;626;Mostawesomeprogramminglanguage;ST-01;ST-01;ST-01;626.- Mostawesomeprogramminglanguage;Mostawesomeprogramminglanguage.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0626.json;Lenguaje / candidato;pendiente_validacion
+ST-0627;627;Motherf;ST-01;ST-01;ST-01;627.- Motherf;Motherf.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0627.json;Lenguaje / candidato;pendiente_validacion
+ST-0628;628;Motorway;ST-01;ST-01;ST-01;628.- Motorway;Motorway.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0628.json;Lenguaje / candidato;pendiente_validacion
+ST-0629;629;Mountain;ST-01;ST-01;ST-01;629.- Mountain;Mountain.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0629.json;Lenguaje / candidato;pendiente_validacion
+ST-0630;630;MSFE;ST-01;ST-01;ST-01;630.- MSFE;MSFE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0630.json;Lenguaje / candidato;pendiente_validacion
+ST-0631;631;Mu;ST-01;ST-01;ST-01;631.- Mu;Mu.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0631.json;Lenguaje / candidato;pendiente_validacion
+ST-0632;632;Mukha;ST-01;ST-01;ST-01;632.- Mukha;Mukha.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0632.json;Lenguaje / candidato;pendiente_validacion
+ST-0633;633;Multidodecagony;ST-01;ST-01;ST-01;633.- Multidodecagony;Multidodecagony.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0633.json;Lenguaje / candidato;pendiente_validacion
+ST-0634;634;MultiStacker;ST-01;ST-01;ST-01;634.- MultiStacker;MultiStacker.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0634.json;Lenguaje / candidato;pendiente_validacion
+ST-0635;635;Muppp;ST-01;ST-01;ST-01;635.- Muppp;Muppp.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0635.json;Lenguaje / candidato;pendiente_validacion
+ST-0636;636;Mutating Stack Machine;ST-01;ST-01;ST-01;636.- Mutating Stack Machine;Mutating Stack Machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0636.json;Lenguaje / candidato;pendiente_validacion
+ST-0637;637;MY E KEY BROKE;ST-01;ST-01;ST-01;637.- MY E KEY BROKE;MY E KEY BROKE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0637.json;Lenguaje / candidato;pendiente_validacion
+ST-0638;638;Möbius;ST-01;ST-01;ST-01;638.- Möbius;Möbius.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0638.json;Lenguaje / candidato;pendiente_validacion
+ST-0639;639;Nah;ST-01;ST-01;ST-01;639.- Nah;Nah.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0639.json;Lenguaje / candidato;pendiente_validacion
+ST-0640;640;Nah bro;ST-01;ST-01;ST-01;640.- Nah bro;Nah bro.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0640.json;Lenguaje / candidato;pendiente_validacion
+ST-0641;641;NDBall Extended;ST-01;ST-01;ST-01;641.- NDBall Extended;NDBall Extended.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0641.json;Lenguaje / candidato;pendiente_validacion
+ST-0642;642;Ndim;ST-01;ST-01;ST-01;642.- Ndim;Ndim.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0642.json;Lenguaje / candidato;pendiente_validacion
+ST-0643;643;Neoff;ST-01;ST-01;ST-01;643.- Neoff;Neoff.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0643.json;Lenguaje / candidato;pendiente_validacion
+ST-0644;644;Neural Brainfuck;ST-01;ST-01;ST-01;644.- Neural Brainfuck;Neural Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0644.json;Lenguaje / candidato;pendiente_validacion
+ST-0645;645;NGGYU;ST-01;ST-01;ST-01;645.- NGGYU;NGGYU.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0645.json;Lenguaje / candidato;pendiente_validacion
+ST-0646;646;Niblet;ST-01;ST-01;ST-01;646.- Niblet;Niblet.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0646.json;Lenguaje / candidato;pendiente_validacion
+ST-0647;647;Nikud;ST-01;ST-01;ST-01;647.- Nikud;Nikud.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0647.json;Lenguaje / candidato;pendiente_validacion
+ST-0648;648;Nio;ST-01;ST-01;ST-01;648.- Nio;Nio.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0648.json;Lenguaje / candidato;pendiente_validacion
+ST-0649;649;Nix;ST-01;ST-01;ST-01;649.- Nix;Nix.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0649.json;Lenguaje / candidato;pendiente_validacion
+ST-0650;650;NNYRLD;ST-01;ST-01;ST-01;650.- NNYRLD;NNYRLD.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0650.json;Lenguaje / candidato;pendiente_validacion
+ST-0651;651;NO WAY? NO WAY!;ST-01;ST-01;ST-01;651.- NO WAY- NO WAY!;NO WAY- NO WAY!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0651.json;Lenguaje / candidato;pendiente_validacion
+ST-0652;652;Nocent;ST-01;ST-01;ST-01;652.- Nocent;Nocent.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0652.json;Lenguaje / candidato;pendiente_validacion
+ST-0653;653;NoComment;ST-01;ST-01;ST-01;653.- NoComment;NoComment.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0653.json;Lenguaje / candidato;pendiente_validacion
+ST-0654;654;NoError;ST-01;ST-01;ST-01;654.- NoError;NoError.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0654.json;Lenguaje / candidato;pendiente_validacion
+ST-0655;655;NoGolfersLand;ST-01;ST-01;ST-01;655.- NoGolfersLand;NoGolfersLand.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0655.json;Lenguaje / candidato;pendiente_validacion
+ST-0656;656;Noisychicken;ST-01;ST-01;ST-01;656.- Noisychicken;Noisychicken.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0656.json;Lenguaje / candidato;pendiente_validacion
+ST-0657;657;Nomad;ST-01;ST-01;ST-01;657.- Nomad;Nomad.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0657.json;Lenguaje / candidato;pendiente_validacion
+ST-0658;658;Non;ST-01;ST-01;ST-01;658.- Non;Non.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0658.json;Lenguaje / candidato;pendiente_validacion
+ST-0659;659;Nondescript;ST-01;ST-01;ST-01;659.- Nondescript;Nondescript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0659.json;Lenguaje / candidato;pendiente_validacion
+ST-0660;660;NOO!;ST-01;ST-01;ST-01;660.- NOO!;NOO!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0660.json;Lenguaje / candidato;pendiente_validacion
+ST-0661;661;NOR Machine;ST-01;ST-01;ST-01;661.- NOR Machine;NOR Machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0661.json;Lenguaje / candidato;pendiente_validacion
+ST-0662;662;Nori.io;ST-01;ST-01;ST-01;662.- Nori.io;Nori.io.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0662.json;Lenguaje / candidato;pendiente_validacion
+ST-0663;663;Not;ST-01;ST-01;ST-01;663.- Not;Not.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0663.json;Lenguaje / candidato;pendiente_validacion
+ST-0664;664;Not hundred;ST-01;ST-01;ST-01;664.- Not hundred;Not hundred.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0664.json;Lenguaje / candidato;pendiente_validacion
+ST-0665;665;Notf;ST-01;ST-01;ST-01;665.- Notf;Notf.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0665.json;Lenguaje / candidato;pendiente_validacion
+ST-0666;666;Nouse;ST-01;ST-01;ST-01;666.- Nouse;Nouse.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0666.json;Lenguaje / candidato;pendiente_validacion
+ST-0667;667;Nqubl;ST-01;ST-01;ST-01;667.- Nqubl;Nqubl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0667.json;Lenguaje / candidato;pendiente_validacion
+ST-0668;668;NS!;ST-01;ST-01;ST-01;668.- NS!;NS!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0668.json;Lenguaje / candidato;pendiente_validacion
+ST-0669;669;NULL-NONE NOTHING;ST-01;ST-01;ST-01;669.- NULL-NONE NOTHING;NULL-NONE NOTHING.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0669.json;Lenguaje / candidato;pendiente_validacion
+ST-0670;670;Nulla;ST-01;ST-01;ST-01;670.- Nulla;Nulla.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0670.json;Lenguaje / candidato;pendiente_validacion
+ST-0671;671;Number Factory;ST-01;ST-01;ST-01;671.- Number Factory;Number Factory.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0671.json;Lenguaje / candidato;pendiente_validacion
+ST-0672;672;NumberPankackes;ST-01;ST-01;ST-01;672.- NumberPankackes;NumberPankackes.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0672.json;Lenguaje / candidato;pendiente_validacion
+ST-0673;673;Numbers;ST-01;ST-01;ST-01;673.- Numbers;Numbers.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0673.json;Lenguaje / candidato;pendiente_validacion
+ST-0674;674;Numeric Underload;ST-01;ST-01;ST-01;674.- Numeric Underload;Numeric Underload.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0674.json;Lenguaje / candidato;pendiente_validacion
+ST-0675;675;NumSym;ST-01;ST-01;ST-01;675.- NumSym;NumSym.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0675.json;Lenguaje / candidato;pendiente_validacion
+ST-0676;676;Nybblang;ST-01;ST-01;ST-01;676.- Nybblang;Nybblang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0676.json;Lenguaje / candidato;pendiente_validacion
+ST-0677;677;Nymal;ST-01;ST-01;ST-01;677.- Nymal;Nymal.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0677.json;Lenguaje / candidato;pendiente_validacion
+ST-0678;678;O o;ST-01;ST-01;ST-01;678.- O o;O o.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0678.json;Lenguaje / candidato;pendiente_validacion
+ST-0679;679;O(א₀);ST-01;ST-01;ST-01;679.- O(א₀);O(א₀).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0679.json;Lenguaje / candidato;pendiente_validacion
+ST-0680;680;ObCode;ST-01;ST-01;ST-01;680.- ObCode;ObCode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0680.json;Lenguaje / candidato;pendiente_validacion
+ST-0681;681;OGEL;ST-01;ST-01;ST-01;681.- OGEL;OGEL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0681.json;Lenguaje / candidato;pendiente_validacion
+ST-0682;682;OISC:2bis;ST-01;ST-01;ST-01;682.- OISC-2bis;OISC-2bis.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0682.json;Lenguaje / candidato;pendiente_validacion
+ST-0683;683;OISC:3;ST-01;ST-01;ST-01;683.- OISC-3;OISC-3.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0683.json;Lenguaje / candidato;pendiente_validacion
+ST-0684;684;Olus2000;ST-01;ST-01;ST-01;684.- Olus2000;Olus2000.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0684.json;Lenguaje / candidato;pendiente_validacion
+ST-0685;685;Omegaplex;ST-01;ST-01;ST-01;685.- Omegaplex;Omegaplex.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0685.json;Lenguaje / candidato;pendiente_validacion
+ST-0686;686;Omgrofl;ST-01;ST-01;ST-01;686.- Omgrofl;Omgrofl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0686.json;Lenguaje / candidato;pendiente_validacion
+ST-0687;687;ON THE WAY TO WHO KNOWS WHERE;ST-01;ST-01;ST-01;687.- ON THE WAY TO WHO KNOWS WHERE;ON THE WAY TO WHO KNOWS WHERE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0687.json;Lenguaje / candidato;pendiente_validacion
+ST-0688;688;ONE WAY;ST-01;ST-01;ST-01;688.- ONE WAY;ONE WAY.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0688.json;Lenguaje / candidato;pendiente_validacion
+ST-0689;689;Oneline;ST-01;ST-01;ST-01;689.- Oneline;Oneline.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0689.json;Lenguaje / candidato;pendiente_validacion
+ST-0690;690;ONLY STACK mini;ST-01;ST-01;ST-01;690.- ONLY STACK mini;ONLY STACK mini.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0690.json;Lenguaje / candidato;pendiente_validacion
+ST-0691;691;OOLANG;ST-01;ST-01;ST-01;691.- OOLANG;OOLANG.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0691.json;Lenguaje / candidato;pendiente_validacion
+ST-0692;692;OpenBSD toaster;ST-01;ST-01;ST-01;692.- OpenBSD toaster;OpenBSD toaster.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0692.json;Lenguaje / candidato;pendiente_validacion
+ST-0693;693;Operation;ST-01;ST-01;ST-01;693.- Operation;Operation.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0693.json;Lenguaje / candidato;pendiente_validacion
+ST-0694;694;Or;ST-01;ST-01;ST-01;694.- Or;Or.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0694.json;Lenguaje / candidato;pendiente_validacion
+ST-0695;695;Or++;ST-01;ST-01;ST-01;695.- Or++;Or++.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0695.json;Lenguaje / candidato;pendiente_validacion
+ST-0696;696;Or+3;ST-01;ST-01;ST-01;696.- Or+3;Or+3.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0696.json;Lenguaje / candidato;pendiente_validacion
+ST-0697;697;Orthagonal;ST-01;ST-01;ST-01;697.- Orthagonal;Orthagonal.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0697.json;Lenguaje / candidato;pendiente_validacion
+ST-0698;698;OrthINTERCAL;ST-01;ST-01;ST-01;698.- OrthINTERCAL;OrthINTERCAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0698.json;Lenguaje / candidato;pendiente_validacion
+ST-0699;699;Orthogonal;ST-01;ST-01;ST-01;699.- Orthogonal;Orthogonal.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0699.json;Lenguaje / candidato;pendiente_validacion
+ST-0700;700;Ouroboros;ST-01;ST-01;ST-01;700.- Ouroboros;Ouroboros.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0700.json;Lenguaje / candidato;pendiente_validacion
+ST-0701;701;Overload;ST-01;ST-01;ST-01;701.- Overload;Overload.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0701.json;Lenguaje / candidato;pendiente_validacion
+ST-0702;702;Overlooker;ST-01;ST-01;ST-01;702.- Overlooker;Overlooker.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0702.json;Lenguaje / candidato;pendiente_validacion
+ST-0703;703;Owl;ST-01;ST-01;ST-01;703.- Owl;Owl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0703.json;Lenguaje / candidato;pendiente_validacion
+ST-0704;704;OwoScript;ST-01;ST-01;ST-01;704.- OwoScript;OwoScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0704.json;Lenguaje / candidato;pendiente_validacion
+ST-0705;705;Oxcart;ST-01;ST-01;ST-01;705.- Oxcart;Oxcart.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0705.json;Lenguaje / candidato;pendiente_validacion
+ST-0706;706;Ozone;ST-01;ST-01;ST-01;706.- Ozone;Ozone.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0706.json;Lenguaje / candidato;pendiente_validacion
+ST-0707;707;OΔTS;ST-01;ST-01;ST-01;707.- OΔTS;OΔTS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0707.json;Lenguaje / candidato;pendiente_validacion
+ST-0708;708;P;ST-01;ST-01;ST-01;708.- P;P.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0708.json;Lenguaje / candidato;pendiente_validacion
+ST-0709;709;Paintfuck++;ST-01;ST-01;ST-01;709.- Paintfuck++;Paintfuck++.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0709.json;Lenguaje / candidato;pendiente_validacion
+ST-0710;710;Pancake Stack;ST-01;ST-01;ST-01;710.- Pancake Stack;Pancake Stack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0710.json;Lenguaje / candidato;pendiente_validacion
+ST-0711;711;Pancakes;ST-01;ST-01;ST-01;711.- Pancakes;Pancakes.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0711.json;Lenguaje / candidato;pendiente_validacion
+ST-0712;712;Pancode;ST-01;ST-01;ST-01;712.- Pancode;Pancode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0712.json;Lenguaje / candidato;pendiente_validacion
+ST-0713;713;PANOPTES's Dumb Burger Thing;ST-01;ST-01;ST-01;713.- PANOPTES's Dumb Burger Thing;PANOPTES's Dumb Burger Thing.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0713.json;Lenguaje / candidato;pendiente_validacion
+ST-0714;714;PAPEL;ST-01;ST-01;ST-01;714.- PAPEL;PAPEL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0714.json;Lenguaje / candidato;pendiente_validacion
+ST-0715;715;PaRappa;ST-01;ST-01;ST-01;715.- PaRappa;PaRappa.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0715.json;Lenguaje / candidato;pendiente_validacion
+ST-0716;716;ParScript;ST-01;ST-01;ST-01;716.- ParScript;ParScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0716.json;Lenguaje / candidato;pendiente_validacion
+ST-0717;717;Parse this sic;ST-01;ST-01;ST-01;717.- Parse this sic;Parse this sic.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0717.json;Lenguaje / candidato;pendiente_validacion
+ST-0718;718;Parse this sic: Revised;ST-01;ST-01;ST-01;718.- Parse this sic- Revised;Parse this sic- Revised.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0718.json;Lenguaje / candidato;pendiente_validacion
+ST-0719;719;Path;ST-01;ST-01;ST-01;719.- Path;Path.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0719.json;Lenguaje / candidato;pendiente_validacion
+ST-0720;720;Pavia;ST-01;ST-01;ST-01;720.- Pavia;Pavia.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0720.json;Lenguaje / candidato;pendiente_validacion
+ST-0721;721;PDA-er;ST-01;ST-01;ST-01;721.- PDA-er;PDA-er.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0721.json;Lenguaje / candidato;pendiente_validacion
+ST-0722;722;PDAsephone;ST-01;ST-01;ST-01;722.- PDAsephone;PDAsephone.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0722.json;Lenguaje / candidato;pendiente_validacion
+ST-0723;723;PDAsephtwo;ST-01;ST-01;ST-01;723.- PDAsephtwo;PDAsephtwo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0723.json;Lenguaje / candidato;pendiente_validacion
+ST-0724;724;Pebble;ST-01;ST-01;ST-01;724.- Pebble;Pebble.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0724.json;Lenguaje / candidato;pendiente_validacion
+ST-0725;725;Pepe;ST-01;ST-01;ST-01;725.- Pepe;Pepe.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0725.json;Lenguaje / candidato;pendiente_validacion
+ST-0726;726;Pepp*erdine;ST-01;ST-01;ST-01;726.- Pepp-erdine;Pepp-erdine.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0726.json;Lenguaje / candidato;pendiente_validacion
+ST-0727;727;Pgmpiet;ST-01;ST-01;ST-01;727.- Pgmpiet;Pgmpiet.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0727.json;Lenguaje / candidato;pendiente_validacion
+ST-0728;728;PHAWN;ST-01;ST-01;ST-01;728.- PHAWN;PHAWN.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0728.json;Lenguaje / candidato;pendiente_validacion
+ST-0729;729;Phone call;ST-01;ST-01;ST-01;729.- Phone call;Phone call.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0729.json;Lenguaje / candidato;pendiente_validacion
+ST-0730;730;Phoneboard;ST-01;ST-01;ST-01;730.- Phoneboard;Phoneboard.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0730.json;Lenguaje / candidato;pendiente_validacion
+ST-0731;731;Pie;ST-01;ST-01;ST-01;731.- Pie;Pie.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0731.json;Lenguaje / candidato;pendiente_validacion
+ST-0732;732;Piet;ST-01;ST-01;ST-01;732.- Piet;Piet.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0732.json;Lenguaje / candidato;pendiente_validacion
+ST-0733;733;Piet++;ST-01;ST-01;ST-01;733.- Piet++;Piet++.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0733.json;Lenguaje / candidato;pendiente_validacion
+ST-0734;734;Piet-Q;ST-01;ST-01;ST-01;734.- Piet-Q;Piet-Q.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0734.json;Lenguaje / candidato;pendiente_validacion
+ST-0735;735;PIKOlang;ST-01;ST-01;ST-01;735.- PIKOlang;PIKOlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0735.json;Lenguaje / candidato;pendiente_validacion
+ST-0736;736;Pilas;ST-01;ST-01;ST-01;736.- Pilas;Pilas.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0736.json;Lenguaje / candidato;pendiente_validacion
+ST-0737;737;Pile;ST-01;ST-01;ST-01;737.- Pile;Pile.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0737.json;Lenguaje / candidato;pendiente_validacion
+ST-0738;738;PingPong;ST-01;ST-01;ST-01;738.- PingPong;PingPong.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0738.json;Lenguaje / candidato;pendiente_validacion
+ST-0739;739;Pipe;ST-01;ST-01;ST-01;739.- Pipe;Pipe.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0739.json;Lenguaje / candidato;pendiente_validacion
+ST-0740;740;Pith;ST-01;ST-01;ST-01;740.- Pith;Pith.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0740.json;Lenguaje / candidato;pendiente_validacion
+ST-0741;741;Plack;ST-01;ST-01;ST-01;741.- Plack;Plack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0741.json;Lenguaje / candidato;pendiente_validacion
+ST-0742;742;Planes;ST-01;ST-01;ST-01;742.- Planes;Planes.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0742.json;Lenguaje / candidato;pendiente_validacion
+ST-0743;743;Plugh;ST-01;ST-01;ST-01;743.- Plugh;Plugh.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0743.json;Lenguaje / candidato;pendiente_validacion
+ST-0744;744;PoGo;ST-01;ST-01;ST-01;744.- PoGo;PoGo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0744.json;Lenguaje / candidato;pendiente_validacion
+ST-0745;745;Point;ST-01;ST-01;ST-01;745.- Point;Point.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0745.json;Lenguaje / candidato;pendiente_validacion
+ST-0746;746;Pointstack;ST-01;ST-01;ST-01;746.- Pointstack;Pointstack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0746.json;Lenguaje / candidato;pendiente_validacion
+ST-0747;747;Polydeuces;ST-01;ST-01;ST-01;747.- Polydeuces;Polydeuces.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0747.json;Lenguaje / candidato;pendiente_validacion
+ST-0748;748;PolyStack;ST-01;ST-01;ST-01;748.- PolyStack;PolyStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0748.json;Lenguaje / candidato;pendiente_validacion
+ST-0749;749;Pops Are Overrated;ST-01;ST-01;ST-01;749.- Pops Are Overrated;Pops Are Overrated.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0749.json;Lenguaje / candidato;pendiente_validacion
+ST-0750;750;Position;ST-01;ST-01;ST-01;750.- Position;Position.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0750.json;Lenguaje / candidato;pendiente_validacion
+ST-0751;751;Praise Unto XHUL;ST-01;ST-01;ST-01;751.- Praise Unto XHUL;Praise Unto XHUL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0751.json;Lenguaje / candidato;pendiente_validacion
+ST-0752;752;Prefunge;ST-01;ST-01;ST-01;752.- Prefunge;Prefunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0752.json;Lenguaje / candidato;pendiente_validacion
+ST-0753;753;Prelude;ST-01;ST-01;ST-01;753.- Prelude;Prelude.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0753.json;Lenguaje / candidato;pendiente_validacion
+ST-0754;754;Prepositional Calculus;ST-01;ST-01;ST-01;754.- Prepositional Calculus;Prepositional Calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0754.json;Lenguaje / candidato;pendiente_validacion
+ST-0755;755;PricK;ST-01;ST-01;ST-01;755.- PricK;PricK.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0755.json;Lenguaje / candidato;pendiente_validacion
+ST-0756;756;Printable;ST-01;ST-01;ST-01;756.- Printable;Printable.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0756.json;Lenguaje / candidato;pendiente_validacion
+ST-0757;757;PTSL;ST-01;ST-01;ST-01;757.- PTSL;PTSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0757.json;Lenguaje / candidato;pendiente_validacion
+ST-0758;758;Punctree;ST-01;ST-01;ST-01;758.- Punctree;Punctree.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0758.json;Lenguaje / candidato;pendiente_validacion
+ST-0759;759;Punktuation;ST-01;ST-01;ST-01;759.- Punktuation;Punktuation.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0759.json;Lenguaje / candidato;pendiente_validacion
+ST-0760;760;PureStack;ST-01;ST-01;ST-01;760.- PureStack;PureStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0760.json;Lenguaje / candidato;pendiente_validacion
+ST-0761;761;Purl;ST-01;ST-01;ST-01;761.- Purl;Purl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0761.json;Lenguaje / candidato;pendiente_validacion
+ST-0762;762;PUSH;ST-01;ST-01;ST-01;762.- PUSH;PUSH.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0762.json;Lenguaje / candidato;pendiente_validacion
+ST-0763;763;PushDupAddSub;ST-01;ST-01;ST-01;763.- PushDupAddSub;PushDupAddSub.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0763.json;Lenguaje / candidato;pendiente_validacion
+ST-0764;764;Pxem;ST-01;ST-01;ST-01;764.- Pxem;Pxem.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0764.json;Lenguaje / candidato;pendiente_validacion
+ST-0765;765;Pylongolf;ST-01;ST-01;ST-01;765.- Pylongolf;Pylongolf.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0765.json;Lenguaje / candidato;pendiente_validacion
+ST-0766;766;Pyth;ST-01;ST-01;ST-01;766.- Pyth;Pyth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0766.json;Lenguaje / candidato;pendiente_validacion
+ST-0767;767;Pyþon;ST-01;ST-01;ST-01;767.- Pyþon;Pyþon.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0767.json;Lenguaje / candidato;pendiente_validacion
+ST-0768;768;Q47;ST-01;ST-01;ST-01;768.- Q47;Q47.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0768.json;Lenguaje / candidato;pendiente_validacion
+ST-0769;769;QaSaC;ST-01;ST-01;ST-01;769.- QaSaC;QaSaC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0769.json;Lenguaje / candidato;pendiente_validacion
+ST-0770;770;Qiunx;ST-01;ST-01;ST-01;770.- Qiunx;Qiunx.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0770.json;Lenguaje / candidato;pendiente_validacion
+ST-0771;771;QuadnaryLang;ST-01;ST-01;ST-01;771.- QuadnaryLang;QuadnaryLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0771.json;Lenguaje / candidato;pendiente_validacion
+ST-0772;772;Quark;ST-01;ST-01;ST-01;772.- Quark;Quark.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0772.json;Lenguaje / candidato;pendiente_validacion
+ST-0773;773;Quassaunt;ST-01;ST-01;ST-01;773.- Quassaunt;Quassaunt.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0773.json;Lenguaje / candidato;pendiente_validacion
+ST-0774;774;Quate;ST-01;ST-01;ST-01;774.- Quate;Quate.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0774.json;Lenguaje / candidato;pendiente_validacion
+ST-0775;775;QUATRE-CALC;ST-01;ST-01;ST-01;775.- QUATRE-CALC;QUATRE-CALC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0775.json;Lenguaje / candidato;pendiente_validacion
+ST-0776;776;Qwerty;ST-01;ST-01;ST-01;776.- Qwerty;Qwerty.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0776.json;Lenguaje / candidato;pendiente_validacion
+ST-0777;777;Qwerty Reverse Polish Notation;ST-01;ST-01;ST-01;777.- Qwerty Reverse Polish Notation;Qwerty Reverse Polish Notation.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0777.json;Lenguaje / candidato;pendiente_validacion
+ST-0778;778;QwertyScript;ST-01;ST-01;ST-01;778.- QwertyScript;QwertyScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0778.json;Lenguaje / candidato;pendiente_validacion
+ST-0779;779;Q′′;ST-01;ST-01;ST-01;779.- Q′′;Q′′.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0779.json;Lenguaje / candidato;pendiente_validacion
+ST-0780;780;Rabbitsfoot;ST-01;ST-01;ST-01;780.- Rabbitsfoot;Rabbitsfoot.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0780.json;Lenguaje / candidato;pendiente_validacion
+ST-0781;781;Rail;ST-01;ST-01;ST-01;781.- Rail;Rail.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0781.json;Lenguaje / candidato;pendiente_validacion
+ST-0782;782;RaiseAfloppaFan's Stupid Idea 0;ST-01;ST-01;ST-01;782.- RaiseAfloppaFan's Stupid Idea 0;RaiseAfloppaFan's Stupid Idea 0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0782.json;Lenguaje / candidato;pendiente_validacion
+ST-0783;783;Ral;ST-01;ST-01;ST-01;783.- Ral;Ral.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0783.json;Lenguaje / candidato;pendiente_validacion
+ST-0784;784;Random;ST-01;ST-01;ST-01;784.- Random;Random.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0784.json;Lenguaje / candidato;pendiente_validacion
+ST-0785;785;Random-ass Turing Complete Language;ST-01;ST-01;ST-01;785.- Random-ass Turing Complete Language;Random-ass Turing Complete Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0785.json;Lenguaje / candidato;pendiente_validacion
+ST-0786;786;RarVM;ST-01;ST-01;ST-01;786.- RarVM;RarVM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0786.json;Lenguaje / candidato;pendiente_validacion
+ST-0787;787;RASEL;ST-01;ST-01;ST-01;787.- RASEL;RASEL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0787.json;Lenguaje / candidato;pendiente_validacion
+ST-0788;788;Rat of choice;ST-01;ST-01;ST-01;788.- Rat of choice;Rat of choice.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0788.json;Lenguaje / candidato;pendiente_validacion
+ST-0789;789;Real Brainfuck;ST-01;ST-01;ST-01;789.- Real Brainfuck;Real Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0789.json;Lenguaje / candidato;pendiente_validacion
+ST-0790;790;Rec;ST-01;ST-01;ST-01;790.- Rec;Rec.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0790.json;Lenguaje / candidato;pendiente_validacion
+ST-0791;791;Rec+;ST-01;ST-01;ST-01;791.- Rec+;Rec+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0791.json;Lenguaje / candidato;pendiente_validacion
+ST-0792;792;Recall;ST-01;ST-01;ST-01;792.- Recall;Recall.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0792.json;Lenguaje / candidato;pendiente_validacion
+ST-0793;793;Recur;ST-01;ST-01;ST-01;793.- Recur;Recur.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0793.json;Lenguaje / candidato;pendiente_validacion
+ST-0794;794;RedDust;ST-01;ST-01;ST-01;794.- RedDust;RedDust.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0794.json;Lenguaje / candidato;pendiente_validacion
+ST-0795;795;Reflecto;ST-01;ST-01;ST-01;795.- Reflecto;Reflecto.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0795.json;Lenguaje / candidato;pendiente_validacion
+ST-0796;796;Refract;ST-01;ST-01;ST-01;796.- Refract;Refract.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0796.json;Lenguaje / candidato;pendiente_validacion
+ST-0797;797;ReMorse;ST-01;ST-01;ST-01;797.- ReMorse;ReMorse.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0797.json;Lenguaje / candidato;pendiente_validacion
+ST-0798;798;Rev;ST-01;ST-01;ST-01;798.- Rev;Rev.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0798.json;Lenguaje / candidato;pendiente_validacion
+ST-0799;799;Revaver;ST-01;ST-01;ST-01;799.- Revaver;Revaver.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0799.json;Lenguaje / candidato;pendiente_validacion
+ST-0800;800;Revaver2pi;ST-01;ST-01;ST-01;800.- Revaver2pi;Revaver2pi.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0800.json;Lenguaje / candidato;pendiente_validacion
+ST-0801;801;Reverse Polish Scheme;ST-01;ST-01;ST-01;801.- Reverse Polish Scheme;Reverse Polish Scheme.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0801.json;Lenguaje / candidato;pendiente_validacion
+ST-0802;802;Rflct;ST-01;ST-01;ST-01;802.- Rflct;Rflct.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0802.json;Lenguaje / candidato;pendiente_validacion
+ST-0803;803;RifL;ST-01;ST-01;ST-01;803.- RifL;RifL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0803.json;Lenguaje / candidato;pendiente_validacion
+ST-0804;804;Right bracket;ST-01;ST-01;ST-01;804.- Right bracket;Right bracket.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0804.json;Lenguaje / candidato;pendiente_validacion
+ST-0805;805;Ririsu;ST-01;ST-01;ST-01;805.- Ririsu;Ririsu.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0805.json;Lenguaje / candidato;pendiente_validacion
+ST-0806;806;RLS;ST-01;ST-01;ST-01;806.- RLS;RLS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0806.json;Lenguaje / candidato;pendiente_validacion
+ST-0807;807;Ropy;ST-01;ST-01;ST-01;807.- Ropy;Ropy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0807.json;Lenguaje / candidato;pendiente_validacion
+ST-0808;808;Rotary;ST-01;ST-01;ST-01;808.- Rotary;Rotary.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0808.json;Lenguaje / candidato;pendiente_validacion
+ST-0809;809;RoundAbout;ST-01;ST-01;ST-01;809.- RoundAbout;RoundAbout.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0809.json;Lenguaje / candidato;pendiente_validacion
+ST-0810;810;Rozpach;ST-01;ST-01;ST-01;810.- Rozpach;Rozpach.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0810.json;Lenguaje / candidato;pendiente_validacion
+ST-0811;811;RPNCalc;ST-01;ST-01;ST-01;811.- RPNCalc;RPNCalc.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0811.json;Lenguaje / candidato;pendiente_validacion
+ST-0812;812;RPOS;ST-01;ST-01;ST-01;812.- RPOS;RPOS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0812.json;Lenguaje / candidato;pendiente_validacion
+ST-0813;813;S.B.M.F.B;ST-01;ST-01;ST-01;813.- S.B.M.F.B;S.B.M.F.B.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0813.json;Lenguaje / candidato;pendiente_validacion
+ST-0814;814;SaSH;ST-01;ST-01;ST-01;814.- SaSH;SaSH.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0814.json;Lenguaje / candidato;pendiente_validacion
+ST-0815;815;Sb;ST-01;ST-01;ST-01;815.- Sb;Sb.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0815.json;Lenguaje / candidato;pendiente_validacion
+ST-0816;816;SBL;ST-01;ST-01;ST-01;816.- SBL;SBL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0816.json;Lenguaje / candidato;pendiente_validacion
+ST-0817;817;SBL-X;ST-01;ST-01;ST-01;817.- SBL-X;SBL-X.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0817.json;Lenguaje / candidato;pendiente_validacion
+ST-0818;818;Sclipting;ST-01;ST-01;ST-01;818.- Sclipting;Sclipting.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0818.json;Lenguaje / candidato;pendiente_validacion
+ST-0819;819;Scurl;ST-01;ST-01;ST-01;819.- Scurl;Scurl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0819.json;Lenguaje / candidato;pendiente_validacion
+ST-0820;820;Sdac2;ST-01;ST-01;ST-01;820.- Sdac2;Sdac2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0820.json;Lenguaje / candidato;pendiente_validacion
+ST-0821;821;SDAPL;ST-01;ST-01;ST-01;821.- SDAPL;SDAPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0821.json;Lenguaje / candidato;pendiente_validacion
+ST-0822;822;Secretary;ST-01;ST-01;ST-01;822.- Secretary;Secretary.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0822.json;Lenguaje / candidato;pendiente_validacion
+ST-0823;823;Segreq;ST-01;ST-01;ST-01;823.- Segreq;Segreq.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0823.json;Lenguaje / candidato;pendiente_validacion
+ST-0824;824;Selector;ST-01;ST-01;ST-01;824.- Selector;Selector.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0824.json;Lenguaje / candidato;pendiente_validacion
+ST-0825;825;Self%ify;ST-01;ST-01;ST-01;825.- Self%ify;Self%ify.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0825.json;Lenguaje / candidato;pendiente_validacion
+ST-0826;826;Semantic Brain;ST-01;ST-01;ST-01;826.- Semantic Brain;Semantic Brain.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0826.json;Lenguaje / candidato;pendiente_validacion
+ST-0827;827;Semistack;ST-01;ST-01;ST-01;827.- Semistack;Semistack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0827.json;Lenguaje / candidato;pendiente_validacion
+ST-0828;828;Senn;ST-01;ST-01;ST-01;828.- Senn;Senn.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0828.json;Lenguaje / candidato;pendiente_validacion
+ST-0829;829;Senpai;ST-01;ST-01;ST-01;829.- Senpai;Senpai.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0829.json;Lenguaje / candidato;pendiente_validacion
+ST-0830;830;Seriously;ST-01;ST-01;ST-01;830.- Seriously;Seriously.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0830.json;Lenguaje / candidato;pendiente_validacion
+ST-0831;831;SetBang;ST-01;ST-01;ST-01;831.- SetBang;SetBang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0831.json;Lenguaje / candidato;pendiente_validacion
+ST-0832;832;Sey;ST-01;ST-01;ST-01;832.- Sey;Sey.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0832.json;Lenguaje / candidato;pendiente_validacion
+ST-0833;833;Shakespeare;ST-01;ST-01;ST-01;833.- Shakespeare;Shakespeare.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0833.json;Lenguaje / candidato;pendiente_validacion
+ST-0834;834;Sharp;ST-01;ST-01;ST-01;834.- Sharp;Sharp.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0834.json;Lenguaje / candidato;pendiente_validacion
+ST-0835;835;Shishe+;ST-01;ST-01;ST-01;835.- Shishe+;Shishe+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0835.json;Lenguaje / candidato;pendiente_validacion
+ST-0836;836;Shoelips;ST-01;ST-01;ST-01;836.- Shoelips;Shoelips.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0836.json;Lenguaje / candidato;pendiente_validacion
+ST-0837;837;ShortO;ST-01;ST-01;ST-01;837.- ShortO;ShortO.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0837.json;Lenguaje / candidato;pendiente_validacion
+ST-0838;838;Shove;ST-01;ST-01;ST-01;838.- Shove;Shove.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0838.json;Lenguaje / candidato;pendiente_validacion
+ST-0839;839;SideStacks;ST-01;ST-01;ST-01;839.- SideStacks;SideStacks.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0839.json;Lenguaje / candidato;pendiente_validacion
+ST-0840;840;Simplack;ST-01;ST-01;ST-01;840.- Simplack;Simplack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0840.json;Lenguaje / candidato;pendiente_validacion
+ST-0841;841;Simplefunge;ST-01;ST-01;ST-01;841.- Simplefunge;Simplefunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0841.json;Lenguaje / candidato;pendiente_validacion
+ST-0842;842;SimpleScript;ST-01;ST-01;ST-01;842.- SimpleScript;SimpleScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0842.json;Lenguaje / candidato;pendiente_validacion
+ST-0843;843;Simplified Emmental;ST-01;ST-01;ST-01;843.- Simplified Emmental;Simplified Emmental.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0843.json;Lenguaje / candidato;pendiente_validacion
+ST-0844;844;Six seven;ST-01;ST-01;ST-01;844.- Six seven;Six seven.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0844.json;Lenguaje / candidato;pendiente_validacion
+ST-0845;845;Skiforth;ST-01;ST-01;ST-01;845.- Skiforth;Skiforth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0845.json;Lenguaje / candidato;pendiente_validacion
+ST-0846;846;Skinny pig;ST-01;ST-01;ST-01;846.- Skinny pig;Skinny pig.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0846.json;Lenguaje / candidato;pendiente_validacion
+ST-0847;847;Skound;ST-01;ST-01;ST-01;847.- Skound;Skound.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0847.json;Lenguaje / candidato;pendiente_validacion
+ST-0848;848;Slidd;ST-01;ST-01;ST-01;848.- Slidd;Slidd.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0848.json;Lenguaje / candidato;pendiente_validacion
+ST-0849;849;Slim;ST-01;ST-01;ST-01;849.- Slim;Slim.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0849.json;Lenguaje / candidato;pendiente_validacion
+ST-0850;850;Slink;ST-01;ST-01;ST-01;850.- Slink;Slink.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0850.json;Lenguaje / candidato;pendiente_validacion
+ST-0851;851;Sm;ST-01;ST-01;ST-01;851.- Sm;Sm.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0851.json;Lenguaje / candidato;pendiente_validacion
+ST-0852;852;Smellcode;ST-01;ST-01;ST-01;852.- Smellcode;Smellcode.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0852.json;Lenguaje / candidato;pendiente_validacion
+ST-0853;853;SMG4: Mario Gets His PINGAS Stuck In The Door;ST-01;ST-01;ST-01;853.- SMG4- Mario Gets His PINGAS Stuck In The Door;SMG4- Mario Gets His PINGAS Stuck In The Door.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0853.json;Lenguaje / candidato;pendiente_validacion
+ST-0854;854;SMITHb;ST-01;ST-01;ST-01;854.- SMITHb;SMITHb.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0854.json;Lenguaje / candidato;pendiente_validacion
+ST-0855;855;SML;ST-01;ST-01;ST-01;855.- SML;SML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0855.json;Lenguaje / candidato;pendiente_validacion
+ST-0856;856;Smurf;ST-01;ST-01;ST-01;856.- Smurf;Smurf.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0856.json;Lenguaje / candidato;pendiente_validacion
+ST-0857;857;SnailTrail;ST-01;ST-01;ST-01;857.- SnailTrail;SnailTrail.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0857.json;Lenguaje / candidato;pendiente_validacion
+ST-0858;858;Snigl;ST-01;ST-01;ST-01;858.- Snigl;Snigl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0858.json;Lenguaje / candidato;pendiente_validacion
+ST-0859;859;Snowflake;ST-01;ST-01;ST-01;859.- Snowflake;Snowflake.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0859.json;Lenguaje / candidato;pendiente_validacion
+ST-0860;860;Snowflake (Orisphera's edition);ST-01;ST-01;ST-01;860.- Snowflake (Orisphera's edition);Snowflake (Orisphera's edition).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0860.json;Lenguaje / candidato;pendiente_validacion
+ST-0861;861;So is your face.;ST-01;ST-01;ST-01;861.- So is your face;So is your face.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0861.json;Lenguaje / candidato;pendiente_validacion
+ST-0862;862;Soallang;ST-01;ST-01;ST-01;862.- Soallang;Soallang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0862.json;Lenguaje / candidato;pendiente_validacion
+ST-0863;863;SockZ;ST-01;ST-01;ST-01;863.- SockZ;SockZ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0863.json;Lenguaje / candidato;pendiente_validacion
+ST-0864;864;Sokolang;ST-01;ST-01;ST-01;864.- Sokolang;Sokolang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0864.json;Lenguaje / candidato;pendiente_validacion
+ST-0865;865;Sorry;ST-01;ST-01;ST-01;865.- Sorry;Sorry.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0865.json;Lenguaje / candidato;pendiente_validacion
+ST-0866;866;SORTA;ST-01;ST-01;ST-01;866.- SORTA;SORTA.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0866.json;Lenguaje / candidato;pendiente_validacion
+ST-0867;867;SOS;ST-01;ST-01;ST-01;867.- SOS;SOS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0867.json;Lenguaje / candidato;pendiente_validacion
+ST-0868;868;Soul;ST-01;ST-01;ST-01;868.- Soul;Soul.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0868.json;Lenguaje / candidato;pendiente_validacion
+ST-0869;869;SPAM/1;ST-01;ST-01;ST-01;869.- SPAM-1;SPAM-1.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0869.json;Lenguaje / candidato;pendiente_validacion
+ST-0870;870;SPARCs Fly;ST-01;ST-01;ST-01;870.- SPARCs Fly;SPARCs Fly.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0870.json;Lenguaje / candidato;pendiente_validacion
+ST-0871;871;Speedrun;ST-01;ST-01;ST-01;871.- Speedrun;Speedrun.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0871.json;Lenguaje / candidato;pendiente_validacion
+ST-0872;872;Spil;ST-01;ST-01;ST-01;872.- Spil;Spil.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0872.json;Lenguaje / candidato;pendiente_validacion
+ST-0873;873;Spin4;ST-01;ST-01;ST-01;873.- Spin4;Spin4.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0873.json;Lenguaje / candidato;pendiente_validacion
+ST-0874;874;Spl;ST-01;ST-01;ST-01;874.- Spl;Spl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0874.json;Lenguaje / candidato;pendiente_validacion
+ST-0875;875;Spoiler:;ST-01;ST-01;ST-01;875.- Spoiler-;Spoiler-.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0875.json;Lenguaje / candidato;pendiente_validacion
+ST-0876;876;Springboard;ST-01;ST-01;ST-01;876.- Springboard;Springboard.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0876.json;Lenguaje / candidato;pendiente_validacion
+ST-0877;877;SS;ST-01;ST-01;ST-01;877.- SS;SS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0877.json;Lenguaje / candidato;pendiente_validacion
+ST-0878;878;SSEG;ST-01;ST-01;ST-01;878.- SSEG;SSEG.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0878.json;Lenguaje / candidato;pendiente_validacion
+ST-0879;879;SStak;ST-01;ST-01;ST-01;879.- SStak;SStak.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0879.json;Lenguaje / candidato;pendiente_validacion
+ST-0880;880;Stable;ST-01;ST-01;ST-01;880.- Stable;Stable.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0880.json;Lenguaje / candidato;pendiente_validacion
+ST-0881;881;STABS-MOD;ST-01;ST-01;ST-01;881.- STABS-MOD;STABS-MOD.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0881.json;Lenguaje / candidato;pendiente_validacion
+ST-0882;882;Stack based;ST-01;ST-01;ST-01;882.- Stack based;Stack based.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0882.json;Lenguaje / candidato;pendiente_validacion
+ST-0883;883;Stack Cats;ST-01;ST-01;ST-01;883.- Stack Cats;Stack Cats.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0883.json;Lenguaje / candidato;pendiente_validacion
+ST-0884;884;Stack Up;ST-01;ST-01;ST-01;884.- Stack Up;Stack Up.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0884.json;Lenguaje / candidato;pendiente_validacion
+ST-0885;885;Stack whack;ST-01;ST-01;ST-01;885.- Stack whack;Stack whack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0885.json;Lenguaje / candidato;pendiente_validacion
+ST-0886;886;Stack-based+;ST-01;ST-01;ST-01;886.- Stack-based+;Stack-based+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0886.json;Lenguaje / candidato;pendiente_validacion
+ST-0887;887;Stack-gpt;ST-01;ST-01;ST-01;887.- Stack-gpt;Stack-gpt.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0887.json;Lenguaje / candidato;pendiente_validacion
+ST-0888;888;StackBBQ;ST-01;ST-01;ST-01;888.- StackBBQ;StackBBQ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0888.json;Lenguaje / candidato;pendiente_validacion
+ST-0889;889;StackBeat;ST-01;ST-01;ST-01;889.- StackBeat;StackBeat.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0889.json;Lenguaje / candidato;pendiente_validacion
+ST-0890;890;StackCell;ST-01;ST-01;ST-01;890.- StackCell;StackCell.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0890.json;Lenguaje / candidato;pendiente_validacion
+ST-0891;891;Stacked Brainfuck;ST-01;ST-01;ST-01;891.- Stacked Brainfuck;Stacked Brainfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0891.json;Lenguaje / candidato;pendiente_validacion
+ST-0892;892;Stackfest;ST-01;ST-01;ST-01;892.- Stackfest;Stackfest.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0892.json;Lenguaje / candidato;pendiente_validacion
+ST-0893;893;Stackfest One Stack;ST-01;ST-01;ST-01;893.- Stackfest One Stack;Stackfest One Stack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0893.json;Lenguaje / candidato;pendiente_validacion
+ST-0894;894;StackFlow;ST-01;ST-01;ST-01;894.- StackFlow;StackFlow.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0894.json;Lenguaje / candidato;pendiente_validacion
+ST-0895;895;Stackfuck;ST-01;ST-01;ST-01;895.- Stackfuck;Stackfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0895.json;Lenguaje / candidato;pendiente_validacion
+ST-0896;896;STACKIE;ST-01;ST-01;ST-01;896.- STACKIE;STACKIE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0896.json;Lenguaje / candidato;pendiente_validacion
+ST-0897;897;Stacking;ST-01;ST-01;ST-01;897.- Stacking;Stacking.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0897.json;Lenguaje / candidato;pendiente_validacion
+ST-0898;898;Stackint;ST-01;ST-01;ST-01;898.- Stackint;Stackint.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0898.json;Lenguaje / candidato;pendiente_validacion
+ST-0899;899;Stackish;ST-01;ST-01;ST-01;899.- Stackish;Stackish.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0899.json;Lenguaje / candidato;pendiente_validacion
+ST-0900;900;Stacklan;ST-01;ST-01;ST-01;900.- Stacklan;Stacklan.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0900.json;Lenguaje / candidato;pendiente_validacion
+ST-0901;901;StackLinearModulo2;ST-01;ST-01;ST-01;901.- StackLinearModulo2;StackLinearModulo2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0901.json;Lenguaje / candidato;pendiente_validacion
+ST-0902;902;StackMachine;ST-01;ST-01;ST-01;902.- StackMachine;StackMachine.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0902.json;Lenguaje / candidato;pendiente_validacion
+ST-0903;903;Stackmill;ST-01;ST-01;ST-01;903.- Stackmill;Stackmill.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0903.json;Lenguaje / candidato;pendiente_validacion
+ST-0904;904;Stackowey;ST-01;ST-01;ST-01;904.- Stackowey;Stackowey.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0904.json;Lenguaje / candidato;pendiente_validacion
+ST-0905;905;Stackowey/Stackowasm;ST-01;ST-01;ST-01;905.- Stackowey-Stackowasm;Stackowey-Stackowasm.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0905.json;Lenguaje / candidato;pendiente_validacion
+ST-0906;906;StackPoint;ST-01;ST-01;ST-01;906.- StackPoint;StackPoint.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0906.json;Lenguaje / candidato;pendiente_validacion
+ST-0907;907;Stacks;ST-01;ST-01;ST-01;907.- Stacks;Stacks.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0907.json;Lenguaje / candidato;pendiente_validacion
+ST-0908;908;Stacks of Queues;ST-01;ST-01;ST-01;908.- Stacks of Queues;Stacks of Queues.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0908.json;Lenguaje / candidato;pendiente_validacion
+ST-0909;909;Stackstack;ST-01;ST-01;ST-01;909.- Stackstack;Stackstack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0909.json;Lenguaje / candidato;pendiente_validacion
+ST-0910;910;StackStacks;ST-01;ST-01;ST-01;910.- StackStacks;StackStacks.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0910.json;Lenguaje / candidato;pendiente_validacion
+ST-0911;911;StackSwap;ST-01;ST-01;ST-01;911.- StackSwap;StackSwap.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0911.json;Lenguaje / candidato;pendiente_validacion
+ST-0912;912;StackX;ST-01;ST-01;ST-01;912.- StackX;StackX.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0912.json;Lenguaje / candidato;pendiente_validacion
+ST-0913;913;Stacky;ST-01;ST-01;ST-01;913.- Stacky;Stacky.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0913.json;Lenguaje / candidato;pendiente_validacion
+ST-0914;914;Stackylogic;ST-01;ST-01;ST-01;914.- Stackylogic;Stackylogic.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0914.json;Lenguaje / candidato;pendiente_validacion
+ST-0915;915;Stactal;ST-01;ST-01;ST-01;915.- Stactal;Stactal.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0915.json;Lenguaje / candidato;pendiente_validacion
+ST-0916;916;Stairlang;ST-01;ST-01;ST-01;916.- Stairlang;Stairlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0916.json;Lenguaje / candidato;pendiente_validacion
+ST-0917;917;Stakc/Old;ST-01;ST-01;ST-01;917.- Stakc-Old;Stakc-Old.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0917.json;Lenguaje / candidato;pendiente_validacion
+ST-0918;918;Stakr;ST-01;ST-01;ST-01;918.- Stakr;Stakr.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0918.json;Lenguaje / candidato;pendiente_validacion
+ST-0919;919;Staks;ST-01;ST-01;ST-01;919.- Staks;Staks.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0919.json;Lenguaje / candidato;pendiente_validacion
+ST-0920;920;Stalactite;ST-01;ST-01;ST-01;920.- Stalactite;Stalactite.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0920.json;Lenguaje / candidato;pendiente_validacion
+ST-0921;921;StaPLe;ST-01;ST-01;ST-01;921.- StaPLe;StaPLe.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0921.json;Lenguaje / candidato;pendiente_validacion
+ST-0922;922;Staq;ST-01;ST-01;ST-01;922.- Staq;Staq.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0922.json;Lenguaje / candidato;pendiente_validacion
+ST-0923;923;Stare;ST-01;ST-01;ST-01;923.- Stare;Stare.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0923.json;Lenguaje / candidato;pendiente_validacion
+ST-0924;924;Starfish;ST-01;ST-01;ST-01;924.- Starfish;Starfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0924.json;Lenguaje / candidato;pendiente_validacion
+ST-0925;925;Starry;ST-01;ST-01;ST-01;925.- Starry;Starry.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0925.json;Lenguaje / candidato;pendiente_validacion
+ST-0926;926;Stax;ST-01;ST-01;ST-01;926.- Stax;Stax.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0926.json;Lenguaje / candidato;pendiente_validacion
+ST-0927;927;Stck;ST-01;ST-01;ST-01;927.- Stck;Stck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0927.json;Lenguaje / candidato;pendiente_validacion
+ST-0928;928;Stisp;ST-01;ST-01;ST-01;928.- Stisp;Stisp.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0928.json;Lenguaje / candidato;pendiente_validacion
+ST-0929;929;Stjck;ST-01;ST-01;ST-01;929.- Stjck;Stjck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0929.json;Lenguaje / candidato;pendiente_validacion
+ST-0930;930;Stlang;ST-01;ST-01;ST-01;930.- Stlang;Stlang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0930.json;Lenguaje / candidato;pendiente_validacion
+ST-0931;931;STMSL;ST-01;ST-01;ST-01;931.- STMSL;STMSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0931.json;Lenguaje / candidato;pendiente_validacion
+ST-0932;932;Str;ST-01;ST-01;ST-01;932.- Str;Str.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0932.json;Lenguaje / candidato;pendiente_validacion
+ST-0933;933;Struffoli;ST-01;ST-01;ST-01;933.- Struffoli;Struffoli.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0933.json;Lenguaje / candidato;pendiente_validacion
+ST-0934;934;Stuck;ST-01;ST-01;ST-01;934.- Stuck;Stuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0934.json;Lenguaje / candidato;pendiente_validacion
+ST-0935;935;Stue;ST-01;ST-01;ST-01;935.- Stue;Stue.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0935.json;Lenguaje / candidato;pendiente_validacion
+ST-0936;936;Stueued;ST-01;ST-01;ST-01;936.- Stueued;Stueued.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0936.json;Lenguaje / candidato;pendiente_validacion
+ST-0937;937;StupidStackLanguage;ST-01;ST-01;ST-01;937.- StupidStackLanguage;StupidStackLanguage.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0937.json;Lenguaje / candidato;pendiente_validacion
+ST-0938;938;STXTRM;ST-01;ST-01;ST-01;938.- STXTRM;STXTRM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0938.json;Lenguaje / candidato;pendiente_validacion
+ST-0939;939;Stæck;ST-01;ST-01;ST-01;939.- Stæck;Stæck.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0939.json;Lenguaje / candidato;pendiente_validacion
+ST-0940;940;Subreal;ST-01;ST-01;ST-01;940.- Subreal;Subreal.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0940.json;Lenguaje / candidato;pendiente_validacion
+ST-0941;941;Subterra;ST-01;ST-01;ST-01;941.- Subterra;Subterra.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0941.json;Lenguaje / candidato;pendiente_validacion
+ST-0942;942;SubtextLang;ST-01;ST-01;ST-01;942.- SubtextLang;SubtextLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0942.json;Lenguaje / candidato;pendiente_validacion
+ST-0943;943;Subtract;ST-01;ST-01;ST-01;943.- Subtract;Subtract.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0943.json;Lenguaje / candidato;pendiente_validacion
+ST-0944;944;Sunfish;ST-01;ST-01;ST-01;944.- Sunfish;Sunfish.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0944.json;Lenguaje / candidato;pendiente_validacion
+ST-0945;945;Super SNUSP;ST-01;ST-01;ST-01;945.- Super SNUSP;Super SNUSP.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0945.json;Lenguaje / candidato;pendiente_validacion
+ST-0946;946;Super Stack!;ST-01;ST-01;ST-01;946.- Super Stack!;Super Stack!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0946.json;Lenguaje / candidato;pendiente_validacion
+ST-0947;947;Suscript 2.0;ST-01;ST-01;ST-01;947.- Suscript 2.0;Suscript 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0947.json;Lenguaje / candidato;pendiente_validacion
+ST-0948;948;Sushi (sushi);ST-01;ST-01;ST-01;948.- Sushi (sushi);Sushi (sushi).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0948.json;Lenguaje / candidato;pendiente_validacion
+ST-0949;949;SussyLang;ST-01;ST-01;ST-01;949.- SussyLang;SussyLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0949.json;Lenguaje / candidato;pendiente_validacion
+ST-0950;950;Suxesol;ST-01;ST-01;ST-01;950.- Suxesol;Suxesol.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0950.json;Lenguaje / candidato;pendiente_validacion
+ST-0951;951;Switchy;ST-01;ST-01;ST-01;951.- Switchy;Switchy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0951.json;Lenguaje / candidato;pendiente_validacion
+ST-0952;952;Symblicity;ST-01;ST-01;ST-01;952.- Symblicity;Symblicity.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0952.json;Lenguaje / candidato;pendiente_validacion
+ST-0953;953;Symbol+Lang;ST-01;ST-01;ST-01;953.- Symbol+Lang;Symbol+Lang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0953.json;Lenguaje / candidato;pendiente_validacion
+ST-0954;954;Syms;ST-01;ST-01;ST-01;954.- Syms;Syms.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0954.json;Lenguaje / candidato;pendiente_validacion
+ST-0955;955;Synth;ST-01;ST-01;ST-01;955.- Synth;Synth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0955.json;Lenguaje / candidato;pendiente_validacion
+ST-0956;956;Tack;ST-01;ST-01;ST-01;956.- Tack;Tack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0956.json;Lenguaje / candidato;pendiente_validacion
+ST-0957;957;Tact;ST-01;ST-01;ST-01;957.- Tact;Tact.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0957.json;Lenguaje / candidato;pendiente_validacion
+ST-0958;958;Tarot;ST-01;ST-01;ST-01;958.- Tarot;Tarot.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0958.json;Lenguaje / candidato;pendiente_validacion
+ST-0959;959;Tarski;ST-01;ST-01;ST-01;959.- Tarski;Tarski.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0959.json;Lenguaje / candidato;pendiente_validacion
+ST-0960;960;Tea;ST-01;ST-01;ST-01;960.- Tea;Tea.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0960.json;Lenguaje / candidato;pendiente_validacion
+ST-0961;961;Tedium;ST-01;ST-01;ST-01;961.- Tedium;Tedium.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0961.json;Lenguaje / candidato;pendiente_validacion
+ST-0962;962;Temporal;ST-01;ST-01;ST-01;962.- Temporal;Temporal.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0962.json;Lenguaje / candidato;pendiente_validacion
+ST-0963;963;TError;ST-01;ST-01;ST-01;963.- TError;TError.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0963.json;Lenguaje / candidato;pendiente_validacion
+ST-0964;964;Tesseract;ST-01;ST-01;ST-01;964.- Tesseract;Tesseract.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0964.json;Lenguaje / candidato;pendiente_validacion
+ST-0965;965;TESTLANG;ST-01;ST-01;ST-01;965.- TESTLANG;TESTLANG.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0965.json;Lenguaje / candidato;pendiente_validacion
+ST-0966;966;Tetrastack;ST-01;ST-01;ST-01;966.- Tetrastack;Tetrastack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0966.json;Lenguaje / candidato;pendiente_validacion
+ST-0967;967;TetriScript;ST-01;ST-01;ST-01;967.- TetriScript;TetriScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0967.json;Lenguaje / candidato;pendiente_validacion
+ST-0968;968;Textile;ST-01;ST-01;ST-01;968.- Textile;Textile.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0968.json;Lenguaje / candidato;pendiente_validacion
+ST-0969;969;ThaM;ST-01;ST-01;ST-01;969.- ThaM;ThaM.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0969.json;Lenguaje / candidato;pendiente_validacion
+ST-0970;970;The End Of Time;ST-01;ST-01;ST-01;970.- The End Of Time;The End Of Time.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0970.json;Lenguaje / candidato;pendiente_validacion
+ST-0971;971;The s!;ST-01;ST-01;ST-01;971.- The s!;The s!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0971.json;Lenguaje / candidato;pendiente_validacion
+ST-0972;972;The Subtyping Machine;ST-01;ST-01;ST-01;972.- The Subtyping Machine;The Subtyping Machine.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0972.json;Lenguaje / candidato;pendiente_validacion
+ST-0973;973;The Temporary Stack;ST-01;ST-01;ST-01;973.- The Temporary Stack;The Temporary Stack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0973.json;Lenguaje / candidato;pendiente_validacion
+ST-0974;974;Theoretica;ST-01;ST-01;ST-01;974.- Theoretica;Theoretica.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0974.json;Lenguaje / candidato;pendiente_validacion
+ST-0975;975;There Once was an Esolang Named Fred;ST-01;ST-01;ST-01;975.- There Once was an Esolang Named Fred;There Once was an Esolang Named Fred.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0975.json;Lenguaje / candidato;pendiente_validacion
+ST-0976;976;Third Party Contractor Accused Of A Robbery;ST-01;ST-01;ST-01;976.- Third Party Contractor Accused Of A Robbery;Third Party Contractor Accused Of A Robbery.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0976.json;Lenguaje / candidato;pendiente_validacion
+ST-0977;977;Thisthat;ST-01;ST-01;ST-01;977.- Thisthat;Thisthat.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0977.json;Lenguaje / candidato;pendiente_validacion
+ST-0978;978;THLEK;ST-01;ST-01;ST-01;978.- THLEK;THLEK.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0978.json;Lenguaje / candidato;pendiente_validacion
+ST-0979;979;Thyrd;ST-01;ST-01;ST-01;979.- Thyrd;Thyrd.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0979.json;Lenguaje / candidato;pendiente_validacion
+ST-0980;980;Tiangou;ST-01;ST-01;ST-01;980.- Tiangou;Tiangou.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0980.json;Lenguaje / candidato;pendiente_validacion
+ST-0981;981;Tier;ST-01;ST-01;ST-01;981.- Tier;Tier.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0981.json;Lenguaje / candidato;pendiente_validacion
+ST-0982;982;Tile;ST-01;ST-01;ST-01;982.- Tile;Tile.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0982.json;Lenguaje / candidato;pendiente_validacion
+ST-0983;983;Time Out;ST-01;ST-01;ST-01;983.- Time Out;Time Out.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0983.json;Lenguaje / candidato;pendiente_validacion
+ST-0984;984;Timers;ST-01;ST-01;ST-01;984.- Timers;Timers.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0984.json;Lenguaje / candidato;pendiente_validacion
+ST-0985;985;TinCan;ST-01;ST-01;ST-01;985.- TinCan;TinCan.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0985.json;Lenguaje / candidato;pendiente_validacion
+ST-0986;986;Titanium;ST-01;ST-01;ST-01;986.- Titanium;Titanium.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0986.json;Lenguaje / candidato;pendiente_validacion
+ST-0987;987;Titin;ST-01;ST-01;ST-01;987.- Titin;Titin.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0987.json;Lenguaje / candidato;pendiente_validacion
+ST-0988;988;TLWNN;ST-01;ST-01;ST-01;988.- TLWNN;TLWNN.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0988.json;Lenguaje / candidato;pendiente_validacion
+ST-0989;989;TMSL;ST-01;ST-01;ST-01;989.- TMSL;TMSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0989.json;Lenguaje / candidato;pendiente_validacion
+ST-0990;990;Toadskin;ST-01;ST-01;ST-01;990.- Toadskin;Toadskin.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0990.json;Lenguaje / candidato;pendiente_validacion
+ST-0991;991;Tonoco;ST-01;ST-01;ST-01;991.- Tonoco;Tonoco.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0991.json;Lenguaje / candidato;pendiente_validacion
+ST-0992;992;Torth;ST-01;ST-01;ST-01;992.- Torth;Torth.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0992.json;Lenguaje / candidato;pendiente_validacion
+ST-0993;993;TPPL;ST-01;ST-01;ST-01;993.- TPPL;TPPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0993.json;Lenguaje / candidato;pendiente_validacion
+ST-0994;994;Trampolines;ST-01;ST-01;ST-01;994.- Trampolines;Trampolines.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0994.json;Lenguaje / candidato;pendiente_validacion
+ST-0995;995;Translation;ST-01;ST-01;ST-01;995.- Translation;Translation.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0995.json;Lenguaje / candidato;pendiente_validacion
+ST-0996;996;Triangular;ST-01;ST-01;ST-01;996.- Triangular;Triangular.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0996.json;Lenguaje / candidato;pendiente_validacion
+ST-0997;997;Trichotomy;ST-01;ST-01;ST-01;997.- Trichotomy;Trichotomy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0997.json;Lenguaje / candidato;pendiente_validacion
+ST-0998;998;Trilangle;ST-01;ST-01;ST-01;998.- Trilangle;Trilangle.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0998.json;Lenguaje / candidato;pendiente_validacion
+ST-0999;999;Triple Threat;ST-01;ST-01;ST-01;999.- Triple Threat;Triple Threat.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-0999.json;Lenguaje / candidato;pendiente_validacion
+ST-1000;1000;Tru;ST-01;ST-01;ST-01;1000.- Tru;Tru.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1000.json;Lenguaje / candidato;pendiente_validacion
+ST-1001;1001;TRUE;ST-01;ST-01;ST-01;1001.- TRUE;TRUE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1001.json;Lenguaje / candidato;pendiente_validacion
+ST-1002;1002;True (Ractangle);ST-01;ST-01;ST-01;1002.- True (Ractangle);True (Ractangle).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1002.json;Lenguaje / candidato;pendiente_validacion
+ST-1003;1003;Truffle;ST-01;ST-01;ST-01;1003.- Truffle;Truffle.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1003.json;Lenguaje / candidato;pendiente_validacion
+ST-1004;1004;Tsept;ST-01;ST-01;ST-01;1004.- Tsept;Tsept.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1004.json;Lenguaje / candidato;pendiente_validacion
+ST-1005;1005;Tsmat;ST-01;ST-01;ST-01;1005.- Tsmat;Tsmat.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1005.json;Lenguaje / candidato;pendiente_validacion
+ST-1006;1006;Turi ip ip ip;ST-01;ST-01;ST-01;1006.- Turi ip ip ip;Turi ip ip ip.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1006.json;Lenguaje / candidato;pendiente_validacion
+ST-1007;1007;Turing complete regex;ST-01;ST-01;ST-01;1007.- Turing complete regex;Turing complete regex.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1007.json;Lenguaje / candidato;pendiente_validacion
+ST-1008;1008;Two-finger salute;ST-01;ST-01;ST-01;1008.- Two-finger salute;Two-finger salute.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1008.json;Lenguaje / candidato;pendiente_validacion
+ST-1009;1009;Typeid;ST-01;ST-01;ST-01;1009.- Typeid;Typeid.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1009.json;Lenguaje / candidato;pendiente_validacion
+ST-1010;1010;T^;ST-01;ST-01;ST-01;1010.- T^;T^.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1010.json;Lenguaje / candidato;pendiente_validacion
+ST-1011;1011;Uack;ST-01;ST-01;ST-01;1011.- Uack;Uack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1011.json;Lenguaje / candidato;pendiente_validacion
+ST-1012;1012;ULSAL;ST-01;ST-01;ST-01;1012.- ULSAL;ULSAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1012.json;Lenguaje / candidato;pendiente_validacion
+ST-1013;1013;Uncomment;ST-01;ST-01;ST-01;1013.- Uncomment;Uncomment.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1013.json;Lenguaje / candidato;pendiente_validacion
+ST-1014;1014;Underchaos;ST-01;ST-01;ST-01;1014.- Underchaos;Underchaos.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1014.json;Lenguaje / candidato;pendiente_validacion
+ST-1015;1015;Underload;ST-01;ST-01;ST-01;1015.- Underload;Underload.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1015.json;Lenguaje / candidato;pendiente_validacion
+ST-1016;1016;Underload:^:^;ST-01;ST-01;ST-01;1016.- Underload-^-^;Underload-^-^.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1016.json;Lenguaje / candidato;pendiente_validacion
+ST-1017;1017;Underun;ST-01;ST-01;ST-01;1017.- Underun;Underun.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1017.json;Lenguaje / candidato;pendiente_validacion
+ST-1018;1018;Unfunge;ST-01;ST-01;ST-01;1018.- Unfunge;Unfunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1018.json;Lenguaje / candidato;pendiente_validacion
+ST-1019;1019;UniGolf;ST-01;ST-01;ST-01;1019.- UniGolf;UniGolf.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1019.json;Lenguaje / candidato;pendiente_validacion
+ST-1020;1020;Unispace;ST-01;ST-01;ST-01;1020.- Unispace;Unispace.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1020.json;Lenguaje / candidato;pendiente_validacion
+ST-1021;1021;UnoScript;ST-01;ST-01;ST-01;1021.- UnoScript;UnoScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1021.json;Lenguaje / candidato;pendiente_validacion
+ST-1022;1022;Unsightreadable;ST-01;ST-01;ST-01;1022.- Unsightreadable;Unsightreadable.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1022.json;Lenguaje / candidato;pendiente_validacion
+ST-1023;1023;Unsquare;ST-01;ST-01;ST-01;1023.- Unsquare;Unsquare.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1023.json;Lenguaje / candidato;pendiente_validacion
+ST-1024;1024;URSL;ST-01;ST-01;ST-01;1024.- URSL;URSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1024.json;Lenguaje / candidato;pendiente_validacion
+ST-1025;1025;User programmed;ST-01;ST-01;ST-01;1025.- User programmed;User programmed.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1025.json;Lenguaje / candidato;pendiente_validacion
+ST-1026;1026;Uxntal;ST-01;ST-01;ST-01;1026.- Uxntal;Uxntal.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1026.json;Lenguaje / candidato;pendiente_validacion
+ST-1027;1027;Var'aq;ST-01;ST-01;ST-01;1027.- Var'aq;Var'aq.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1027.json;Lenguaje / candidato;pendiente_validacion
+ST-1028;1028;Varigen;ST-01;ST-01;ST-01;1028.- Varigen;Varigen.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1028.json;Lenguaje / candidato;pendiente_validacion
+ST-1029;1029;Varsig;ST-01;ST-01;ST-01;1029.- Varsig;Varsig.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1029.json;Lenguaje / candidato;pendiente_validacion
+ST-1030;1030;VarStack;ST-01;ST-01;ST-01;1030.- VarStack;VarStack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1030.json;Lenguaje / candidato;pendiente_validacion
+ST-1031;1031;VAST;ST-01;ST-01;ST-01;1031.- VAST;VAST.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1031.json;Lenguaje / candidato;pendiente_validacion
+ST-1032;1032;Vein;ST-01;ST-01;ST-01;1032.- Vein;Vein.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1032.json;Lenguaje / candidato;pendiente_validacion
+ST-1033;1033;Verbose;ST-01;ST-01;ST-01;1033.- Verbose;Verbose.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1033.json;Lenguaje / candidato;pendiente_validacion
+ST-1034;1034;Vertical;ST-01;ST-01;ST-01;1034.- Vertical;Vertical.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1034.json;Lenguaje / candidato;pendiente_validacion
+ST-1035;1035;Vessel;ST-01;ST-01;ST-01;1035.- Vessel;Vessel.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1035.json;Lenguaje / candidato;pendiente_validacion
+ST-1036;1036;Vfl;ST-01;ST-01;ST-01;1036.- Vfl;Vfl.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1036.json;Lenguaje / candidato;pendiente_validacion
+ST-1037;1037;VFUSL;ST-01;ST-01;ST-01;1037.- VFUSL;VFUSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1037.json;Lenguaje / candidato;pendiente_validacion
+ST-1038;1038;Virage;ST-01;ST-01;ST-01;1038.- Virage;Virage.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1038.json;Lenguaje / candidato;pendiente_validacion
+ST-1039;1039;VoidLang;ST-01;ST-01;ST-01;1039.- VoidLang;VoidLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1039.json;Lenguaje / candidato;pendiente_validacion
+ST-1040;1040;Volatile;ST-01;ST-01;ST-01;1040.- Volatile;Volatile.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1040.json;Lenguaje / candidato;pendiente_validacion
+ST-1041;1041;Vowels (2017);ST-01;ST-01;ST-01;1041.- Vowels (2017);Vowels (2017).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1041.json;Lenguaje / candidato;pendiente_validacion
+ST-1042;1042;Wagon;ST-01;ST-01;ST-01;1042.- Wagon;Wagon.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1042.json;Lenguaje / candidato;pendiente_validacion
+ST-1043;1043;WhatLang;ST-01;ST-01;ST-01;1043.- WhatLang;WhatLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1043.json;Lenguaje / candidato;pendiente_validacion
+ST-1044;1044;Whereismystack;ST-01;ST-01;ST-01;1044.- Whereismystack;Whereismystack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1044.json;Lenguaje / candidato;pendiente_validacion
+ST-1045;1045;While Pointstack;ST-01;ST-01;ST-01;1045.- While Pointstack;While Pointstack.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1045.json;Lenguaje / candidato;pendiente_validacion
+ST-1046;1046;Whopper;ST-01;ST-01;ST-01;1046.- Whopper;Whopper.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1046.json;Lenguaje / candidato;pendiente_validacion
+ST-1047;1047;Why Does This Towel Smell Different Each Time I Use It;ST-01;ST-01;ST-01;1047.- Why Does This Towel Smell Different Each Time I Use It;Why Does This Towel Smell Different Each Time I Use It.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1047.json;Lenguaje / candidato;pendiente_validacion
+ST-1048;1048;Wierd;ST-01;ST-01;ST-01;1048.- Wierd;Wierd.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1048.json;Lenguaje / candidato;pendiente_validacion
+ST-1049;1049;Windy;ST-01;ST-01;ST-01;1049.- Windy;Windy.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1049.json;Lenguaje / candidato;pendiente_validacion
+ST-1050;1050;Wise;ST-01;ST-01;ST-01;1050.- Wise;Wise.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1050.json;Lenguaje / candidato;pendiente_validacion
+ST-1051;1051;Wiwa;ST-01;ST-01;ST-01;1051.- Wiwa;Wiwa.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1051.json;Lenguaje / candidato;pendiente_validacion
+ST-1052;1052;Wizzcake;ST-01;ST-01;ST-01;1052.- Wizzcake;Wizzcake.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1052.json;Lenguaje / candidato;pendiente_validacion
+ST-1053;1053;Woefully;ST-01;ST-01;ST-01;1053.- Woefully;Woefully.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1053.json;Lenguaje / candidato;pendiente_validacion
+ST-1054;1054;Word;ST-01;ST-01;ST-01;1054.- Word;Word.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1054.json;Lenguaje / candidato;pendiente_validacion
+ST-1055;1055;Would you rather read IRC logs while dying in a trench or die in a trench while reading IRC logs?;ST-01;ST-01;ST-01;1055.- Would you rather read IRC logs while dying in a - ST-1055;Would you rather read IRC logs while dying in a - ST-1055.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1055.json;Lenguaje / candidato;pendiente_validacion
+ST-1056;1056;Wumbo-Flak;ST-01;ST-01;ST-01;1056.- Wumbo-Flak;Wumbo-Flak.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1056.json;Lenguaje / candidato;pendiente_validacion
+ST-1057;1057;Wumpus;ST-01;ST-01;ST-01;1057.- Wumpus;Wumpus.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1057.json;Lenguaje / candidato;pendiente_validacion
+ST-1058;1058;Wyvyx;ST-01;ST-01;ST-01;1058.- Wyvyx;Wyvyx.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1058.json;Lenguaje / candidato;pendiente_validacion
+ST-1059;1059;X.so;ST-01;ST-01;ST-01;1059.- X.so;X.so.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1059.json;Lenguaje / candidato;pendiente_validacion
+ST-1060;1060;XEec;ST-01;ST-01;ST-01;1060.- XEec;XEec.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1060.json;Lenguaje / candidato;pendiente_validacion
+ST-1061;1061;Xg;ST-01;ST-01;ST-01;1061.- Xg;Xg.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1061.json;Lenguaje / candidato;pendiente_validacion
+ST-1062;1062;XGCC;ST-01;ST-01;ST-01;1062.- XGCC;XGCC.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1062.json;Lenguaje / candidato;pendiente_validacion
+ST-1063;1063;Xihcute;ST-01;ST-01;ST-01;1063.- Xihcute;Xihcute.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1063.json;Lenguaje / candidato;pendiente_validacion
+ST-1064;1064;Xjansk;ST-01;ST-01;ST-01;1064.- Xjansk;Xjansk.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1064.json;Lenguaje / candidato;pendiente_validacion
+ST-1065;1065;XRF;ST-01;ST-01;ST-01;1065.- XRF;XRF.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1065.json;Lenguaje / candidato;pendiente_validacion
+ST-1066;1066;XYZ?;ST-01;ST-01;ST-01;1066.- XYZ-;XYZ-.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1066.json;Lenguaje / candidato;pendiente_validacion
+ST-1067;1067;Y;ST-01;ST-01;ST-01;1067.- Y;Y.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1067.json;Lenguaje / candidato;pendiente_validacion
+ST-1068;1068;Y (Conor O'Brien);ST-01;ST-01;ST-01;1068.- Y (Conor O'Brien);Y (Conor O'Brien).png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1068.json;Lenguaje / candidato;pendiente_validacion
+ST-1069;1069;Y/Y;ST-01;ST-01;ST-01;1069.- Y-Y;Y-Y.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1069.json;Lenguaje / candidato;pendiente_validacion
+ST-1070;1070;YAASEL;ST-01;ST-01;ST-01;1070.- YAASEL;YAASEL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1070.json;Lenguaje / candidato;pendiente_validacion
+ST-1071;1071;YASBE;ST-01;ST-01;ST-01;1071.- YASBE;YASBE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1071.json;Lenguaje / candidato;pendiente_validacion
+ST-1072;1072;YASBL;ST-01;ST-01;ST-01;1072.- YASBL;YASBL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1072.json;Lenguaje / candidato;pendiente_validacion
+ST-1073;1073;YATDEL;ST-01;ST-01;ST-01;1073.- YATDEL;YATDEL.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1073.json;Lenguaje / candidato;pendiente_validacion
+ST-1074;1074;Yep.;ST-01;ST-01;ST-01;1074.- Yep;Yep.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1074.json;Lenguaje / candidato;pendiente_validacion
+ST-1075;1075;Yes.;ST-01;ST-01;ST-01;1075.- Yes;Yes.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1075.json;Lenguaje / candidato;pendiente_validacion
+ST-1076;1076;Your Pillows;ST-01;ST-01;ST-01;1076.- Your Pillows;Your Pillows.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1076.json;Lenguaje / candidato;pendiente_validacion
+ST-1077;1077;Your stack may be eaten;ST-01;ST-01;ST-01;1077.- Your stack may be eaten;Your stack may be eaten.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1077.json;Lenguaje / candidato;pendiente_validacion
+ST-1078;1078;Zahlen;ST-01;ST-01;ST-01;1078.- Zahlen;Zahlen.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1078.json;Lenguaje / candidato;pendiente_validacion
+ST-1079;1079;Zalgo;ST-01;ST-01;ST-01;1079.- Zalgo;Zalgo.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1079.json;Lenguaje / candidato;pendiente_validacion
+ST-1080;1080;ZALIBY;ST-01;ST-01;ST-01;1080.- ZALIBY;ZALIBY.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1080.json;Lenguaje / candidato;pendiente_validacion
+ST-1081;1081;Zed;ST-01;ST-01;ST-01;1081.- Zed;Zed.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1081.json;Lenguaje / candidato;pendiente_validacion
+ST-1082;1082;ZeroStack2D;ST-01;ST-01;ST-01;1082.- ZeroStack2D;ZeroStack2D.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1082.json;Lenguaje / candidato;pendiente_validacion
+ST-1083;1083;Zyzzogeton;ST-01;ST-01;ST-01;1083.- Zyzzogeton;Zyzzogeton.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1083.json;Lenguaje / candidato;pendiente_validacion
+ST-1084;1084;^!;ST-01;ST-01;ST-01;1084.- ^!;^!.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1084.json;Lenguaje / candidato;pendiente_validacion
+ST-1085;1085;^^ 16h 35014ng 15 th15;ST-01;ST-01;ST-01;1085.- ^^ 16h 35014ng 15 th15;^^ 16h 35014ng 15 th15.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1085.json;Lenguaje / candidato;pendiente_validacion
+ST-1086;1086;~-=+;ST-01;ST-01;ST-01;1086.- ~-=+;~-=+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1086.json;Lenguaje / candidato;pendiente_validacion
+ST-1087;1087;~Ω₁;ST-01;ST-01;ST-01;1087.- ~Ω₁;~Ω₁.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1087.json;Lenguaje / candidato;pendiente_validacion
+ST-1088;1088;¢%;ST-01;ST-01;ST-01;1088.- ¢%;¢%.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1088.json;Lenguaje / candidato;pendiente_validacion
+ST-1089;1089;Ø;ST-01;ST-01;ST-01;1089.- Ø;Ø.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1089.json;Lenguaje / candidato;pendiente_validacion
+ST-1090;1090;Λλλ;ST-01;ST-01;ST-01;1090.- Λλλ;Λλλ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1090.json;Lenguaje / candidato;pendiente_validacion
+ST-1091;1091;Λ⁁;ST-01;ST-01;ST-01;1091.- Λ⁁;Λ⁁.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1091.json;Lenguaje / candidato;pendiente_validacion
+ST-1092;1092;Ебаное дерьмо;ST-01;ST-01;ST-01;1092.- Ебаное дерьмо;Ебаное дерьмо.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1092.json;Lenguaje / candidato;pendiente_validacion
+ST-1093;1093;Кече;ST-01;ST-01;ST-01;1093.- Кече;Кече.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1093.json;Lenguaje / candidato;pendiente_validacion
+ST-1094;1094;Предложением по актуальности темы Esolang:2026,;ST-01;ST-01;ST-01;1094.- Предложением по актуальности темы Esolang-2026,;Предложением по актуальности темы Esolang-2026,.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1094.json;Lenguaje / candidato;pendiente_validacion
+ST-1095;1095;Псевдо-растяжение;ST-01;ST-01;ST-01;1095.- Псевдо-растяжение;Псевдо-растяжение.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1095.json;Lenguaje / candidato;pendiente_validacion
+ST-1096;1096;Хязгаар;ST-01;ST-01;ST-01;1096.- Хязгаар;Хязгаар.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1096.json;Lenguaje / candidato;pendiente_validacion
+ST-1097;1097;ערימה;ST-01;ST-01;ST-01;1097.- ערימה;ערימה.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1097.json;Lenguaje / candidato;pendiente_validacion
+ST-1098;1098;ಠ ಠ;ST-01;ST-01;ST-01;1098.- ಠ ಠ;ಠ ಠ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1098.json;Lenguaje / candidato;pendiente_validacion
+ST-1099;1099;ℕDQ;ST-01;ST-01;ST-01;1099.- ℕDQ;ℕDQ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1099.json;Lenguaje / candidato;pendiente_validacion
+ST-1100;1100;№15;ST-01;ST-01;ST-01;1100.- №15;№15.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1100.json;Lenguaje / candidato;pendiente_validacion
+ST-1101;1101;™;ST-01;ST-01;ST-01;1101.- ™;™.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1101.json;Lenguaje / candidato;pendiente_validacion
+ST-1102;1102;↓110010000100110110010;ST-01;ST-01;ST-01;1102.- ↓110010000100110110010;↓110010000100110110010.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1102.json;Lenguaje / candidato;pendiente_validacion
+ST-1103;1103;√Befunge;ST-01;ST-01;ST-01;1103.- √Befunge;√Befunge.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1103.json;Lenguaje / candidato;pendiente_validacion
+ST-1104;1104;∞;ST-01;ST-01;ST-01;1104.- ∞;∞.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1104.json;Lenguaje / candidato;pendiente_validacion
+ST-1105;1105;⦿⚚♆⚧⟁⌬⚶⟆⚡⟴⚘⍟⚕⧏⚜⫷⚡⌛⍨⚭⟊⚳⦾⏁⚋⟾⚬;ST-01;ST-01;ST-01;1105.- ⦿⚚♆⚧⟁⌬⚶⟆⚡⟴⚘⍟⚕⧏⚜⫷⚡⌛⍨⚭⟊⚳⦾⏁⚋⟾⚬;⦿⚚♆⚧⟁⌬⚶⟆⚡⟴⚘⍟⚕⧏⚜⫷⚡⌛⍨⚭⟊⚳⦾⏁⚋⟾⚬.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1105.json;Lenguaje / candidato;pendiente_validacion
+ST-1106;1106;〵䅂ㅅ;ST-01;ST-01;ST-01;1106.- 〵䅂ㅅ;〵䅂ㅅ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1106.json;Lenguaje / candidato;pendiente_validacion
+ST-1107;1107;一丁丂七丄丅丆万丈三上下丌不与丏丐丑丒专且丕世丗丘丙业丛东丝丞丟丠両丢丣两严並丧丨丩个丫丬中丮丯丰丱串丳临丵丶丷丸丹为主丼丽举丿乀乁乂乃乄久乆乇么义乊之乌乍乎乏;ST-01;ST-01;ST-01;1107.- 一丁丂七丄丅丆万丈三上下丌不与丏丐丑丒专且丕世丗丘丙业丛东丝丞丟丠両丢丣两严並丧丨丩个丫丬中丮丯 - ST-1107;一丁丂七丄丅丆万丈三上下丌不与丏丐丑丒专且丕世丗丘丙业丛东丝丞丟丠両丢丣两严並丧丨丩个丫丬中丮丯 - ST-1107.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1107.json;Lenguaje / candidato;pendiente_validacion
+ST-1108;1108;乾坤;ST-01;ST-01;ST-01;1108.- 乾坤;乾坤.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1108.json;Lenguaje / candidato;pendiente_validacion
+ST-1109;1109;噹硡氀;ST-01;ST-01;ST-01;1109.- 噹硡氀;噹硡氀.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1109.json;Lenguaje / candidato;pendiente_validacion
+ST-1110;1110;硕鼠;ST-01;ST-01;ST-01;1110.- 硕鼠;硕鼠.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1110.json;Lenguaje / candidato;pendiente_validacion
+ST-1111;1111;退！退！退！;ST-01;ST-01;ST-01;1111.- 退！退！退！;退！退！退！.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1111.json;Lenguaje / candidato;pendiente_validacion
+ST-1112;1112;ＭＥＴＡ;ST-01;ST-01;ST-01;1112.- ＭＥＴＡ;ＭＥＴＡ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1112.json;Lenguaje / candidato;pendiente_validacion
+ST-1113;1113;🍉🍉🍉🍌🍌🍌🍍🍍🍍;ST-01;ST-01;ST-01;1113.- 🍉🍉🍉🍌🍌🍌🍍🍍🍍;🍉🍉🍉🍌🍌🍌🍍🍍🍍.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1113.json;Lenguaje / candidato;pendiente_validacion
+ST-1114;1114;🎂🍰;ST-01;ST-01;ST-01;1114.- 🎂🍰;🎂🍰.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1114.json;Lenguaje / candidato;pendiente_validacion
+ST-1115;1115;💻🗣️🙂;ST-01;ST-01;ST-01;1115.- 💻🗣️🙂;💻🗣️🙂.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1115.json;Lenguaje / candidato;pendiente_validacion
+ST-1116;1116;😭🙏🥀;ST-01;ST-01;ST-01;1116.- 😭🙏🥀;😭🙏🥀.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1116.json;Lenguaje / candidato;pendiente_validacion
+ST-1117;1117;😺;ST-01;ST-01;ST-01;1117.- 😺;😺.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1117.json;Lenguaje / candidato;pendiente_validacion
+ST-1118;1118;🥺;ST-01;ST-01;ST-01;1118.- 🥺;🥺.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1118.json;Lenguaje / candidato;pendiente_validacion
+ST-1119;1119;Whitespace;ST-01;ST-01;ST-01;1119.- Whitespace;Whitespace.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1119.json;Lenguaje;pendiente_validacion
+ST-1120;1120;GolfScript;ST-02;ST-02;ST-02;1120.- GolfScript;GolfScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1120.json;Lenguaje;pendiente_validacion
+ST-1121;1121;Vyxal;ST-01;ST-01;ST-01;1121.- Vyxal;Vyxal.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1121.json;Lenguaje;pendiente_validacion
+ST-1122;1122;FALSE;ST-01;ST-01;ST-01;1122.- FALSE;FALSE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1122.json;Lenguaje;pendiente_validacion
+ST-1123;1123;Mouse;ST-01;ST-01;ST-01;1123.- Mouse;Mouse.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1123.json;Lenguaje;pendiente_validacion
+ST-1124;1124;Aheui;ST-04;ST-04;ST-04;1124.- Aheui;Aheui.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1124.json;Lenguaje;pendiente_validacion
+ST-1125;1125;MUSYS;ST-01;ST-01;ST-01;1125.- MUSYS;MUSYS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1125.json;Antecedente / lenguaje;pendiente_validacion
+ST-1126;1126;Mouse79;ST-01;ST-01;ST-01;1126.- Mouse79;Mouse79.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1126.json;Dialecto;pendiente_validacion
+ST-1127;1127;Mouse83;ST-01;ST-01;ST-01;1127.- Mouse83;Mouse83.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1127.json;Dialecto;pendiente_validacion
+ST-1128;1128;Joy of Postfix;ST-02;ST-02;ST-02;1128.- Joy of Postfix;Joy of Postfix.png;creada_desde_inventario;Motor/Datos/Configuraciones/ST-1128.json;Entorno / subconjunto;pendiente_validacion

@@ -1,0 +1,44 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+LUA-001;001;Fennel;LUA-VM;LUA-VM;LUA-VM;001.- Fennel;Fennel.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-001.json;Lua;pendiente_validacion
+LUA-002;002;Luau;LUA-VM;LUA-VM;LUA-VM;002.- Luau;Luau.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-002.json;Lua;pendiente_validacion
+LUA-003;003;MoonScript;LUA-VM;LUA-VM;LUA-VM;003.- MoonScript;MoonScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-003.json;Lua;pendiente_validacion
+LUA-004;004;Lua;LUA-VM;LUA-VM;LUA-VM;004.- Lua;Lua.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-004.json;Lua;pendiente_validacion
+LUA-005;005;Micro Lua DS;LUA-VM;LUA-VM;LUA-VM;005.- Micro Lua DS;Micro Lua DS.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-005.json;Lua;pendiente_validacion
+LUA-006;006;Typed Lua;LUA-VM;LUA-VM;LUA-VM;006.- Typed Lua;Typed Lua.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-006.json;Lua;pendiente_validacion
+LUA-007;007;Lua 1.0;LUA-VM;LUA-VM;LUA-VM;007.- Lua 1.0;Lua 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-007.json;Lua;pendiente_validacion
+LUA-008;008;Lua 2.0;LUA-VM;LUA-VM;LUA-VM;008.- Lua 2.0;Lua 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-008.json;Lua;pendiente_validacion
+LUA-009;009;Lua 2.1;LUA-VM;LUA-VM;LUA-VM;009.- Lua 2.1;Lua 2.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-009.json;Lua;pendiente_validacion
+LUA-010;010;Lua 2.2;LUA-VM;LUA-VM;LUA-VM;010.- Lua 2.2;Lua 2.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-010.json;Lua;pendiente_validacion
+LUA-011;011;Lua 2.4;LUA-VM;LUA-VM;LUA-VM;011.- Lua 2.4;Lua 2.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-011.json;Lua;pendiente_validacion
+LUA-012;012;Lua 2.5;LUA-VM;LUA-VM;LUA-VM;012.- Lua 2.5;Lua 2.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-012.json;Lua;pendiente_validacion
+LUA-013;013;Lua 3.0;LUA-VM;LUA-VM;LUA-VM;013.- Lua 3.0;Lua 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-013.json;Lua;pendiente_validacion
+LUA-014;014;Lua 3.1;LUA-VM;LUA-VM;LUA-VM;014.- Lua 3.1;Lua 3.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-014.json;Lua;pendiente_validacion
+LUA-015;015;Lua 3.2;LUA-VM;LUA-VM;LUA-VM;015.- Lua 3.2;Lua 3.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-015.json;Lua;pendiente_validacion
+LUA-016;016;Lua 4.0;LUA-VM;LUA-VM;LUA-VM;016.- Lua 4.0;Lua 4.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-016.json;Lua;pendiente_validacion
+LUA-017;017;Lua 5.0;LUA-VM;LUA-VM;LUA-VM;017.- Lua 5.0;Lua 5.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-017.json;Lua;pendiente_validacion
+LUA-018;018;Lua 5.1;LUA-VM;LUA-VM;LUA-VM;018.- Lua 5.1;Lua 5.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-018.json;Lua;pendiente_validacion
+LUA-019;019;Lua 5.2;LUA-VM;LUA-VM;LUA-VM;019.- Lua 5.2;Lua 5.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-019.json;Lua;pendiente_validacion
+LUA-020;020;Lua 5.3;LUA-VM;LUA-VM;LUA-VM;020.- Lua 5.3;Lua 5.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-020.json;Lua;pendiente_validacion
+LUA-021;021;Lua 5.4;LUA-VM;LUA-VM;LUA-VM;021.- Lua 5.4;Lua 5.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-021.json;Lua;pendiente_validacion
+LUA-022;022;LuaJIT;LUA-VM;LUA-VM;LUA-VM;022.- LuaJIT;LuaJIT.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-022.json;Lua;pendiente_validacion
+LUA-023;023;LuaJIT 2.0;LUA-VM;LUA-VM;LUA-VM;023.- LuaJIT 2.0;LuaJIT 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-023.json;Lua;pendiente_validacion
+LUA-024;024;LuaJIT 2.1;LUA-VM;LUA-VM;LUA-VM;024.- LuaJIT 2.1;LuaJIT 2.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-024.json;Lua;pendiente_validacion
+LUA-025;025;LuaJ;LUA-VM;LUA-VM;LUA-VM;025.- LuaJ;LuaJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-025.json;Lua;pendiente_validacion
+LUA-026;026;LuaJIT 1.x;LUA-VM;LUA-VM;LUA-VM;026.- LuaJIT 1.x;LuaJIT 1.x.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-026.json;Lua;pendiente_validacion
+LUA-027;027;eLua;LUA-VM;LUA-VM;LUA-VM;027.- eLua;eLua.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-027.json;Lua;pendiente_validacion
+LUA-028;028;NodeMCU Lua;LUA-VM;LUA-VM;LUA-VM;028.- NodeMCU Lua;NodeMCU Lua.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-028.json;Lua;pendiente_validacion
+LUA-029;029;Garry’s Mod Lua;LUA-VM;LUA-VM;LUA-VM;029.- Garry’s Mod Lua;Garry’s Mod Lua.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-029.json;Lua;pendiente_validacion
+LUA-030;030;PICO-8 Lua;LUA-VM;LUA-VM;LUA-VM;030.- PICO-8 Lua;PICO-8 Lua.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-030.json;Lua;pendiente_validacion
+LUA-031;031;TIC-80 Lua;LUA-VM;LUA-VM;LUA-VM;031.- TIC-80 Lua;TIC-80 Lua.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-031.json;Lua;pendiente_validacion
+LUA-032;032;LÖVE Lua;LUA-VM;LUA-VM;LUA-VM;032.- LÖVE Lua;LÖVE Lua.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-032.json;Lua;pendiente_validacion
+LUA-033;033;Ravi;LUA-VM;LUA-VM;LUA-VM;033.- Ravi;Ravi.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-033.json;Lua;pendiente_validacion
+LUA-034;034;Terra;LUA-VM;LUA-VM;LUA-VM;034.- Terra;Terra.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-034.json;Lua;pendiente_validacion
+LUA-035;035;Teal;LUA-VM;LUA-VM;LUA-VM;035.- Teal;Teal.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-035.json;Lua;pendiente_validacion
+LUA-036;036;YueScript;LUA-VM;LUA-VM;LUA-VM;036.- YueScript;YueScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-036.json;Lua;pendiente_validacion
+LUA-037;037;Metalua;LUA-VM;LUA-VM;LUA-VM;037.- Metalua;Metalua.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-037.json;Lua;pendiente_validacion
+LUA-038;038;Luma;LUA-VM;LUA-VM;LUA-VM;038.- Luma;Luma.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-038.json;Lua;pendiente_validacion
+LUA-039;039;Luerl;LUA-VM;LUA-VM;LUA-VM;039.- Luerl;Luerl.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-039.json;Lua;pendiente_validacion
+LUA-040;040;MoonSharp;LUA-VM;LUA-VM;LUA-VM;040.- MoonSharp;MoonSharp.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-040.json;Lua;pendiente_validacion
+LUA-041;041;NLua;LUA-VM;LUA-VM;LUA-VM;041.- NLua;NLua.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-041.json;Lua;pendiente_validacion
+LUA-042;042;Kahlua;LUA-VM;LUA-VM;LUA-VM;042.- Kahlua;Kahlua.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-042.json;Lua;pendiente_validacion
+LUA-043;043;Fengari;LUA-VM;LUA-VM;LUA-VM;043.- Fengari;Fengari.png;creada_desde_inventario;Motor/Datos/Configuraciones/LUA-043.json;Lua;pendiente_validacion

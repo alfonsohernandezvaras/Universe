@@ -1,0 +1,36 @@
+﻿Origen;Destino;Relación;Fuente
+GRAFCET;Sequential Function Chart (SFC);Precursor histórico;https://www.automation.siemens.com/sce-static/learning-training-documents/tia-portal/advanced-programming-s7-1500/sce-052-100-graph-s7-1500-r1903-en.pdf
+Sequential Function Chart (SFC);Siemens S7-GRAPH;Extensión / variante;https://www.automation.siemens.com/sce-static/learning-training-documents/tia-portal/advanced-programming-s7-1500/sce-052-100-graph-s7-1500-r1903-en.pdf
+Sequential Function Chart (SFC);Siemens PCS 7 SFC;"Perfil del runtime; no lenguaje separado";https://cache.industry.siemens.com/dl/files/533/109954533/att_1294476/v2/s7sfcs7b_en-US.pdf
+Sequential Function Chart (SFC);Siemens PCS 7 SFC Type;Elemento de modelado;https://cache.industry.siemens.com/dl/files/533/109954533/att_1294476/v2/s7sfcs7b_en-US.pdf
+Sequential Function Chart (SFC);Rockwell Logix 5000 SFC;"Perfil del runtime; no lenguaje separado";https://literature.rockwellautomation.com/idc/groups/literature/documents/rm/1756-rm014_-en-p.pdf
+Sequential Function Chart (SFC);Rockwell Equipment Sequence;"Influencia / compatibilidad; no descendencia necesaria";https://www.rockwellautomation.com/en-us/docs/studio-5000-logix-designer/38-01/contents-ditamap/studio-5000-logix-designer/equipment-sequences/equipment-sequence-diagrams/basic-sequence-elements--steps--links--and-transit.html
+Sequential Function Chart (SFC);Rockwell L5X (SFC);"Serialización/transferencia; no descendencia";https://literature.rockwellautomation.com/idc/groups/literature/documents/rm/1756-rm014_-en-p.pdf
+Sequential Function Chart (SFC);Mitsubishi FX SFC;"Perfil del runtime; no lenguaje separado";https://dl.mitsubishielectric.com/dl/fa/document/manual/plc_fx/jy997d16601/jy997d16601r.pdf
+Sequential Function Chart (SFC);Mitsubishi Step Ladder (STL);Extensión / variante;https://dl.mitsubishielectric.com/dl/fa/document/manual/plc_fx/jy997d16601/jy997d16601r.pdf
+Sequential Function Chart (SFC);CODESYS SFC;"Perfil del runtime; no lenguaje separado";https://content.helpme-codesys.com/en/CODESYS%20SFC/_sfc_start_page.html
+Sequential Function Chart (SFC);Schneider Control Expert SFC;"Perfil del runtime; no lenguaje separado";https://www.se.com/co/es/download/document/33003104K01000/
+Sequential Function Chart (SFC);PLCopen XML (SFC);"Serialización/transferencia; no descendencia";https://www.plcopen.org/standards/logic/iec-61131-10/
+Sequential Function Chart (SFC);SFC IEC 61131-3 Ed. 1;"Edición/estándar; no lenguaje separado";https://webstore.iec.ch/en/publication/68533
+Sequential Function Chart (SFC);SFC IEC 61131-3 Ed. 2;"Edición/estándar; no lenguaje separado";https://webstore.iec.ch/en/publication/68533
+Sequential Function Chart (SFC);SFC IEC 61131-3 Ed. 3;"Edición/estándar; no lenguaje separado";https://webstore.iec.ch/en/publication/68533
+Sequential Function Chart (SFC);SFC IEC 61131-3 Ed. 4;"Edición/estándar; no lenguaje separado";https://webstore.iec.ch/en/publication/68533
+Sequential Function Chart (SFC);Siemens STEP 7 Classic GRAPH;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Siemens S5 GRAPH 5;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Siemens S5 GRAPH 5/II;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Beckhoff TwinCAT 2 SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Beckhoff TwinCAT 3 SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Schneider PL7 Grafcet;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Mitsubishi GX Developer SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Mitsubishi GX Works2 SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Mitsubishi GX Works3 SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);ABB AC500 SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);B&R Automation Studio SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);WAGO e!COCKPIT SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Panasonic FPWIN Pro SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Delta ISPSoft SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Beremiz SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Phoenix Contact PLCnext Engineer SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Emerson DeltaV Sequential Function Chart;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);GE Proficy Machine Edition SFC;"Perfil del runtime; no lenguaje separado";Pendiente
+Sequential Function Chart (SFC);Emerson PAC Machine Edition SFC;"Perfil del runtime; no lenguaje separado";Pendiente

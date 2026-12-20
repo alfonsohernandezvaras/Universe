@@ -1,0 +1,63 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+AOP-0001;001;Agent-0;AOP-01;AOP-01;AOP-01;001.- Agent-0;Agent-0.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0001.json;Lenguaje base;pendiente_validacion
+AOP-0002;002;PLACA;AOP-01;AOP-01;AOP-01;002.- PLACA;PLACA.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0002.json;Lenguaje;pendiente_validacion
+AOP-0003;003;Concurrent MetateM;AOP-01;AOP-01;AOP-01;003.- Concurrent MetateM;Concurrent MetateM.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0003.json;Lenguaje;pendiente_validacion
+AOP-0004;004;MetateM;AOP-01;AOP-01;AOP-01;004.- MetateM;MetateM.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0004.json;Lenguaje / precursor;pendiente_validacion
+AOP-0005;005;Agent-K;AOP-01;AOP-01;AOP-01;005.- Agent-K;Agent-K.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0005.json;Lenguaje;pendiente_validacion
+AOP-0006;006;AgentSpeak(L);AOP-01;AOP-01;AOP-01;006.- AgentSpeak(L);AgentSpeak(L).png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0006.json;Lenguaje base;pendiente_validacion
+AOP-0007;007;Jason;AOP-01;AOP-01;AOP-01;007.- Jason;Jason.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0007.json;Intérprete / variante;pendiente_validacion
+AOP-0008;008;3APL;AOP-01;AOP-01;AOP-01;008.- 3APL;3APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0008.json;Lenguaje;pendiente_validacion
+AOP-0009;009;ConGolog;AOP-04;AOP-04;AOP-04;009.- ConGolog;ConGolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0009.json;Lenguaje;pendiente_validacion
+AOP-0010;010;GOAL;AOP-01;AOP-01;AOP-01;010.- GOAL;GOAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0010.json;Lenguaje;pendiente_validacion
+AOP-0011;011;JAL;AOP-01;AOP-01;AOP-01;011.- JAL;JAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0011.json;Lenguaje;pendiente_validacion
+AOP-0012;012;DALI;AOP-01;AOP-01;AOP-01;012.- DALI;DALI.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0012.json;Lenguaje;pendiente_validacion
+AOP-0013;013;CLAIM;AOP-01;AOP-01;AOP-01;013.- CLAIM;CLAIM.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0013.json;Lenguaje;pendiente_validacion
+AOP-0014;014;Dribble;AOP-01;AOP-01;AOP-01;014.- Dribble;Dribble.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0014.json;Lenguaje;pendiente_validacion
+AOP-0015;015;Go!;AOP-01;AOP-01;AOP-01;015.- Go!;Go!.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0015.json;Lenguaje;pendiente_validacion
+AOP-0016;016;AF-APL;AOP-01;AOP-01;AOP-01;016.- AF-APL;AF-APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0016.json;Lenguaje;pendiente_validacion
+AOP-0017;017;FLUX;AOP-04;AOP-04;AOP-04;017.- FLUX;FLUX.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0017.json;Lenguaje;pendiente_validacion
+AOP-0018;018;SLABSp;AOP-01;AOP-01;AOP-01;018.- SLABSp;SLABSp.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0018.json;Lenguaje;pendiente_validacion
+AOP-0019;019;AGTGolog;AOP-04;AOP-04;AOP-04;019.- AGTGolog;AGTGolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0019.json;Lenguaje;pendiente_validacion
+AOP-0020;020;CAOPLE;AOP-01;AOP-01;AOP-01;020.- CAOPLE;CAOPLE.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0020.json;Lenguaje;pendiente_validacion
+AOP-0021;021;2APL;AOP-01;AOP-01;AOP-01;021.- 2APL;2APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0021.json;Lenguaje;pendiente_validacion
+AOP-0022;022;2OPL;AOP-01;AOP-01;AOP-01;022.- 2OPL;2OPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0022.json;Lenguaje;pendiente_validacion
+AOP-0023;023;NOPL;AOP-01;AOP-01;AOP-01;023.- NOPL;NOPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0023.json;Lenguaje;pendiente_validacion
+AOP-0024;024;Meta-APL;AOP-01;AOP-01;AOP-01;024.- Meta-APL;Meta-APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0024.json;Lenguaje;pendiente_validacion
+AOP-0025;025;simpAL;AOP-01;AOP-01;AOP-01;025.- simpAL;simpAL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0025.json;Lenguaje;pendiente_validacion
+AOP-0026;026;N-2APL;AOP-01;AOP-01;AOP-01;026.- N-2APL;N-2APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0026.json;Dialecto;pendiente_validacion
+AOP-0027;027;OragentL;AOP-01;AOP-01;AOP-01;027.- OragentL;OragentL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0027.json;Lenguaje;pendiente_validacion
+AOP-0028;028;SARL;AOP-01;AOP-01;AOP-01;028.- SARL;SARL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0028.json;Lenguaje;pendiente_validacion
+AOP-0029;029;PLACE;AOP-01;AOP-01;AOP-01;029.- PLACE;PLACE.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0029.json;Lenguaje;pendiente_validacion
+AOP-0030;030;ASTRA;AOP-01;AOP-01;AOP-01;030.- ASTRA;ASTRA.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0030.json;Lenguaje;pendiente_validacion
+AOP-0031;031;Net2APL;AOP-03;AOP-03;AOP-03;031.- Net2APL;Net2APL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0031.json;Framework / variante;pendiente_validacion
+AOP-0032;032;Teleo-Reactive Programming;AOP-01;AOP-01;AOP-01;032.- Teleo-Reactive Programming;Teleo-Reactive Programming.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0032.json;Formalismo;pendiente_validacion
+AOP-0033;033;Golog;AOP-04;AOP-04;AOP-04;033.- Golog;Golog.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0033.json;Lenguaje;pendiente_validacion
+AOP-0034;034;IndiGolog;AOP-04;AOP-04;AOP-04;034.- IndiGolog;IndiGolog.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0034.json;Lenguaje candidato;pendiente_validacion
+AOP-0035;035;Gwendolen;AOP-01;AOP-01;AOP-01;035.- Gwendolen;Gwendolen.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0035.json;Lenguaje candidato;pendiente_validacion
+AOP-0036;036;AIL;AOP-01;AOP-01;AOP-01;036.- AIL;AIL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0036.json;Interfaz / DSL candidata;pendiente_validacion
+AOP-0037;037;MCAPL;AOP-03;AOP-03;AOP-03;037.- MCAPL;MCAPL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0037.json;Framework candidato;pendiente_validacion
+AOP-0038;038;Jazzyk;AOP-01;AOP-01;AOP-01;038.- Jazzyk;Jazzyk.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0038.json;Lenguaje candidato;pendiente_validacion
+AOP-0039;039;JACK Agent Language;AOP-01;AOP-01;AOP-01;039.- JACK Agent Language;JACK Agent Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0039.json;Lenguaje candidato;pendiente_validacion
+AOP-0040;040;Jadex;AOP-03;AOP-03;AOP-03;040.- Jadex;Jadex.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0040.json;Framework / entorno;pendiente_validacion
+AOP-0041;041;JADE;AOP-03;AOP-03;AOP-03;041.- JADE;JADE.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0041.json;Framework;pendiente_validacion
+AOP-0042;042;LISA;AOP-01;AOP-01;AOP-01;042.- LISA;LISA.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0042.json;Lenguaje candidato;pendiente_validacion
+AOP-0043;043;KQML;AOP-02;AOP-02;AOP-02;043.- KQML;KQML.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0043.json;Lenguaje de comunicación;pendiente_validacion
+AOP-0044;044;FIPA ACL;AOP-02;AOP-02;AOP-02;044.- FIPA ACL;FIPA ACL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0044.json;Lenguaje de comunicación;pendiente_validacion
+AOP-0045;045;FIPA SL;AOP-02;AOP-02;AOP-02;045.- FIPA SL;FIPA SL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0045.json;Lenguaje de contenido;pendiente_validacion
+AOP-0046;046;FIPA CCL;AOP-02;AOP-02;AOP-02;046.- FIPA CCL;FIPA CCL.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0046.json;Lenguaje de contenido;pendiente_validacion
+AOP-0047;047;AUML;AOP-03;AOP-03;AOP-03;047.- AUML;AUML.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0047.json;Notación de modelado;pendiente_validacion
+AOP-0048;048;AgentFactory;AOP-03;AOP-03;AOP-03;048.- AgentFactory;AgentFactory.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0048.json;Entorno;pendiente_validacion
+AOP-0049;049;ASPECS;AOP-03;AOP-03;AOP-03;049.- ASPECS;ASPECS.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0049.json;Metodología;pendiente_validacion
+AOP-0050;050;Gaia;AOP-03;AOP-03;AOP-03;050.- Gaia;Gaia.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0050.json;Metodología;pendiente_validacion
+AOP-0051;051;MaSE;AOP-03;AOP-03;AOP-03;051.- MaSE;MaSE.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0051.json;Metodología;pendiente_validacion
+AOP-0052;052;Tropos;AOP-03;AOP-03;AOP-03;052.- Tropos;Tropos.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0052.json;Metodología;pendiente_validacion
+AOP-0053;053;Prometheus;AOP-03;AOP-03;AOP-03;053.- Prometheus;Prometheus.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0053.json;Metodología;pendiente_validacion
+AOP-0054;054;CArtAgO;AOP-03;AOP-03;AOP-03;054.- CArtAgO;CArtAgO.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0054.json;Framework candidato;pendiente_validacion
+AOP-0055;055;JaCaMo;AOP-03;AOP-03;AOP-03;055.- JaCaMo;JaCaMo.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0055.json;Framework candidato;pendiente_validacion
+AOP-0056;056;Moise;AOP-01;AOP-01;AOP-01;056.- Moise;Moise.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0056.json;Modelo / DSL candidata;pendiente_validacion
+AOP-0057;057;SPADE;AOP-03;AOP-03;AOP-03;057.- SPADE;SPADE.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0057.json;Framework candidato;pendiente_validacion
+AOP-0058;058;Repast Simphony;AOP-03;AOP-03;AOP-03;058.- Repast Simphony;Repast Simphony.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0058.json;Entorno candidato;pendiente_validacion
+AOP-0059;059;NetLogo;AOP-03;AOP-03;AOP-03;059.- NetLogo;NetLogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0059.json;Lenguaje candidato;pendiente_validacion
+AOP-0060;060;GAMA GAML;AOP-03;AOP-03;AOP-03;060.- GAMA GAML;GAMA GAML.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0060.json;Lenguaje candidato;pendiente_validacion
+AOP-0061;061;MESA (Python);AOP-03;AOP-03;AOP-03;061.- MESA (Python);MESA (Python).png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0061.json;Framework candidato;pendiente_validacion
+AOP-0062;062;MASON;AOP-03;AOP-03;AOP-03;062.- MASON;MASON.png;creada_desde_inventario;Motor/Datos/Configuraciones/AOP-0062.json;Framework candidato;pendiente_validacion

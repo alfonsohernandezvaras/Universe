@@ -1,0 +1,12 @@
+{
+  "id": "FUZ-0030",
+  "categoria_id": "77",
+  "motor": "FUZ-01",
+  "entorno": "FUZ-01",
+  "renderizador": "FUZ-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Bloque / herramienta",
+  "parametros": {},
+  "soporte": "Motor de inferencia difusa",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "DF-0033",
+  "categoria_id": "62",
+  "motor": "DF-03",
+  "entorno": "DF-03",
+  "renderizador": "DF-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Codificación equivalente",
+  "parametros": {},
+  "soporte": "Traductor léxico",
+  "dependencias_candidatas": []
+}

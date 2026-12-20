@@ -1,0 +1,12 @@
+{
+  "id": "RPG-001",
+  "categoria_id": "26",
+  "motor": "RPG-VM",
+  "entorno": "RPG-VM",
+  "renderizador": "RPG-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "RPG",
+  "parametros": {},
+  "soporte": "Versión",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,72 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+CNC-001;CNC-G;Lenguaje base;;;;;sin_vinculo_propuesto
+CNC-002;CNC-APT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CNC-003;CNC-APT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CNC-004;CNC-APT;Dialecto;;;;;sin_vinculo_propuesto
+CNC-005;CNC-APT;Dialecto;;;;;sin_vinculo_propuesto
+CNC-006;CNC-APT;Dialecto;;;;;sin_vinculo_propuesto
+CNC-007;CNC-APT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CNC-008;CNC-G;Perfil normativo;;;;;sin_vinculo_propuesto
+CNC-009;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-010;CNC-G;Implementación;;;;;sin_vinculo_propuesto
+CNC-011;CNC-G;Implementación;;;;;sin_vinculo_propuesto
+CNC-012;CNC-G;Implementación;;;;;sin_vinculo_propuesto
+CNC-013;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-014;CNC-MACRO;Extensión;;;;;sin_vinculo_propuesto
+CNC-015;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-016;CNC-MACRO;Extensión;;;;;sin_vinculo_propuesto
+CNC-017;CNC-MACRO;Extensión;;;;;sin_vinculo_propuesto
+CNC-018;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-019;CNC-CONV;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CNC-020;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-021;CNC-MACRO;Extensión;;;;;sin_vinculo_propuesto
+CNC-022;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-023;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-024;CNC-MACRO;Dialecto;;;;;sin_vinculo_propuesto
+CNC-025;CNC-CONV;Perfil conversacional;;;;;sin_vinculo_propuesto
+CNC-026;CNC-CONV;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CNC-027;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-028;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-029;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-030;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-031;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-032;CNC-MACRO;Extensión;;;;;sin_vinculo_propuesto
+CNC-033;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-034;CNC-ADD;Dialecto;;;;;sin_vinculo_propuesto
+CNC-035;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-036;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-037;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-038;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-039;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-040;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-041;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-042;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-043;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-044;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-045;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-046;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-047;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-048;CNC-ADD;Perfil de implementación;;;;;sin_vinculo_propuesto
+CNC-049;CNC-APT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CNC-050;CNC-APT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CNC-051;CNC-APT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CNC-052;CNC-APT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CNC-053;CNC-CONV;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+CNC-054;CNC-MACRO;Extensión;;;;;sin_vinculo_propuesto
+CNC-055;CNC-CONV;Perfil conversacional;;;;;sin_vinculo_propuesto
+CNC-056;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-057;CNC-MACRO;Extensión;;;;;sin_vinculo_propuesto
+CNC-058;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-059;CNC-CONV;Perfil conversacional;;;;;sin_vinculo_propuesto
+CNC-060;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-061;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-062;CNC-CONV;Perfil conversacional;;;;;sin_vinculo_propuesto
+CNC-063;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-064;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-065;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-066;CNC-G;Dialecto;;;;;sin_vinculo_propuesto
+CNC-067;CNC-FEATURE;Formato declarativo;;;;;sin_vinculo_propuesto
+CNC-068;CNC-FEATURE;Formato de intercambio;;;;;sin_vinculo_propuesto
+CNC-069;CNC-APT;Formato de intercambio;;;;;sin_vinculo_propuesto
+CNC-070;CNC-G;Perfil normativo;;;;;sin_vinculo_propuesto
+CNC-071;CNC-G;Perfil normativo;;;;;sin_vinculo_propuesto

@@ -1,0 +1,12 @@
+{
+  "id": "OISC-0094",
+  "categoria_id": "63",
+  "motor": "OISC-02",
+  "entorno": "OISC-02",
+  "renderizador": "OISC-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / variante",
+  "parametros": {},
+  "soporte": "Intérprete / máquina virtual",
+  "dependencias_candidatas": []
+}

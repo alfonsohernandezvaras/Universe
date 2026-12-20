@@ -1,0 +1,35 @@
+﻿Origen;Destino;Relación;Fuente
+Tcl;Tcl 7.0;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 7.3;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 7.4;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 7.5;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 7.6;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 8.0;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 8.1;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 8.2;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 8.3;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 8.4;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 8.5;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 8.6;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 9.0;Evolución de versión;https://wiki.tcl-lang.org/page/Changes%20in%20Tcl%2FTk
+Tcl;Tcl 9.1;Evolución de versión;https://en.wikipedia.org/wiki/Tcl_(programming_language)
+Tcl;Incr Tcl;Extensión / variante;https://www.tcl-lang.org/software/tclpro/doc/TclProUsersGuide13.pdf
+Tcl;XOTcl;Extensión / variante;https://www.xotcl.org/
+Tcl;OTcl;Extensión / variante;https://core.tcl-lang.org/jenglish/gutter/packages/otcl.html
+Tcl;NX (Next Scripting Language);Extensión / variante;https://next-scripting.org/xowiki/
+Tcl;TclOO;Extiende comandos/sintaxis;https://www.tcl-lang.org/software/tcltk/8.6.tml
+Tcl;TclX;Extiende comandos/sintaxis;https://www.tcl-lang.org/software/tclpro/doc/TclProUsersGuide13.pdf
+Tcl;Expect;Extiende comandos/sintaxis;https://wiki.tcl-lang.org/page/Expect
+Tcl;PL/Tcl;Extiende comandos/sintaxis;https://www.postgresql.org/docs/12/pltcl.html
+Tcl;PL/TclU;Extiende comandos/sintaxis;https://www.postgresql.org/files/documentation/pdf/7.2/programmer-7.2-US.pdf
+Tcl;Jim Tcl;Adaptador / compilador;https://jim.tcl.tk/home/doc/www/www/index.html
+Tcl;Jacl;Adaptador / compilador;https://jtcl-project.github.io/jtcl/
+Tcl;JTcl;Adaptador / compilador;https://jtcl-project.github.io/jtcl/
+Tcl;ObjectTcl;Extensión / variante;Pendiente
+Tcl;Tcl-DP;Extiende comandos/sintaxis;Pendiente
+Tcl;TclBlend;Adaptador / compilador;Pendiente
+Tcl;TclPro;Herramienta asociada;https://www.tcl-lang.org/software/tclpro/doc/TclProUsersGuide13.pdf
+Tcl;ActiveTcl;Distribución del lenguaje;https://www.xotcl.org/
+Tcl;Tclkit;Distribución del lenguaje;Pendiente
+Tcl;Tk;Extiende comandos/sintaxis;https://www.tcl-lang.org/software/tcltk/choose.html
+Tcl;Incr Tk;Extiende comandos/sintaxis;https://www.tcl-lang.org/software/tclpro/doc/TclProUsersGuide13.pdf

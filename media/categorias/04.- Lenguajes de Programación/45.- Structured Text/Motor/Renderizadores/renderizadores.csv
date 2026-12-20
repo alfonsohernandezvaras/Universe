@@ -1,0 +1,8 @@
+﻿ID;Motor;Alcance propuesto;Estado
+PLC-RUNTIME;PLC-RUNTIME;;Propuesto
+PLC-ST;PLC-ST;Editor fuente y declaración de variables, consola de eventos y watch / ST / PLCopen XML / simulación;Propuesto
+PLC-ST-SCL;PLC-ST-SCL;Editor de SCL genérico y perfil Siemens / Fuente / IR / simulación;Propuesto
+PLC-ST-EXT;PLC-ST-EXT;;Propuesto
+PLC-ST-C;PLC-ST-C;Perfil del compilador MatIEC / C / ejecución virtual;Propuesto
+PLC-ST-LLVM;PLC-ST-LLVM;Perfil RuSTy / IR / binario aislado;Propuesto
+PLC-XML;PLC-XML;;Propuesto

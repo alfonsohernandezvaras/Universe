@@ -1,0 +1,12 @@
+{
+  "id": "CSP-0048",
+  "categoria_id": "81",
+  "motor": "CSP-03",
+  "entorno": "CSP-03",
+  "renderizador": "CSP-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Biblioteca solver",
+  "parametros": {},
+  "soporte": "Motor de optimización",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,87 @@
+﻿Origen;Destino;Relación;Fuente
+OpenQASM;OpenQASM 2;Versión;https://aquantum.uclm.es/IfnCuantica.php
+OpenQASM;OpenQASM 3;Versión;https://aquantum.uclm.es/IfnCuantica.php
+Quipper;Proto-Quipper;Formalización;https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;QCL;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;QPL;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;QML;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Q#;"Pertenencia temática; no presupone descendencia";https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;Silq;"Pertenencia temática; no presupone descendencia";https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;OpenQASM;"Pertenencia temática; no presupone descendencia";https://chrisheunen.github.io/iqpl/index.html
+Quantum Programming;OpenQASM 2;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;OpenQASM 3;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Quil;"Pertenencia temática; no presupone descendencia";https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;Quipper;"Pertenencia temática; no presupone descendencia";https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;Proto-Quipper;"Pertenencia temática; no presupone descendencia";https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;Proto-Quipper-S;"Pertenencia temática; no presupone descendencia";https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;Qimaera;"Pertenencia temática; no presupone descendencia";https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;Cirq;"Pertenencia temática; no presupone descendencia";https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;Qiskit;"Pertenencia temática; no presupone descendencia";https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;Qmod;"Pertenencia temática; no presupone descendencia";https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;pyQuil;"Pertenencia temática; no presupone descendencia";https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/
+Quantum Programming;PyZX;"Pertenencia temática; no presupone descendencia";https://chrisheunen.github.io/iqpl/index.html
+Quantum Programming;A Lambda;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Chisel-Q;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Cove;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;CQP;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;cQPL;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;FJQuantum;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;IQu;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Jaqual;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;LanQ;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;NDQJava;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;QCOR;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;QFC;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;qGCL;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Q language;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;QPAlg;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;QuaFL;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Quantum Lambda Calculi;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;QuECT-I;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Qunity;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;QWIRE;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Scaffold;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Q|SI;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Blackbird;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;cQASM;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;OpenQL;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;QUA;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Forest;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;ProjectQ;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;QuantumOptics.jl;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;Strawberry Fields;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;LIQUi|>;"Pertenencia temática; no presupone descendencia";https://aquantum.uclm.es/IfnCuantica.php
+Quantum Programming;QIR;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;QIR Base Profile;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;QIR Adaptive Profile;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;QMASM;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;QGL;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;Qobj;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;NetQASM;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;eQASM;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;XACC;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;CUDA-Q;"Pertenencia temática; no presupone descendencia";https://www.interviewbit.com/varsity/blog/best-quantum-programming-languages/
+Quantum Programming;Qpanda;"Pertenencia temática; no presupone descendencia";https://www.interviewbit.com/varsity/blog/best-quantum-programming-languages/
+Quantum Programming;OriginIR;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;Qrisp;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;PennyLane;"Pertenencia temática; no presupone descendencia";https://www.interviewbit.com/varsity/blog/best-quantum-programming-languages/
+Quantum Programming;Catalyst;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;Qibo;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;Qulacs;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;QuTiP;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;TensorCircuit;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;Tequila;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;Qadence;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;Yao.jl;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;QX Simulator;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;QDK;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;Qumin;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;Twist;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;Qbricks;"Pertenencia temática; no presupone descendencia";https://qbricks.github.io/
+Quantum Programming;Qafny;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;ZX-calculus;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;ZH-calculus;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;ZW-calculus;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;ZXH-calculus;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;SZC-calculus;"Pertenencia temática; no presupone descendencia";Pendiente
+Quantum Programming;Measurement Calculus;"Pertenencia temática; no presupone descendencia";Pendiente

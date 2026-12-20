@@ -1,0 +1,12 @@
+{
+  "id": "OBR-007",
+  "categoria_id": "15",
+  "motor": "M15-01",
+  "entorno": "M15-01",
+  "renderizador": "M15-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Oberon",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

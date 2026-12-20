@@ -1,0 +1,54 @@
+﻿Origen;Destino;Relación;Fuente
+LLM Programming;LMQL;"Afinidad técnica; no implica descendencia directa";https://lmql.ai/docs/language/overview.html
+LLM Programming;PDL;"Afinidad técnica; no implica descendencia directa";https://ibm.github.io/prompt-declaration-language/
+LLM Programming;SGLang;"Afinidad técnica; no implica descendencia directa";https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html
+LLM Programming;BAML;"Afinidad técnica; no implica descendencia directa";https://developer.boundaryml.com/baml
+LLM Programming;APPL;"Afinidad técnica; no implica descendencia directa";https://github.com/appl-team/appl
+LLM Programming;POML;"Afinidad técnica; no implica descendencia directa";https://github.com/microsoft/POML
+LLM Programming;Guidance;"Afinidad técnica; no implica descendencia directa";https://github.com/guidance-ai/guidance/blob/main/README.md
+DSP;DSPy;Relación técnica documentada;https://dspy.ai/current/
+LLM Programming;DSP;"Afinidad técnica; no implica descendencia directa";https://dspy.ai/roadmap/
+PDL;AutoPDL;Relación técnica documentada;https://github.com/IBM/prompt-declaration-language/blob/main/README.md
+LLM Programming;LLGuidance;"Afinidad técnica; no implica descendencia directa";https://github.com/guidance-ai/llguidance
+LLM Programming;Outlines;"Afinidad técnica; no implica descendencia directa";https://projects.localizethedocs.org/sglang-docs-l10n/en-us/latest/advanced_features/structured_outputs.html
+LLM Programming;XGrammar;"Afinidad técnica; no implica descendencia directa";https://projects.localizethedocs.org/sglang-docs-l10n/en-us/latest/advanced_features/structured_outputs.html
+LLM Programming;GBNF;"Afinidad técnica; no implica descendencia directa";https://projects.localizethedocs.org/sglang-docs-l10n/en-us/latest/advanced_features/structured_outputs.html
+LLM Programming;JSON Schema;"Afinidad técnica; no implica descendencia directa";https://projects.localizethedocs.org/sglang-docs-l10n/en-us/latest/advanced_features/structured_outputs.html
+LLM Programming;GenLM;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;Promptfoo;"Afinidad técnica; no implica descendencia directa";https://github.com/promptfoo/promptfoo
+LLM Programming;Priompt;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;PromptFlow;"Afinidad técnica; no implica descendencia directa";https://github.com/microsoft/promptflow
+PromptFlow;PromptFlow DAG YAML;Relación técnica documentada;https://github.com/microsoft/promptflow/blob/main/docs/how-to-guides/develop-a-dag-flow/index.md
+LLM Programming;LangChain;"Afinidad técnica; no implica descendencia directa";https://github.com/langchain-ai/langchain
+LangChain;LCEL;Relación propuesta;
+LLM Programming;LangGraph;"Afinidad técnica; no implica descendencia directa";https://github.com/langchain-ai/docs/blob/main/src/oss/langgraph/overview.mdx
+LangGraph;LangGraph StateGraph;Relación propuesta;
+LangChain;LangServe;Relación propuesta;
+LLM Programming;LangSmith;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;Semantic Kernel;"Afinidad técnica; no implica descendencia directa";https://github.com/microsoft/semantic-kernel
+Semantic Kernel;Semantic Kernel YAML prompt;Relación propuesta;
+LLM Programming;TypeChat;"Afinidad técnica; no implica descendencia directa";https://github.com/microsoft/TypeChat
+LLM Programming;Instructor;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;Marvin;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;Pydantic AI;"Afinidad técnica; no implica descendencia directa";https://github.com/pydantic/pydantic-ai
+LLM Programming;Haystack;"Afinidad técnica; no implica descendencia directa";https://github.com/deepset-ai/haystack
+LLM Programming;AutoGen;"Afinidad técnica; no implica descendencia directa";https://github.com/microsoft/autogen
+LLM Programming;AG2;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;CrewAI;"Afinidad técnica; no implica descendencia directa";https://github.com/crewAIInc/crewAI/blob/main/docs/v1.10.1/en/introduction.mdx
+LLM Programming;LlamaIndex;"Afinidad técnica; no implica descendencia directa";https://github.com/run-llama/llama_index
+LLM Programming;Dify;"Afinidad técnica; no implica descendencia directa";https://github.com/langgenius/dify
+LLM Programming;Flowise;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;Langflow;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;n8n AI;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;OpenAI Agents SDK;"Afinidad técnica; no implica descendencia directa";https://github.com/openai/openai-agents-python
+LLM Programming;Google ADK;"Afinidad técnica; no implica descendencia directa";https://github.com/google/adk-python
+LLM Programming;Hugging Face smolagents;"Afinidad técnica; no implica descendencia directa";https://github.com/huggingface/smolagents
+LLM Programming;Transformers;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;llama.cpp;"Afinidad técnica; no implica descendencia directa";https://github.com/ggml-org/llama.cpp
+LLM Programming;vLLM;"Afinidad técnica; no implica descendencia directa";https://github.com/vllm-project/vllm
+LLM Programming;Ollama;"Afinidad técnica; no implica descendencia directa";https://github.com/ollama/ollama
+Ollama;Ollama Modelfile;Relación técnica documentada;https://docs.ollama.com/modelfile
+LLM Programming;Jinja2 chat templates;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;ChatML;"Afinidad técnica; no implica descendencia directa";
+LLM Programming;MCP;"Afinidad técnica; no implica descendencia directa";https://modelcontextprotocol.io/docs/getting-started/intro
+LLM Programming;A2A;"Afinidad técnica; no implica descendencia directa";

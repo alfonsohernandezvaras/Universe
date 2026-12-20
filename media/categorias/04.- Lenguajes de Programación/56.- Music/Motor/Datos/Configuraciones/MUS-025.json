@@ -1,0 +1,12 @@
+{
+  "id": "MUS-025",
+  "categoria_id": "56",
+  "motor": "MUS-PATCH",
+  "entorno": "MUS-PATCH",
+  "renderizador": "MUS-PATCH",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Music Programming",
+  "parametros": {},
+  "soporte": "Lenguaje base",
+  "dependencias_candidatas": []
+}

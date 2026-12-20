@@ -1,0 +1,12 @@
+{
+  "id": "AOP-0026",
+  "categoria_id": "78",
+  "motor": "AOP-01",
+  "entorno": "AOP-01",
+  "renderizador": "AOP-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Dialecto",
+  "parametros": {},
+  "soporte": "Motor BDI",
+  "dependencias_candidatas": []
+}

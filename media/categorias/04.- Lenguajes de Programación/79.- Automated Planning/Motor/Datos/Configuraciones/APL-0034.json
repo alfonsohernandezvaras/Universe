@@ -1,0 +1,12 @@
+{
+  "id": "APL-0034",
+  "categoria_id": "79",
+  "motor": "APL-04",
+  "entorno": "APL-04",
+  "renderizador": "APL-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Simulador",
+  "parametros": {},
+  "soporte": "Planificador estocástico",
+  "dependencias_candidatas": []
+}

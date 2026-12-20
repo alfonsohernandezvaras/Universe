@@ -1,0 +1,12 @@
+{
+  "id": "SS-014",
+  "categoria_id": "58",
+  "motor": "SS-ETL",
+  "entorno": "SS-ETL",
+  "renderizador": "SS-ETL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Spreadsheet Programming",
+  "parametros": {},
+  "soporte": "Lenguaje relacionado",
+  "dependencias_candidatas": []
+}

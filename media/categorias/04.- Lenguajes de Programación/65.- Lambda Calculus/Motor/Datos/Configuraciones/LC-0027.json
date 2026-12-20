@@ -1,0 +1,12 @@
+{
+  "id": "LC-0027",
+  "categoria_id": "65",
+  "motor": "LC-03",
+  "entorno": "LC-03",
+  "renderizador": "LC-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje formal",
+  "parametros": {},
+  "soporte": "Reductor / intérprete",
+  "dependencias_candidatas": []
+}

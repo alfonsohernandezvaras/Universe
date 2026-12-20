@@ -1,0 +1,4 @@
+﻿Motor;Editor propuesto;Salida;Estado
+PLC-IL;Editor de instrucciones con tabla de símbolos y monitor;Fuente / IR / simulación;Propuesto
+PLC-IL-AWL;Editor textual original y traducción de nemónicos;Fuente / simulación;Propuesto
+PLC-IL-MEL;Vista de lista con trazas de redes;Fuente / simulación;Propuesto

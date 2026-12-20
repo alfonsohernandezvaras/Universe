@@ -1,0 +1,4 @@
+﻿ID;Motor;Alcance propuesto;Estado
+S-R-EVAL;S-R-EVAL;"Editor .R y consola; visor tablas/gráficos; perfil S histórico / Script / objetos / resultados";Propuesto
+S-R-JVM;S-R-JVM;Editor R y runtime Java / Script / salida JVM;Propuesto
+S-R-WASM;S-R-WASM;"Editor R en kiosko; REPL y gráficos / Script / consola web";Propuesto

@@ -1,0 +1,12 @@
+{
+  "id": "JAV-013",
+  "categoria_id": "38",
+  "motor": "JAVA-JVM",
+  "entorno": "JAVA-JVM",
+  "renderizador": "JAVA-JVM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Java",
+  "parametros": {},
+  "soporte": "Versión",
+  "dependencias_candidatas": []
+}

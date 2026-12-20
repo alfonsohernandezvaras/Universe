@@ -1,0 +1,12 @@
+{
+  "id": "DF-0001",
+  "categoria_id": "62",
+  "motor": "DF-01",
+  "entorno": "DF-01",
+  "renderizador": "DF-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje base",
+  "parametros": {},
+  "soporte": "Acumulador",
+  "dependencias_candidatas": []
+}

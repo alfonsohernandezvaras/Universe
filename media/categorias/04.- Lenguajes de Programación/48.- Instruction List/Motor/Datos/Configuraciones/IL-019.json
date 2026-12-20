@@ -1,0 +1,12 @@
+{
+  "id": "IL-019",
+  "categoria_id": "48",
+  "motor": "PLC-IL",
+  "entorno": "PLC-IL",
+  "renderizador": "PLC-IL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Instruction List (IL)",
+  "parametros": {},
+  "soporte": "Perfil de implementación",
+  "dependencias_candidatas": []
+}

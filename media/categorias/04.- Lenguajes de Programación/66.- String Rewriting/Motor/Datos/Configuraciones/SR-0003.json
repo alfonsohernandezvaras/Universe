@@ -1,0 +1,12 @@
+{
+  "id": "SR-0003",
+  "categoria_id": "66",
+  "motor": "SR-03",
+  "entorno": "SR-03",
+  "renderizador": "SR-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Modelo computacional",
+  "parametros": {},
+  "soporte": "Motor de reglas",
+  "dependencias_candidatas": []
+}

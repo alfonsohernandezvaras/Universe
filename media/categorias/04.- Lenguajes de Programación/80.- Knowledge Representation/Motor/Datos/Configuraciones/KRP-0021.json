@@ -1,0 +1,12 @@
+{
+  "id": "KRP-0021",
+  "categoria_id": "80",
+  "motor": "KRP-04",
+  "entorno": "KRP-04",
+  "renderizador": "KRP-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Sintaxis",
+  "parametros": {},
+  "soporte": "Importador y validador",
+  "dependencias_candidatas": []
+}

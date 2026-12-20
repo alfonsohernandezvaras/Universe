@@ -1,0 +1,56 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+MOL-0001;001;Visual DSD;MOL-01;MOL-01;MOL-01;001.- Visual DSD;Visual DSD.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0001.json;Lenguaje DSL;pendiente_validacion
+MOL-0002;002;CRN++;MOL-01;MOL-01;MOL-01;002.- CRN++;CRN++.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0002.json;Lenguaje DSL;pendiente_validacion
+MOL-0003;003;CRN;MOL-02;MOL-02;MOL-02;003.- CRN;CRN.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0003.json;Formalismo;pendiente_validacion
+MOL-0004;004;Nuskell;MOL-03;MOL-03;MOL-03;004.- Nuskell;Nuskell.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0004.json;Lenguaje y compilador;pendiente_validacion
+MOL-0005;005;Pepper;MOL-03;MOL-03;MOL-03;005.- Pepper;Pepper.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0005.json;Lenguaje y compilador;pendiente_validacion
+MOL-0006;006;Peppercorn;MOL-02;MOL-02;MOL-02;006.- Peppercorn;Peppercorn.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0006.json;Herramienta;pendiente_validacion
+MOL-0007;007;PIL;MOL-01;MOL-01;MOL-01;007.- PIL;PIL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0007.json;Representación intermedia;pendiente_validacion
+MOL-0008;008;SeesawCompiler;MOL-03;MOL-03;MOL-03;008.- SeesawCompiler;SeesawCompiler.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0008.json;Compilador;pendiente_validacion
+MOL-0009;009;crnverifier;MOL-01;MOL-01;MOL-01;009.- crnverifier;crnverifier.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0009.json;Herramienta;pendiente_validacion
+MOL-0010;010;NUPACK;MOL-03;MOL-03;MOL-03;010.- NUPACK;NUPACK.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0010.json;Entorno;pendiente_validacion
+MOL-0011;011;Kappa;MOL-02;MOL-02;MOL-02;011.- Kappa;Kappa.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0011.json;Lenguaje de reglas;pendiente_validacion
+MOL-0012;012;KaSim;MOL-01;MOL-01;MOL-01;012.- KaSim;KaSim.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0012.json;Simulador;pendiente_validacion
+MOL-0013;013;PyKappa;MOL-01;MOL-01;MOL-01;013.- PyKappa;PyKappa.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0013.json;Biblioteca;pendiente_validacion
+MOL-0014;014;BNGL;MOL-02;MOL-02;MOL-02;014.- BNGL;BNGL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0014.json;Lenguaje de reglas;pendiente_validacion
+MOL-0015;015;BioNetGen;MOL-02;MOL-02;MOL-02;015.- BioNetGen;BioNetGen.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0015.json;Simulador;pendiente_validacion
+MOL-0016;016;NFsim;MOL-02;MOL-02;MOL-02;016.- NFsim;NFsim.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0016.json;Simulador;pendiente_validacion
+MOL-0017;017;PyBioNetGen;MOL-01;MOL-01;MOL-01;017.- PyBioNetGen;PyBioNetGen.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0017.json;Biblioteca;pendiente_validacion
+MOL-0018;018;GEC;MOL-03;MOL-03;MOL-03;018.- GEC;GEC.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0018.json;Lenguaje DSL;pendiente_validacion
+MOL-0019;019;Eugene;MOL-03;MOL-03;MOL-03;019.- Eugene;Eugene.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0019.json;Lenguaje DSL;pendiente_validacion
+MOL-0020;020;Cello;MOL-03;MOL-03;MOL-03;020.- Cello;Cello.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0020.json;Framework;pendiente_validacion
+MOL-0021;021;GenoCAD;MOL-03;MOL-03;MOL-03;021.- GenoCAD;GenoCAD.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0021.json;Entorno;pendiente_validacion
+MOL-0022;022;SBOL;MOL-03;MOL-03;MOL-03;022.- SBOL;SBOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0022.json;Formato;pendiente_validacion
+MOL-0023;023;SBOL 2;MOL-03;MOL-03;MOL-03;023.- SBOL 2;SBOL 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0023.json;Versión;pendiente_validacion
+MOL-0024;024;SBOL 3;MOL-01;MOL-01;MOL-01;024.- SBOL 3;SBOL 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0024.json;Versión;pendiente_validacion
+MOL-0025;025;SBOL Visual;MOL-03;MOL-03;MOL-03;025.- SBOL Visual;SBOL Visual.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0025.json;Notación;pendiente_validacion
+MOL-0026;026;SBML;MOL-03;MOL-03;MOL-03;026.- SBML;SBML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0026.json;Formato;pendiente_validacion
+MOL-0027;027;SBML Level 2;MOL-01;MOL-01;MOL-01;027.- SBML Level 2;SBML Level 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0027.json;Versión;pendiente_validacion
+MOL-0028;028;SBML Level 3;MOL-03;MOL-03;MOL-03;028.- SBML Level 3;SBML Level 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0028.json;Versión;pendiente_validacion
+MOL-0029;029;CellML;MOL-03;MOL-03;MOL-03;029.- CellML;CellML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0029.json;Lenguaje de modelado;pendiente_validacion
+MOL-0030;030;FieldML;MOL-01;MOL-01;MOL-01;030.- FieldML;FieldML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0030.json;Lenguaje de modelado;pendiente_validacion
+MOL-0031;031;SPiM;MOL-02;MOL-02;MOL-02;031.- SPiM;SPiM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0031.json;Lenguaje y simulador;pendiente_validacion
+MOL-0032;032;Stochastic pi-calculus;MOL-01;MOL-01;MOL-01;032.- Stochastic pi-calculus;Stochastic pi-calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0032.json;Formalismo;pendiente_validacion
+MOL-0033;033;Bio-PEPA;MOL-02;MOL-02;MOL-02;033.- Bio-PEPA;Bio-PEPA.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0033.json;Lenguaje de modelado;pendiente_validacion
+MOL-0034;034;PEPA;MOL-01;MOL-01;MOL-01;034.- PEPA;PEPA.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0034.json;Lenguaje de modelado;pendiente_validacion
+MOL-0035;035;BioAmbients;MOL-02;MOL-02;MOL-02;035.- BioAmbients;BioAmbients.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0035.json;Formalismo;pendiente_validacion
+MOL-0036;036;Brane Calculi;MOL-04;MOL-04;MOL-04;036.- Brane Calculi;Brane Calculi.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0036.json;Formalismo;pendiente_validacion
+MOL-0037;037;Beta-binders;MOL-02;MOL-02;MOL-02;037.- Beta-binders;Beta-binders.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0037.json;Formalismo;pendiente_validacion
+MOL-0038;038;P systems;MOL-04;MOL-04;MOL-04;038.- P systems;P systems.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0038.json;Formalismo;pendiente_validacion
+MOL-0039;039;P-Lingua;MOL-04;MOL-04;MOL-04;039.- P-Lingua;P-Lingua.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0039.json;Lenguaje DSL;pendiente_validacion
+MOL-0040;040;MeCoSim;MOL-01;MOL-01;MOL-01;040.- MeCoSim;MeCoSim.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0040.json;Simulador;pendiente_validacion
+MOL-0041;041;Spiking Neural P Systems;MOL-04;MOL-04;MOL-04;041.- Spiking Neural P Systems;Spiking Neural P Systems.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0041.json;Formalismo;pendiente_validacion
+MOL-0042;042;MGS;MOL-02;MOL-02;MOL-02;042.- MGS;MGS.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0042.json;Lenguaje de reglas;pendiente_validacion
+MOL-0043;043;Gamma;MOL-04;MOL-04;MOL-04;043.- Gamma;Gamma.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0043.json;Lenguaje / formalismo;pendiente_validacion
+MOL-0044;044;CHAM;MOL-01;MOL-01;MOL-01;044.- CHAM;CHAM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0044.json;Formalismo;pendiente_validacion
+MOL-0045;045;HOCL;MOL-02;MOL-02;MOL-02;045.- HOCL;HOCL.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0045.json;Lenguaje de reglas;pendiente_validacion
+MOL-0046;046;Antimony;MOL-03;MOL-03;MOL-03;046.- Antimony;Antimony.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0046.json;Lenguaje de modelado;pendiente_validacion
+MOL-0047;047;SED-ML;MOL-03;MOL-03;MOL-03;047.- SED-ML;SED-ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0047.json;Formato;pendiente_validacion
+MOL-0048;048;SBGN;MOL-03;MOL-03;MOL-03;048.- SBGN;SBGN.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0048.json;Notación;pendiente_validacion
+MOL-0049;049;COPASI;MOL-01;MOL-01;MOL-01;049.- COPASI;COPASI.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0049.json;Simulador;pendiente_validacion
+MOL-0050;050;Tellurium;MOL-03;MOL-03;MOL-03;050.- Tellurium;Tellurium.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0050.json;Entorno;pendiente_validacion
+MOL-0051;051;libRoadRunner;MOL-01;MOL-01;MOL-01;051.- libRoadRunner;libRoadRunner.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0051.json;Motor;pendiente_validacion
+MOL-0052;052;Virtual Cell;MOL-03;MOL-03;MOL-03;052.- Virtual Cell;Virtual Cell.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0052.json;Entorno;pendiente_validacion
+MOL-0053;053;aTAM;MOL-04;MOL-04;MOL-04;053.- aTAM;aTAM.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0053.json;Formalismo;pendiente_validacion
+MOL-0054;054;Xgrow;MOL-04;MOL-04;MOL-04;054.- Xgrow;Xgrow.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0054.json;Simulador;pendiente_validacion
+MOL-0055;055;MØD;MOL-02;MOL-02;MOL-02;055.- MØD;MØD.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOL-0055.json;Framework;pendiente_validacion

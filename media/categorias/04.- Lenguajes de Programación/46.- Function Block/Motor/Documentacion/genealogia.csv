@@ -1,0 +1,44 @@
+﻿Origen;Destino;Relación;Fuente
+Function Block Diagram (FBD);FBD IEC 61131-3 Ed. 1;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Function Block Diagram (FBD);FBD IEC 61131-3 Ed. 2;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Function Block Diagram (FBD);FBD IEC 61131-3 Ed. 3;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Function Block Diagram (FBD);FBD IEC 61131-3 Ed. 4;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Function Block Diagram (FBD);Siemens STEP 7 / TIA Portal FBD;"Implementación de familia; no lenguaje distinto";https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf
+Function Block Diagram (FBD);Rockwell Studio 5000 Logix Designer FBD;"Implementación de familia; no lenguaje distinto";https://www.rockwellautomation.com/en-us/docs/studio-5000-logix-designer/39-00/contents-ditamap/instruction-set/logix-designer-instruction-set.html
+Function Block Diagram (FBD);Schneider Unity Pro / Control Expert FBD;"Implementación de familia; no lenguaje distinto";https://www.se.com/th/en/faqs/FA278538/
+Function Block Diagram (FBD);GE Proficy Logic Developer PLC FBD;"Implementación de familia; no lenguaje distinto";https://cdn.logic-control.com/docs/emerson/machine-edition-software/Logic%20Developer%20-%20PLC%20Getting%20StartedGFK-1918S.pdf
+Function Block Diagram (FBD);Emerson PAC Machine Edition FBD;"Implementación de familia; no lenguaje distinto";https://www.emerson.com/is/content/emerson/en/systems-and-software/programmable-logic-controllers/pacsystems-plcs/data-sheets/pds-pacsystems-pac-machine-edition-10.pdf
+Function Block Diagram (FBD);Mitsubishi GX Works3 FBD;"Implementación de familia; no lenguaje distinto";https://dl.mitsubishielectric.com/dl/fa/document/manual/plc/sh081215eng/sh081215engas.pdf
+Function Block Diagram (FBD);CODESYS Development System FBD;"Implementación de familia; no lenguaje distinto";https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_struct_reference_programming_languages_and_editors.html
+Function Block Diagram (FBD);Beckhoff TwinCAT 3 PLC FBD;"Implementación de familia; no lenguaje distinto";https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528205707.html
+Function Block Diagram (FBD);Beckhoff TwinCAT PLC Control FBD;"Implementación de familia; no lenguaje distinto";https://infosys.beckhoff.com/content/1033/tcquickstart/5281652875.html
+Function Block Diagram (FBD);ABB AC500 Automation Builder FBD;"Implementación de familia; no lenguaje distinto";https://en.help.plc.abb.com/software_short_description_automation_builder.html
+Function Block Diagram (FBD);Panasonic FPWIN Pro FBD;"Implementación de familia; no lenguaje distinto";https://industry.panasonic.eu/products/automation-devices-solutions/programmable-logic-controllers-plc/plc-software/programming-software-control-fpwin-pro
+Function Block Diagram (FBD);Delta ISPSoft FBD;"Implementación de familia; no lenguaje distinto";https://www.delta-americas.com/en-US/products/PLC-Programmable-Logic-Controllers/3630/
+Function Block Diagram (FBD);B&R Automation Studio FBD;"Implementación de familia; no lenguaje distinto";https://www.br-automation.com/en-us/products/software/additional-information/programming/
+Function Block Diagram (FBD);Eaton easySoft / easyE4 FBD;"Implementación de familia; no lenguaje distinto";https://documents.eaton.com/en-us/products/industrial-controls-drives-sensors/plcs-io/easye4-programmable-relays/v900/Content/15_methods/00_general.htm
+Function Block Diagram (FBD);Siemens LOGO! Soft Comfort FBD;"Implementación de familia; no lenguaje distinto";https://cache.industry.siemens.com/dl/files/732/109974732/att_1341396/v1/logo_system_manual_en-US_en-US.pdf
+Function Block Diagram (FBD);Schneider Zelio Soft FBD;"Implementación de familia; no lenguaje distinto";https://www.se.com/us/en/faqs/FAQ000271499/
+Function Block Diagram (FBD);ABB 800xA Control Builder FBD;"Implementación de familia; no lenguaje distinto";https://new.abb.com/control-systems/ja/system-800xa/800xa-dcs/control-i-o/control-builder
+Function Block Diagram (FBD);Beremiz FBD;"Implementación de familia; no lenguaje distinto";https://beremiz.org/
+Function Block Diagram (FBD);OpenPLC Editor FBD;"Implementación de familia; no lenguaje distinto";https://edge.autonomylogic.com/docs/openplc-editor/overview/
+Function Block Diagram (FBD);Continuous Function Chart (CFC);"Influencia / compatibilidad; no descendencia necesaria";https://support.industry.siemens.com/cs/attachments/109782631/s7cfcs7b_en-US.pdf
+Function Block Diagram (FBD);Siemens PCS 7 CFC;"Implementación de familia; no lenguaje distinto";https://support.industry.siemens.com/cs/attachments/109782631/s7cfcs7b_en-US.pdf
+Function Block Diagram (FBD);CODESYS CFC;"Implementación de familia; no lenguaje distinto";https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_struct_reference_programming_languages_and_editors.html
+Function Block Diagram (FBD);Beckhoff TwinCAT CFC;"Implementación de familia; no lenguaje distinto";https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528205707.html
+Function Block Diagram (FBD);ABB AC500 CFC;"Implementación de familia; no lenguaje distinto";https://en.help.plc.abb.com/software_short_description_automation_builder.html
+Function Block Diagram (FBD);ABB 800xA Function Diagram (FD);Extensión / variante;https://library.e.abb.com/public/898c17457d403304c1257b40002e8171/3BSE038018-510_H_en_System_800xA_5.1_System_Guide_Functional_Description.pdf
+Function Block Diagram (FBD);ABB 800xA Control Module Diagram;"Influencia / compatibilidad; no descendencia necesaria";https://new.abb.com/control-systems/ja/system-800xa/800xa-dcs/control-i-o/control-builder
+Function Block Diagram (FBD);Emerson DeltaV Control Studio Function Blocks;"Implementación de familia; no lenguaje distinto";https://www.emerson.com/is/content/emerson/en/systems-and-software/deltav-distributed-control-system-dcs/product-data-sheets/documents/deltav-simulate.pdf
+Function Block Diagram (FBD);Emerson DeltaV FBxDesigner FBD;"Implementación de familia; no lenguaje distinto";https://www.emerson.com/is/content/emerson/es/systems-and-software/deltav-scada-systems/product-data-sheets/documents/fbxdesigner-en-5917586.pdf
+Function Block Diagram (FBD);Honeywell Experion PKS Control Builder Function Blocks;"Implementación de familia; no lenguaje distinto";https://www.uni-kassel.de/upress/online/frei/978-3-89958-806-4.volltext.frei.pdf
+Function Block Diagram (FBD);Yokogawa CENTUM CS3000 Function Blocks;"Implementación de familia; no lenguaje distinto";https://www.uni-kassel.de/upress/online/frei/978-3-89958-806-4.volltext.frei.pdf
+Function Block Diagram (FBD);Yokogawa CENTUM VP Function Blocks;"Implementación de familia; no lenguaje distinto";Pendiente
+Function Block Diagram (FBD);Foxboro I/A Series Control Blocks;"Implementación de familia; no lenguaje distinto";Pendiente
+Function Block Diagram (FBD);Honeywell Safety Manager Function Blocks;"Implementación de familia; no lenguaje distinto";Pendiente
+Function Block Diagram (FBD);Triconex TriStation Function Block Diagram;"Implementación de familia; no lenguaje distinto";Pendiente
+Function Block Diagram (FBD);Mitsubishi FBD/LD (perfil FBD);"Combinación de editores; cruce de familia";https://dl.mitsubishielectric.com/dl/fa/document/manual/plc/sh081215eng/sh081215engas.pdf
+Function Block Diagram (FBD);IEC 61499 Function Block Network (FBN);"Influencia / compatibilidad; no descendencia necesaria";https://eclipse.dev/4diac/doc/intro/iec61499.html
+Function Block Diagram (FBD);IEC 61499 Basic FB / ECC;"Elemento de modelado; no lenguaje distinto";https://eclipse.dev/4diac/doc/intro/iec61499.html
+Function Block Diagram (FBD);Eclipse 4diac IDE / FORTE;Adaptador / compilador;https://eclipse.dev/4diac/4diac_ide/
+Function Block Diagram (FBD);PLCopen XML (FBD);Serialización y transferencia;https://www.plcopen.org/standards/logic/iec-61131-10/

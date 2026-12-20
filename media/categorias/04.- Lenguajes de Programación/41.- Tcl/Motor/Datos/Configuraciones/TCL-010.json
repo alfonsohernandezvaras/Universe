@@ -1,0 +1,12 @@
+{
+  "id": "TCL-010",
+  "categoria_id": "41",
+  "motor": "TCL-CORE",
+  "entorno": "TCL-CORE",
+  "renderizador": "TCL-CORE",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Tcl",
+  "parametros": {},
+  "soporte": "Versión",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,40 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+ST-001;PLC-ST;Lenguaje base;;;;;sin_vinculo_propuesto
+ST-002;PLC-ST;Perfil normativo;;;;;sin_vinculo_propuesto
+ST-003;PLC-ST;Perfil normativo;;;;;sin_vinculo_propuesto
+ST-004;PLC-ST;Perfil normativo;;;;;sin_vinculo_propuesto
+ST-005;PLC-ST;Perfil normativo;;;;;sin_vinculo_propuesto
+ST-006;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-007;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-008;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-009;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-010;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-011;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-012;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-013;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-014;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-015;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-016;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-017;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-018;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-019;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-020;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-021;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-022;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-023;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-024;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-025;PLC-ST-SCL;Dialecto;;;;;sin_vinculo_propuesto
+ST-026;PLC-ST-EXT;Dialecto;;;;;sin_vinculo_propuesto
+ST-027;PLC-ST-EXT;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+ST-028;PLC-ST;Perfil híbrido;;;;;sin_vinculo_propuesto
+ST-029;PLC-ST-SCL;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-030;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-031;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-032;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-033;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-034;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-035;PLC-ST;Perfil de implementación;;;;;sin_vinculo_propuesto
+ST-036;PLC-ST-C;Implementación;;;;;sin_vinculo_propuesto
+ST-037;PLC-ST-LLVM;Implementación;;;;;sin_vinculo_propuesto
+ST-038;PLC-ST;Implementación;;;;;sin_vinculo_propuesto
+ST-039;PLC-XML;Formato de intercambio;;;;;sin_vinculo_propuesto

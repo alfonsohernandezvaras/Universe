@@ -1,0 +1,12 @@
+{
+  "id": "S-029",
+  "categoria_id": "42",
+  "motor": "S-R-JVM",
+  "entorno": "S-R-JVM",
+  "renderizador": "S-R-JVM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "S",
+  "parametros": {},
+  "soporte": "Implementación",
+  "dependencias_candidatas": []
+}

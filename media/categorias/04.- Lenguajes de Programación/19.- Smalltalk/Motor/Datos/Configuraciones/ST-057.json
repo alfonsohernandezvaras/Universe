@@ -1,0 +1,12 @@
+{
+  "id": "ST-057",
+  "categoria_id": "19",
+  "motor": "ST-VM",
+  "entorno": "ST-VM",
+  "renderizador": "ST-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Smalltalk / afines",
+  "parametros": {},
+  "soporte": "Versión",
+  "dependencias_candidatas": []
+}

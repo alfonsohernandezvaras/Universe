@@ -1,0 +1,12 @@
+{
+  "id": "MOL-0003",
+  "categoria_id": "85",
+  "motor": "MOL-02",
+  "entorno": "MOL-02",
+  "renderizador": "MOL-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Formalismo",
+  "parametros": {},
+  "soporte": "Reescritura de grafos",
+  "dependencias_candidatas": []
+}

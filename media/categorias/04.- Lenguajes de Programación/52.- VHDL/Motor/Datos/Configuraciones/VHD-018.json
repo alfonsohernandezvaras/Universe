@@ -1,0 +1,12 @@
+{
+  "id": "VHD-018",
+  "categoria_id": "52",
+  "motor": "HDL-VHDL",
+  "entorno": "HDL-VHDL",
+  "renderizador": "HDL-VHDL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "VHDL",
+  "parametros": {},
+  "soporte": "Perfil normativo",
+  "dependencias_candidatas": []
+}

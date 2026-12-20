@@ -1,0 +1,12 @@
+{
+  "id": "KRP-0051",
+  "categoria_id": "80",
+  "motor": "KRP-02",
+  "entorno": "KRP-02",
+  "renderizador": "KRP-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Formalismo",
+  "parametros": {},
+  "soporte": "Clasificador de ontologías",
+  "dependencias_candidatas": []
+}

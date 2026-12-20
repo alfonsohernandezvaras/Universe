@@ -1,0 +1,12 @@
+{
+  "id": "BF-0428",
+  "categoria_id": "60",
+  "motor": "BF-EXT",
+  "entorno": "BF-EXT",
+  "renderizador": "BF-EXT",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Brainfuck Based",
+  "parametros": {},
+  "soporte": "Derivado (catálogo)",
+  "dependencias_candidatas": []
+}

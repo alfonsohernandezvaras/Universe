@@ -1,0 +1,12 @@
+{
+  "id": "ST-0258",
+  "categoria_id": "67",
+  "motor": "ST-01",
+  "entorno": "ST-01",
+  "renderizador": "ST-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje / candidato",
+  "parametros": {},
+  "soporte": "VM de pila",
+  "dependencias_candidatas": []
+}

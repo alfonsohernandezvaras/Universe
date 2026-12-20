@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+FUZ-01;Fuzzificación de entradas, funciones de pertenencia, reglas, agregación y salida numérica en casos pequeños;Propuesto
+FUZ-02;"Inferencia lógica difusa, unificación por similitud y grados de verdad; demostración de consultas";Propuesto
+FUZ-03;"Lectura de modelos XML y formatos de control; adaptación de FML/FCL";Propuesto
+FUZ-04;"Consulta gradual de datos y RDF; clasificación por grado de satisfacción";Propuesto

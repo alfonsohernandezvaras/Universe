@@ -1,0 +1,12 @@
+{
+  "id": "DIF-0030",
+  "categoria_id": "82",
+  "motor": "DIF-02",
+  "entorno": "DIF-02",
+  "renderizador": "DIF-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Biblioteca AD",
+  "parametros": {},
+  "soporte": "Motor tensorial",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "LLM-0040",
+  "categoria_id": "84",
+  "motor": "LLM-01",
+  "entorno": "LLM-01",
+  "renderizador": "LLM-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Entorno",
+  "parametros": {},
+  "soporte": "Intérprete de prompts",
+  "dependencias_candidatas": []
+}

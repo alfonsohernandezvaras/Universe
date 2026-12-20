@@ -1,0 +1,12 @@
+{
+  "id": "S-036",
+  "categoria_id": "42",
+  "motor": "S-R-WASM",
+  "entorno": "S-R-WASM",
+  "renderizador": "S-R-WASM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "S",
+  "parametros": {},
+  "soporte": "Implementación",
+  "dependencias_candidatas": []
+}

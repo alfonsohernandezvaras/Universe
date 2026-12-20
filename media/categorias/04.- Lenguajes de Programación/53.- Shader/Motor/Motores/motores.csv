@@ -1,0 +1,10 @@
+﻿ID;Alcance;Estado
+SH-CORE;"Representación neutral de etapas de sombreado, tipos, vectores, matrices, texturas y buffers; renderizador virtual";Propuesto
+SH-GL;"Frontend GLSL/ES y perfiles; WebGL como destino potencial";Propuesto
+SH-HL;"Frontend HLSL; perfiles de shader model";Propuesto
+SH-CG;Frontend Cg histórico y compatibilidad por target;Propuesto
+SH-WG;"Frontend WGSL; ejecución WebGPU según capacidades";Propuesto
+SH-MSL;"Frontend Metal; traducción a IR y limitaciones de plataforma";Propuesto
+SH-OFF;Evaluador de materiales offline, luces y desplazamiento;Propuesto
+SH-IR;"Validador y transmutador IR SPIR-V; adaptar sistemas de tipos y recursos";Propuesto
+SH-FX;Editores de materiales y perfiles de render;Propuesto

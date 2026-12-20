@@ -1,0 +1,12 @@
+{
+  "id": "OBR-004",
+  "categoria_id": "15",
+  "motor": "M15-03",
+  "entorno": "M15-03",
+  "renderizador": "M15-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Active Oberon",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

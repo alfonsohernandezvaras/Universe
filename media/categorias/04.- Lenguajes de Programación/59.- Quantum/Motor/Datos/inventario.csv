@@ -1,0 +1,84 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+QNT-0001;;QCL;Quantum Programming;Lenguaje base;Q-GATE;MASTER;Documentado;"Estimado!4168; Estimado!4169; Estimado!5597; https://aquantum.uclm.es/IfnCuantica.php";"Quantum Computation Language; año del MASTER sujeto a revisión. | Año(s) master: 1990, 1995"
+QNT-0002;;QPL;Quantum Programming;Lenguaje formal;Q-FORMAL;MASTER;Documentado;"Estimado!4159; Estimado!4160; https://aquantum.uclm.es/IfnCuantica.php";Modelo funcional asociado a Selinger. | Año(s) master: 1990
+QNT-0003;;QML;Quantum Programming;Lenguaje funcional;Q-FORMAL;MASTER;Pendiente;"Estimado!4157; Estimado!5520; Estimado!6962; https://aquantum.uclm.es/IfnCuantica.php";No confundir con QML de Qt. Fechas MASTER contradictorias. | Año(s) master: 1990, 1995, 2009
+QNT-0004;2017;Q#;Quantum Programming;Lenguaje base;Q-HYBRID;MASTER;Documentado;"Estimado!4113; Estimado!7724; https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/";Lenguaje de Microsoft para algoritmos cuánticos. | Año(s) master: 1990, 2017
+QNT-0005;;Silq;Quantum Programming;Lenguaje base;Q-HYBRID;MASTER;Documentado;"Estimado!7944; Estimado!7945; https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/";Descomputación automática. Fecha del MASTER pendiente de verificar. | Año(s) master: 2019
+QNT-0006;;OpenQASM;Quantum Programming;Lenguaje ensamblador;Q-GATE;Nuevo candidato;Documentado;https://chrisheunen.github.io/iqpl/index.html;Familia de lenguajes para representar circuitos.
+QNT-0007;;OpenQASM 2;Quantum Programming;Versión;Q-GATE;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;Registrar especificación histórica por separado.
+QNT-0008;;OpenQASM 3;Quantum Programming;Versión;Q-HYBRID;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Control clásico y circuitos; versión de OpenQASM."
+QNT-0009;;Quil;Quantum Programming;Lenguaje de instrucciones;Q-GATE;Nuevo candidato;Documentado;https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/;Instrucciones para máquina abstracta cuántica.
+QNT-0010;;Quipper;Quantum Programming;DSL incorporado;Q-HYBRID;Nuevo candidato;Documentado;https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/;Integrado en Haskell.
+QNT-0011;;Proto-Quipper;Quantum Programming;Lenguaje formal;Q-FORMAL;Nuevo candidato;Documentado;https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/;Formalización de Quipper.
+QNT-0012;;Proto-Quipper-S;Quantum Programming;Variante formal;Q-FORMAL;Nuevo candidato;Documentado;https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/;Variante formal del cálculo.
+QNT-0013;;Qimaera;Quantum Programming;DSL incorporado;Q-HYBRID;Nuevo candidato;Documentado;https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/;Integrado en Idris.
+QNT-0014;;Cirq;Quantum Programming;SDK / biblioteca;Q-GATE;MASTER;Documentado;"Estimado!2268; Estimado!2269; https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/";Biblioteca Python, no lenguaje autónomo. | Año(s) master: 1990
+QNT-0015;;Qiskit;Quantum Programming;SDK / biblioteca;Q-GATE;Nuevo candidato;Documentado;https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/;"Biblioteca Python; separar de OpenQASM."
+QNT-0016;;Qmod;Quantum Programming;Lenguaje DSL;Q-HYBRID;Nuevo candidato;Documentado;https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/;"Modelado de algoritmos; revisar perfiles."
+QNT-0017;;pyQuil;Quantum Programming;SDK / biblioteca;Q-GATE;Nuevo candidato;Documentado;https://qis.rwth-aachen.de/teaching/25ws/quantum-programming-languages/;Interfaz Python para Quil.
+QNT-0018;;PyZX;Quantum Programming;Herramienta;Q-FORMAL;Nuevo candidato;Documentado;https://chrisheunen.github.io/iqpl/index.html;Transformación y representación gráfica.
+QNT-0019;;A Lambda;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0020;;Chisel-Q;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0021;;Cove;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0022;;CQP;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0023;;cQPL;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0024;;FJQuantum;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0025;;IQu;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0026;;Jaqual;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0027;;LanQ;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0028;;NDQJava;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0029;;QCOR;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0030;;QFC;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0031;;qGCL;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0032;;Q language;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0033;;QPAlg;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0034;;QuaFL;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0035;;Quantum Lambda Calculi;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0036;;QuECT-I;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0037;;Qunity;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0038;;QWIRE;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0039;;Scaffold;Quantum Programming;Lenguaje / modelo por verificar;Q-FORMAL;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;"Identificado en catálogo académico; confirmar especificación, alcance y fecha."
+QNT-0040;;Q|SI;Quantum Programming;Lenguaje / herramienta por verificar;Q-HYBRID;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;
+QNT-0041;;Blackbird;Quantum Programming;DSL / instrucciones por verificar;Q-GATE;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;Verificar relación entre lenguaje, API y hardware.
+QNT-0042;;cQASM;Quantum Programming;DSL / instrucciones por verificar;Q-GATE;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;Verificar relación entre lenguaje, API y hardware.
+QNT-0043;;OpenQL;Quantum Programming;DSL / instrucciones por verificar;Q-GATE;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;Verificar relación entre lenguaje, API y hardware.
+QNT-0044;;QUA;Quantum Programming;DSL / instrucciones por verificar;Q-GATE;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;Verificar relación entre lenguaje, API y hardware.
+QNT-0045;;Forest;Quantum Programming;SDK / biblioteca por verificar;Q-HYBRID;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;No contar automáticamente como lenguaje independiente.
+QNT-0046;;ProjectQ;Quantum Programming;SDK / biblioteca por verificar;Q-HYBRID;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;No contar automáticamente como lenguaje independiente.
+QNT-0047;;QuantumOptics.jl;Quantum Programming;SDK / biblioteca por verificar;Q-HYBRID;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;No contar automáticamente como lenguaje independiente.
+QNT-0048;;Strawberry Fields;Quantum Programming;SDK / biblioteca por verificar;Q-HYBRID;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;No contar automáticamente como lenguaje independiente.
+QNT-0049;;LIQUi|>;Quantum Programming;SDK / biblioteca;Q-HYBRID;Nuevo candidato;Pendiente;https://aquantum.uclm.es/IfnCuantica.php;
+QNT-0050;;QIR;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0051;;QIR Base Profile;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0052;;QIR Adaptive Profile;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0053;;QMASM;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0054;;QGL;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0055;;Qobj;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0056;;NetQASM;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0057;;eQASM;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0058;;XACC;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0059;;CUDA-Q;Quantum Programming;SDK / toolchain;Q-HYBRID;Nuevo candidato;Pendiente;https://www.interviewbit.com/varsity/blog/best-quantum-programming-languages/;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0060;;Qpanda;Quantum Programming;SDK / toolchain;Q-HYBRID;Nuevo candidato;Pendiente;https://www.interviewbit.com/varsity/blog/best-quantum-programming-languages/;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0061;;OriginIR;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0062;;Qrisp;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0063;;PennyLane;Quantum Programming;SDK / toolchain;Q-HYBRID;Nuevo candidato;Pendiente;https://www.interviewbit.com/varsity/blog/best-quantum-programming-languages/;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0064;;Catalyst;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0065;;Qibo;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0066;;Qulacs;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0067;;QuTiP;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0068;;TensorCircuit;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0069;;Tequila;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0070;;Qadence;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0071;;Yao.jl;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0072;;QX Simulator;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0073;;QDK;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0074;;Qumin;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0075;;Twist;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0076;;Qbricks;Quantum Programming;Entorno de verificación;Q-FORMAL;Nuevo candidato;Documentado;https://qbricks.github.io/;Entorno de verificación formal, no necesariamente lenguaje autónomo.
+QNT-0077;;Qafny;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0078;;ZX-calculus;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0079;;ZH-calculus;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0080;;ZW-calculus;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0081;;ZXH-calculus;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0082;;SZC-calculus;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."
+QNT-0083;;Measurement Calculus;Quantum Programming;Afinidad / revisar;Q-HYBRID;Nuevo candidato;Pendiente;;"Candidato por confirmar en documentación individual; no implica lenguaje autónomo."

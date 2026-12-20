@@ -1,0 +1,107 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+SH-001;001;GLSL;SH-GL;SH-GL;SH-GL;001.- GLSL;GLSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-001.json;Shader Languages;pendiente_validacion
+SH-002;002;HLSL;SH-HL;SH-HL;SH-HL;002.- HLSL;HLSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-002.json;Shader Languages;pendiente_validacion
+SH-003;003;Cg;SH-CG;SH-CG;SH-CG;003.- Cg;Cg.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-003.json;Shader Languages;pendiente_validacion
+SH-004;004;CgFX;SH-FX;SH-FX;SH-FX;004.- CgFX;CgFX.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-004.json;Shader Languages;pendiente_validacion
+SH-005;005;WGSL;SH-WG;SH-WG;SH-WG;005.- WGSL;WGSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-005.json;Shader Languages;pendiente_validacion
+SH-006;006;Metal Shading Language (MSL);SH-MSL;SH-MSL;SH-MSL;006.- Metal Shading Language (MSL);Metal Shading Language (MSL).png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-006.json;Shader Languages;pendiente_validacion
+SH-007;007;RenderMan Shading Language;SH-OFF;SH-OFF;SH-OFF;007.- RenderMan Shading Language;RenderMan Shading Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-007.json;Shader Languages;pendiente_validacion
+SH-008;008;Open Shading Language (OSL);SH-OFF;SH-OFF;SH-OFF;008.- Open Shading Language (OSL);Open Shading Language (OSL).png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-008.json;Shader Languages;pendiente_validacion
+SH-009;009;SPIR-V;SH-IR;SH-IR;SH-IR;009.- SPIR-V;SPIR-V.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-009.json;Shader Languages;pendiente_validacion
+SH-010;010;SPIR-V Assembly;SH-IR;SH-IR;SH-IR;010.- SPIR-V Assembly;SPIR-V Assembly.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-010.json;Shader Languages;pendiente_validacion
+SH-011;011;SPIR;SH-IR;SH-IR;SH-IR;011.- SPIR;SPIR.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-011.json;Shader Languages;pendiente_validacion
+SH-012;012;SPIRV-Cross;SH-IR;SH-IR;SH-IR;012.- SPIRV-Cross;SPIRV-Cross.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-012.json;Shader Languages;pendiente_validacion
+SH-013;013;Cg Toolkit 3.1;SH-CG;SH-CG;SH-CG;013.- Cg Toolkit 3.1;Cg Toolkit 3.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-013.json;Shader Languages;pendiente_validacion
+SH-014;014;Cg Toolkit 3.0;SH-CG;SH-CG;SH-CG;014.- Cg Toolkit 3.0;Cg Toolkit 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-014.json;Shader Languages;pendiente_validacion
+SH-015;015;OSL 1.15.7;SH-OFF;SH-OFF;SH-OFF;015.- OSL 1.15.7;OSL 1.15.7.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-015.json;Shader Languages;pendiente_validacion
+SH-016;016;OSL 1.14.12;SH-OFF;SH-OFF;SH-OFF;016.- OSL 1.14.12;OSL 1.14.12.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-016.json;Shader Languages;pendiente_validacion
+SH-017;017;GLSL 1.10;SH-GL;SH-GL;SH-GL;017.- GLSL 1.10;GLSL 1.10.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-017.json;Shader Languages;pendiente_validacion
+SH-018;018;GLSL 1.20;SH-GL;SH-GL;SH-GL;018.- GLSL 1.20;GLSL 1.20.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-018.json;Shader Languages;pendiente_validacion
+SH-019;019;GLSL 1.30;SH-GL;SH-GL;SH-GL;019.- GLSL 1.30;GLSL 1.30.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-019.json;Shader Languages;pendiente_validacion
+SH-020;020;GLSL 1.40;SH-GL;SH-GL;SH-GL;020.- GLSL 1.40;GLSL 1.40.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-020.json;Shader Languages;pendiente_validacion
+SH-021;021;GLSL 1.50;SH-GL;SH-GL;SH-GL;021.- GLSL 1.50;GLSL 1.50.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-021.json;Shader Languages;pendiente_validacion
+SH-022;022;GLSL 3.30;SH-GL;SH-GL;SH-GL;022.- GLSL 3.30;GLSL 3.30.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-022.json;Shader Languages;pendiente_validacion
+SH-023;023;GLSL 4.00;SH-GL;SH-GL;SH-GL;023.- GLSL 4.00;GLSL 4.00.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-023.json;Shader Languages;pendiente_validacion
+SH-024;024;GLSL 4.10;SH-GL;SH-GL;SH-GL;024.- GLSL 4.10;GLSL 4.10.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-024.json;Shader Languages;pendiente_validacion
+SH-025;025;GLSL 4.20;SH-GL;SH-GL;SH-GL;025.- GLSL 4.20;GLSL 4.20.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-025.json;Shader Languages;pendiente_validacion
+SH-026;026;GLSL 4.30;SH-GL;SH-GL;SH-GL;026.- GLSL 4.30;GLSL 4.30.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-026.json;Shader Languages;pendiente_validacion
+SH-027;027;GLSL 4.40;SH-GL;SH-GL;SH-GL;027.- GLSL 4.40;GLSL 4.40.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-027.json;Shader Languages;pendiente_validacion
+SH-028;028;GLSL 4.50;SH-GL;SH-GL;SH-GL;028.- GLSL 4.50;GLSL 4.50.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-028.json;Shader Languages;pendiente_validacion
+SH-029;029;GLSL 4.60;SH-GL;SH-GL;SH-GL;029.- GLSL 4.60;GLSL 4.60.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-029.json;Shader Languages;pendiente_validacion
+SH-030;030;GLSL ES 1.00;SH-GL;SH-GL;SH-GL;030.- GLSL ES 1.00;GLSL ES 1.00.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-030.json;Shader Languages;pendiente_validacion
+SH-031;031;GLSL ES 3.00;SH-GL;SH-GL;SH-GL;031.- GLSL ES 3.00;GLSL ES 3.00.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-031.json;Shader Languages;pendiente_validacion
+SH-032;032;GLSL ES 3.10;SH-GL;SH-GL;SH-GL;032.- GLSL ES 3.10;GLSL ES 3.10.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-032.json;Shader Languages;pendiente_validacion
+SH-033;033;GLSL ES 3.20;SH-GL;SH-GL;SH-GL;033.- GLSL ES 3.20;GLSL ES 3.20.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-033.json;Shader Languages;pendiente_validacion
+SH-034;034;HLSL Shader Model 1;SH-HL;SH-HL;SH-HL;034.- HLSL Shader Model 1;HLSL Shader Model 1.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-034.json;Shader Languages;pendiente_validacion
+SH-035;035;HLSL Shader Model 2;SH-HL;SH-HL;SH-HL;035.- HLSL Shader Model 2;HLSL Shader Model 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-035.json;Shader Languages;pendiente_validacion
+SH-036;036;HLSL Shader Model 3;SH-HL;SH-HL;SH-HL;036.- HLSL Shader Model 3;HLSL Shader Model 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-036.json;Shader Languages;pendiente_validacion
+SH-037;037;HLSL Shader Model 4;SH-HL;SH-HL;SH-HL;037.- HLSL Shader Model 4;HLSL Shader Model 4.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-037.json;Shader Languages;pendiente_validacion
+SH-038;038;HLSL Shader Model 5;SH-HL;SH-HL;SH-HL;038.- HLSL Shader Model 5;HLSL Shader Model 5.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-038.json;Shader Languages;pendiente_validacion
+SH-039;039;HLSL Shader Model 6;SH-HL;SH-HL;SH-HL;039.- HLSL Shader Model 6;HLSL Shader Model 6.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-039.json;Shader Languages;pendiente_validacion
+SH-040;040;SPIR-V 1.0;SH-IR;SH-IR;SH-IR;040.- SPIR-V 1.0;SPIR-V 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-040.json;Shader Languages;pendiente_validacion
+SH-041;041;SPIR-V 1.1;SH-IR;SH-IR;SH-IR;041.- SPIR-V 1.1;SPIR-V 1.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-041.json;Shader Languages;pendiente_validacion
+SH-042;042;SPIR-V 1.2;SH-IR;SH-IR;SH-IR;042.- SPIR-V 1.2;SPIR-V 1.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-042.json;Shader Languages;pendiente_validacion
+SH-043;043;SPIR-V 1.3;SH-IR;SH-IR;SH-IR;043.- SPIR-V 1.3;SPIR-V 1.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-043.json;Shader Languages;pendiente_validacion
+SH-044;044;SPIR-V 1.4;SH-IR;SH-IR;SH-IR;044.- SPIR-V 1.4;SPIR-V 1.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-044.json;Shader Languages;pendiente_validacion
+SH-045;045;SPIR-V 1.5;SH-IR;SH-IR;SH-IR;045.- SPIR-V 1.5;SPIR-V 1.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-045.json;Shader Languages;pendiente_validacion
+SH-046;046;SPIR-V 1.6;SH-IR;SH-IR;SH-IR;046.- SPIR-V 1.6;SPIR-V 1.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-046.json;Shader Languages;pendiente_validacion
+SH-047;047;ARB vertex program;SH-IR;SH-IR;SH-IR;047.- ARB vertex program;ARB vertex program.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-047.json;Shader Languages;pendiente_validacion
+SH-048;048;ARB fragment program;SH-IR;SH-IR;SH-IR;048.- ARB fragment program;ARB fragment program.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-048.json;Shader Languages;pendiente_validacion
+SH-049;049;NV vertex program;SH-IR;SH-IR;SH-IR;049.- NV vertex program;NV vertex program.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-049.json;Shader Languages;pendiente_validacion
+SH-050;050;NV fragment program;SH-IR;SH-IR;SH-IR;050.- NV fragment program;NV fragment program.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-050.json;Shader Languages;pendiente_validacion
+SH-051;051;Direct3D vertex shader assembly;SH-IR;SH-IR;SH-IR;051.- Direct3D vertex shader assembly;Direct3D vertex shader assembly.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-051.json;Shader Languages;pendiente_validacion
+SH-052;052;Direct3D pixel shader assembly;SH-IR;SH-IR;SH-IR;052.- Direct3D pixel shader assembly;Direct3D pixel shader assembly.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-052.json;Shader Languages;pendiente_validacion
+SH-053;053;DXBC;SH-IR;SH-IR;SH-IR;053.- DXBC;DXBC.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-053.json;Shader Languages;pendiente_validacion
+SH-054;054;DXIL;SH-IR;SH-IR;SH-IR;054.- DXIL;DXIL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-054.json;Shader Languages;pendiente_validacion
+SH-055;055;Cg fp20;SH-IR;SH-IR;SH-IR;055.- Cg fp20;Cg fp20.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-055.json;Shader Languages;pendiente_validacion
+SH-056;056;Cg vp20;SH-IR;SH-IR;SH-IR;056.- Cg vp20;Cg vp20.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-056.json;Shader Languages;pendiente_validacion
+SH-057;057;Cg arbvp1;SH-IR;SH-IR;SH-IR;057.- Cg arbvp1;Cg arbvp1.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-057.json;Shader Languages;pendiente_validacion
+SH-058;058;Cg arbfp1;SH-IR;SH-IR;SH-IR;058.- Cg arbfp1;Cg arbfp1.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-058.json;Shader Languages;pendiente_validacion
+SH-059;059;Cg gp4vp;SH-IR;SH-IR;SH-IR;059.- Cg gp4vp;Cg gp4vp.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-059.json;Shader Languages;pendiente_validacion
+SH-060;060;Cg gp5fp;SH-IR;SH-IR;SH-IR;060.- Cg gp5fp;Cg gp5fp.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-060.json;Shader Languages;pendiente_validacion
+SH-061;061;HLSL Effects (FX);SH-IR;SH-IR;SH-IR;061.- HLSL Effects (FX);HLSL Effects (FX).png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-061.json;Shader Languages;pendiente_validacion
+SH-062;062;Metal Shading Language 1.x;SH-IR;SH-IR;SH-IR;062.- Metal Shading Language 1.x;Metal Shading Language 1.x.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-062.json;Shader Languages;pendiente_validacion
+SH-063;063;Metal Shading Language 2.x;SH-IR;SH-IR;SH-IR;063.- Metal Shading Language 2.x;Metal Shading Language 2.x.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-063.json;Shader Languages;pendiente_validacion
+SH-064;064;Metal Shading Language 3.x;SH-IR;SH-IR;SH-IR;064.- Metal Shading Language 3.x;Metal Shading Language 3.x.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-064.json;Shader Languages;pendiente_validacion
+SH-065;065;Metal Shading Language 4.1;SH-IR;SH-IR;SH-IR;065.- Metal Shading Language 4.1;Metal Shading Language 4.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-065.json;Shader Languages;pendiente_validacion
+SH-066;066;Godot shading language;SH-FX;SH-FX;SH-FX;066.- Godot shading language;Godot shading language.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-066.json;Shader Languages;pendiente_validacion
+SH-067;067;Unity ShaderLab;SH-FX;SH-FX;SH-FX;067.- Unity ShaderLab;Unity ShaderLab.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-067.json;Shader Languages;pendiente_validacion
+SH-068;068;Slang (shader language);SH-FX;SH-FX;SH-FX;068.- Slang (shader language);Slang (shader language).png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-068.json;Shader Languages;pendiente_validacion
+SH-069;069;NVIDIA MDL;SH-FX;SH-FX;SH-FX;069.- NVIDIA MDL;NVIDIA MDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-069.json;Shader Languages;pendiente_validacion
+SH-070;070;MaterialX;SH-FX;SH-FX;SH-FX;070.- MaterialX;MaterialX.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-070.json;Shader Languages;pendiente_validacion
+SH-071;071;Houdini VEX;SH-FX;SH-FX;SH-FX;071.- Houdini VEX;Houdini VEX.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-071.json;Shader Languages;pendiente_validacion
+SH-072;072;Mantra VFL;SH-FX;SH-FX;SH-FX;072.- Mantra VFL;Mantra VFL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-072.json;Shader Languages;pendiente_validacion
+SH-073;073;ISPC;SH-FX;SH-FX;SH-FX;073.- ISPC;ISPC.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-073.json;Shader Languages;pendiente_validacion
+SH-074;074;OpenCL C;SH-FX;SH-FX;SH-FX;074.- OpenCL C;OpenCL C.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-074.json;Shader Languages;pendiente_validacion
+SH-075;075;CUDA C++;SH-FX;SH-FX;SH-FX;075.- CUDA C++;CUDA C++.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-075.json;Shader Languages;pendiente_validacion
+SH-076;076;Shadertoy GLSL;SH-FX;SH-FX;SH-FX;076.- Shadertoy GLSL;Shadertoy GLSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-076.json;Shader Languages;pendiente_validacion
+SH-077;077;AGSL (Android Graphics Shading Language);SH-FX;SH-FX;SH-FX;077.- AGSL (Android Graphics Shading Language);AGSL (Android Graphics Shading Language).png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-077.json;Shader Languages;pendiente_validacion
+SH-078;078;SkSL;SH-FX;SH-FX;SH-FX;078.- SkSL;SkSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-078.json;Shader Languages;pendiente_validacion
+SH-079;079;PSSL (PlayStation Shader Language);SH-FX;SH-FX;SH-FX;079.- PSSL (PlayStation Shader Language);PSSL (PlayStation Shader Language).png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-079.json;Shader Languages;pendiente_validacion
+SH-080;080;PICA200 shader assembly;SH-FX;SH-FX;SH-FX;080.- PICA200 shader assembly;PICA200 shader assembly.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-080.json;Shader Languages;pendiente_validacion
+SH-081;081;PICA200 shader language;SH-FX;SH-FX;SH-FX;081.- PICA200 shader language;PICA200 shader language.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-081.json;Shader Languages;pendiente_validacion
+SH-082;082;GLSLFX;SH-FX;SH-FX;SH-FX;082.- GLSLFX;GLSLFX.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-082.json;Shader Languages;pendiente_validacion
+SH-083;083;HLSLcc;SH-FX;SH-FX;SH-FX;083.- HLSLcc;HLSLcc.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-083.json;Shader Languages;pendiente_validacion
+SH-084;084;Lygia;SH-FX;SH-FX;SH-FX;084.- Lygia;Lygia.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-084.json;Shader Languages;pendiente_validacion
+SH-085;085;SHADERed;SH-FX;SH-FX;SH-FX;085.- SHADERed;SHADERed.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-085.json;Shader Languages;pendiente_validacion
+SH-086;086;RenderMan RIB;SH-FX;SH-FX;SH-FX;086.- RenderMan RIB;RenderMan RIB.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-086.json;Shader Languages;pendiente_validacion
+SH-087;087;RSL 2.0;SH-FX;SH-FX;SH-FX;087.- RSL 2.0;RSL 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-087.json;Shader Languages;pendiente_validacion
+SH-088;088;OpenFX shader format;SH-FX;SH-FX;SH-FX;088.- OpenFX shader format;OpenFX shader format.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-088.json;Shader Languages;pendiente_validacion
+SH-089;089;Cinder GLSL;SH-FX;SH-FX;SH-FX;089.- Cinder GLSL;Cinder GLSL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-089.json;Shader Languages;pendiente_validacion
+SH-090;090;GLSL for Vulkan;SH-FX;SH-FX;SH-FX;090.- GLSL for Vulkan;GLSL for Vulkan.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-090.json;Shader Languages;pendiente_validacion
+SH-091;091;glslang;SH-IR;SH-IR;SH-IR;091.- glslang;glslang.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-091.json;Shader Languages;pendiente_validacion
+SH-092;092;Shaderc;SH-IR;SH-IR;SH-IR;092.- Shaderc;Shaderc.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-092.json;Shader Languages;pendiente_validacion
+SH-093;093;SPIRV-Tools;SH-IR;SH-IR;SH-IR;093.- SPIRV-Tools;SPIRV-Tools.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-093.json;Shader Languages;pendiente_validacion
+SH-094;094;Tint;SH-IR;SH-IR;SH-IR;094.- Tint;Tint.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-094.json;Shader Languages;pendiente_validacion
+SH-095;095;Naga;SH-IR;SH-IR;SH-IR;095.- Naga;Naga.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-095.json;Shader Languages;pendiente_validacion
+SH-096;096;DXC;SH-IR;SH-IR;SH-IR;096.- DXC;DXC.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-096.json;Shader Languages;pendiente_validacion
+SH-097;097;FXC;SH-IR;SH-IR;SH-IR;097.- FXC;FXC.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-097.json;Shader Languages;pendiente_validacion
+SH-098;098;ANGLE shader translator;SH-IR;SH-IR;SH-IR;098.- ANGLE shader translator;ANGLE shader translator.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-098.json;Shader Languages;pendiente_validacion
+SH-099;099;Mesa NIR;SH-IR;SH-IR;SH-IR;099.- Mesa NIR;Mesa NIR.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-099.json;Shader Languages;pendiente_validacion
+SH-100;100;Mesa TGSI;SH-IR;SH-IR;SH-IR;100.- Mesa TGSI;Mesa TGSI.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-100.json;Shader Languages;pendiente_validacion
+SH-101;101;LLVM shader backend;SH-IR;SH-IR;SH-IR;101.- LLVM shader backend;LLVM shader backend.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-101.json;Shader Languages;pendiente_validacion
+SH-102;102;OSL oslc;SH-IR;SH-IR;SH-IR;102.- OSL oslc;OSL oslc.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-102.json;Shader Languages;pendiente_validacion
+SH-103;103;OSL testshade;SH-IR;SH-IR;SH-IR;103.- OSL testshade;OSL testshade.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-103.json;Shader Languages;pendiente_validacion
+SH-104;104;Metal compiler;SH-IR;SH-IR;SH-IR;104.- Metal compiler;Metal compiler.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-104.json;Shader Languages;pendiente_validacion
+SH-105;105;Shadermaker;SH-IR;SH-IR;SH-IR;105.- Shadermaker;Shadermaker.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-105.json;Shader Languages;pendiente_validacion
+SH-106;106;nvFX;SH-IR;SH-IR;SH-IR;106.- nvFX;nvFX.png;creada_desde_inventario;Motor/Datos/Configuraciones/SH-106.json;Shader Languages;pendiente_validacion

@@ -1,0 +1,6 @@
+﻿Origen;Destino;Relación;Fuente
+Smalltalk-72;Smalltalk-76;Evolución;Pendiente
+Smalltalk-76;Smalltalk-80;Evolución;Pendiente
+Smalltalk-80;Squeak;Descendencia;Pendiente
+Squeak;Pharo;Derivación;Pendiente
+Smalltalk;Self;Influencia;Pendiente

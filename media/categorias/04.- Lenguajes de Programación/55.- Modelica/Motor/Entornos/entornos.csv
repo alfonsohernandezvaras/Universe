@@ -1,0 +1,5 @@
+﻿Motor;Editor propuesto;Salida;Estado
+MOD-EQ;"Editor textual y conexión de componentes; panel de curvas y parámetros";Modelo .mo / simulación / FMU según cobertura;Propuesto
+MOD-SCRIPT;Consola de scripts y diagnóstico;Scripts / resultados;Propuesto
+MOD-OPT;Editor objetivos y restricciones;Resultados optimización;Propuesto
+MOD-FMI;Editor de componentes conectados y parámetros;SSP / FMU / reporte;Propuesto

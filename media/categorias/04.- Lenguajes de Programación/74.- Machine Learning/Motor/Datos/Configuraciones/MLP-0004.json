@@ -1,0 +1,12 @@
+{
+  "id": "MLP-0004",
+  "categoria_id": "74",
+  "motor": "MLP-01",
+  "entorno": "MLP-01",
+  "renderizador": "MLP-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Sistema / notación",
+  "parametros": {},
+  "soporte": "Cálculo local",
+  "dependencias_candidatas": []
+}

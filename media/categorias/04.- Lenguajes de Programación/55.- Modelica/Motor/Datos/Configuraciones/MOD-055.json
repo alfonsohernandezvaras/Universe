@@ -1,0 +1,12 @@
+{
+  "id": "MOD-055",
+  "categoria_id": "55",
+  "motor": "MOD-FMI",
+  "entorno": "MOD-FMI",
+  "renderizador": "MOD-FMI",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Modelica",
+  "parametros": {},
+  "soporte": "Perfil normativo",
+  "dependencias_candidatas": []
+}

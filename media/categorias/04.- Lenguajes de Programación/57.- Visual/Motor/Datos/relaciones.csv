@@ -1,0 +1,153 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+VIS-001;001;LabVIEW G;VIS-DATA;VIS-DATA;VIS-DATA;001.- LabVIEW G;LabVIEW G.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-001.json;Visual Programming;pendiente_validacion
+VIS-002;002;Scratch;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;002.- Scratch;Scratch.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-002.json;Visual Programming;pendiente_validacion
+VIS-003;003;Snap! (BYOB);VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;003.- Snap! (BYOB);Snap! (BYOB).png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-003.json;Visual Programming;pendiente_validacion
+VIS-004;004;Blockly;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;004.- Blockly;Blockly.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-004.json;Visual Programming;pendiente_validacion
+VIS-005;005;MIT App Inventor blocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;005.- MIT App Inventor blocks;MIT App Inventor blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-005.json;Visual Programming;pendiente_validacion
+VIS-006;006;ScratchJr;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;006.- ScratchJr;ScratchJr.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-006.json;Visual Programming;pendiente_validacion
+VIS-007;007;Kodu Game Lab;VIS-RULE;VIS-RULE;VIS-RULE;007.- Kodu Game Lab;Kodu Game Lab.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-007.json;Visual Programming;pendiente_validacion
+VIS-008;008;Alice (3D education);VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;008.- Alice (3D education);Alice (3D education).png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-008.json;Visual Programming;pendiente_validacion
+VIS-009;009;Prograph;VIS-DATA;VIS-DATA;VIS-DATA;009.- Prograph;Prograph.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-009.json;Visual Programming;pendiente_validacion
+VIS-010;010;Microsoft Visual Programming Language;VIS-DATA;VIS-DATA;VIS-DATA;010.- Microsoft Visual Programming Language;Microsoft Visual Programming Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-010.json;Visual Programming;pendiente_validacion
+VIS-011;011;NXT-G;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;011.- NXT-G;NXT-G.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-011.json;Visual Programming;pendiente_validacion
+VIS-012;012;Squeak Etoys;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;012.- Squeak Etoys;Squeak Etoys.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-012.json;Visual Programming;pendiente_validacion
+VIS-013;013;Flowgorithm;VIS-FLOW;VIS-FLOW;VIS-FLOW;013.- Flowgorithm;Flowgorithm.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-013.json;Visual Programming;pendiente_validacion
+VIS-014;014;Visual Logic;VIS-FLOW;VIS-FLOW;VIS-FLOW;014.- Visual Logic;Visual Logic.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-014.json;Visual Programming;pendiente_validacion
+VIS-015;015;ToonTalk;VIS-RULE;VIS-RULE;VIS-RULE;015.- ToonTalk;ToonTalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-015.json;Visual Programming;pendiente_validacion
+VIS-016;016;Autodesk Dynamo;VIS-DATA;VIS-DATA;VIS-DATA;016.- Autodesk Dynamo;Autodesk Dynamo.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-016.json;Visual Programming;pendiente_validacion
+VIS-017;017;Node-RED;VIS-FLOW;VIS-FLOW;VIS-FLOW;017.- Node-RED;Node-RED.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-017.json;Visual Programming;pendiente_validacion
+VIS-018;018;Node-RED flows JSON;VIS-FLOW;VIS-FLOW;VIS-FLOW;018.- Node-RED flows JSON;Node-RED flows JSON.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-018.json;Visual Programming;pendiente_validacion
+VIS-019;019;KidSim;VIS-RULE;VIS-RULE;VIS-RULE;019.- KidSim;KidSim.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-019.json;Visual Programming;pendiente_validacion
+VIS-020;020;Nassi–Shneiderman diagrams;VIS-FLOW;VIS-FLOW;VIS-FLOW;020.- Nassi–Shneiderman diagrams;Nassi–Shneiderman diagrams.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-020.json;Visual Programming;pendiente_validacion
+VIS-021;021;Hi-Visual;VIS-DATA;VIS-DATA;VIS-DATA;021.- Hi-Visual;Hi-Visual.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-021.json;Visual Programming;pendiente_validacion
+VIS-022;022;Visual Occam;VIS-DATA;VIS-DATA;VIS-DATA;022.- Visual Occam;Visual Occam.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-022.json;Visual Programming;pendiente_validacion
+VIS-023;023;Visual T#;VIS-FLOW;VIS-FLOW;VIS-FLOW;023.- Visual T#;Visual T#.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-023.json;Visual Programming;pendiente_validacion
+VIS-024;024;Visual Novel Maker;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;024.- Visual Novel Maker;Visual Novel Maker.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-024.json;Visual Programming;pendiente_validacion
+VIS-025;025;VisSim;VIS-DATA;VIS-DATA;VIS-DATA;025.- VisSim;VisSim.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-025.json;Visual Programming;pendiente_validacion
+VIS-026;026;Scratch 1.0;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;026.- Scratch 1.0;Scratch 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-026.json;Visual Programming;pendiente_validacion
+VIS-027;027;Scratch 1.4;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;027.- Scratch 1.4;Scratch 1.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-027.json;Visual Programming;pendiente_validacion
+VIS-028;028;Scratch 2.0;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;028.- Scratch 2.0;Scratch 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-028.json;Visual Programming;pendiente_validacion
+VIS-029;029;Scratch 3.0;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;029.- Scratch 3.0;Scratch 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-029.json;Visual Programming;pendiente_validacion
+VIS-030;030;ScratchX;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;030.- ScratchX;ScratchX.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-030.json;Visual Programming;pendiente_validacion
+VIS-031;031;Scratch 3 extension API;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;031.- Scratch 3 extension API;Scratch 3 extension API.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-031.json;Visual Programming;pendiente_validacion
+VIS-032;032;TurboWarp;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;032.- TurboWarp;TurboWarp.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-032.json;Visual Programming;pendiente_validacion
+VIS-033;033;PenguinMod;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;033.- PenguinMod;PenguinMod.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-033.json;Visual Programming;pendiente_validacion
+VIS-034;034;PictoBlox;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;034.- PictoBlox;PictoBlox.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-034.json;Visual Programming;pendiente_validacion
+VIS-035;035;mBlock;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;035.- mBlock;mBlock.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-035.json;Visual Programming;pendiente_validacion
+VIS-036;036;MakeCode Blocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;036.- MakeCode Blocks;MakeCode Blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-036.json;Visual Programming;pendiente_validacion
+VIS-037;037;MakeCode Arcade Blocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;037.- MakeCode Arcade Blocks;MakeCode Arcade Blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-037.json;Visual Programming;pendiente_validacion
+VIS-038;038;MakeCode micro:bit Blocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;038.- MakeCode micro-bit Blocks;MakeCode micro-bit Blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-038.json;Visual Programming;pendiente_validacion
+VIS-039;039;Ardublock;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;039.- Ardublock;Ardublock.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-039.json;Visual Programming;pendiente_validacion
+VIS-040;040;S4A;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;040.- S4A;S4A.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-040.json;Visual Programming;pendiente_validacion
+VIS-041;041;Snap4Arduino;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;041.- Snap4Arduino;Snap4Arduino.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-041.json;Visual Programming;pendiente_validacion
+VIS-042;042;BYOB 3;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;042.- BYOB 3;BYOB 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-042.json;Visual Programming;pendiente_validacion
+VIS-043;043;Snap! 4;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;043.- Snap! 4;Snap! 4.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-043.json;Visual Programming;pendiente_validacion
+VIS-044;044;Snap! 5;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;044.- Snap! 5;Snap! 5.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-044.json;Visual Programming;pendiente_validacion
+VIS-045;045;Snap! 6;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;045.- Snap! 6;Snap! 6.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-045.json;Visual Programming;pendiente_validacion
+VIS-046;046;Snap! 7;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;046.- Snap! 7;Snap! 7.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-046.json;Visual Programming;pendiente_validacion
+VIS-047;047;Snap! 8;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;047.- Snap! 8;Snap! 8.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-047.json;Visual Programming;pendiente_validacion
+VIS-048;048;Snap! 9;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;048.- Snap! 9;Snap! 9.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-048.json;Visual Programming;pendiente_validacion
+VIS-049;049;Snap! 10;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;049.- Snap! 10;Snap! 10.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-049.json;Visual Programming;pendiente_validacion
+VIS-050;050;Tosh;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;050.- Tosh;Tosh.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-050.json;Visual Programming;pendiente_validacion
+VIS-051;051;Stencyl blocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;051.- Stencyl blocks;Stencyl blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-051.json;Visual Programming;pendiente_validacion
+VIS-052;052;Tynker;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;052.- Tynker;Tynker.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-052.json;Visual Programming;pendiente_validacion
+VIS-053;053;Code.org App Lab blocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;053.- Code.org App Lab blocks;Code.org App Lab blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-053.json;Visual Programming;pendiente_validacion
+VIS-054;054;Code.org Game Lab blocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;054.- Code.org Game Lab blocks;Code.org Game Lab blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-054.json;Visual Programming;pendiente_validacion
+VIS-055;055;Code.org Sprite Lab;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;055.- Code.org Sprite Lab;Code.org Sprite Lab.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-055.json;Visual Programming;pendiente_validacion
+VIS-056;056;Blockly Games;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;056.- Blockly Games;Blockly Games.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-056.json;Visual Programming;pendiente_validacion
+VIS-057;057;OpenBlocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;057.- OpenBlocks;OpenBlocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-057.json;Visual Programming;pendiente_validacion
+VIS-058;058;BlockPy;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;058.- BlockPy;BlockPy.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-058.json;Visual Programming;pendiente_validacion
+VIS-059;059;Pencil Code;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;059.- Pencil Code;Pencil Code.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-059.json;Visual Programming;pendiente_validacion
+VIS-060;060;GP Blocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;060.- GP Blocks;GP Blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-060.json;Visual Programming;pendiente_validacion
+VIS-061;061;EduBlocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;061.- EduBlocks;EduBlocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-061.json;Visual Programming;pendiente_validacion
+VIS-062;062;Open Roberta NEPO;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;062.- Open Roberta NEPO;Open Roberta NEPO.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-062.json;Visual Programming;pendiente_validacion
+VIS-063;063;Open Roberta Lab;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;063.- Open Roberta Lab;Open Roberta Lab.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-063.json;Visual Programming;pendiente_validacion
+VIS-064;064;LogoBlocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;064.- LogoBlocks;LogoBlocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-064.json;Visual Programming;pendiente_validacion
+VIS-065;065;StarLogo TNG;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;065.- StarLogo TNG;StarLogo TNG.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-065.json;Visual Programming;pendiente_validacion
+VIS-066;066;App Inventor 2;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;066.- App Inventor 2;App Inventor 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-066.json;Visual Programming;pendiente_validacion
+VIS-067;067;Thunkable;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;067.- Thunkable;Thunkable.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-067.json;Visual Programming;pendiente_validacion
+VIS-068;068;Kodular;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;068.- Kodular;Kodular.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-068.json;Visual Programming;pendiente_validacion
+VIS-069;069;MIT App Inventor Classic;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;069.- MIT App Inventor Classic;MIT App Inventor Classic.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-069.json;Visual Programming;pendiente_validacion
+VIS-070;070;Pocket Code Catrobat;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;070.- Pocket Code Catrobat;Pocket Code Catrobat.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-070.json;Visual Programming;pendiente_validacion
+VIS-071;071;LEGO EV3-G;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;071.- LEGO EV3-G;LEGO EV3-G.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-071.json;Visual Programming;pendiente_validacion
+VIS-072;072;LEGO SPIKE blocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;072.- LEGO SPIKE blocks;LEGO SPIKE blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-072.json;Visual Programming;pendiente_validacion
+VIS-073;073;VEXcode Blocks;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;073.- VEXcode Blocks;VEXcode Blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-073.json;Visual Programming;pendiente_validacion
+VIS-074;074;Robot Mesh Studio;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;074.- Robot Mesh Studio;Robot Mesh Studio.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-074.json;Visual Programming;pendiente_validacion
+VIS-075;075;RoboMind visual;VIS-BLOCK;VIS-BLOCK;VIS-BLOCK;075.- RoboMind visual;RoboMind visual.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-075.json;Visual Programming;pendiente_validacion
+VIS-076;076;Pygmalion;VIS-DATA;VIS-DATA;VIS-DATA;076.- Pygmalion;Pygmalion.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-076.json;Visual Programming;pendiente_validacion
+VIS-077;077;Sutherland graphical programming;VIS-DATA;VIS-DATA;VIS-DATA;077.- Sutherland graphical programming;Sutherland graphical programming.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-077.json;Visual Programming;pendiente_validacion
+VIS-078;078;Sketchpad;VIS-DATA;VIS-DATA;VIS-DATA;078.- Sketchpad;Sketchpad.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-078.json;Visual Programming;pendiente_validacion
+VIS-079;079;GraIL;VIS-DATA;VIS-DATA;VIS-DATA;079.- GraIL;GraIL.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-079.json;Visual Programming;pendiente_validacion
+VIS-080;080;ThingLab;VIS-DATA;VIS-DATA;VIS-DATA;080.- ThingLab;ThingLab.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-080.json;Visual Programming;pendiente_validacion
+VIS-081;081;VIPR;VIS-DATA;VIS-DATA;VIS-DATA;081.- VIPR;VIPR.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-081.json;Visual Programming;pendiente_validacion
+VIS-082;082;VIPER visual language;VIS-DATA;VIS-DATA;VIS-DATA;082.- VIPER visual language;VIPER visual language.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-082.json;Visual Programming;pendiente_validacion
+VIS-083;083;Pictorial Janus;VIS-DATA;VIS-DATA;VIS-DATA;083.- Pictorial Janus;Pictorial Janus.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-083.json;Visual Programming;pendiente_validacion
+VIS-084;084;Prograph CPX;VIS-DATA;VIS-DATA;VIS-DATA;084.- Prograph CPX;Prograph CPX.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-084.json;Visual Programming;pendiente_validacion
+VIS-085;085;Martens Prograph;VIS-DATA;VIS-DATA;VIS-DATA;085.- Martens Prograph;Martens Prograph.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-085.json;Visual Programming;pendiente_validacion
+VIS-086;086;Visual AgenTalk;VIS-DATA;VIS-DATA;VIS-DATA;086.- Visual AgenTalk;Visual AgenTalk.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-086.json;Visual Programming;pendiente_validacion
+VIS-087;087;Agentsheets;VIS-DATA;VIS-DATA;VIS-DATA;087.- Agentsheets;Agentsheets.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-087.json;Visual Programming;pendiente_validacion
+VIS-088;088;AgentCubes;VIS-DATA;VIS-DATA;VIS-DATA;088.- AgentCubes;AgentCubes.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-088.json;Visual Programming;pendiente_validacion
+VIS-089;089;Stagecast Creator;VIS-DATA;VIS-DATA;VIS-DATA;089.- Stagecast Creator;Stagecast Creator.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-089.json;Visual Programming;pendiente_validacion
+VIS-090;090;Cube;VIS-DATA;VIS-DATA;VIS-DATA;090.- Cube;Cube.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-090.json;Visual Programming;pendiente_validacion
+VIS-091;091;VIVA visual language;VIS-DATA;VIS-DATA;VIS-DATA;091.- VIVA visual language;VIVA visual language.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-091.json;Visual Programming;pendiente_validacion
+VIS-092;092;VEE (Keysight);VIS-DATA;VIS-DATA;VIS-DATA;092.- VEE (Keysight);VEE (Keysight).png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-092.json;Visual Programming;pendiente_validacion
+VIS-093;093;HP VEE;VIS-DATA;VIS-DATA;VIS-DATA;093.- HP VEE;HP VEE.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-093.json;Visual Programming;pendiente_validacion
+VIS-094;094;Agilent VEE;VIS-DATA;VIS-DATA;VIS-DATA;094.- Agilent VEE;Agilent VEE.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-094.json;Visual Programming;pendiente_validacion
+VIS-095;095;LabVIEW NXG;VIS-DATA;VIS-DATA;VIS-DATA;095.- LabVIEW NXG;LabVIEW NXG.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-095.json;Visual Programming;pendiente_validacion
+VIS-096;096;LabVIEW FPGA;VIS-DATA;VIS-DATA;VIS-DATA;096.- LabVIEW FPGA;LabVIEW FPGA.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-096.json;Visual Programming;pendiente_validacion
+VIS-097;097;LabVIEW RT;VIS-DATA;VIS-DATA;VIS-DATA;097.- LabVIEW RT;LabVIEW RT.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-097.json;Visual Programming;pendiente_validacion
+VIS-098;098;LabVIEW MathScript;VIS-DATA;VIS-DATA;VIS-DATA;098.- LabVIEW MathScript;LabVIEW MathScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-098.json;Visual Programming;pendiente_validacion
+VIS-099;099;Grape;VIS-DATA;VIS-DATA;VIS-DATA;099.- Grape;Grape.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-099.json;Visual Programming;pendiente_validacion
+VIS-100;100;Khoros Cantata;VIS-DATA;VIS-DATA;VIS-DATA;100.- Khoros Cantata;Khoros Cantata.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-100.json;Visual Programming;pendiente_validacion
+VIS-101;101;AVS network;VIS-DATA;VIS-DATA;VIS-DATA;101.- AVS network;AVS network.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-101.json;Visual Programming;pendiente_validacion
+VIS-102;102;OpenDX;VIS-DATA;VIS-DATA;VIS-DATA;102.- OpenDX;OpenDX.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-102.json;Visual Programming;pendiente_validacion
+VIS-103;103;vex visual nodes;VIS-DATA;VIS-DATA;VIS-DATA;103.- vex visual nodes;vex visual nodes.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-103.json;Visual Programming;pendiente_validacion
+VIS-104;104;Grasshopper;VIS-DATA;VIS-DATA;VIS-DATA;104.- Grasshopper;Grasshopper.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-104.json;Visual Programming;pendiente_validacion
+VIS-105;105;TouchDesigner;VIS-DATA;VIS-DATA;VIS-DATA;105.- TouchDesigner;TouchDesigner.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-105.json;Visual Programming;pendiente_validacion
+VIS-106;106;vvvv;VIS-DATA;VIS-DATA;VIS-DATA;106.- vvvv;vvvv.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-106.json;Visual Programming;pendiente_validacion
+VIS-107;107;vvvv gamma;VIS-DATA;VIS-DATA;VIS-DATA;107.- vvvv gamma;vvvv gamma.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-107.json;Visual Programming;pendiente_validacion
+VIS-108;108;VL (vvvv);VIS-DATA;VIS-DATA;VIS-DATA;108.- VL (vvvv);VL (vvvv).png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-108.json;Visual Programming;pendiente_validacion
+VIS-109;109;Quartz Composer;VIS-DATA;VIS-DATA;VIS-DATA;109.- Quartz Composer;Quartz Composer.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-109.json;Visual Programming;pendiente_validacion
+VIS-110;110;Isadora;VIS-DATA;VIS-DATA;VIS-DATA;110.- Isadora;Isadora.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-110.json;Visual Programming;pendiente_validacion
+VIS-111;111;Processing visual node editor;VIS-DATA;VIS-DATA;VIS-DATA;111.- Processing visual node editor;Processing visual node editor.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-111.json;Visual Programming;pendiente_validacion
+VIS-112;112;Unreal Blueprint;VIS-DATA;VIS-DATA;VIS-DATA;112.- Unreal Blueprint;Unreal Blueprint.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-112.json;Visual Programming;pendiente_validacion
+VIS-113;113;Unreal Control Rig;VIS-DATA;VIS-DATA;VIS-DATA;113.- Unreal Control Rig;Unreal Control Rig.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-113.json;Visual Programming;pendiente_validacion
+VIS-114;114;Unity Visual Scripting;VIS-DATA;VIS-DATA;VIS-DATA;114.- Unity Visual Scripting;Unity Visual Scripting.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-114.json;Visual Programming;pendiente_validacion
+VIS-115;115;Bolt;VIS-DATA;VIS-DATA;VIS-DATA;115.- Bolt;Bolt.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-115.json;Visual Programming;pendiente_validacion
+VIS-116;116;PlayMaker;VIS-DATA;VIS-DATA;VIS-DATA;116.- PlayMaker;PlayMaker.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-116.json;Visual Programming;pendiente_validacion
+VIS-117;117;Godot VisualScript;VIS-DATA;VIS-DATA;VIS-DATA;117.- Godot VisualScript;Godot VisualScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-117.json;Visual Programming;pendiente_validacion
+VIS-118;118;Godot Visual Shader;VIS-DATA;VIS-DATA;VIS-DATA;118.- Godot Visual Shader;Godot Visual Shader.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-118.json;Visual Programming;pendiente_validacion
+VIS-119;119;Blender Geometry Nodes;VIS-DATA;VIS-DATA;VIS-DATA;119.- Blender Geometry Nodes;Blender Geometry Nodes.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-119.json;Visual Programming;pendiente_validacion
+VIS-120;120;Blender Shader Nodes;VIS-DATA;VIS-DATA;VIS-DATA;120.- Blender Shader Nodes;Blender Shader Nodes.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-120.json;Visual Programming;pendiente_validacion
+VIS-121;121;Houdini VOP;VIS-DATA;VIS-DATA;VIS-DATA;121.- Houdini VOP;Houdini VOP.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-121.json;Visual Programming;pendiente_validacion
+VIS-122;122;Houdini SOP networks;VIS-DATA;VIS-DATA;VIS-DATA;122.- Houdini SOP networks;Houdini SOP networks.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-122.json;Visual Programming;pendiente_validacion
+VIS-123;123;Houdini TOP/PDG;VIS-DATA;VIS-DATA;VIS-DATA;123.- Houdini TOP-PDG;Houdini TOP-PDG.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-123.json;Visual Programming;pendiente_validacion
+VIS-124;124;Fusion node graph;VIS-DATA;VIS-DATA;VIS-DATA;124.- Fusion node graph;Fusion node graph.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-124.json;Visual Programming;pendiente_validacion
+VIS-125;125;Nuke node graph;VIS-DATA;VIS-DATA;VIS-DATA;125.- Nuke node graph;Nuke node graph.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-125.json;Visual Programming;pendiente_validacion
+VIS-126;126;Natron;VIS-DATA;VIS-DATA;VIS-DATA;126.- Natron;Natron.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-126.json;Visual Programming;pendiente_validacion
+VIS-127;127;ComfyUI workflows;VIS-DATA;VIS-DATA;VIS-DATA;127.- ComfyUI workflows;ComfyUI workflows.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-127.json;Visual Programming;pendiente_validacion
+VIS-128;128;Orange Canvas;VIS-DATA;VIS-DATA;VIS-DATA;128.- Orange Canvas;Orange Canvas.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-128.json;Visual Programming;pendiente_validacion
+VIS-129;129;KNIME workflows;VIS-DATA;VIS-DATA;VIS-DATA;129.- KNIME workflows;KNIME workflows.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-129.json;Visual Programming;pendiente_validacion
+VIS-130;130;RapidMiner process;VIS-DATA;VIS-DATA;VIS-DATA;130.- RapidMiner process;RapidMiner process.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-130.json;Visual Programming;pendiente_validacion
+VIS-131;131;Weka KnowledgeFlow;VIS-DATA;VIS-DATA;VIS-DATA;131.- Weka KnowledgeFlow;Weka KnowledgeFlow.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-131.json;Visual Programming;pendiente_validacion
+VIS-132;132;N8N workflow;VIS-DATA;VIS-DATA;VIS-DATA;132.- N8N workflow;N8N workflow.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-132.json;Visual Programming;pendiente_validacion
+VIS-133;133;Apache NiFi flow;VIS-DATA;VIS-DATA;VIS-DATA;133.- Apache NiFi flow;Apache NiFi flow.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-133.json;Visual Programming;pendiente_validacion
+VIS-134;134;Azure Logic Apps workflow;VIS-DATA;VIS-DATA;VIS-DATA;134.- Azure Logic Apps workflow;Azure Logic Apps workflow.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-134.json;Visual Programming;pendiente_validacion
+VIS-135;135;Power Automate flow;VIS-DATA;VIS-DATA;VIS-DATA;135.- Power Automate flow;Power Automate flow.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-135.json;Visual Programming;pendiente_validacion
+VIS-136;136;IFTTT applets;VIS-DATA;VIS-DATA;VIS-DATA;136.- IFTTT applets;IFTTT applets.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-136.json;Visual Programming;pendiente_validacion
+VIS-137;137;Zapier Zaps;VIS-DATA;VIS-DATA;VIS-DATA;137.- Zapier Zaps;Zapier Zaps.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-137.json;Visual Programming;pendiente_validacion
+VIS-138;138;Yahoo Pipes;VIS-DATA;VIS-DATA;VIS-DATA;138.- Yahoo Pipes;Yahoo Pipes.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-138.json;Visual Programming;pendiente_validacion
+VIS-139;139;NoFlo;VIS-DATA;VIS-DATA;VIS-DATA;139.- NoFlo;NoFlo.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-139.json;Visual Programming;pendiente_validacion
+VIS-140;140;Flow-Based Programming (FBP);VIS-DATA;VIS-DATA;VIS-DATA;140.- Flow-Based Programming (FBP);Flow-Based Programming (FBP).png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-140.json;Visual Programming;pendiente_validacion
+VIS-141;141;FBP Network Definition Language;VIS-DATA;VIS-DATA;VIS-DATA;141.- FBP Network Definition Language;FBP Network Definition Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-141.json;Visual Programming;pendiente_validacion
+VIS-142;142;Flogo;VIS-DATA;VIS-DATA;VIS-DATA;142.- Flogo;Flogo.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-142.json;Visual Programming;pendiente_validacion
+VIS-143;143;Cognigy flows;VIS-DATA;VIS-DATA;VIS-DATA;143.- Cognigy flows;Cognigy flows.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-143.json;Visual Programming;pendiente_validacion
+VIS-144;144;Rete.js;VIS-DATA;VIS-DATA;VIS-DATA;144.- Rete.js;Rete.js.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-144.json;Visual Programming;pendiente_validacion
+VIS-145;145;LiteGraph.js;VIS-DATA;VIS-DATA;VIS-DATA;145.- LiteGraph.js;LiteGraph.js.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-145.json;Visual Programming;pendiente_validacion
+VIS-146;146;RAPTOR;VIS-FLOW;VIS-FLOW;VIS-FLOW;146.- RAPTOR;RAPTOR.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-146.json;Visual Programming;pendiente_validacion
+VIS-147;147;PSeInt diagram view;VIS-FLOW;VIS-FLOW;VIS-FLOW;147.- PSeInt diagram view;PSeInt diagram view.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-147.json;Visual Programming;pendiente_validacion
+VIS-148;148;DRAKON;VIS-FLOW;VIS-FLOW;VIS-FLOW;148.- DRAKON;DRAKON.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-148.json;Visual Programming;pendiente_validacion
+VIS-149;149;DRAKON Editor;VIS-FLOW;VIS-FLOW;VIS-FLOW;149.- DRAKON Editor;DRAKON Editor.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-149.json;Visual Programming;pendiente_validacion
+VIS-150;150;DRAKON-JavaScript;VIS-FLOW;VIS-FLOW;VIS-FLOW;150.- DRAKON-JavaScript;DRAKON-JavaScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-150.json;Visual Programming;pendiente_validacion
+VIS-151;151;Flowcode;VIS-FLOW;VIS-FLOW;VIS-FLOW;151.- Flowcode;Flowcode.png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-151.json;Visual Programming;pendiente_validacion
+VIS-152;152;Flowchart programming (generic);VIS-FLOW;VIS-FLOW;VIS-FLOW;152.- Flowchart programming (generic);Flowchart programming (generic).png;creada_desde_inventario;Motor/Datos/Configuraciones/VIS-152.json;Visual Programming;pendiente_validacion

@@ -1,0 +1,12 @@
+{
+  "id": "ADA-017",
+  "categoria_id": "23",
+  "motor": "ADA-VM",
+  "entorno": "ADA-VM",
+  "renderizador": "ADA-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Ada",
+  "parametros": {},
+  "soporte": "Tipo por verificar",
+  "dependencias_candidatas": []
+}

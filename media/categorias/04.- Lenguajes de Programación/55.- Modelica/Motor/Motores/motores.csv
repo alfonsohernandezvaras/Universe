@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+MOD-EQ;"Parser, instancias/acausalidad, flattening, análisis simbólico, index reduction, ecuaciones ODE/DAE y eventos; solver compartido SIM-ODE";Propuesto
+MOD-SCRIPT;Shell y ejecución de scripts de automatización sin acceso no autorizado;Propuesto
+MOD-OPT;"Extensión de problemas de optimización; restricciones y objetivos";Propuesto
+MOD-FMI;"Importador FMU, validación de ZIP/XML, sandbox para binarios, master de co-simulación y model exchange; SSP";Propuesto

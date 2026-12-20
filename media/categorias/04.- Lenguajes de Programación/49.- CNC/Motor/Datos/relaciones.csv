@@ -1,0 +1,72 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+CNC-001;001;G-code;CNC-G;CNC-G;CNC-G;001.- G-code;G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-001.json;G-code;pendiente_validacion
+CNC-002;002;APT;CNC-APT;CNC-APT;CNC-APT;002.- APT;APT.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-002.json;G-code;pendiente_validacion
+CNC-003;003;EXAPT;CNC-APT;CNC-APT;CNC-APT;003.- EXAPT;EXAPT.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-003.json;G-code;pendiente_validacion
+CNC-004;004;EXAPT 1;CNC-APT;CNC-APT;CNC-APT;004.- EXAPT 1;EXAPT 1.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-004.json;G-code;pendiente_validacion
+CNC-005;005;EXAPT 2;CNC-APT;CNC-APT;CNC-APT;005.- EXAPT 2;EXAPT 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-005.json;G-code;pendiente_validacion
+CNC-006;006;EXAPT 3;CNC-APT;CNC-APT;CNC-APT;006.- EXAPT 3;EXAPT 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-006.json;G-code;pendiente_validacion
+CNC-007;007;COMPACT II;CNC-APT;CNC-APT;CNC-APT;007.- COMPACT II;COMPACT II.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-007.json;G-code;pendiente_validacion
+CNC-008;008;RS-274;CNC-G;CNC-G;CNC-G;008.- RS-274;RS-274.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-008.json;G-code;pendiente_validacion
+CNC-009;009;RS274/NGC;CNC-G;CNC-G;CNC-G;009.- RS274-NGC;RS274-NGC.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-009.json;G-code;pendiente_validacion
+CNC-010;010;NIST RS274/NGC Interpreter V1;CNC-G;CNC-G;CNC-G;010.- NIST RS274-NGC Interpreter V1;NIST RS274-NGC Interpreter V1.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-010.json;G-code;pendiente_validacion
+CNC-011;011;NIST RS274/NGC Interpreter V2;CNC-G;CNC-G;CNC-G;011.- NIST RS274-NGC Interpreter V2;NIST RS274-NGC Interpreter V2.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-011.json;G-code;pendiente_validacion
+CNC-012;012;NIST RS274/NGC Interpreter V3;CNC-G;CNC-G;CNC-G;012.- NIST RS274-NGC Interpreter V3;NIST RS274-NGC Interpreter V3.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-012.json;G-code;pendiente_validacion
+CNC-013;013;LinuxCNC G-code;CNC-G;CNC-G;CNC-G;013.- LinuxCNC G-code;LinuxCNC G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-013.json;G-code;pendiente_validacion
+CNC-014;014;LinuxCNC O-code;CNC-MACRO;CNC-MACRO;CNC-MACRO;014.- LinuxCNC O-code;LinuxCNC O-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-014.json;G-code;pendiente_validacion
+CNC-015;015;FANUC G-code;CNC-G;CNC-G;CNC-G;015.- FANUC G-code;FANUC G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-015.json;G-code;pendiente_validacion
+CNC-016;016;FANUC Custom Macro B;CNC-MACRO;CNC-MACRO;CNC-MACRO;016.- FANUC Custom Macro B;FANUC Custom Macro B.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-016.json;G-code;pendiente_validacion
+CNC-017;017;Haas G-code macros;CNC-MACRO;CNC-MACRO;CNC-MACRO;017.- Haas G-code macros;Haas G-code macros.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-017.json;G-code;pendiente_validacion
+CNC-018;018;Haas G-code;CNC-G;CNC-G;CNC-G;018.- Haas G-code;Haas G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-018.json;G-code;pendiente_validacion
+CNC-019;019;HEIDENHAIN Klartext;CNC-CONV;CNC-CONV;CNC-CONV;019.- HEIDENHAIN Klartext;HEIDENHAIN Klartext.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-019.json;G-code;pendiente_validacion
+CNC-020;020;HEIDENHAIN DIN/ISO;CNC-G;CNC-G;CNC-G;020.- HEIDENHAIN DIN-ISO;HEIDENHAIN DIN-ISO.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-020.json;G-code;pendiente_validacion
+CNC-021;021;HEIDENHAIN Q parameter programming;CNC-MACRO;CNC-MACRO;CNC-MACRO;021.- HEIDENHAIN Q parameter programming;HEIDENHAIN Q parameter programming.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-021.json;G-code;pendiente_validacion
+CNC-022;022;SINUMERIK ISO dialect M;CNC-G;CNC-G;CNC-G;022.- SINUMERIK ISO dialect M;SINUMERIK ISO dialect M.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-022.json;G-code;pendiente_validacion
+CNC-023;023;SINUMERIK ISO dialect T;CNC-G;CNC-G;CNC-G;023.- SINUMERIK ISO dialect T;SINUMERIK ISO dialect T.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-023.json;G-code;pendiente_validacion
+CNC-024;024;SINUMERIK NC high-level language;CNC-MACRO;CNC-MACRO;CNC-MACRO;024.- SINUMERIK NC high-level language;SINUMERIK NC high-level language.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-024.json;G-code;pendiente_validacion
+CNC-025;025;SINUMERIK ShopMill;CNC-CONV;CNC-CONV;CNC-CONV;025.- SINUMERIK ShopMill;SINUMERIK ShopMill.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-025.json;G-code;pendiente_validacion
+CNC-026;026;MAZATROL;CNC-CONV;CNC-CONV;CNC-CONV;026.- MAZATROL;MAZATROL.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-026.json;G-code;pendiente_validacion
+CNC-027;027;Mazak EIA/ISO;CNC-G;CNC-G;CNC-G;027.- Mazak EIA-ISO;Mazak EIA-ISO.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-027.json;G-code;pendiente_validacion
+CNC-028;028;GRBL G-code;CNC-G;CNC-G;CNC-G;028.- GRBL G-code;GRBL G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-028.json;G-code;pendiente_validacion
+CNC-029;029;Mach3 G-code;CNC-G;CNC-G;CNC-G;029.- Mach3 G-code;Mach3 G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-029.json;G-code;pendiente_validacion
+CNC-030;030;Mach4 G-code;CNC-G;CNC-G;CNC-G;030.- Mach4 G-code;Mach4 G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-030.json;G-code;pendiente_validacion
+CNC-031;031;Centroid CNC12 G-code;CNC-G;CNC-G;CNC-G;031.- Centroid CNC12 G-code;Centroid CNC12 G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-031.json;G-code;pendiente_validacion
+CNC-032;032;Centroid CNC12 macro language;CNC-MACRO;CNC-MACRO;CNC-MACRO;032.- Centroid CNC12 macro language;Centroid CNC12 macro language.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-032.json;G-code;pendiente_validacion
+CNC-033;033;Smoothieware CNC G-code;CNC-G;CNC-G;CNC-G;033.- Smoothieware CNC G-code;Smoothieware CNC G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-033.json;G-code;pendiente_validacion
+CNC-034;034;RepRap G-code;CNC-ADD;CNC-ADD;CNC-ADD;034.- RepRap G-code;RepRap G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-034.json;G-code;pendiente_validacion
+CNC-035;035;Marlin G-code;CNC-ADD;CNC-ADD;CNC-ADD;035.- Marlin G-code;Marlin G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-035.json;G-code;pendiente_validacion
+CNC-036;036;RepRapFirmware G-code;CNC-ADD;CNC-ADD;CNC-ADD;036.- RepRapFirmware G-code;RepRapFirmware G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-036.json;G-code;pendiente_validacion
+CNC-037;037;Klipper G-code;CNC-ADD;CNC-ADD;CNC-ADD;037.- Klipper G-code;Klipper G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-037.json;G-code;pendiente_validacion
+CNC-038;038;Prusa Buddy G-code;CNC-ADD;CNC-ADD;CNC-ADD;038.- Prusa Buddy G-code;Prusa Buddy G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-038.json;G-code;pendiente_validacion
+CNC-039;039;Repetier G-code;CNC-ADD;CNC-ADD;CNC-ADD;039.- Repetier G-code;Repetier G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-039.json;G-code;pendiente_validacion
+CNC-040;040;Smoothieware G-code;CNC-ADD;CNC-ADD;CNC-ADD;040.- Smoothieware G-code;Smoothieware G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-040.json;G-code;pendiente_validacion
+CNC-041;041;MK4duo G-code;CNC-ADD;CNC-ADD;CNC-ADD;041.- MK4duo G-code;MK4duo G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-041.json;G-code;pendiente_validacion
+CNC-042;042;Sprinter G-code;CNC-ADD;CNC-ADD;CNC-ADD;042.- Sprinter G-code;Sprinter G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-042.json;G-code;pendiente_validacion
+CNC-043;043;BFB G-code;CNC-ADD;CNC-ADD;CNC-ADD;043.- BFB G-code;BFB G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-043.json;G-code;pendiente_validacion
+CNC-044;044;FiveD G-code;CNC-ADD;CNC-ADD;CNC-ADD;044.- FiveD G-code;FiveD G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-044.json;G-code;pendiente_validacion
+CNC-045;045;Machinekit G-code;CNC-ADD;CNC-ADD;CNC-ADD;045.- Machinekit G-code;Machinekit G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-045.json;G-code;pendiente_validacion
+CNC-046;046;Redeem G-code;CNC-ADD;CNC-ADD;CNC-ADD;046.- Redeem G-code;Redeem G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-046.json;G-code;pendiente_validacion
+CNC-047;047;Teacup G-code;CNC-ADD;CNC-ADD;CNC-ADD;047.- Teacup G-code;Teacup G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-047.json;G-code;pendiente_validacion
+CNC-048;048;MakerBot G-code;CNC-ADD;CNC-ADD;CNC-ADD;048.- MakerBot G-code;MakerBot G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-048.json;G-code;pendiente_validacion
+CNC-049;049;ADAPT;CNC-APT;CNC-APT;CNC-APT;049.- ADAPT;ADAPT.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-049.json;G-code;pendiente_validacion
+CNC-050;050;AUTOSPOT;CNC-APT;CNC-APT;CNC-APT;050.- AUTOSPOT;AUTOSPOT.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-050.json;G-code;pendiente_validacion
+CNC-051;051;UNIAPT;CNC-APT;CNC-APT;CNC-APT;051.- UNIAPT;UNIAPT.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-051.json;G-code;pendiente_validacion
+CNC-052;052;NCL (Numerical Control Language);CNC-APT;CNC-APT;CNC-APT;052.- NCL (Numerical Control Language);NCL (Numerical Control Language).png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-052.json;G-code;pendiente_validacion
+CNC-053;053;FAPT;CNC-CONV;CNC-CONV;CNC-CONV;053.- FAPT;FAPT.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-053.json;G-code;pendiente_validacion
+CNC-054;054;FANUC Custom Macro A;CNC-MACRO;CNC-MACRO;CNC-MACRO;054.- FANUC Custom Macro A;FANUC Custom Macro A.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-054.json;G-code;pendiente_validacion
+CNC-055;055;SINUMERIK ShopTurn;CNC-CONV;CNC-CONV;CNC-CONV;055.- SINUMERIK ShopTurn;SINUMERIK ShopTurn.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-055.json;G-code;pendiente_validacion
+CNC-056;056;Okuma OSP G-code;CNC-G;CNC-G;CNC-G;056.- Okuma OSP G-code;Okuma OSP G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-056.json;G-code;pendiente_validacion
+CNC-057;057;Okuma User Task;CNC-MACRO;CNC-MACRO;CNC-MACRO;057.- Okuma User Task;Okuma User Task.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-057.json;G-code;pendiente_validacion
+CNC-058;058;Fagor CNC G-code;CNC-G;CNC-G;CNC-G;058.- Fagor CNC G-code;Fagor CNC G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-058.json;G-code;pendiente_validacion
+CNC-059;059;Fagor CNC conversational;CNC-CONV;CNC-CONV;CNC-CONV;059.- Fagor CNC conversational;Fagor CNC conversational.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-059.json;G-code;pendiente_validacion
+CNC-060;060;Mitsubishi MELDAS G-code;CNC-G;CNC-G;CNC-G;060.- Mitsubishi MELDAS G-code;Mitsubishi MELDAS G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-060.json;G-code;pendiente_validacion
+CNC-061;061;Brother CNC G-code;CNC-G;CNC-G;CNC-G;061.- Brother CNC G-code;Brother CNC G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-061.json;G-code;pendiente_validacion
+CNC-062;062;Hurco WinMax conversational;CNC-CONV;CNC-CONV;CNC-CONV;062.- Hurco WinMax conversational;Hurco WinMax conversational.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-062.json;G-code;pendiente_validacion
+CNC-063;063;Hurco WinMax NC;CNC-G;CNC-G;CNC-G;063.- Hurco WinMax NC;Hurco WinMax NC.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-063.json;G-code;pendiente_validacion
+CNC-064;064;PathPilot G-code;CNC-G;CNC-G;CNC-G;064.- PathPilot G-code;PathPilot G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-064.json;G-code;pendiente_validacion
+CNC-065;065;Syntec G-code;CNC-G;CNC-G;CNC-G;065.- Syntec G-code;Syntec G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-065.json;G-code;pendiente_validacion
+CNC-066;066;EdingCNC G-code;CNC-G;CNC-G;CNC-G;066.- EdingCNC G-code;EdingCNC G-code.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-066.json;G-code;pendiente_validacion
+CNC-067;067;STEP-NC (ISO 14649);CNC-FEATURE;CNC-FEATURE;CNC-FEATURE;067.- STEP-NC (ISO 14649);STEP-NC (ISO 14649).png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-067.json;G-code;pendiente_validacion
+CNC-068;068;STEP-NC AP238;CNC-FEATURE;CNC-FEATURE;CNC-FEATURE;068.- STEP-NC AP238;STEP-NC AP238.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-068.json;G-code;pendiente_validacion
+CNC-069;069;CLDATA;CNC-APT;CNC-APT;CNC-APT;069.- CLDATA;CLDATA.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-069.json;G-code;pendiente_validacion
+CNC-070;070;G-code ISO 6983;CNC-G;CNC-G;CNC-G;070.- G-code ISO 6983;G-code ISO 6983.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-070.json;G-code;pendiente_validacion
+CNC-071;071;EIA RS-274-D;CNC-G;CNC-G;CNC-G;071.- EIA RS-274-D;EIA RS-274-D.png;creada_desde_inventario;Motor/Datos/Configuraciones/CNC-071.json;G-code;pendiente_validacion

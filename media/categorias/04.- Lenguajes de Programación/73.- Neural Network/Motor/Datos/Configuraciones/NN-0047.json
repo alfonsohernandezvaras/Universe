@@ -1,0 +1,12 @@
+{
+  "id": "NN-0047",
+  "categoria_id": "73",
+  "motor": "NN-04",
+  "entorno": "NN-04",
+  "renderizador": "NN-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Framework",
+  "parametros": {},
+  "soporte": "Motor de entrenamiento",
+  "dependencias_candidatas": []
+}

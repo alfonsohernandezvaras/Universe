@@ -1,0 +1,12 @@
+{
+  "id": "PY-032",
+  "categoria_id": "33",
+  "motor": "PY-VM",
+  "entorno": "PY-VM",
+  "renderizador": "PY-VM",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Python",
+  "parametros": {},
+  "soporte": "Versión",
+  "dependencias_candidatas": []
+}

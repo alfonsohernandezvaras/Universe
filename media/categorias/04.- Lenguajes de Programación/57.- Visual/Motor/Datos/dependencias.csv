@@ -1,0 +1,153 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+VIS-001;VIS-DATA;Lenguaje base;;;;;sin_vinculo_propuesto
+VIS-002;VIS-BLOCK;Lenguaje base;;;;;sin_vinculo_propuesto
+VIS-003;VIS-BLOCK;Dialecto;;;;;sin_vinculo_propuesto
+VIS-004;VIS-BLOCK;Implementación;;;;;sin_vinculo_propuesto
+VIS-005;VIS-BLOCK;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VIS-006;VIS-BLOCK;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VIS-007;VIS-RULE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VIS-008;VIS-BLOCK;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VIS-009;VIS-DATA;Lenguaje base;;;;;sin_vinculo_propuesto
+VIS-010;VIS-DATA;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VIS-011;VIS-BLOCK;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VIS-012;VIS-BLOCK;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VIS-013;VIS-FLOW;Implementación;;;;;sin_vinculo_propuesto
+VIS-014;VIS-FLOW;Implementación;;;;;sin_vinculo_propuesto
+VIS-015;VIS-RULE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VIS-016;VIS-DATA;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VIS-017;VIS-FLOW;Implementación;;;;;sin_vinculo_propuesto
+VIS-018;VIS-FLOW;Formato de intercambio;;;;;sin_vinculo_propuesto
+VIS-019;VIS-RULE;Lenguaje relacionado;;;;;sin_vinculo_propuesto
+VIS-020;VIS-FLOW;Formato declarativo;;;;;sin_vinculo_propuesto
+VIS-021;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-022;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-023;VIS-FLOW;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-024;VIS-BLOCK;Perfil de producto;;;;;sin_vinculo_propuesto
+VIS-025;VIS-DATA;Perfil de producto;;;;;sin_vinculo_propuesto
+VIS-026;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-027;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-028;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-029;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-030;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-031;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-032;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-033;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-034;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-035;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-036;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-037;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-038;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-039;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-040;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-041;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-042;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-043;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-044;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-045;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-046;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-047;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-048;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-049;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-050;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-051;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-052;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-053;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-054;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-055;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-056;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-057;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-058;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-059;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-060;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-061;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-062;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-063;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-064;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-065;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-066;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-067;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-068;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-069;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-070;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-071;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-072;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-073;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-074;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-075;VIS-BLOCK;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-076;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-077;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-078;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-079;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-080;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-081;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-082;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-083;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-084;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-085;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-086;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-087;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-088;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-089;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-090;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-091;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-092;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-093;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-094;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-095;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-096;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-097;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-098;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-099;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-100;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-101;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-102;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-103;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-104;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-105;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-106;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-107;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-108;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-109;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-110;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-111;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-112;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-113;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-114;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-115;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-116;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-117;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-118;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-119;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-120;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-121;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-122;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-123;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-124;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-125;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-126;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-127;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-128;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-129;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-130;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-131;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-132;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-133;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-134;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-135;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-136;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-137;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-138;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-139;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-140;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-141;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-142;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-143;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-144;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-145;VIS-DATA;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-146;VIS-FLOW;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-147;VIS-FLOW;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-148;VIS-FLOW;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-149;VIS-FLOW;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-150;VIS-FLOW;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-151;VIS-FLOW;Afinidad / revisar;;;;;sin_vinculo_propuesto
+VIS-152;VIS-FLOW;Afinidad / revisar;;;;;sin_vinculo_propuesto

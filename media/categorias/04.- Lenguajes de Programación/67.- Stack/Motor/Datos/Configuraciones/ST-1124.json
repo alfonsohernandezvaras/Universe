@@ -1,0 +1,12 @@
+{
+  "id": "ST-1124",
+  "categoria_id": "67",
+  "motor": "ST-04",
+  "entorno": "ST-04",
+  "renderizador": "ST-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje",
+  "parametros": {},
+  "soporte": "VM de pila",
+  "dependencias_candidatas": []
+}

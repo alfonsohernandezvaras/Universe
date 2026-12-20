@@ -1,0 +1,13 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+SNO-001;001;Macro SPITBOL;SNO-VM;SNO-VM;SNO-VM;001.- Macro SPITBOL;Macro SPITBOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-001.json;SNOBOL;pendiente_validacion
+SNO-002;002;SPITBOL;SNO-VM;SNO-VM;SNO-VM;002.- SPITBOL;SPITBOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-002.json;SNOBOL;pendiente_validacion
+SNO-003;003;S-Snobol;SNO-VM;SNO-VM;SNO-VM;003.- S-Snobol;S-Snobol.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-003.json;SNOBOL;pendiente_validacion
+SNO-004;004;SNOBOL;SNO-VM;SNO-VM;SNO-VM;004.- SNOBOL;SNOBOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-004.json;SNOBOL;pendiente_validacion
+SNO-005;005;SNOBOL2;SNO-VM;SNO-VM;SNO-VM;005.- SNOBOL2;SNOBOL2.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-005.json;SNOBOL;pendiente_validacion
+SNO-006;006;SNOBOL3;SNO-VM;SNO-VM;SNO-VM;006.- SNOBOL3;SNOBOL3.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-006.json;SNOBOL;pendiente_validacion
+SNO-007;007;SNOBOL4;SNO-VM;SNO-VM;SNO-VM;007.- SNOBOL4;SNOBOL4.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-007.json;SNOBOL;pendiente_validacion
+SNO-008;008;CSNOBOL4;SNO-VM;SNO-VM;SNO-VM;008.- CSNOBOL4;CSNOBOL4.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-008.json;SNOBOL;pendiente_validacion
+SNO-009;009;SNOBOL4+;SNO-VM;SNO-VM;SNO-VM;009.- SNOBOL4+;SNOBOL4+.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-009.json;SNOBOL;pendiente_validacion
+SNO-010;010;Vanilla SNOBOL4;SNO-VM;SNO-VM;SNO-VM;010.- Vanilla SNOBOL4;Vanilla SNOBOL4.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-010.json;SNOBOL;pendiente_validacion
+SNO-011;011;Catspaw SPITBOL;SNO-VM;SNO-VM;SNO-VM;011.- Catspaw SPITBOL;Catspaw SPITBOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-011.json;SNOBOL;pendiente_validacion
+SNO-012;012;SIL;SNO-VM;SNO-VM;SNO-VM;012.- SIL;SIL.png;creada_desde_inventario;Motor/Datos/Configuraciones/SNO-012.json;SNOBOL;pendiente_validacion

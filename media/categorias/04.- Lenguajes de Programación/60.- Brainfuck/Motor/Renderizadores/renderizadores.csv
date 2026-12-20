@@ -1,0 +1,5 @@
+﻿ID;Motor;Alcance propuesto;Estado
+BF-TAPE;BF-TAPE;Editor de código y memoria / Terminal y cinta;Propuesto
+BF-DECODE;BF-DECODE;Editor de símbolos y conversor / Código normalizado;Propuesto
+BF-EXT;BF-EXT;Depurador con estado / Traza de máquina;Propuesto
+BF-TOOLS;BF-TOOLS;Editor y compilador / Código fuente / salida;Propuesto

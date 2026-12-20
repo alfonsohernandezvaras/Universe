@@ -1,0 +1,12 @@
+{
+  "id": "LLM-0029",
+  "categoria_id": "84",
+  "motor": "LLM-02",
+  "entorno": "LLM-02",
+  "renderizador": "LLM-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Biblioteca",
+  "parametros": {},
+  "soporte": "Validador de salida",
+  "dependencias_candidatas": []
+}

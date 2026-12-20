@@ -1,0 +1,12 @@
+{
+  "id": "MOL-0041",
+  "categoria_id": "85",
+  "motor": "MOL-04",
+  "entorno": "MOL-04",
+  "renderizador": "MOL-04",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Formalismo",
+  "parametros": {},
+  "soporte": "Autómata de ensamblaje",
+  "dependencias_candidatas": []
+}

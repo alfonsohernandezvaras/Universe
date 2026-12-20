@@ -1,0 +1,56 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+HS-001;001;Miranda;HS-VM;HS-VM;HS-VM;001.- Miranda;Miranda.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-001.json;Haskell / afines;pendiente_validacion
+HS-002;002;Clean;HS-VM;HS-VM;HS-VM;002.- Clean;Clean.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-002.json;Haskell / afines;pendiente_validacion
+HS-003;003;Agda;HS-VM;HS-VM;HS-VM;003.- Agda;Agda.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-003.json;Haskell / afines;pendiente_validacion
+HS-004;004;C2hs Haskell;HS-VM;HS-VM;HS-VM;004.- C2hs Haskell;C2hs Haskell.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-004.json;Haskell / afines;pendiente_validacion
+HS-005;005;Concurrent Haskell;HS-VM;HS-VM;HS-VM;005.- Concurrent Haskell;Concurrent Haskell.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-005.json;Haskell / afines;pendiente_validacion
+HS-006;006;Curry;HS-VM;HS-VM;HS-VM;006.- Curry;Curry.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-006.json;Haskell / afines;pendiente_validacion
+HS-007;007;Frege;HS-VM;HS-VM;HS-VM;007.- Frege;Frege.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-007.json;Haskell / afines;pendiente_validacion
+HS-008;008;Gofer;HS-VM;HS-VM;HS-VM;008.- Gofer;Gofer.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-008.json;Haskell / afines;pendiente_validacion
+HS-009;009;Haskell;HS-VM;HS-VM;HS-VM;009.- Haskell;Haskell.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-009.json;Haskell / afines;pendiente_validacion
+HS-010;010;Haskell 98 features;HS-VM;HS-VM;HS-VM;010.- Haskell 98 features;Haskell 98 features.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-010.json;Haskell / afines;pendiente_validacion
+HS-011;011;Helium;HS-VM;HS-VM;HS-VM;011.- Helium;Helium.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-011.json;Haskell / afines;pendiente_validacion
+HS-012;012;Idris;HS-VM;HS-VM;HS-VM;012.- Idris;Idris.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-012.json;Haskell / afines;pendiente_validacion
+HS-013;013;Literate Agda;HS-VM;HS-VM;HS-VM;013.- Literate Agda;Literate Agda.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-013.json;Haskell / afines;pendiente_validacion
+HS-014;014;Literate Haskell;HS-VM;HS-VM;HS-VM;014.- Literate Haskell;Literate Haskell.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-014.json;Haskell / afines;pendiente_validacion
+HS-015;015;Haskell#;HS-VM;HS-VM;HS-VM;015.- Haskell#;Haskell#.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-015.json;Haskell / afines;pendiente_validacion
+HS-016;016;Generic Haskell;HS-VM;HS-VM;HS-VM;016.- Generic Haskell;Generic Haskell.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-016.json;Haskell / afines;pendiente_validacion
+HS-017;017;O'Haskell;HS-VM;HS-VM;HS-VM;017.- O'Haskell;O'Haskell.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-017.json;Haskell / afines;pendiente_validacion
+HS-018;018;minihaskell;HS-VM;HS-VM;HS-VM;018.- minihaskell;minihaskell.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-018.json;Haskell / afines;pendiente_validacion
+HS-019;019;eta;HS-VM;HS-VM;HS-VM;019.- eta;eta.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-019.json;Haskell / afines;pendiente_validacion
+HS-020;020;concept-script (Begriffsschrift de Gottlob Frege, primer lenguaje formal de lógica matemática, cuantificadores y variables ligadas);HS-VM;HS-VM;HS-VM;020.- concept-script (Begriffsschrift de Gottlob Frege - HS-020;concept-script (Begriffsschrift de Gottlob Frege - HS-020.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-020.json;Haskell / afines;pendiente_validacion
+HS-021;021;Haskell 1.0;HS-VM;HS-VM;HS-VM;021.- Haskell 1.0;Haskell 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-021.json;Haskell / afines;pendiente_validacion
+HS-022;022;Haskell 1.1;HS-VM;HS-VM;HS-VM;022.- Haskell 1.1;Haskell 1.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-022.json;Haskell / afines;pendiente_validacion
+HS-023;023;Haskell 1.2;HS-VM;HS-VM;HS-VM;023.- Haskell 1.2;Haskell 1.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-023.json;Haskell / afines;pendiente_validacion
+HS-024;024;Haskell 1.3;HS-VM;HS-VM;HS-VM;024.- Haskell 1.3;Haskell 1.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-024.json;Haskell / afines;pendiente_validacion
+HS-025;025;Haskell 1.4;HS-VM;HS-VM;HS-VM;025.- Haskell 1.4;Haskell 1.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-025.json;Haskell / afines;pendiente_validacion
+HS-026;026;Haskell 98;HS-VM;HS-VM;HS-VM;026.- Haskell 98;Haskell 98.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-026.json;Haskell / afines;pendiente_validacion
+HS-027;027;Haskell 2010;HS-VM;HS-VM;HS-VM;027.- Haskell 2010;Haskell 2010.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-027.json;Haskell / afines;pendiente_validacion
+HS-028;028;GHC2021;HS-VM;HS-VM;HS-VM;028.- GHC2021;GHC2021.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-028.json;Haskell / afines;pendiente_validacion
+HS-029;029;GHC2024;HS-VM;HS-VM;HS-VM;029.- GHC2024;GHC2024.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-029.json;Haskell / afines;pendiente_validacion
+HS-030;030;GHC;HS-VM;HS-VM;HS-VM;030.- GHC;GHC.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-030.json;Haskell / afines;pendiente_validacion
+HS-031;031;Hugs;HS-VM;HS-VM;HS-VM;031.- Hugs;Hugs.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-031.json;Haskell / afines;pendiente_validacion
+HS-032;032;HBC;HS-VM;HS-VM;HS-VM;032.- HBC;HBC.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-032.json;Haskell / afines;pendiente_validacion
+HS-033;033;nhc98;HS-VM;HS-VM;HS-VM;033.- nhc98;nhc98.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-033.json;Haskell / afines;pendiente_validacion
+HS-034;034;Yhc;HS-VM;HS-VM;HS-VM;034.- Yhc;Yhc.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-034.json;Haskell / afines;pendiente_validacion
+HS-035;035;UHC;HS-VM;HS-VM;HS-VM;035.- UHC;UHC.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-035.json;Haskell / afines;pendiente_validacion
+HS-036;036;Jhc;HS-VM;HS-VM;HS-VM;036.- Jhc;Jhc.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-036.json;Haskell / afines;pendiente_validacion
+HS-037;037;LHC;HS-VM;HS-VM;HS-VM;037.- LHC;LHC.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-037.json;Haskell / afines;pendiente_validacion
+HS-038;038;GHCJS;HS-VM;HS-VM;HS-VM;038.- GHCJS;GHCJS.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-038.json;Haskell / afines;pendiente_validacion
+HS-039;039;Asterius;HS-VM;HS-VM;HS-VM;039.- Asterius;Asterius.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-039.json;Haskell / afines;pendiente_validacion
+HS-040;040;MicroHs;HS-VM;HS-VM;HS-VM;040.- MicroHs;MicroHs.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-040.json;Haskell / afines;pendiente_validacion
+HS-041;041;Haste;HS-VM;HS-VM;HS-VM;041.- Haste;Haste.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-041.json;Haskell / afines;pendiente_validacion
+HS-042;042;Haskell for Mac;HS-VM;HS-VM;HS-VM;042.- Haskell for Mac;Haskell for Mac.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-042.json;Haskell / afines;pendiente_validacion
+HS-043;043;Template Haskell;HS-VM;HS-VM;HS-VM;043.- Template Haskell;Template Haskell.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-043.json;Haskell / afines;pendiente_validacion
+HS-044;044;Liquid Haskell;HS-VM;HS-VM;HS-VM;044.- Liquid Haskell;Liquid Haskell.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-044.json;Haskell / afines;pendiente_validacion
+HS-045;045;Dependent Haskell;HS-VM;HS-VM;HS-VM;045.- Dependent Haskell;Dependent Haskell.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-045.json;Haskell / afines;pendiente_validacion
+HS-046;046;Granule;HS-VM;HS-VM;HS-VM;046.- Granule;Granule.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-046.json;Haskell / afines;pendiente_validacion
+HS-047;047;PAKCS;HS-VM;HS-VM;HS-VM;047.- PAKCS;PAKCS.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-047.json;Haskell / afines;pendiente_validacion
+HS-048;048;KiCS2;HS-VM;HS-VM;HS-VM;048.- KiCS2;KiCS2.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-048.json;Haskell / afines;pendiente_validacion
+HS-049;049;Curry2Go;HS-VM;HS-VM;HS-VM;049.- Curry2Go;Curry2Go.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-049.json;Haskell / afines;pendiente_validacion
+HS-050;050;Toy;HS-VM;HS-VM;HS-VM;050.- Toy;Toy.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-050.json;Haskell / afines;pendiente_validacion
+HS-051;051;Idris 2;HS-VM;HS-VM;HS-VM;051.- Idris 2;Idris 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-051.json;Haskell / afines;pendiente_validacion
+HS-052;052;Agda 2;HS-VM;HS-VM;HS-VM;052.- Agda 2;Agda 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-052.json;Haskell / afines;pendiente_validacion
+HS-053;053;PureScript;HS-VM;HS-VM;HS-VM;053.- PureScript;PureScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-053.json;Haskell / afines;pendiente_validacion
+HS-054;054;Elm;HS-VM;HS-VM;HS-VM;054.- Elm;Elm.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-054.json;Haskell / afines;pendiente_validacion
+HS-055;055;Disciple;HS-VM;HS-VM;HS-VM;055.- Disciple;Disciple.png;creada_desde_inventario;Motor/Datos/Configuraciones/HS-055.json;Haskell / afines;pendiente_validacion

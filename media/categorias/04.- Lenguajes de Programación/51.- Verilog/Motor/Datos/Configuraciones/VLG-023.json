@@ -1,0 +1,12 @@
+{
+  "id": "VLG-023",
+  "categoria_id": "51",
+  "motor": "HDL-SV",
+  "entorno": "HDL-SV",
+  "renderizador": "HDL-SV",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Verilog",
+  "parametros": {},
+  "soporte": "Perfil normativo",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,7 @@
+﻿Motor;Editor propuesto;Salida;Estado
+CNC-G;Editor NC y visualizador de trayectoria de máquina virtual;Fuente / trayectoria neutral / simulación;Propuesto
+CNC-MACRO;Depurador de variables y flujo;Traza virtual;Propuesto
+CNC-APT;Editor de geometría y trayectoria;IR neutral / simulación;Propuesto
+CNC-CONV;Editor original de operaciones;Proyecto de simulación;Propuesto
+CNC-ADD;Visualizador de capas;Simulación virtual;Propuesto
+CNC-FEATURE;Importador de modelo de operaciones;IR / diagnóstico;Propuesto

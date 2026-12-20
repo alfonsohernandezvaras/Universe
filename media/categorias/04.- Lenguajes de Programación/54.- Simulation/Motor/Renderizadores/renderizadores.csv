@@ -1,0 +1,8 @@
+﻿ID;Motor;Alcance propuesto;Estado
+SIM-DES;SIM-DES;Editor de modelo y panel de recursos/colas / Estadísticas y trayectorias;Propuesto
+SIM-ODE;SIM-ODE;Editor de ecuaciones y parámetros / Series temporales;Propuesto
+SIM-SD;SIM-SD;Editor de stocks y flows / Gráfico de variables;Propuesto
+SIM-ABM;SIM-ABM;Editor agentes y vista 2D / Estado y trazas;Propuesto
+SIM-NET;SIM-NET;Editor topología y eventos / Registro de tráfico virtual;Propuesto
+SIM-BLOCK;SIM-BLOCK;Editor de bloques y osciloscopio / Señales simuladas;Propuesto
+SIM-HYBRID;SIM-HYBRID;;Propuesto

@@ -1,0 +1,61 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+ML-001;001;ML;ML-VM;ML-VM;ML-VM;001.- ML;ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-001.json;ML / afines;pendiente_validacion
+ML-002;002;HOPE;ML-VM;ML-VM;ML-VM;002.- HOPE;HOPE.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-002.json;ML / afines;pendiente_validacion
+ML-003;003;Lazy ML;ML-VM;ML-VM;ML-VM;003.- Lazy ML;Lazy ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-003.json;ML / afines;pendiente_validacion
+ML-004;004;SML;ML-VM;ML-VM;ML-VM;004.- SML;SML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-004.json;ML / afines;pendiente_validacion
+ML-005;005;Caml;ML-VM;ML-VM;ML-VM;005.- Caml;Caml.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-005.json;ML / afines;pendiente_validacion
+ML-006;006;Extended ML;ML-VM;ML-VM;ML-VM;006.- Extended ML;Extended ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-006.json;ML / afines;pendiente_validacion
+ML-007;007;Caml Light;ML-VM;ML-VM;ML-VM;007.- Caml Light;Caml Light.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-007.json;ML / afines;pendiente_validacion
+ML-008;008;Mini-ML;ML-VM;ML-VM;ML-VM;008.- Mini-ML;Mini-ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-008.json;ML / afines;pendiente_validacion
+ML-009;009;Alice ML;ML-VM;ML-VM;ML-VM;009.- Alice ML;Alice ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-009.json;ML / afines;pendiente_validacion
+ML-010;010;Concurrent ML;ML-VM;ML-VM;ML-VM;010.- Concurrent ML;Concurrent ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-010.json;ML / afines;pendiente_validacion
+ML-011;011;Dependent ML;ML-VM;ML-VM;ML-VM;011.- Dependent ML;Dependent ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-011.json;ML / afines;pendiente_validacion
+ML-012;012;F#;ML-VM;ML-VM;ML-VM;012.- F#;F#.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-012.json;ML / afines;pendiente_validacion
+ML-013;013;F# (F sharp);ML-VM;ML-VM;ML-VM;013.- F# (F sharp);F# (F sharp).png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-013.json;ML / afines;pendiente_validacion
+ML-014;014;JoCaml;ML-VM;ML-VM;ML-VM;014.- JoCaml;JoCaml.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-014.json;ML / afines;pendiente_validacion
+ML-015;015;OCaml;ML-VM;ML-VM;ML-VM;015.- OCaml;OCaml.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-015.json;ML / afines;pendiente_validacion
+ML-016;016;ReScript;ML-VM;ML-VM;ML-VM;016.- ReScript;ReScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-016.json;ML / afines;pendiente_validacion
+ML-017;017;Standard ML;ML-VM;ML-VM;ML-VM;017.- Standard ML;Standard ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-017.json;ML / afines;pendiente_validacion
+ML-018;018;Standard ML of New Jersey;ML-VM;ML-VM;ML-VM;018.- Standard ML of New Jersey;Standard ML of New Jersey.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-018.json;ML / afines;pendiente_validacion
+ML-019;019;LCF ML;ML-VM;ML-VM;ML-VM;019.- LCF ML;LCF ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-019.json;ML / afines;pendiente_validacion
+ML-020;020;Edinburgh ML;ML-VM;ML-VM;ML-VM;020.- Edinburgh ML;Edinburgh ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-020.json;ML / afines;pendiente_validacion
+ML-021;021;Standard ML 1997;ML-VM;ML-VM;ML-VM;021.- Standard ML 1997;Standard ML 1997.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-021.json;ML / afines;pendiente_validacion
+ML-022;022;SML/NJ;ML-VM;ML-VM;ML-VM;022.- SML-NJ;SML-NJ.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-022.json;ML / afines;pendiente_validacion
+ML-023;023;Poly/ML;ML-VM;ML-VM;ML-VM;023.- Poly-ML;Poly-ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-023.json;ML / afines;pendiente_validacion
+ML-024;024;MLton;ML-VM;ML-VM;ML-VM;024.- MLton;MLton.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-024.json;ML / afines;pendiente_validacion
+ML-025;025;Moscow ML;ML-VM;ML-VM;ML-VM;025.- Moscow ML;Moscow ML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-025.json;ML / afines;pendiente_validacion
+ML-026;026;ML Kit;ML-VM;ML-VM;ML-VM;026.- ML Kit;ML Kit.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-026.json;ML / afines;pendiente_validacion
+ML-027;027;HaMLet;ML-VM;ML-VM;ML-VM;027.- HaMLet;HaMLet.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-027.json;ML / afines;pendiente_validacion
+ML-028;028;Caml Special Light;ML-VM;ML-VM;ML-VM;028.- Caml Special Light;Caml Special Light.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-028.json;ML / afines;pendiente_validacion
+ML-029;029;OCaml 5;ML-VM;ML-VM;ML-VM;029.- OCaml 5;OCaml 5.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-029.json;ML / afines;pendiente_validacion
+ML-030;030;F*;ML-VM;ML-VM;ML-VM;030.- F-;F-.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-030.json;ML / afines;pendiente_validacion
+ML-031;031;ReasonML;ML-VM;ML-VM;ML-VM;031.- ReasonML;ReasonML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-031.json;ML / afines;pendiente_validacion
+ML-032;032;BuckleScript;ML-VM;ML-VM;ML-VM;032.- BuckleScript;BuckleScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-032.json;ML / afines;pendiente_validacion
+ML-033;033;CakeML;ML-VM;ML-VM;ML-VM;033.- CakeML;CakeML.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-033.json;ML / afines;pendiente_validacion
+ML-034;034;SML#;ML-VM;ML-VM;ML-VM;034.- SML#;SML#.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-034.json;ML / afines;pendiente_validacion
+ML-035;035;MLj;ML-VM;ML-VM;ML-VM;035.- MLj;MLj.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-035.json;ML / afines;pendiente_validacion
+ML-036;036;SML.NET;ML-VM;ML-VM;ML-VM;036.- SML.NET;SML.NET.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-036.json;ML / afines;pendiente_validacion
+ML-037;037;SMLtoJs;ML-VM;ML-VM;ML-VM;037.- SMLtoJs;SMLtoJs.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-037.json;ML / afines;pendiente_validacion
+ML-038;038;OCaml-Java;ML-VM;ML-VM;ML-VM;038.- OCaml-Java;OCaml-Java.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-038.json;ML / afines;pendiente_validacion
+ML-039;039;OCamlJS;ML-VM;ML-VM;ML-VM;039.- OCamlJS;OCamlJS.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-039.json;ML / afines;pendiente_validacion
+ML-040;040;MetaOCaml;ML-VM;ML-VM;ML-VM;040.- MetaOCaml;MetaOCaml.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-040.json;ML / afines;pendiente_validacion
+ML-041;041;Links;ML-VM;ML-VM;ML-VM;041.- Links;Links.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-041.json;ML / afines;pendiente_validacion
+ML-042;042;Ur/Web;ML-VM;ML-VM;ML-VM;042.- Ur-Web;Ur-Web.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-042.json;ML / afines;pendiente_validacion
+ML-043;043;Eff;ML-VM;ML-VM;ML-VM;043.- Eff;Eff.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-043.json;ML / afines;pendiente_validacion
+ML-044;044;Koka;ML-VM;ML-VM;ML-VM;044.- Koka;Koka.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-044.json;ML / afines;pendiente_validacion
+ML-045;045;Manticore;ML-VM;ML-VM;ML-VM;045.- Manticore;Manticore.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-045.json;ML / afines;pendiente_validacion
+ML-046;046;MLWorks;ML-VM;ML-VM;ML-VM;046.- MLWorks;MLWorks.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-046.json;ML / afines;pendiente_validacion
+ML-047;047;SML/NJ 110;ML-VM;ML-VM;ML-VM;047.- SML-NJ 110;SML-NJ 110.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-047.json;ML / afines;pendiente_validacion
+ML-048;048;OCaml 4;ML-VM;ML-VM;ML-VM;048.- OCaml 4;OCaml 4.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-048.json;ML / afines;pendiente_validacion
+ML-049;049;OCaml 3;ML-VM;ML-VM;ML-VM;049.- OCaml 3;OCaml 3.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-049.json;ML / afines;pendiente_validacion
+ML-050;050;OCaml 2;ML-VM;ML-VM;ML-VM;050.- OCaml 2;OCaml 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-050.json;ML / afines;pendiente_validacion
+ML-051;051;OCaml 1;ML-VM;ML-VM;ML-VM;051.- OCaml 1;OCaml 1.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-051.json;ML / afines;pendiente_validacion
+ML-052;052;F# 2.0;ML-VM;ML-VM;ML-VM;052.- F# 2.0;F# 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-052.json;ML / afines;pendiente_validacion
+ML-053;053;F# 3.0;ML-VM;ML-VM;ML-VM;053.- F# 3.0;F# 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-053.json;ML / afines;pendiente_validacion
+ML-054;054;F# 4.0;ML-VM;ML-VM;ML-VM;054.- F# 4.0;F# 4.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-054.json;ML / afines;pendiente_validacion
+ML-055;055;F# 5.0;ML-VM;ML-VM;ML-VM;055.- F# 5.0;F# 5.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-055.json;ML / afines;pendiente_validacion
+ML-056;056;F# 6.0;ML-VM;ML-VM;ML-VM;056.- F# 6.0;F# 6.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-056.json;ML / afines;pendiente_validacion
+ML-057;057;F# 7.0;ML-VM;ML-VM;ML-VM;057.- F# 7.0;F# 7.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-057.json;ML / afines;pendiente_validacion
+ML-058;058;F# 8.0;ML-VM;ML-VM;ML-VM;058.- F# 8.0;F# 8.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-058.json;ML / afines;pendiente_validacion
+ML-059;059;F# 9.0;ML-VM;ML-VM;ML-VM;059.- F# 9.0;F# 9.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-059.json;ML / afines;pendiente_validacion
+ML-060;060;Hope+;ML-VM;ML-VM;ML-VM;060.- Hope+;Hope+.png;creada_desde_inventario;Motor/Datos/Configuraciones/ML-060.json;ML / afines;pendiente_validacion

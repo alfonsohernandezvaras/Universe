@@ -1,0 +1,7 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+CNC-009;RS274/NGC;RS274-NGC;;;revisar;Adaptación para ruta Windows
+CNC-010;NIST RS274/NGC Interpreter V1;NIST RS274-NGC Interpreter V1;;;revisar;Adaptación para ruta Windows
+CNC-011;NIST RS274/NGC Interpreter V2;NIST RS274-NGC Interpreter V2;;;revisar;Adaptación para ruta Windows
+CNC-012;NIST RS274/NGC Interpreter V3;NIST RS274-NGC Interpreter V3;;;revisar;Adaptación para ruta Windows
+CNC-020;HEIDENHAIN DIN/ISO;HEIDENHAIN DIN-ISO;;;revisar;Adaptación para ruta Windows
+CNC-027;Mazak EIA/ISO;Mazak EIA-ISO;;;revisar;Adaptación para ruta Windows

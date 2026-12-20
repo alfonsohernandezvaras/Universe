@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+DIF-01;"Grafo escalar y números duales; evaluación y derivada por modo directo/inverso";Propuesto
+DIF-02;Tensor pequeño, operaciones matriciales, gradiente y actualización de parámetros;Propuesto
+DIF-03;Transformación de expresiones y código a instrucciones derivadas simplificadas;Propuesto
+DIF-04;Simulación física o gráfica pequeña, función de pérdida y gradiente por pasos;Propuesto

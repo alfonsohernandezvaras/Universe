@@ -1,0 +1,12 @@
+{
+  "id": "MOD-026",
+  "categoria_id": "14",
+  "motor": "M14-03",
+  "entorno": "M14-03",
+  "renderizador": "M14-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Modula-3",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

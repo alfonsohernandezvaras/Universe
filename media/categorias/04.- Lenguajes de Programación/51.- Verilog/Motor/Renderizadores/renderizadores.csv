@@ -1,0 +1,8 @@
+﻿ID;Motor;Alcance propuesto;Estado
+HDL-EVENT;HDL-EVENT;;Propuesto
+HDL-V;HDL-V;Editor de fuente y testbench con visor de formas de onda / VCD / FST / netlist;Propuesto
+HDL-SV;HDL-SV;Editor y banco de pruebas / Traces / resultados;Propuesto
+HDL-AMS;HDL-AMS;Editor de modelo y curvas analógicas / Trazas mixtas;Propuesto
+HDL-GEN;HDL-GEN;Editor de DSL y vista RTL / Verilog / IR;Propuesto
+HDL-SYN;HDL-SYN;Editor y diagrama de compuertas / Netlist virtual;Propuesto
+HDL-VERIFY;HDL-VERIFY;;Propuesto

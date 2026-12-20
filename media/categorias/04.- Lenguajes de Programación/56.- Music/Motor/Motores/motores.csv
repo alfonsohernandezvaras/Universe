@@ -1,0 +1,5 @@
+﻿ID;Alcance;Estado
+MUS-DSP;"Generadores de ondas, grafo DSP, buffers, tasa de muestreo y render audio original; adaptadores por gramática.";Propuesto
+MUS-EVT;Reloj musical, tempo, secuenciación, concurrencia y eventos MIDI virtuales.;Propuesto
+MUS-PATCH;"Grafo visual de señal y mensajes con ciclos/retardos definidos; compartir editor con 57.";Propuesto
+MUS-NOT;"Parser de notación y partitura neutral; exportación y síntesis por calendario.";Propuesto

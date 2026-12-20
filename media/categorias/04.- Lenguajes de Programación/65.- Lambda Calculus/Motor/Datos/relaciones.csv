@@ -1,0 +1,47 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+LC-0001;001;Lambda calculus;LC-01;LC-01;LC-01;001.- Lambda calculus;Lambda calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0001.json;Modelo computacional;pendiente_validacion
+LC-0002;002;Combinatory logic;LC-02;LC-02;LC-02;002.- Combinatory logic;Combinatory logic.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0002.json;Modelo computacional;pendiente_validacion
+LC-0003;003;Binary lambda calculus;LC-01;LC-01;LC-01;003.- Binary lambda calculus;Binary lambda calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0003.json;Lenguaje;pendiente_validacion
+LC-0004;004;BLC8;LC-01;LC-01;LC-01;004.- BLC8;BLC8.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0004.json;Dialecto;pendiente_validacion
+LC-0005;005;Unlambda;LC-02;LC-02;LC-02;005.- Unlambda;Unlambda.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0005.json;Lenguaje;pendiente_validacion
+LC-0006;006;Iota;LC-02;LC-02;LC-02;006.- Iota;Iota.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0006.json;Lenguaje;pendiente_validacion
+LC-0007;007;Jot;LC-02;LC-02;LC-02;007.- Jot;Jot.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0007.json;Lenguaje;pendiente_validacion
+LC-0008;008;Zot;LC-02;LC-02;LC-02;008.- Zot;Zot.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0008.json;Lenguaje / variante;pendiente_validacion
+LC-0009;009;Jottary;LC-02;LC-02;LC-02;009.- Jottary;Jottary.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0009.json;Lenguaje / variante;pendiente_validacion
+LC-0010;010;Lazy K;LC-02;LC-02;LC-02;010.- Lazy K;Lazy K.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0010.json;Lenguaje;pendiente_validacion
+LC-0011;011;Lazier;LC-02;LC-02;LC-02;011.- Lazier;Lazier.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0011.json;Metalenguaje;pendiente_validacion
+LC-0012;012;LAST;LC-01;LC-01;LC-01;012.- LAST;LAST.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0012.json;Lenguaje;pendiente_validacion
+LC-0013;013;LAST-B;LC-01;LC-01;LC-01;013.- LAST-B;LAST-B.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0013.json;Codificación equivalente;pendiente_validacion
+LC-0014;014;DeBruijn;LC-01;LC-01;LC-01;014.- DeBruijn;DeBruijn.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0014.json;Lenguaje;pendiente_validacion
+LC-0015;015;Grass;LC-04;LC-04;LC-04;015.- Grass;Grass.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0015.json;Lenguaje;pendiente_validacion
+LC-0016;016;λfuck;LC-01;LC-01;LC-01;016.- λfuck;λfuck.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0016.json;Lenguaje / variante;pendiente_validacion
+LC-0017;017;LambdaLang;LC-01;LC-01;LC-01;017.- LambdaLang;LambdaLang.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0017.json;Lenguaje / variante;pendiente_validacion
+LC-0018;018;Sheep;LC-01;LC-01;LC-01;018.- Sheep;Sheep.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0018.json;Lenguaje;pendiente_validacion
+LC-0019;019;1337;LC-02;LC-02;LC-02;019.- 1337;1337.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0019.json;Lenguaje;pendiente_validacion
+LC-0020;020;Lambdir;LC-02;LC-02;LC-02;020.- Lambdir;Lambdir.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0020.json;Lenguaje;pendiente_validacion
+LC-0021;021;Binary combinatory logic;LC-02;LC-02;LC-02;021.- Binary combinatory logic;Binary combinatory logic.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0021.json;Lenguaje / codificación;pendiente_validacion
+LC-0022;022;Lambda (Anne Veling);LC-01;LC-01;LC-01;022.- Lambda (Anne Veling);Lambda (Anne Veling).png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0022.json;Lenguaje;pendiente_validacion
+LC-0023;023;lambda (PL Zoo);LC-01;LC-01;LC-01;023.- lambda (PL Zoo);lambda (PL Zoo).png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0023.json;Lenguaje didáctico;pendiente_validacion
+LC-0024;024;Lambdapi;LC-03;LC-03;LC-03;024.- Lambdapi;Lambdapi.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0024.json;Lenguaje de demostración;pendiente_validacion
+LC-0025;025;JSON lambda;LC-01;LC-01;LC-01;025.- JSON lambda;JSON lambda.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0025.json;DSL funcional;pendiente_validacion
+LC-0026;026;lambda-zero;LC-01;LC-01;LC-01;026.- lambda-zero;lambda-zero.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0026.json;Lenguaje funcional;pendiente_validacion
+LC-0027;027;lambda-obliv;LC-03;LC-03;LC-03;027.- lambda-obliv;lambda-obliv.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0027.json;Lenguaje formal;pendiente_validacion
+LC-0028;028;Lambda Diagrams;LC-01;LC-01;LC-01;028.- Lambda Diagrams;Lambda Diagrams.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0028.json;Notación;pendiente_validacion
+LC-0029;029;λ-2D;LC-01;LC-01;LC-01;029.- λ-2D;λ-2D.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0029.json;Lenguaje visual;pendiente_validacion
+LC-0030;030;Delambda;LC-02;LC-02;LC-02;030.- Delambda;Delambda.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0030.json;Lenguaje / variante;pendiente_validacion
+LC-0031;031;HOL;LC-03;LC-03;LC-03;031.- HOL;HOL.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0031.json;Lenguaje formal;pendiente_validacion
+LC-0032;032;λιμπ;LC-01;LC-01;LC-01;032.- λιμπ;λιμπ.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0032.json;Lenguaje;pendiente_validacion
+LC-0033;033;ask-calculus;LC-02;LC-02;LC-02;033.- ask-calculus;ask-calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0033.json;Modelo computacional;pendiente_validacion
+LC-0034;034;A Combinator Language;LC-01;LC-01;LC-01;034.- A Combinator Language;A Combinator Language.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0034.json;Candidato de afinidad;pendiente_validacion
+LC-0035;035;Backslash Calculus;LC-01;LC-01;LC-01;035.- Backslash Calculus;Backslash Calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0035.json;Candidato de afinidad;pendiente_validacion
+LC-0036;036;Dependently Typed Binary Lambda Calculus;LC-01;LC-01;LC-01;036.- Dependently Typed Binary Lambda Calculus;Dependently Typed Binary Lambda Calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0036.json;Candidato de afinidad;pendiente_validacion
+LC-0037;037;LambdaWreck;LC-01;LC-01;LC-01;037.- LambdaWreck;LambdaWreck.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0037.json;Candidato de afinidad;pendiente_validacion
+LC-0038;038;Lamfunc;LC-01;LC-01;LC-01;038.- Lamfunc;Lamfunc.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0038.json;Candidato de afinidad;pendiente_validacion
+LC-0039;039;Lamb;LC-01;LC-01;LC-01;039.- Lamb;Lamb.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0039.json;Candidato de afinidad;pendiente_validacion
+LC-0040;040;Lazy Bird;LC-01;LC-01;LC-01;040.- Lazy Bird;Lazy Bird.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0040.json;Candidato de afinidad;pendiente_validacion
+LC-0041;041;CZTOLJDEFGKJSKI calculus;LC-01;LC-01;LC-01;041.- CZTOLJDEFGKJSKI calculus;CZTOLJDEFGKJSKI calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0041.json;Candidato de afinidad;pendiente_validacion
+LC-0042;042;BrainCurry;LC-01;LC-01;LC-01;042.- BrainCurry;BrainCurry.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0042.json;Candidato de afinidad;pendiente_validacion
+LC-0043;043;F calculus;LC-01;LC-01;LC-01;043.- F calculus;F calculus.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0043.json;Candidato de afinidad;pendiente_validacion
+LC-0044;044;Lambdastack;LC-01;LC-01;LC-01;044.- Lambdastack;Lambdastack.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0044.json;Candidato de afinidad;pendiente_validacion
+LC-0045;045;LambdaPython;LC-01;LC-01;LC-01;045.- LambdaPython;LambdaPython.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0045.json;Candidato de afinidad;pendiente_validacion
+LC-0046;046;Lambdus;LC-01;LC-01;LC-01;046.- Lambdus;Lambdus.png;creada_desde_inventario;Motor/Datos/Configuraciones/LC-0046.json;Candidato de afinidad;pendiente_validacion

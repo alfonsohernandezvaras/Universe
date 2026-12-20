@@ -1,0 +1,12 @@
+{
+  "id": "BF-0003",
+  "categoria_id": "60",
+  "motor": "BF-TAPE",
+  "entorno": "BF-TAPE",
+  "renderizador": "BF-TAPE",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Brainfuck Based",
+  "parametros": {},
+  "soporte": "Derivado por verificar",
+  "dependencias_candidatas": []
+}

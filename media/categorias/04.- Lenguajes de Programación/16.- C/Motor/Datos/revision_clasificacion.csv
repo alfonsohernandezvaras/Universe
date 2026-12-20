@@ -1,0 +1,11 @@
+﻿id;nombre_original;nombre_ruta_propuesto;categoria_candidata;id_candidato;estado;observacion
+C16-008;C*;C-;;;revisar;Adaptación para ruta Windows
+C16-009;C++/CLI;C++-CLI;;;revisar;Adaptación para ruta Windows
+C16-010;C++/CX;C++-CX;;;revisar;Adaptación para ruta Windows
+C16-042;ANSI C (C89/C90);ANSI C (C89-C90);;;revisar;Adaptación para ruta Windows
+C16-046;C17/C18;C17-C18;;;revisar;Adaptación para ruta Windows
+C16-065;Watcom C/C++;Watcom C-C++;;;revisar;Adaptación para ruta Windows
+C16-066;Open Watcom C/C++;Open Watcom C-C++;;;revisar;Adaptación para ruta Windows
+C16-088;IBM XL C/C++;IBM XL C-C++;;;revisar;Adaptación para ruta Windows
+C16-090;Sun Studio C/C++;Sun Studio C-C++;;;revisar;Adaptación para ruta Windows
+C16-111;C++/WinRT;C++-WinRT;;;revisar;Adaptación para ruta Windows

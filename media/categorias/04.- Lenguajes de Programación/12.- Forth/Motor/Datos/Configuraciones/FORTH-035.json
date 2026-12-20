@@ -1,0 +1,12 @@
+{
+  "id": "FORTH-035",
+  "categoria_id": "12",
+  "motor": "FORTH-CORE",
+  "entorno": "FORTH-CORE",
+  "renderizador": "FORTH-CORE",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Forth",
+  "parametros": {},
+  "soporte": "Lenguaje / implementación por precisar",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,57 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+NEU-0001;001;NESTML;NEU-02;NEU-02;NEU-02;001.- NESTML;NESTML.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0001.json;Lenguaje DSL;pendiente_validacion
+NEU-0002;002;PyNESTML;NEU-02;NEU-02;NEU-02;002.- PyNESTML;PyNESTML.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0002.json;Compilador;pendiente_validacion
+NEU-0003;003;NeuroML;NEU-03;NEU-03;NEU-03;003.- NeuroML;NeuroML.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0003.json;Lenguaje de modelado;pendiente_validacion
+NEU-0004;004;NeuroML 2;NEU-03;NEU-03;NEU-03;004.- NeuroML 2;NeuroML 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0004.json;Versión;pendiente_validacion
+NEU-0005;005;LEMS;NEU-03;NEU-03;NEU-03;005.- LEMS;LEMS.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0005.json;Lenguaje de modelado;pendiente_validacion
+NEU-0006;006;jLEMS;NEU-03;NEU-03;NEU-03;006.- jLEMS;jLEMS.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0006.json;Intérprete;pendiente_validacion
+NEU-0007;007;PyLEMS;NEU-03;NEU-03;NEU-03;007.- PyLEMS;PyLEMS.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0007.json;Intérprete;pendiente_validacion
+NEU-0008;008;libNeuroML;NEU-03;NEU-03;NEU-03;008.- libNeuroML;libNeuroML.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0008.json;Biblioteca;pendiente_validacion
+NEU-0009;009;pyNeuroML;NEU-03;NEU-03;NEU-03;009.- pyNeuroML;pyNeuroML.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0009.json;Herramienta;pendiente_validacion
+NEU-0010;010;jNeuroML;NEU-03;NEU-03;NEU-03;010.- jNeuroML;jNeuroML.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0010.json;Herramienta;pendiente_validacion
+NEU-0011;011;NIR;NEU-03;NEU-03;NEU-03;011.- NIR;NIR.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0011.json;Representación intermedia;pendiente_validacion
+NEU-0012;012;PyNN;NEU-01;NEU-01;NEU-01;012.- PyNN;PyNN.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0012.json;DSL embebido;pendiente_validacion
+NEU-0013;013;NEST;NEU-01;NEU-01;NEU-01;013.- NEST;NEST.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0013.json;Simulador;pendiente_validacion
+NEU-0014;014;SLI;NEU-02;NEU-02;NEU-02;014.- SLI;SLI.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0014.json;Lenguaje embebido;pendiente_validacion
+NEU-0015;015;Brian;NEU-01;NEU-01;NEU-01;015.- Brian;Brian.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0015.json;Simulador;pendiente_validacion
+NEU-0016;016;Brian 2;NEU-02;NEU-02;NEU-02;016.- Brian 2;Brian 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0016.json;Versión;pendiente_validacion
+NEU-0017;017;Brian equations;NEU-02;NEU-02;NEU-02;017.- Brian equations;Brian equations.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0017.json;DSL embebido;pendiente_validacion
+NEU-0018;018;NEURON;NEU-01;NEU-01;NEU-01;018.- NEURON;NEURON.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0018.json;Simulador;pendiente_validacion
+NEU-0019;019;HOC;NEU-02;NEU-02;NEU-02;019.- HOC;HOC.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0019.json;Lenguaje embebido;pendiente_validacion
+NEU-0020;020;NMODL;NEU-02;NEU-02;NEU-02;020.- NMODL;NMODL.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0020.json;Lenguaje DSL;pendiente_validacion
+NEU-0021;021;CoreNEURON;NEU-01;NEU-01;NEU-01;021.- CoreNEURON;CoreNEURON.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0021.json;Motor;pendiente_validacion
+NEU-0022;022;BindsNET;NEU-01;NEU-01;NEU-01;022.- BindsNET;BindsNET.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0022.json;Framework;pendiente_validacion
+NEU-0023;023;ANNarchy;NEU-01;NEU-01;NEU-01;023.- ANNarchy;ANNarchy.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0023.json;Simulador;pendiente_validacion
+NEU-0024;024;CARLsim;NEU-01;NEU-01;NEU-01;024.- CARLsim;CARLsim.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0024.json;Simulador;pendiente_validacion
+NEU-0025;025;Nengo;NEU-01;NEU-01;NEU-01;025.- Nengo;Nengo.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0025.json;Framework;pendiente_validacion
+NEU-0026;026;NengoDL;NEU-01;NEU-01;NEU-01;026.- NengoDL;NengoDL.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0026.json;Extensión;pendiente_validacion
+NEU-0027;027;NengoLoihi;NEU-04;NEU-04;NEU-04;027.- NengoLoihi;NengoLoihi.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0027.json;Backend;pendiente_validacion
+NEU-0028;028;NengoSpiNNaker;NEU-04;NEU-04;NEU-04;028.- NengoSpiNNaker;NengoSpiNNaker.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0028.json;Backend;pendiente_validacion
+NEU-0029;029;NengoOCL;NEU-04;NEU-04;NEU-04;029.- NengoOCL;NengoOCL.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0029.json;Backend;pendiente_validacion
+NEU-0030;030;NEF;NEU-01;NEU-01;NEU-01;030.- NEF;NEF.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0030.json;Formalismo;pendiente_validacion
+NEU-0031;031;Lava;NEU-04;NEU-04;NEU-04;031.- Lava;Lava.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0031.json;Framework;pendiente_validacion
+NEU-0032;032;Lava-DL;NEU-01;NEU-01;NEU-01;032.- Lava-DL;Lava-DL.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0032.json;Biblioteca;pendiente_validacion
+NEU-0033;033;NxSDK;NEU-04;NEU-04;NEU-04;033.- NxSDK;NxSDK.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0033.json;SDK;pendiente_validacion
+NEU-0034;034;sPyNNaker;NEU-04;NEU-04;NEU-04;034.- sPyNNaker;sPyNNaker.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0034.json;Backend;pendiente_validacion
+NEU-0035;035;SpiNNaker2;NEU-04;NEU-04;NEU-04;035.- SpiNNaker2;SpiNNaker2.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0035.json;Plataforma hardware;pendiente_validacion
+NEU-0036;036;Loihi;NEU-04;NEU-04;NEU-04;036.- Loihi;Loihi.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0036.json;Plataforma hardware;pendiente_validacion
+NEU-0037;037;BrainScaleS-2;NEU-04;NEU-04;NEU-04;037.- BrainScaleS-2;BrainScaleS-2.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0037.json;Plataforma hardware;pendiente_validacion
+NEU-0038;038;hxtorch;NEU-01;NEU-01;NEU-01;038.- hxtorch;hxtorch.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0038.json;Biblioteca;pendiente_validacion
+NEU-0039;039;jaxsnn;NEU-01;NEU-01;NEU-01;039.- jaxsnn;jaxsnn.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0039.json;Biblioteca;pendiente_validacion
+NEU-0040;040;Norse;NEU-01;NEU-01;NEU-01;040.- Norse;Norse.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0040.json;Biblioteca;pendiente_validacion
+NEU-0041;041;Rockpool;NEU-04;NEU-04;NEU-04;041.- Rockpool;Rockpool.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0041.json;Biblioteca;pendiente_validacion
+NEU-0042;042;Sinabs;NEU-01;NEU-01;NEU-01;042.- Sinabs;Sinabs.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0042.json;Biblioteca;pendiente_validacion
+NEU-0043;043;snnTorch;NEU-01;NEU-01;NEU-01;043.- snnTorch;snnTorch.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0043.json;Biblioteca;pendiente_validacion
+NEU-0044;044;Spyx;NEU-01;NEU-01;NEU-01;044.- Spyx;Spyx.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0044.json;Biblioteca;pendiente_validacion
+NEU-0045;045;SpikingJelly;NEU-01;NEU-01;NEU-01;045.- SpikingJelly;SpikingJelly.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0045.json;Framework;pendiente_validacion
+NEU-0046;046;GeNN;NEU-02;NEU-02;NEU-02;046.- GeNN;GeNN.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0046.json;Compilador y simulador;pendiente_validacion
+NEU-0047;047;PyGeNN;NEU-01;NEU-01;NEU-01;047.- PyGeNN;PyGeNN.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0047.json;Biblioteca;pendiente_validacion
+NEU-0048;048;Arbor;NEU-01;NEU-01;NEU-01;048.- Arbor;Arbor.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0048.json;Simulador;pendiente_validacion
+NEU-0049;049;NeuroFlow;NEU-01;NEU-01;NEU-01;049.- NeuroFlow;NeuroFlow.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0049.json;Plataforma;pendiente_validacion
+NEU-0050;050;NCS;NEU-01;NEU-01;NEU-01;050.- NCS;NCS.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0050.json;Simulador;pendiente_validacion
+NEU-0051;051;GENESIS;NEU-01;NEU-01;NEU-01;051.- GENESIS;GENESIS.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0051.json;Simulador;pendiente_validacion
+NEU-0052;052;GENESIS SLI;NEU-02;NEU-02;NEU-02;052.- GENESIS SLI;GENESIS SLI.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0052.json;Lenguaje embebido;pendiente_validacion
+NEU-0053;053;MOOSE;NEU-01;NEU-01;NEU-01;053.- MOOSE;MOOSE.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0053.json;Simulador;pendiente_validacion
+NEU-0054;054;NetPyNE;NEU-01;NEU-01;NEU-01;054.- NetPyNE;NetPyNE.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0054.json;Framework;pendiente_validacion
+NEU-0055;055;SONATA;NEU-03;NEU-03;NEU-03;055.- SONATA;SONATA.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0055.json;Formato;pendiente_validacion
+NEU-0056;056;Connection Set Algebra;NEU-01;NEU-01;NEU-01;056.- Connection Set Algebra;Connection Set Algebra.png;creada_desde_inventario;Motor/Datos/Configuraciones/NEU-0056.json;Formalismo;pendiente_validacion

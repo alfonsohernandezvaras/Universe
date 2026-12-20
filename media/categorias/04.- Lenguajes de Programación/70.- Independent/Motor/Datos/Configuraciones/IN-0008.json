@@ -1,0 +1,12 @@
+{
+  "id": "IN-0008",
+  "categoria_id": "70",
+  "motor": "IN-03",
+  "entorno": "IN-03",
+  "renderizador": "IN-03",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Versión / dialecto",
+  "parametros": {},
+  "soporte": "Por perfil / motor específico",
+  "dependencias_candidatas": []
+}

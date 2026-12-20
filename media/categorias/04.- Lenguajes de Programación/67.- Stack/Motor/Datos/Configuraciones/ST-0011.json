@@ -1,0 +1,12 @@
+{
+  "id": "ST-0011",
+  "categoria_id": "67",
+  "motor": "ST-02",
+  "entorno": "ST-02",
+  "renderizador": "ST-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Candidato concatenativo",
+  "parametros": {},
+  "soporte": "VM de pila",
+  "dependencias_candidatas": []
+}

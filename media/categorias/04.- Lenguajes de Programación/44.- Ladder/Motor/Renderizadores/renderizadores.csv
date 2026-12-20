@@ -1,0 +1,6 @@
+﻿ID;Motor;Alcance propuesto;Estado
+PLC-RUNTIME;PLC-RUNTIME;;Propuesto
+PLC-LD;PLC-LD;"Editor de redes original; simulador de señales y monitor de variables / Proyecto / PLCopen XML / ejecución virtual";Propuesto
+PLC-LD-984;PLC-LD-984;Editor histórico genérico, monitor de registros / Proyecto / simulación;Propuesto
+PLC-LD-MCU;PLC-LD-MCU;"Editor ladder; destino MCU simulado / HEX si compilador compatible";Propuesto
+PLC-XML;PLC-XML;Importación y diagnóstico de proyecto / IR normalizado / reporte de incompatibilidades;Propuesto

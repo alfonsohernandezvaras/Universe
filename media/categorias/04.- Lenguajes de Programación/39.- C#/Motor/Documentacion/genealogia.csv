@@ -1,0 +1,32 @@
+﻿Origen;Destino;Relación;Fuente
+C#;C# 1.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 1.2;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 2.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 3.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 4.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 5.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 6.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 7.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 7.1;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 7.2;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 7.3;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 8.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 9.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 10.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 11.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 12.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 13.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 14.0;Evolución de versión;https://learn.microsoft.com/en-us/dotnet/articles/csharp/whats-new/csharp-7
+C#;C# 15.0;Evolución de versión;https://learn.microsoft.com/dotnet/csharp/language-reference/language-versioning
+C#;Spec#;Extensión / variante;https://www.microsoft.com/en-us/research/project/spec/
+C#;Sing#;Extensión / variante;Pendiente
+C#;Polyphonic C#;Extensión / variante;Pendiente
+C#;Cω;Extensión / variante;https://www.microsoft.com/en-us/research/project/comega/introduction/
+C#;Enhanced C#;Extensión / variante;Pendiente
+C#;Nemerle;"Influencia / compatibilidad; no descendencia necesaria";Pendiente
+C#;Vala;"Influencia / compatibilidad; no descendencia necesaria";https://vala.dev/about/
+C#;Razor;Lenguaje de dominio;Pendiente
+C#;CS-Script;Adaptador / compilador;Pendiente
+C#;scriptcs;Adaptador / compilador;Pendiente
+C#;C# Script (.csx);Extensión / variante;Pendiente
+C#;CIL;Representación de ejecución;Pendiente

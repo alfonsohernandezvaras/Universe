@@ -1,0 +1,43 @@
+﻿Origen;Destino;Relación;Fuente
+Erlang;Core Erlang;Representación de ejecución;https://www.erlang.org/docs/30/apps/compiler/compile.html
+Erlang;BEAM Bytecode;Representación de ejecución;https://www.erlang.org/docs/30/apps/compiler/compile.html
+Erlang;Elixir;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Gleam;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Alpaca;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;LFE;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Reia;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Hamler;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Joxa;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Efene;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Kapok;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Cure;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Cuneiform;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Elchemy;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;EML;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Erty;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Fika;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Rufus;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Sesterl;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Terp;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Bada;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;ER (BEAM);"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Erl2;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Krarup;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Interfix;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Hoeg;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Grant_lang;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Pooka;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Hirð;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Bondy;"Runtime compartido; genealogía independiente posible";https://github.com/llaisdy/beam_languages
+Erlang;Caramel;Adaptador / compilador;https://github.com/llaisdy/beam_languages
+Erlang;Clojerl;Adaptador / compilador;https://github.com/llaisdy/beam_languages
+Erlang;Erlscheme;Adaptador / compilador;https://github.com/llaisdy/beam_languages
+Erlang;ErlML;Adaptador / compilador;https://github.com/llaisdy/beam_languages
+Erlang;Purerl;Adaptador / compilador;https://github.com/llaisdy/beam_languages
+Erlang;Idris2-Erlang;Adaptador / compilador;https://github.com/llaisdy/beam_languages
+Erlang;Elm-BEAM;Adaptador / compilador;https://github.com/llaisdy/beam_languages
+Erlang;Fez;Adaptador / compilador;https://github.com/llaisdy/beam_languages
+Erlang;ActorForth;Adaptador / compilador;https://github.com/llaisdy/beam_languages
+Erlang;Luerl;Adaptador / compilador;https://github.com/uhub/awesome-erlang
+Erlang;Erlog;Adaptador / compilador;https://github.com/uhub/awesome-erlang
+Erlang;EPHP;Adaptador / compilador;https://github.com/llaisdy/beam_languages

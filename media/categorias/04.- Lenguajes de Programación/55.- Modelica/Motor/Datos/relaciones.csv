@@ -1,0 +1,110 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+MOD-001;001;Modelica;MOD-EQ;MOD-EQ;MOD-EQ;001.- Modelica;Modelica.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-001.json;Modelica;pendiente_validacion
+MOD-002;002;Dymola (lenguaje histórico);MOD-EQ;MOD-EQ;MOD-EQ;002.- Dymola (lenguaje histórico);Dymola (lenguaje histórico).png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-002.json;Modelica;pendiente_validacion
+MOD-003;003;NMF (Neutral Model Format);MOD-EQ;MOD-EQ;MOD-EQ;003.- NMF (Neutral Model Format);NMF (Neutral Model Format).png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-003.json;Modelica;pendiente_validacion
+MOD-004;004;Allan;MOD-EQ;MOD-EQ;MOD-EQ;004.- Allan;Allan.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-004.json;Modelica;pendiente_validacion
+MOD-005;005;ObjectMath;MOD-EQ;MOD-EQ;MOD-EQ;005.- ObjectMath;ObjectMath.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-005.json;Modelica;pendiente_validacion
+MOD-006;006;Omola;MOD-EQ;MOD-EQ;MOD-EQ;006.- Omola;Omola.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-006.json;Modelica;pendiente_validacion
+MOD-007;007;SIDOPS+;MOD-EQ;MOD-EQ;MOD-EQ;007.- SIDOPS+;SIDOPS+.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-007.json;Modelica;pendiente_validacion
+MOD-008;008;Smile (modeling language);MOD-EQ;MOD-EQ;MOD-EQ;008.- Smile (modeling language);Smile (modeling language).png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-008.json;Modelica;pendiente_validacion
+MOD-009;009;OpenModelica;MOD-EQ;MOD-EQ;MOD-EQ;009.- OpenModelica;OpenModelica.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-009.json;Modelica;pendiente_validacion
+MOD-010;010;OMC;MOD-EQ;MOD-EQ;MOD-EQ;010.- OMC;OMC.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-010.json;Modelica;pendiente_validacion
+MOD-011;011;OpenModelica scripting (.mos);MOD-SCRIPT;MOD-SCRIPT;MOD-SCRIPT;011.- OpenModelica scripting (.mos);OpenModelica scripting (.mos).png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-011.json;Modelica;pendiente_validacion
+MOD-012;012;OMEdit;MOD-EQ;MOD-EQ;MOD-EQ;012.- OMEdit;OMEdit.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-012.json;Modelica;pendiente_validacion
+MOD-013;013;OMNotebook;MOD-EQ;MOD-EQ;MOD-EQ;013.- OMNotebook;OMNotebook.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-013.json;Modelica;pendiente_validacion
+MOD-014;014;OMShell;MOD-SCRIPT;MOD-SCRIPT;MOD-SCRIPT;014.- OMShell;OMShell.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-014.json;Modelica;pendiente_validacion
+MOD-015;015;OMSimulator;MOD-FMI;MOD-FMI;MOD-FMI;015.- OMSimulator;OMSimulator.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-015.json;Modelica;pendiente_validacion
+MOD-016;016;OMSimulatorGui;MOD-FMI;MOD-FMI;MOD-FMI;016.- OMSimulatorGui;OMSimulatorGui.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-016.json;Modelica;pendiente_validacion
+MOD-017;017;JModelica.org;MOD-EQ;MOD-EQ;MOD-EQ;017.- JModelica.org;JModelica.org.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-017.json;Modelica;pendiente_validacion
+MOD-018;018;MetaModelica;MOD-SCRIPT;MOD-SCRIPT;MOD-SCRIPT;018.- MetaModelica;MetaModelica.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-018.json;Modelica;pendiente_validacion
+MOD-019;019;Optimica;MOD-OPT;MOD-OPT;MOD-OPT;019.- Optimica;Optimica.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-019.json;Modelica;pendiente_validacion
+MOD-020;020;FMI;MOD-FMI;MOD-FMI;MOD-FMI;020.- FMI;FMI.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-020.json;Modelica;pendiente_validacion
+MOD-021;021;FMU;MOD-FMI;MOD-FMI;MOD-FMI;021.- FMU;FMU.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-021.json;Modelica;pendiente_validacion
+MOD-022;022;FMI Model Exchange;MOD-FMI;MOD-FMI;MOD-FMI;022.- FMI Model Exchange;FMI Model Exchange.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-022.json;Modelica;pendiente_validacion
+MOD-023;023;FMI Co-Simulation;MOD-FMI;MOD-FMI;MOD-FMI;023.- FMI Co-Simulation;FMI Co-Simulation.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-023.json;Modelica;pendiente_validacion
+MOD-024;024;FMI Scheduled Execution;MOD-FMI;MOD-FMI;MOD-FMI;024.- FMI Scheduled Execution;FMI Scheduled Execution.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-024.json;Modelica;pendiente_validacion
+MOD-025;025;SSP (System Structure and Parameterization);MOD-FMI;MOD-FMI;MOD-FMI;025.- SSP (System Structure and Parameterization);SSP (System Structure and Parameterization).png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-025.json;Modelica;pendiente_validacion
+MOD-026;026;Modelica Standard Library (MSL);MOD-EQ;MOD-EQ;MOD-EQ;026.- Modelica Standard Library (MSL);Modelica Standard Library (MSL).png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-026.json;Modelica;pendiente_validacion
+MOD-027;027;Modelica 1.0;MOD-EQ;MOD-EQ;MOD-EQ;027.- Modelica 1.0;Modelica 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-027.json;Modelica;pendiente_validacion
+MOD-028;028;Modelica 1.1;MOD-EQ;MOD-EQ;MOD-EQ;028.- Modelica 1.1;Modelica 1.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-028.json;Modelica;pendiente_validacion
+MOD-029;029;Modelica 1.2;MOD-EQ;MOD-EQ;MOD-EQ;029.- Modelica 1.2;Modelica 1.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-029.json;Modelica;pendiente_validacion
+MOD-030;030;Modelica 1.3;MOD-EQ;MOD-EQ;MOD-EQ;030.- Modelica 1.3;Modelica 1.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-030.json;Modelica;pendiente_validacion
+MOD-031;031;Modelica 1.4;MOD-EQ;MOD-EQ;MOD-EQ;031.- Modelica 1.4;Modelica 1.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-031.json;Modelica;pendiente_validacion
+MOD-032;032;Modelica 2.0;MOD-EQ;MOD-EQ;MOD-EQ;032.- Modelica 2.0;Modelica 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-032.json;Modelica;pendiente_validacion
+MOD-033;033;Modelica 2.1;MOD-EQ;MOD-EQ;MOD-EQ;033.- Modelica 2.1;Modelica 2.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-033.json;Modelica;pendiente_validacion
+MOD-034;034;Modelica 2.2;MOD-EQ;MOD-EQ;MOD-EQ;034.- Modelica 2.2;Modelica 2.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-034.json;Modelica;pendiente_validacion
+MOD-035;035;Modelica 3.0;MOD-EQ;MOD-EQ;MOD-EQ;035.- Modelica 3.0;Modelica 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-035.json;Modelica;pendiente_validacion
+MOD-036;036;Modelica 3.1;MOD-EQ;MOD-EQ;MOD-EQ;036.- Modelica 3.1;Modelica 3.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-036.json;Modelica;pendiente_validacion
+MOD-037;037;Modelica 3.2;MOD-EQ;MOD-EQ;MOD-EQ;037.- Modelica 3.2;Modelica 3.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-037.json;Modelica;pendiente_validacion
+MOD-038;038;Modelica 3.3;MOD-EQ;MOD-EQ;MOD-EQ;038.- Modelica 3.3;Modelica 3.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-038.json;Modelica;pendiente_validacion
+MOD-039;039;Modelica 3.2rev1;MOD-EQ;MOD-EQ;MOD-EQ;039.- Modelica 3.2rev1;Modelica 3.2rev1.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-039.json;Modelica;pendiente_validacion
+MOD-040;040;Modelica 3.2rev2;MOD-EQ;MOD-EQ;MOD-EQ;040.- Modelica 3.2rev2;Modelica 3.2rev2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-040.json;Modelica;pendiente_validacion
+MOD-041;041;Modelica 3.3rev1;MOD-EQ;MOD-EQ;MOD-EQ;041.- Modelica 3.3rev1;Modelica 3.3rev1.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-041.json;Modelica;pendiente_validacion
+MOD-042;042;Modelica 3.4;MOD-EQ;MOD-EQ;MOD-EQ;042.- Modelica 3.4;Modelica 3.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-042.json;Modelica;pendiente_validacion
+MOD-043;043;Modelica 3.5;MOD-EQ;MOD-EQ;MOD-EQ;043.- Modelica 3.5;Modelica 3.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-043.json;Modelica;pendiente_validacion
+MOD-044;044;Modelica 3.6;MOD-EQ;MOD-EQ;MOD-EQ;044.- Modelica 3.6;Modelica 3.6.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-044.json;Modelica;pendiente_validacion
+MOD-045;045;Modelica 3.7;MOD-EQ;MOD-EQ;MOD-EQ;045.- Modelica 3.7;Modelica 3.7.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-045.json;Modelica;pendiente_validacion
+MOD-046;046;Modelica 3.8-dev;MOD-EQ;MOD-EQ;MOD-EQ;046.- Modelica 3.8-dev;Modelica 3.8-dev.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-046.json;Modelica;pendiente_validacion
+MOD-047;047;FMI 1.0;MOD-FMI;MOD-FMI;MOD-FMI;047.- FMI 1.0;FMI 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-047.json;Modelica;pendiente_validacion
+MOD-048;048;FMI 1.0.1;MOD-FMI;MOD-FMI;MOD-FMI;048.- FMI 1.0.1;FMI 1.0.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-048.json;Modelica;pendiente_validacion
+MOD-049;049;FMI 2.0;MOD-FMI;MOD-FMI;MOD-FMI;049.- FMI 2.0;FMI 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-049.json;Modelica;pendiente_validacion
+MOD-050;050;FMI 2.0.1;MOD-FMI;MOD-FMI;MOD-FMI;050.- FMI 2.0.1;FMI 2.0.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-050.json;Modelica;pendiente_validacion
+MOD-051;051;FMI 2.0.2;MOD-FMI;MOD-FMI;MOD-FMI;051.- FMI 2.0.2;FMI 2.0.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-051.json;Modelica;pendiente_validacion
+MOD-052;052;FMI 2.0.3;MOD-FMI;MOD-FMI;MOD-FMI;052.- FMI 2.0.3;FMI 2.0.3.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-052.json;Modelica;pendiente_validacion
+MOD-053;053;FMI 2.0.4;MOD-FMI;MOD-FMI;MOD-FMI;053.- FMI 2.0.4;FMI 2.0.4.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-053.json;Modelica;pendiente_validacion
+MOD-054;054;FMI 2.0.5;MOD-FMI;MOD-FMI;MOD-FMI;054.- FMI 2.0.5;FMI 2.0.5.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-054.json;Modelica;pendiente_validacion
+MOD-055;055;FMI 3.0;MOD-FMI;MOD-FMI;MOD-FMI;055.- FMI 3.0;FMI 3.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-055.json;Modelica;pendiente_validacion
+MOD-056;056;FMI 3.0.1;MOD-FMI;MOD-FMI;MOD-FMI;056.- FMI 3.0.1;FMI 3.0.1.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-056.json;Modelica;pendiente_validacion
+MOD-057;057;FMI 3.0.2;MOD-FMI;MOD-FMI;MOD-FMI;057.- FMI 3.0.2;FMI 3.0.2.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-057.json;Modelica;pendiente_validacion
+MOD-058;058;Dymola (producto);MOD-EQ;MOD-EQ;MOD-EQ;058.- Dymola (producto);Dymola (producto).png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-058.json;Modelica;pendiente_validacion
+MOD-059;059;SimulationX;MOD-EQ;MOD-EQ;MOD-EQ;059.- SimulationX;SimulationX.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-059.json;Modelica;pendiente_validacion
+MOD-060;060;MapleSim;MOD-EQ;MOD-EQ;MOD-EQ;060.- MapleSim;MapleSim.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-060.json;Modelica;pendiente_validacion
+MOD-061;061;Modelon Impact;MOD-EQ;MOD-EQ;MOD-EQ;061.- Modelon Impact;Modelon Impact.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-061.json;Modelica;pendiente_validacion
+MOD-062;062;rumoca;MOD-EQ;MOD-EQ;MOD-EQ;062.- rumoca;rumoca.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-062.json;Modelica;pendiente_validacion
+MOD-063;063;Modicalc;MOD-EQ;MOD-EQ;MOD-EQ;063.- Modicalc;Modicalc.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-063.json;Modelica;pendiente_validacion
+MOD-064;064;Modiator;MOD-EQ;MOD-EQ;MOD-EQ;064.- Modiator;Modiator.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-064.json;Modelica;pendiente_validacion
+MOD-065;065;Wolfram SystemModeler;MOD-EQ;MOD-EQ;MOD-EQ;065.- Wolfram SystemModeler;Wolfram SystemModeler.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-065.json;Modelica;pendiente_validacion
+MOD-066;066;Altair Activate;MOD-EQ;MOD-EQ;MOD-EQ;066.- Altair Activate;Altair Activate.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-066.json;Modelica;pendiente_validacion
+MOD-067;067;Simcenter Amesim;MOD-EQ;MOD-EQ;MOD-EQ;067.- Simcenter Amesim;Simcenter Amesim.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-067.json;Modelica;pendiente_validacion
+MOD-068;068;MWORKS;MOD-EQ;MOD-EQ;MOD-EQ;068.- MWORKS;MWORKS.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-068.json;Modelica;pendiente_validacion
+MOD-069;069;IDA Simulation Environment;MOD-EQ;MOD-EQ;MOD-EQ;069.- IDA Simulation Environment;IDA Simulation Environment.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-069.json;Modelica;pendiente_validacion
+MOD-070;070;ANSYS Simplorer (Modelica);MOD-EQ;MOD-EQ;MOD-EQ;070.- ANSYS Simplorer (Modelica);ANSYS Simplorer (Modelica).png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-070.json;Modelica;pendiente_validacion
+MOD-071;071;ABB Optimax (Modelica);MOD-EQ;MOD-EQ;MOD-EQ;071.- ABB Optimax (Modelica);ABB Optimax (Modelica).png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-071.json;Modelica;pendiente_validacion
+MOD-072;072;Bosch Rexroth Control Edge Designer;MOD-EQ;MOD-EQ;MOD-EQ;072.- Bosch Rexroth Control Edge Designer;Bosch Rexroth Control Edge Designer.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-072.json;Modelica;pendiente_validacion
+MOD-073;073;MIKE DHI (Modelica);MOD-EQ;MOD-EQ;MOD-EQ;073.- MIKE DHI (Modelica);MIKE DHI (Modelica).png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-073.json;Modelica;pendiente_validacion
+MOD-074;074;ModelicaML;MOD-EQ;MOD-EQ;MOD-EQ;074.- ModelicaML;ModelicaML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-074.json;Modelica;pendiente_validacion
+MOD-075;075;ModelicaXML;MOD-EQ;MOD-EQ;MOD-EQ;075.- ModelicaXML;ModelicaXML.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-075.json;Modelica;pendiente_validacion
+MOD-076;076;Flat Modelica;MOD-EQ;MOD-EQ;MOD-EQ;076.- Flat Modelica;Flat Modelica.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-076.json;Modelica;pendiente_validacion
+MOD-077;077;ModelicaDEVS;MOD-EQ;MOD-EQ;MOD-EQ;077.- ModelicaDEVS;ModelicaDEVS.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-077.json;Modelica;pendiente_validacion
+MOD-078;078;Modelica State Machines;MOD-EQ;MOD-EQ;MOD-EQ;078.- Modelica State Machines;Modelica State Machines.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-078.json;Modelica;pendiente_validacion
+MOD-079;079;Modelica synchronous language elements;MOD-EQ;MOD-EQ;MOD-EQ;079.- Modelica synchronous language elements;Modelica synchronous language elements.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-079.json;Modelica;pendiente_validacion
+MOD-080;080;Modelica.Clocked;MOD-EQ;MOD-EQ;MOD-EQ;080.- Modelica.Clocked;Modelica.Clocked.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-080.json;Modelica;pendiente_validacion
+MOD-081;081;Modelica.Blocks;MOD-EQ;MOD-EQ;MOD-EQ;081.- Modelica.Blocks;Modelica.Blocks.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-081.json;Modelica;pendiente_validacion
+MOD-082;082;Modelica.Electrical;MOD-EQ;MOD-EQ;MOD-EQ;082.- Modelica.Electrical;Modelica.Electrical.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-082.json;Modelica;pendiente_validacion
+MOD-083;083;Modelica.Mechanics;MOD-EQ;MOD-EQ;MOD-EQ;083.- Modelica.Mechanics;Modelica.Mechanics.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-083.json;Modelica;pendiente_validacion
+MOD-084;084;Modelica.Fluid;MOD-EQ;MOD-EQ;MOD-EQ;084.- Modelica.Fluid;Modelica.Fluid.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-084.json;Modelica;pendiente_validacion
+MOD-085;085;Modelica.Media;MOD-EQ;MOD-EQ;MOD-EQ;085.- Modelica.Media;Modelica.Media.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-085.json;Modelica;pendiente_validacion
+MOD-086;086;Modelica.Thermal;MOD-EQ;MOD-EQ;MOD-EQ;086.- Modelica.Thermal;Modelica.Thermal.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-086.json;Modelica;pendiente_validacion
+MOD-087;087;Modelica.Magnetic;MOD-EQ;MOD-EQ;MOD-EQ;087.- Modelica.Magnetic;Modelica.Magnetic.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-087.json;Modelica;pendiente_validacion
+MOD-088;088;Modelica.Units;MOD-EQ;MOD-EQ;MOD-EQ;088.- Modelica.Units;Modelica.Units.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-088.json;Modelica;pendiente_validacion
+MOD-089;089;ModelicaServices;MOD-EQ;MOD-EQ;MOD-EQ;089.- ModelicaServices;ModelicaServices.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-089.json;Modelica;pendiente_validacion
+MOD-090;090;Modelica_DeviceDrivers;MOD-EQ;MOD-EQ;MOD-EQ;090.- Modelica_DeviceDrivers;Modelica_DeviceDrivers.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-090.json;Modelica;pendiente_validacion
+MOD-091;091;Buildings library;MOD-EQ;MOD-EQ;MOD-EQ;091.- Buildings library;Buildings library.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-091.json;Modelica;pendiente_validacion
+MOD-092;092;IBPSA library;MOD-EQ;MOD-EQ;MOD-EQ;092.- IBPSA library;IBPSA library.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-092.json;Modelica;pendiente_validacion
+MOD-093;093;OpenModelica Playground;MOD-EQ;MOD-EQ;MOD-EQ;093.- OpenModelica Playground;OpenModelica Playground.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-093.json;Modelica;pendiente_validacion
+MOD-094;094;OMPython;MOD-EQ;MOD-EQ;MOD-EQ;094.- OMPython;OMPython.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-094.json;Modelica;pendiente_validacion
+MOD-095;095;OMJulia;MOD-EQ;MOD-EQ;MOD-EQ;095.- OMJulia;OMJulia.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-095.json;Modelica;pendiente_validacion
+MOD-096;096;OMCompiler;MOD-EQ;MOD-EQ;MOD-EQ;096.- OMCompiler;OMCompiler.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-096.json;Modelica;pendiente_validacion
+MOD-097;097;PyFMI;MOD-EQ;MOD-EQ;MOD-EQ;097.- PyFMI;PyFMI.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-097.json;Modelica;pendiente_validacion
+MOD-098;098;PyModelica;MOD-EQ;MOD-EQ;MOD-EQ;098.- PyModelica;PyModelica.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-098.json;Modelica;pendiente_validacion
+MOD-099;099;FMPy;MOD-EQ;MOD-EQ;MOD-EQ;099.- FMPy;FMPy.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-099.json;Modelica;pendiente_validacion
+MOD-100;100;FMI Library;MOD-EQ;MOD-EQ;MOD-EQ;100.- FMI Library;FMI Library.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-100.json;Modelica;pendiente_validacion
+MOD-101;101;FMILibrary;MOD-EQ;MOD-EQ;MOD-EQ;101.- FMILibrary;FMILibrary.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-101.json;Modelica;pendiente_validacion
+MOD-102;102;FMI cross-check;MOD-EQ;MOD-EQ;MOD-EQ;102.- FMI cross-check;FMI cross-check.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-102.json;Modelica;pendiente_validacion
+MOD-103;103;eFMI;MOD-EQ;MOD-EQ;MOD-EQ;103.- eFMI;eFMI.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-103.json;Modelica;pendiente_validacion
+MOD-104;104;FMI-LS-BUS;MOD-EQ;MOD-EQ;MOD-EQ;104.- FMI-LS-BUS;FMI-LS-BUS.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-104.json;Modelica;pendiente_validacion
+MOD-105;105;SSP 1.0;MOD-EQ;MOD-EQ;MOD-EQ;105.- SSP 1.0;SSP 1.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-105.json;Modelica;pendiente_validacion
+MOD-106;106;SSP 2.0;MOD-EQ;MOD-EQ;MOD-EQ;106.- SSP 2.0;SSP 2.0.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-106.json;Modelica;pendiente_validacion
+MOD-107;107;Modelica Scripting API Dymola;MOD-EQ;MOD-EQ;MOD-EQ;107.- Modelica Scripting API Dymola;Modelica Scripting API Dymola.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-107.json;Modelica;pendiente_validacion
+MOD-108;108;Dymola Python Interface;MOD-EQ;MOD-EQ;MOD-EQ;108.- Dymola Python Interface;Dymola Python Interface.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-108.json;Modelica;pendiente_validacion
+MOD-109;109;Modelica Compiler Toolkit;MOD-EQ;MOD-EQ;MOD-EQ;109.- Modelica Compiler Toolkit;Modelica Compiler Toolkit.png;creada_desde_inventario;Motor/Datos/Configuraciones/MOD-109.json;Modelica;pendiente_validacion

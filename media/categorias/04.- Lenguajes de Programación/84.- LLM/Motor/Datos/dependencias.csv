@@ -1,0 +1,54 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+LLM-0001;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0002;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0003;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0004;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0005;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0006;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0007;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0008;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0009;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0010;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0011;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0012;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0013;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0014;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0015;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0016;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0017;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0018;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0019;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0020;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0021;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0022;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0023;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0024;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0025;LLM-04;Adaptador local;;;;;sin_vinculo_propuesto
+LLM-0026;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0027;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0028;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0029;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0030;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0031;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0032;LLM-02;Validador de salida;;;;;sin_vinculo_propuesto
+LLM-0033;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0034;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0035;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0036;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0037;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0038;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0039;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0040;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0041;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0042;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0043;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0044;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0045;LLM-04;Adaptador local;;;;;sin_vinculo_propuesto
+LLM-0046;LLM-04;Adaptador local;;;;;sin_vinculo_propuesto
+LLM-0047;LLM-04;Adaptador local;;;;;sin_vinculo_propuesto
+LLM-0048;LLM-04;Adaptador local;;;;;sin_vinculo_propuesto
+LLM-0049;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0050;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0051;LLM-01;Intérprete de prompts;;;;;sin_vinculo_propuesto
+LLM-0052;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto
+LLM-0053;LLM-03;Motor de flujos;;;;;sin_vinculo_propuesto

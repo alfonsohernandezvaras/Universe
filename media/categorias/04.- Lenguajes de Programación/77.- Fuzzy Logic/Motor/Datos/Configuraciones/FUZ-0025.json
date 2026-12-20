@@ -1,0 +1,12 @@
+{
+  "id": "FUZ-0025",
+  "categoria_id": "77",
+  "motor": "FUZ-01",
+  "entorno": "FUZ-01",
+  "renderizador": "FUZ-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Entorno",
+  "parametros": {},
+  "soporte": "Motor de inferencia difusa",
+  "dependencias_candidatas": []
+}

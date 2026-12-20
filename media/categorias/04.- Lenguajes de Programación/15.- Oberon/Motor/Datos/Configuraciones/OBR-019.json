@@ -1,0 +1,12 @@
+{
+  "id": "OBR-019",
+  "categoria_id": "15",
+  "motor": "M15-02",
+  "entorno": "M15-02",
+  "renderizador": "M15-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Oberon-2",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

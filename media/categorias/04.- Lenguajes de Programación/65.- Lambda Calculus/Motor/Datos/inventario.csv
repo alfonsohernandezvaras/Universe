@@ -1,0 +1,47 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+LC-0001;1936;Lambda calculus;Modelo computacional;Reductor / intérprete;LC-01;Investigación;Documentado;https://esolangs.org/wiki/Lambda_calculus;"Abstracción, aplicación, sustitución; no lenguaje independiente."
+LC-0002;;Combinatory logic;Modelo computacional;Reductor / intérprete;LC-02;Investigación;Documentado;https://esolangs.org/wiki/Combinatory_logic;"Cálculo de combinadores; no lenguaje independiente."
+LC-0003;2004;Binary lambda calculus;Lenguaje;Reductor / intérprete;LC-01;MASTER;Documentado;https://tromp.github.io/cl/Binary_lambda_calculus.html;Codificación binaria y entrada/salida. MASTER: Estimado!6508.
+LC-0004;;BLC8;Dialecto;Reductor / intérprete;LC-01;Investigación;Documentado;https://esolangs.org/wiki/Binary_lambda_calculus;Perfil de entrada/salida por bytes del BLC.
+LC-0005;1999;Unlambda;Lenguaje;Reductor / intérprete;LC-02;MASTER;Documentado;https://esolangs.org/wiki/Unlambda;Combinadores y efectos de E/S. MASTER: Estimado!6059, Estimado!6060.
+LC-0006;2001;Iota;Lenguaje;Reductor / intérprete;LC-02;Investigación;Documentado;https://esolangs.org/wiki/Iota;Combinador único y aplicación.
+LC-0007;2001;Jot;Lenguaje;Reductor / intérprete;LC-02;Investigación;Documentado;https://esolangs.org/wiki/Jot;Codificación de combinadores en bits.
+LC-0008;;Zot;Lenguaje / variante;Reductor / intérprete;LC-02;Investigación;Documentado;https://esolangs.org/wiki/Jot;Jot con E/S.
+LC-0009;2023;Jottary;Lenguaje / variante;Reductor / intérprete;LC-02;Investigación;Documentado;https://esolangs.org/wiki/Jottary;Codificación unaria de combinadores.
+LC-0010;2002;Lazy K;Lenguaje;Reductor / intérprete;LC-02;Investigación;Documentado;https://tromp.github.io/cl/lazy-k.html;Evaluación perezosa y entrada/salida como listas.
+LC-0011;;Lazier;Metalenguaje;Reductor / intérprete;LC-02;Investigación;Documentado;https://tromp.github.io/cl/lazy-k.html;Compilación a Lazy K.
+LC-0012;;LAST;Lenguaje;Reductor / intérprete;LC-01;Investigación;Documentado;https://esolangs.org/wiki/LAST;Cuatro símbolos y optimización S.
+LC-0013;;LAST-B;Codificación equivalente;Reductor / intérprete;LC-01;Investigación;Documentado;https://esolangs.org/wiki/LAST;Codificación binaria de LAST.
+LC-0014;2021;DeBruijn;Lenguaje;Reductor / intérprete;LC-01;Investigación;Documentado;https://esolangs.org/wiki/DeBruijn;Índices de De Bruijn, sin implementación según ficha.
+LC-0015;;Grass;Lenguaje;Reductor / intérprete;LC-04;Investigación;Documentado;https://esolangs.org/wiki/Grass;"Abstracción/aplicación con tres símbolos; SECD."
+LC-0016;;λfuck;Lenguaje / variante;Reductor / intérprete;LC-01;Investigación;Documentado;https://esolangs.org/wiki/%CE%BBfuck;Sintaxis tipo Brainfuck con índices De Bruijn.
+LC-0017;;LambdaLang;Lenguaje / variante;Reductor / intérprete;LC-01;Investigación;Documentado;https://esolangs.org/wiki/LambdaLang;"Cálculo lambda con asignaciones y saltos; propuesta incompleta."
+LC-0018;2023;Sheep;Lenguaje;Reductor / intérprete;LC-01;Investigación;Documentado;https://esolangs.org/wiki/Sheep;Funciones lambda con sintaxis prefija.
+LC-0019;;1337;Lenguaje;Reductor / intérprete;LC-02;Investigación;Documentado;https://esolangs.org/wiki/1337;Combinador de Fokker y aplicación.
+LC-0020;;Lambdir;Lenguaje;Reductor / intérprete;LC-02;Investigación;Documentado;https://esolangs.org/wiki/Lambdir;"Código en árbol de directorios; combinadores."
+LC-0021;;Binary combinatory logic;Lenguaje / codificación;Reductor / intérprete;LC-02;Investigación;Documentado;https://esolangs.org/wiki/Binary_lambda_calculus;Codificación binaria de lógica combinatoria.
+LC-0022;;Lambda (Anne Veling);Lenguaje;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Lambda;Lenguaje minimalista inspirado por cálculo lambda.
+LC-0023;2013;lambda (PL Zoo);Lenguaje didáctico;Reductor / intérprete;LC-01;MASTER;Documentado;https://pldb.io/concepts/lambda.html;Cálculo lambda sin tipos y estrategias de evaluación. MASTER: Estimado!7286.
+LC-0024;;Lambdapi;Lenguaje de demostración;Reductor / intérprete;LC-03;MASTER;Documentado;https://lambdapi.readthedocs.io/en/latest/about.html;"Tipos dependientes y reescritura; posible cruce con IA simbólica. MASTER: Estimado!3315, Estimado!3316."
+LC-0025;2017;JSON lambda;DSL funcional;Reductor / intérprete;LC-01;MASTER;Documentado;https://pldb.io/concepts/json-lambda.html;"Consultas JSON y abstracciones lambda; afinidad, no linaje probado. MASTER: Estimado!7697."
+LC-0026;2018;lambda-zero;Lenguaje funcional;Reductor / intérprete;LC-01;MASTER;Pendiente;https://pldb.io/concepts/lambda-zero.html;"Minimalista perezoso, influido por Haskell; revisar familia primaria. MASTER: Estimado!7804."
+LC-0027;2020;lambda-obliv;Lenguaje formal;Reductor / intérprete;LC-03;MASTER;Documentado;https://pldb.io/concepts/lambda-obliv.html;"Cálculo tipado para cómputo probabilístico; revisión de cruce con familia probabilística. MASTER: Estimado!7997."
+LC-0028;2014;Lambda Diagrams;Notación;Reductor / intérprete;LC-01;MASTER;Documentado;https://pldb.io/concepts/tromp-diagrams.html;"Notación gráfica de términos; no lenguaje textual independiente. MASTER: Estimado!7399."
+LC-0029;;λ-2D;Lenguaje visual;Reductor / intérprete;LC-01;Investigación;Documentado;https://github.com/NeuralCoder3/lambda-2d/blob/master/ReadMe.md;"Lenguaje inspirado en cálculo lambda y Piet; cruce con familia 68."
+LC-0030;;Delambda;Lenguaje / variante;Reductor / intérprete;LC-02;Investigación;Pendiente;https://esolangs.org/wiki/User:Shadow_Kestrel;Derivado de Unlambda según ficha del autor.
+LC-0031;;HOL;Lenguaje formal;Reductor / intérprete;LC-03;Investigación;Documentado;https://esolangs.org/wiki/HOL;Lógica de orden superior y cálculo lambda tipado.
+LC-0032;;λιμπ;Lenguaje;Reductor / intérprete;LC-01;Investigación;Documentado;https://esolangs.org/wiki/%CE%BB%CE%B9%CE%BC%CF%80;Combina cálculo lambda, Lisp y funciones recursivas.
+LC-0033;;ask-calculus;Modelo computacional;Reductor / intérprete;LC-02;Investigación;Documentado;https://esolangs.org/wiki/ask-calculus;Cálculo de combinadores en notación concatenativa.
+LC-0034;;A Combinator Language;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Category:Functional_paradigm;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."
+LC-0035;;Backslash Calculus;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Category:Functional_paradigm;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."
+LC-0036;;Dependently Typed Binary Lambda Calculus;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Category:Functional_paradigm;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."
+LC-0037;;LambdaWreck;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Category:Functional_paradigm;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."
+LC-0038;;Lamfunc;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Category:Functional_paradigm;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."
+LC-0039;;Lamb;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Category:Functional_paradigm;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."
+LC-0040;;Lazy Bird;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Category:Functional_paradigm;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."
+LC-0041;;CZTOLJDEFGKJSKI calculus;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Category:Functional_paradigm;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."
+LC-0042;;BrainCurry;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Category:Functional_paradigm;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje. Coincidencia nominal en inventarios previos; no contar dos veces sin auditoría."
+LC-0043;;F calculus;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Category:Functional_paradigm;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."
+LC-0044;;Lambdastack;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Language_list;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."
+LC-0045;;LambdaPython;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Language_list;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."
+LC-0046;;Lambdus;Candidato de afinidad;Reductor / intérprete;LC-01;Investigación;Pendiente;https://esolangs.org/wiki/Language_list;"Nombre de catálogo funcional o lista general; confirmar semántica y linaje."

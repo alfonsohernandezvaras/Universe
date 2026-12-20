@@ -1,0 +1,12 @@
+{
+  "id": "SH-006",
+  "categoria_id": "53",
+  "motor": "SH-MSL",
+  "entorno": "SH-MSL",
+  "renderizador": "SH-MSL",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shader Languages",
+  "parametros": {},
+  "soporte": "Lenguaje base",
+  "dependencias_candidatas": []
+}

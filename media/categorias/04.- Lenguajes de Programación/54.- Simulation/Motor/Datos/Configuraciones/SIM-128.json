@@ -1,0 +1,12 @@
+{
+  "id": "SIM-128",
+  "categoria_id": "54",
+  "motor": "SIM-SD",
+  "entorno": "SIM-SD",
+  "renderizador": "SIM-SD",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Simulation Languages",
+  "parametros": {},
+  "soporte": "Afinidad / revisar",
+  "dependencias_candidatas": []
+}

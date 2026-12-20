@@ -1,0 +1,58 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+SQL-001;1974;SQL;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;"Estimado!564; Estimado!960; Estimado!961";Fecha original no verificada
+SQL-002;1976;SEQUEL 2;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;Estimado!666;Fecha original no verificada
+SQL-003;1980;GSQL;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;"Estimado!909; Estimado!5449";Fecha original no verificada
+SQL-004;1980;Object-PL/SQL;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;"Estimado!931; Estimado!5556";Fecha original no verificada
+SQL-005;1980;PL/SQL;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;"Estimado!937; Estimado!939; Estimado!5045; Estimado!5579";Fecha original no verificada
+SQL-006;1980;PL/pgSQL;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;"Estimado!938; Estimado!5940; Estimado!5941; Estimado!5943";Fecha original no verificada
+SQL-007;1980;SQLPL;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;"Estimado!962; Estimado!6970";Fecha original no verificada
+SQL-008;1980;Transact-SQL;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;"Estimado!969; Estimado!970; Estimado!971; Estimado!1223; Estimado!4697; Estimado!4698";Fecha original no verificada
+SQL-009;1980;ZetaSQL;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;"Estimado!978; Estimado!7971";Fecha original no verificada
+SQL-010;1991;SQLMP;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;Estimado!5060;Fecha original no verificada
+SQL-011;1992;SQL-92;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;Estimado!5153;Fecha original no verificada
+SQL-012;1995;SQL/PSM;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;"Estimado!5640; Estimado!5754";Fecha original no verificada
+SQL-013;1996;TSQL2;SQL;Por clasificar;SQL-VM;MASTER;Pendiente;Estimado!5758;Fecha original no verificada
+SQL-014;;SEQUEL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-015;;SQL-86;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-016;;SQL-89;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-017;;SQL:1999;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-018;;SQL:2003;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-019;;SQL:2006;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-020;;SQL:2008;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-021;;SQL:2011;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-022;;SQL:2016;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-023;;SQL:2019;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-024;;SQL:2023;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-025;;Oracle SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-026;;SQLite SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-027;;PostgreSQL SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-028;;MySQL SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-029;;MariaDB SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-030;;Db2 SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-031;;Snowflake SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-032;;GoogleSQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-033;;Spark SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-034;;HiveQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-035;;Impala SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-036;;Trino SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-037;;Presto SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-038;;DuckDB SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-039;;ClickHouse SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-040;;Teradata SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-041;;Informix SPL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-042;;Firebird PSQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-043;;SAP HANA SQLScript;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-044;;BigQuery procedural language;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-045;;SQLJ;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-046;;ECPG;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-047;;CQL (Cassandra);SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-048;;N1QL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-049;;PartiQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-050;;SOQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-051;;SAQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-052;;Dremio SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-053;;Flink SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-054;;HSQLDB SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-055;;H2 SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-056;;Vertica SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SQL-057;;Redshift SQL;SQL;Por clasificar;SQL-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación

@@ -1,0 +1,23 @@
+﻿id;orden;nombre_inventario;motor;entorno;renderizador;carpeta;imagen;estado_ruta;configuracion;subfamilia_inventario;estado_clasificacion
+REX-001;001;EXEC 2;REX-VM;REX-VM;REX-VM;001.- EXEC 2;EXEC 2.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-001.json;REXX;pendiente_validacion
+REX-002;002;REXX;REX-VM;REX-VM;REX-VM;002.- REXX;REXX.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-002.json;REXX;pendiente_validacion
+REX-003;003;ARexx;REX-VM;REX-VM;REX-VM;003.- ARexx;ARexx.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-003.json;REXX;pendiente_validacion
+REX-004;004;Object REXX;REX-VM;REX-VM;REX-VM;004.- Object REXX;Object REXX.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-004.json;REXX;pendiente_validacion
+REX-005;005;NetRexx;REX-VM;REX-VM;REX-VM;005.- NetRexx;NetRexx.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-005.json;REXX;pendiente_validacion
+REX-006;006;Regina REXX;REX-VM;REX-VM;REX-VM;006.- Regina REXX;Regina REXX.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-006.json;REXX;pendiente_validacion
+REX-007;007;BRexx;REX-VM;REX-VM;REX-VM;007.- BRexx;BRexx.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-007.json;REXX;pendiente_validacion
+REX-008;008;ooRexx;REX-VM;REX-VM;REX-VM;008.- ooRexx;ooRexx.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-008.json;REXX;pendiente_validacion
+REX-009;009;Rexx/imc;REX-VM;REX-VM;REX-VM;009.- Rexx-imc;Rexx-imc.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-009.json;REXX;pendiente_validacion
+REX-010;010;REXX/VM;REX-VM;REX-VM;REX-VM;010.- REXX-VM;REXX-VM.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-010.json;REXX;pendiente_validacion
+REX-011;011;TSO/E REXX;REX-VM;REX-VM;REX-VM;011.- TSO-E REXX;TSO-E REXX.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-011.json;REXX;pendiente_validacion
+REX-012;012;OS/2 REXX;REX-VM;REX-VM;REX-VM;012.- OS-2 REXX;OS-2 REXX.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-012.json;REXX;pendiente_validacion
+REX-013;013;Personal REXX;REX-VM;REX-VM;REX-VM;013.- Personal REXX;Personal REXX.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-013.json;REXX;pendiente_validacion
+REX-014;014;Enterprise REXX;REX-VM;REX-VM;REX-VM;014.- Enterprise REXX;Enterprise REXX.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-014.json;REXX;pendiente_validacion
+REX-015;015;uni-REXX;REX-VM;REX-VM;REX-VM;015.- uni-REXX;uni-REXX.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-015.json;REXX;pendiente_validacion
+REX-016;016;Rexx for CICS;REX-VM;REX-VM;REX-VM;016.- Rexx for CICS;Rexx for CICS.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-016.json;REXX;pendiente_validacion
+REX-017;017;REXX for z/OS UNIX;REX-VM;REX-VM;REX-VM;017.- REXX for z-OS UNIX;REXX for z-OS UNIX.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-017.json;REXX;pendiente_validacion
+REX-018;018;REXX for VSE;REX-VM;REX-VM;REX-VM;018.- REXX for VSE;REXX for VSE.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-018.json;REXX;pendiente_validacion
+REX-019;019;REXX for IBM i;REX-VM;REX-VM;REX-VM;019.- REXX for IBM i;REXX for IBM i.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-019.json;REXX;pendiente_validacion
+REX-020;020;RexxScript;REX-VM;REX-VM;REX-VM;020.- RexxScript;RexxScript.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-020.json;REXX;pendiente_validacion
+REX-021;021;EXEC;REX-VM;REX-VM;REX-VM;021.- EXEC;EXEC.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-021.json;REXX;pendiente_validacion
+REX-022;022;ANSI REXX;REX-VM;REX-VM;REX-VM;022.- ANSI REXX;ANSI REXX.png;creada_desde_inventario;Motor/Datos/Configuraciones/REX-022.json;REXX;pendiente_validacion

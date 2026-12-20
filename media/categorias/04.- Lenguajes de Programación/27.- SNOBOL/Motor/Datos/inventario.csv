@@ -1,0 +1,13 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+SNO-001;1971;Macro SPITBOL;SNOBOL;Implementación;SNO-VM;MASTER;Pendiente;Estimado!407;Fecha original no verificada
+SNO-002;1971;SPITBOL;SNOBOL;Implementación;SNO-VM;MASTER;Pendiente;Estimado!423;Fecha original no verificada
+SNO-003;1978;S-Snobol;SNOBOL;Dialecto;SNO-VM;MASTER;Pendiente;Estimado!791;Fecha original no verificada
+SNO-004;1962;SNOBOL;SNOBOL;Lenguaje;SNO-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SNO-005;;SNOBOL2;SNOBOL;Versión;SNO-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SNO-006;;SNOBOL3;SNOBOL;Versión;SNO-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SNO-007;1967;SNOBOL4;SNOBOL;Versión;SNO-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SNO-008;;CSNOBOL4;SNOBOL;Implementación;SNO-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SNO-009;;SNOBOL4+;SNOBOL;Implementación;SNO-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SNO-010;;Vanilla SNOBOL4;SNOBOL;Implementación;SNO-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SNO-011;;Catspaw SPITBOL;SNOBOL;Implementación;SNO-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+SNO-012;;SIL;SNOBOL;Lenguaje de implementación;SNO-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación

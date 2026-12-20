@@ -1,0 +1,8 @@
+﻿ID;Alcance;Estado
+PLC-RUNTIME;Compartir ciclo scan, scheduler y tags con LD y FBD;Propuesto
+PLC-ST;"Lexer/parser, AST/IR tipado; variables, expresiones, POU y funciones; límites de ejecución";Propuesto
+PLC-ST-SCL;Adaptador sintaxis/atributos/instrucciones Siemens según CPU;Propuesto
+PLC-ST-EXT;Extensiones ExST y Automation Basic con gramáticas separadas;Propuesto
+PLC-ST-C;"Cadena MatIEC a C; ejecutar aislado en simulación";Propuesto
+PLC-ST-LLVM;Adaptador RuSTy sin acceso a E/S física;Propuesto
+PLC-XML;Importador compartido de proyectos IEC;Propuesto

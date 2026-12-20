@@ -1,0 +1,12 @@
+{
+  "id": "CS-026",
+  "categoria_id": "39",
+  "motor": "CS-CLR",
+  "entorno": "CS-CLR",
+  "renderizador": "CS-CLR",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "C#",
+  "parametros": {},
+  "soporte": "Lenguaje relacionado",
+  "dependencias_candidatas": []
+}

@@ -1,0 +1,23 @@
+﻿ID;Año propuesto;Nombre;Subfamilia;Soporte;Motor candidato;Origen;Estado;Fuente;Observación
+REX-001;1970;EXEC 2;REXX;Por clasificar;REX-VM;MASTER;Pendiente;"Estimado!342; Estimado!2654; Estimado!2655; milenio 1.87!340";Fecha original no verificada
+REX-002;1979;REXX;REXX;Por clasificar;REX-VM;MASTER;Pendiente;"Estimado!841; Estimado!4242";Fecha original no verificada
+REX-003;1987;ARexx;REXX;Por clasificar;REX-VM;MASTER;Pendiente;"Estimado!1459; Estimado!1460; Estimado!1947";Fecha original no verificada
+REX-004;1988;Object REXX;REXX;Por clasificar;REX-VM;MASTER;Pendiente;"Estimado!1584; Estimado!3776";Fecha original no verificada
+REX-005;1990;NetRexx;REXX;Por clasificar;REX-VM;MASTER;Pendiente;"Estimado!3695; Estimado!5734";Fecha original no verificada
+REX-006;;Regina REXX;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-007;;BRexx;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-008;;ooRexx;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-009;;Rexx/imc;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-010;;REXX/VM;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-011;;TSO/E REXX;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-012;;OS/2 REXX;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-013;;Personal REXX;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-014;;Enterprise REXX;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-015;;uni-REXX;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-016;;Rexx for CICS;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-017;;REXX for z/OS UNIX;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-018;;REXX for VSE;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-019;;REXX for IBM i;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-020;;RexxScript;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-021;;EXEC;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación
+REX-022;;ANSI REXX;REXX;Por clasificar;REX-VM;Nuevo candidato;Pendiente;"Conocimiento histórico; sin consulta externa";Verificar identidad, fecha y clasificación

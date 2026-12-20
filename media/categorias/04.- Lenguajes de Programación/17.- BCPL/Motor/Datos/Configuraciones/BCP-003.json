@@ -1,0 +1,12 @@
+{
+  "id": "BCP-003",
+  "categoria_id": "17",
+  "motor": "M17-01",
+  "entorno": "M17-01",
+  "renderizador": "M17-01",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "BCPL",
+  "parametros": {},
+  "soporte": "Por verificar",
+  "dependencias_candidatas": []
+}

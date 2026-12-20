@@ -1,0 +1,12 @@
+{
+  "id": "SH-015",
+  "categoria_id": "53",
+  "motor": "SH-OFF",
+  "entorno": "SH-OFF",
+  "renderizador": "SH-OFF",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Shader Languages",
+  "parametros": {},
+  "soporte": "Perfil de producto",
+  "dependencias_candidatas": []
+}

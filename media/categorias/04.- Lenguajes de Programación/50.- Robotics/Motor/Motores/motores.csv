@@ -1,0 +1,6 @@
+﻿ID;Alcance;Estado
+ROB-IND;"Núcleo de robot virtual, estado, marcos, trayectoria, reloj, E/S y adaptadores por lenguaje; no hardware real";Propuesto
+ROB-TASK;Planificador de tareas y objetos, adaptadores históricos y simbólicos;Propuesto
+ROB-GRID;"Mundo cuadriculado y agentes; ejecución determinista para Karel y educativos";Propuesto
+ROB-EDU;"Motor educativo de sensores y actuadores virtuales; reutilizar runtimes C/BASIC según perfil";Propuesto
+ROB-IO;Importador de proyectos y representación neutral de poses y operaciones;Propuesto

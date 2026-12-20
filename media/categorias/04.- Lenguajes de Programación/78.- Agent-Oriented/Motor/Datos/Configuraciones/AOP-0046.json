@@ -1,0 +1,12 @@
+{
+  "id": "AOP-0046",
+  "categoria_id": "78",
+  "motor": "AOP-02",
+  "entorno": "AOP-02",
+  "renderizador": "AOP-02",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Lenguaje de contenido",
+  "parametros": {},
+  "soporte": "Mensajes locales",
+  "dependencias_candidatas": []
+}

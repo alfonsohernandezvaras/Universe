@@ -1,0 +1,12 @@
+{
+  "id": "ST-004",
+  "categoria_id": "45",
+  "motor": "PLC-ST",
+  "entorno": "PLC-ST",
+  "renderizador": "PLC-ST",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Structured Text (ST)",
+  "parametros": {},
+  "soporte": "Perfil normativo",
+  "dependencias_candidatas": []
+}

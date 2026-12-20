@@ -1,0 +1,4 @@
+﻿ID;Motor;Alcance propuesto;Estado
+OISC-01;OISC-01;Ensamblador, memoria y trazas / Binario / consola;Propuesto
+OISC-02;OISC-02;Panel de registros / Estado de máquina;Propuesto
+OISC-03;OISC-03;Editor por arquitectura y simulador / Memoria y traza;Propuesto

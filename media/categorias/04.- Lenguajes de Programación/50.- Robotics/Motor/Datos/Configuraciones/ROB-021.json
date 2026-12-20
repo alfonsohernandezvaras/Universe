@@ -1,0 +1,12 @@
+{
+  "id": "ROB-021",
+  "categoria_id": "50",
+  "motor": "ROB-GRID",
+  "entorno": "ROB-GRID",
+  "renderizador": "ROB-GRID",
+  "estado": "pendiente_validacion",
+  "subfamilia_inventario": "Robotics Languages",
+  "parametros": {},
+  "soporte": "Dialecto",
+  "dependencias_candidatas": []
+}

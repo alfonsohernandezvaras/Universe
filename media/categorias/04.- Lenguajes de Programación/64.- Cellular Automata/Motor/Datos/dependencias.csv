@@ -1,0 +1,63 @@
+﻿id_card;motor;soporte;categoria_destino;id_candidato;motor_candidato;relacion_propuesta;estado
+CA-0001;CA-01;Rejilla y reglas;;;;;sin_vinculo_propuesto
+CA-0002;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0003;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0004;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0005;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0006;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0007;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0008;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0009;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0010;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0011;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0012;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0013;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0014;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0015;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0016;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0017;CA-02;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0018;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0019;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0020;CA-02;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0021;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0022;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0023;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0024;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0025;CA-02;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0026;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0027;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0028;CA-03;Rejilla / grafo;;;;;sin_vinculo_propuesto
+CA-0029;CA-03;Compilador / intérprete;;;;;sin_vinculo_propuesto
+CA-0030;CA-03;Compilador / intérprete;;;;;sin_vinculo_propuesto
+CA-0031;CA-03;Compilador / intérprete;;;;;sin_vinculo_propuesto
+CA-0032;CA-03;Compilador / intérprete;;;;;sin_vinculo_propuesto
+CA-0033;CA-03;Compilador / intérprete;;;;;sin_vinculo_propuesto
+CA-0034;CA-03;Intérprete;;;;;sin_vinculo_propuesto
+CA-0035;CA-03;Intérprete;;;;;sin_vinculo_propuesto
+CA-0036;CA-03;Intérprete;;;;;sin_vinculo_propuesto
+CA-0037;CA-03;Intérprete;;;;;sin_vinculo_propuesto
+CA-0038;CA-03;Intérprete;;;;;sin_vinculo_propuesto
+CA-0039;CA-03;Intérprete;;;;;sin_vinculo_propuesto
+CA-0040;CA-01;Rejilla 1D;;;;;sin_vinculo_propuesto
+CA-0041;CA-01;Rejilla 1D;;;;;sin_vinculo_propuesto
+CA-0042;CA-01;Rejilla 1D;;;;;sin_vinculo_propuesto
+CA-0043;CA-01;Rejilla 1D;;;;;sin_vinculo_propuesto
+CA-0044;CA-01;Rejilla 1D;;;;;sin_vinculo_propuesto
+CA-0045;CA-01;Rejilla 1D;;;;;sin_vinculo_propuesto
+CA-0046;CA-01;Rejilla 1D;;;;;sin_vinculo_propuesto
+CA-0047;CA-01;Rejilla 1D;;;;;sin_vinculo_propuesto
+CA-0048;CA-01;Rejilla 1D;;;;;sin_vinculo_propuesto
+CA-0049;CA-02;Rejilla 2D;;;;;sin_vinculo_propuesto
+CA-0050;CA-02;Rejilla 2D;;;;;sin_vinculo_propuesto
+CA-0051;CA-02;Rejilla 2D;;;;;sin_vinculo_propuesto
+CA-0052;CA-02;Rejilla 2D;;;;;sin_vinculo_propuesto
+CA-0053;CA-02;Rejilla 2D;;;;;sin_vinculo_propuesto
+CA-0054;CA-02;Rejilla 2D;;;;;sin_vinculo_propuesto
+CA-0055;CA-02;Rejilla 2D;;;;;sin_vinculo_propuesto
+CA-0056;CA-04;Simulador;;;;;sin_vinculo_propuesto
+CA-0057;CA-04;Simulador;;;;;sin_vinculo_propuesto
+CA-0058;CA-04;Simulador;;;;;sin_vinculo_propuesto
+CA-0059;CA-04;Simulador;;;;;sin_vinculo_propuesto
+CA-0060;CA-04;Simulador;;;;;sin_vinculo_propuesto
+CA-0061;CA-04;Simulador;;;;;sin_vinculo_propuesto
+CA-0062;CA-04;Simulador;;;;;sin_vinculo_propuesto

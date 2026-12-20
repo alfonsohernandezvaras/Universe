@@ -1,0 +1,39 @@
+﻿Origen;Destino;Relación;Fuente
+Structured Text (ST);ST IEC 61131-3 Ed. 1;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Structured Text (ST);ST IEC 61131-3 Ed. 2;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Structured Text (ST);ST IEC 61131-3 Ed. 3;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Structured Text (ST);ST IEC 61131-3 Ed. 4;Edición normativa;https://webstore.iec.ch/en/publication/68533
+Structured Text (ST);Siemens STEP 7 / TIA Portal ST;"Implementación de familia; no lenguaje distinto";https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf
+Structured Text (ST);Rockwell Studio 5000 Logix Designer ST;"Implementación de familia; no lenguaje distinto";https://www.rockwellautomation.com/en-us/docs/studio-5000-logix-designer/39-00/contents-ditamap/instruction-set/logix-designer-instruction-set.html
+Structured Text (ST);Schneider Unity Pro / Control Expert ST;"Implementación de familia; no lenguaje distinto";https://www.se.com/th/en/faqs/FA278538/
+Structured Text (ST);GE Proficy Logic Developer PLC ST;"Implementación de familia; no lenguaje distinto";https://cdn.logic-control.com/docs/emerson/machine-edition-software/Logic%20Developer%20-%20PLC%20Getting%20StartedGFK-1918S.pdf
+Structured Text (ST);Emerson PAC Machine Edition ST;"Implementación de familia; no lenguaje distinto";https://www.emerson.com/is/content/emerson/en/systems-and-software/programmable-logic-controllers/pacsystems-plcs/data-sheets/pds-pacsystems-pac-machine-edition-10.pdf
+Structured Text (ST);Mitsubishi GX Works3 ST;"Implementación de familia; no lenguaje distinto";https://dl.mitsubishielectric.com/dl/fa/document/manual/plc/sh081215eng/sh081215engas.pdf
+Structured Text (ST);CODESYS Development System ST;"Implementación de familia; no lenguaje distinto";https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_struct_reference_programming_languages_and_editors.html
+Structured Text (ST);Beckhoff TwinCAT 3 PLC ST;"Implementación de familia; no lenguaje distinto";https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528205707.html
+Structured Text (ST);Beckhoff TwinCAT PLC Control ST;"Implementación de familia; no lenguaje distinto";https://infosys.beckhoff.com/content/1033/tcquickstart/5281652875.html
+Structured Text (ST);ABB AC500 Automation Builder ST;"Implementación de familia; no lenguaje distinto";https://en.help.plc.abb.com/software_short_description_automation_builder.html
+Structured Text (ST);Omron Sysmac Studio ST;"Implementación de familia; no lenguaje distinto";https://www.ia.omron.com/sysmac/data/pdf/p122-e1-02_nx1p2_sysmac-se20.pdf
+Structured Text (ST);Panasonic FPWIN Pro ST;"Implementación de familia; no lenguaje distinto";https://industry.panasonic.eu/products/automation-devices-solutions/programmable-logic-controllers-plc/plc-software/programming-software-control-fpwin-pro
+Structured Text (ST);Delta ISPSoft ST;"Implementación de familia; no lenguaje distinto";https://www.delta-americas.com/en-US/products/PLC-Programmable-Logic-Controllers/3630/
+Structured Text (ST);B&R Automation Studio ST;"Implementación de familia; no lenguaje distinto";https://www.br-automation.com/en-us/products/software/additional-information/programming/
+Structured Text (ST);Eaton easySoft / easyE4 ST;"Implementación de familia; no lenguaje distinto";https://documents.eaton.com/en-us/products/industrial-controls-drives-sensors/plcs-io/easye4-programmable-relays/v900/Content/15_methods/00_general.htm
+Structured Text (ST);KEYENCE KV STUDIO ST;"Implementación de familia; no lenguaje distinto";https://www.keyence.com/support/user/controls/plc/video/
+Structured Text (ST);ABB 800xA Control Builder ST;"Implementación de familia; no lenguaje distinto";https://new.abb.com/control-systems/ja/system-800xa/800xa-dcs/control-i-o/control-builder
+Structured Text (ST);Beremiz ST;"Implementación de familia; no lenguaje distinto";https://beremiz.org/
+Structured Text (ST);OpenPLC Editor ST;"Implementación de familia; no lenguaje distinto";https://edge.autonomylogic.com/docs/openplc-editor/overview/
+Structured Text (ST);Siemens SCL;Extensión / variante;https://cache.industry.siemens.com/dl/files/829/109814829/att_1120874/v1/s71200_system_manual_en-US_en-US.pdf
+Structured Text (ST);CODESYS Extended Structured Text (ExST);Extensión / variante;https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_f_programming_language_st.html
+Structured Text (ST);B&R Automation Basic;"Influencia / compatibilidad; no descendencia necesaria";https://www.br-automation.com/en-us/products/software/additional-information/programming/
+Structured Text (ST);Mitsubishi Inline ST;"Combinación de editores; cruce de familia";https://dl.mitsubishielectric.com/dl/fa/document/manual/plc/sh081215eng/sh081215engas.pdf
+Structured Text (ST);Siemens STEP 7 Classic S7-SCL;"Implementación de familia; no lenguaje distinto";Pendiente
+Structured Text (ST);Schneider PL7 ST;"Implementación de familia; no lenguaje distinto";Pendiente
+Structured Text (ST);Omron CX-Programmer ST;"Implementación de familia; no lenguaje distinto";Pendiente
+Structured Text (ST);Mitsubishi GX Works2 ST;"Implementación de familia; no lenguaje distinto";Pendiente
+Structured Text (ST);WAGO e!COCKPIT ST;"Implementación de familia; no lenguaje distinto";Pendiente
+Structured Text (ST);Phoenix Contact PLCnext Engineer ST;"Implementación de familia; no lenguaje distinto";Pendiente
+Structured Text (ST);Bosch Rexroth ctrlX PLC ST;"Implementación de familia; no lenguaje distinto";Pendiente
+Structured Text (ST);MatIEC;Adaptador / compilador;https://beremiz.readthedocs.io/en/latest/overview.html
+Structured Text (ST);RuSTy;Adaptador / compilador;https://github.com/PLC-lang/rusty
+Structured Text (ST);IronPLC;Adaptador / compilador;https://www.ironplc.com/
+Structured Text (ST);PLCopen XML (ST);Serialización y transferencia;https://www.plcopen.org/standards/logic/iec-61131-10/
