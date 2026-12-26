@@ -3,7 +3,17 @@ declare(strict_types=1);
 require_once __DIR__.'/lanzadores_helper.php';
 $ruta=(string)($_GET['ruta']??'');
 $launcher=universeLauncher($ruta);
+// Universe SSEM R28
+if ($ruta==='04.- Lenguajes de Programación/02.- Machine Code/01.- Manchester Baby (SSEM)' && $launcher!==null) {
+    header('Location: '.$launcher['url'],true,302);
+    exit;
+}
 if($launcher===null){http_response_code(404);exit('Kiosco no encontrado o archivo de inicio no configurado.');}
+// Universe · R24 · Abrir simuladores de computadora directamente
+if (str_starts_with($ruta,'03.- Simulación de Computadoras/') && !in_array('..',explode('/',$ruta),true)) {
+    header('Location: '.$launcher['url'], true, 302);
+    exit;
+}
 $parts=explode('/',$ruta);
 $name=preg_replace('/^\d+\s*\.-\s*/u','',end($parts));
 $parent=implode('/',array_slice($parts,0,-1));

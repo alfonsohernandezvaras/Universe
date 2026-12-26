@@ -1,0 +1,269 @@
+<!doctype html><html lang="es"><head><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Universe · Zuse Z3 · 1941</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:repeating-linear-gradient(0deg,#111615,#111615 2px,#101313 3px);color:#eae1c9;font:clamp(12px,.91vw,17px)/1.38 system-ui;--gold:#edc17c;--lit:#8af2cb;--line:#45463a;overflow:hidden}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #706348;border-radius:4px;background:linear-gradient(#36362f,#191a17 58%,#1d1d18);padding:.6em;min-width:0;box-shadow:inset 0 1px #ffffff15,0 2px 3px #0009;cursor:pointer}button{font-weight:600}button:hover,button.on,select:hover{border-color:var(--gold);color:#ffdd91;background:#42331e}button:active{transform:translateY(1px)}button:disabled{opacity:.5}button.live,#run{background:linear-gradient(#245547,#0e3029);color:var(--lit);border-color:#528472}button:focus-visible,select:focus-visible{outline:2px solid var(--lit)}select,option,input,textarea{background:#141b19}input,textarea{cursor:text;font-family:monospace;color:var(--lit)}header,footer,.row,nav{display:flex;align-items:center;gap:.55em}header{height:9vh;padding:0 1vw;border-bottom:1px solid #686148;box-shadow:0 3px 15px #000;white-space:nowrap}header strong{font: bold 2.4em Georgia;letter-spacing:-.05em;color:#ffdb9a}header small{font: .84em monospace;letter-spacing:.16em;color:#c2a472}nav{margin:auto}nav button{font-size:.9em;text-transform:uppercase;padding:.8em 1em}main{display:grid;grid-template-columns:17% 1fr 20%;gap:.7vw;padding:.7vw;height:85vh}aside,section,.panel{min-height:0;min-width:0;display:flex;flex-direction:column;gap:.68em}section,.panel{background:linear-gradient(122deg,#222825,#141918 70%);border:1px solid var(--line);border-radius:7px;box-shadow:inset 0 1px #ffffff10,0 4px 9px #0007;padding:.86em}h3,footer,.mono{font: bold .93em/1.35 monospace;letter-spacing:.06em;color:var(--gold);text-transform:uppercase;margin:0}h3{border-bottom:1px solid var(--line);padding-bottom:.48em}section{padding:0;overflow:hidden;gap:0}section h3{display:flex;justify-content:space-between;padding:.75em 1em}#screen{position:relative;flex:1;min-height:0}canvas{display:block;width:100%;height:100%;cursor:pointer}#caption{padding:.8em 1em;background:#18221e;min-height:4.5em;border-top:1px solid #535445;display:flex;align-items:center}footer{height:6vh;padding:0 1.3vw;justify-content:space-between;border-top:1px solid var(--line);background:#101412}b,#msg,#state{color:var(--lit)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:.55em}.row>*{flex:1}.row span{color:#c7caba}.row b{text-align:right;font:1.1em monospace;overflow-wrap:anywhere}p{margin:0;color:#c6c9bd}.big{font:1.65em Georgia;color:#ffe0a4}.grow{flex:1}#queue{overflow:hidden;flex:1;display:flex;flex-direction:column;justify-content:center;font:1.04em monospace}#queue div{padding:.35em .4em;white-space:pre;opacity:.73}#queue .now{background:#4f3e23;color:#ffdb8c;opacity:1;border-left:3px solid orange}#result{font:bold 2em monospace;line-height:1.3;text-align:center;background:#0d1410;color:#ffc460;text-shadow:0 0 12px #ff9f30a0;border:1px inset #46483c;padding:.16em;overflow-wrap:anywhere}#bits{display:flex;justify-content:space-between}#bits i{background:#332e23;border-radius:50%;width:1.15em;aspect-ratio:1;border:2px solid #0c0c09;box-shadow:0 1px #645c44}#bits i.hot{background:#ffdc78;box-shadow:0 0 9px #ffc448}#data{font-size:1.3em;width:100%;text-align:center}#status{font:1em monospace;min-height:2.5em}dialog{width:min(850px,90vw);max-height:94vh;background:#19211f;color:#eee4cb;border:1px solid #ab8c54;border-radius:10px;padding:1.6em}dialog::backdrop{background:#020807cd}dialog p{margin:.8em 0}dialog a{color:var(--lit)}textarea{width:100%;height:42vh;resize:none}#editor>div{display:grid;grid-template-columns:1fr 1fr;gap:1em}#code{font-size:1.2em}#editmsg{color:#ffcf88}#entry.pending{border-color:orange;box-shadow:0 0 15px #e6a24744}#story{line-height:1.5}#read{display:flex;gap:.55em}#read input{width:60%}#read select{width:40%}#speed{padding:0;width:100%;accent-color:#eabe77}#summary{font-size:.95em}#name{width:100%}
+@media(max-height:800px),(max-width:1250px){body{font-size:12px}.panel{gap:.48em;padding:.65em}main{grid-template-columns:18% 1fr 21%}button,select{padding:.48em}nav button{padding:.65em}#story{line-height:1.35}.big{font-size:1.45em}}
+@media(max-height:680px){body{font-size:11px}.panel{gap:.3em}aside{gap:.35em}#summary{display:none}}
+@media(max-width:1000px){header small{display:none}nav button{font-size:.75em}main{grid-template-columns:19% 1fr 22%}body{font-size:11px}}
+@media(max-width:780px),(orientation:portrait){body{overflow:auto}header,footer{height:auto;flex-wrap:wrap;padding:8px}nav{order:5;flex-wrap:wrap}main{height:auto;grid-template-columns:1fr 1fr}section{grid-row:1;grid-column:1/3;height:64vw}#queue{min-height:13em}footer{gap:1em}#editor>div{grid-template-columns:1fr}}
+</style></head><body>
+<header><strong>Z3</strong><small> KONRAD ZUSE<br> BERLÍN · 1941</small><nav id="tabs"></nav><button id="hist">Historia</button><button id="audio">Sonido ○</button><button id="full" title="Pantalla completa">⛶</button><button id="exit">Salir</button></header>
+<main><aside>
+<div class="panel"><h3>Mandos Z3</h3><div class="grid"><button id="power">⏻ POWER</button><button id="step">PASO</button><button id="run">INICIAR</button><button id="reset">RESET</button></div><div class="row"><span>Reloj</span><b id="rate"></b></div><input id="speed" aria-label="Velocidad" type="range" min="0" max="5" value="2"></div>
+<div class="panel"><h3>Película · 35 mm</h3><select id="library" aria-label="Programa"></select><p id="formula"></p><button id="edit">Editar / crear cinta</button></div>
+<div class="panel grow"><h3 id="position"></h3><div id="bits"></div><div id="queue"></div><div id="status"></div></div>
+</aside>
+<section><h3><span id="title"></span><span id="state"></span></h3><div id="screen"><canvas id="c" aria-label="Esquema interactivo de los componentes de la Z3"></canvas></div><div id="caption"></div></section>
+<aside><div class="panel" id="entry"><h3>Consola decimal</h3><div id="result">—</div><div class="row"><span id="ask">Entrada</span><b>× 10ⁿ</b></div><div id="read"><input id="data" aria-label="Cifras con signo" maxlength="5" value="3"><select id="exp" aria-label="Exponente decimal"></select></div><button id="send">Ingresar dato ↵</button></div>
+<div class="panel"><h3>Registros vivos</h3><div class="row"><span>R1</span><b id="r1"></b></div><div class="row"><span>R2</span><b id="r2"></b></div><div class="row"><span id="addr">M[00]</span><b id="mem"></b></div><div class="row"><span>Ciclos</span><b id="cycles"></b></div></div>
+<div class="panel grow"><h3>Guía del operador</h3><div class="big" id="subject"></div><p id="story"></p><div class="grow"></div><p id="summary"></p><button id="practice">Cómo empezar</button></div></aside></main>
+<footer><span>UNIVERSE　/　PIONERAS　·　01</span><span id="msg">Enciende POWER para comenzar</span><span>64 × 22 BITS　·　R43</span></footer>
+<dialog id="info"><button style="float:right" onclick="this.parentNode.close()">Cerrar ×</button><div id="text"></div></dialog>
+<dialog id="editor"><button style="float:right" onclick="this.parentNode.close()">Cerrar ×</button><h2>Taller de película perforada</h2><div><div><input id="name" placeholder="Nombre de tu copia"><textarea id="code" spellcheck="false"></textarea></div><div><h3>Una orden por fila</h3><p><b>Lu</b> pide un número al operador. <b>Ld</b> enciende la salida. Ambas detienen la marcha.</p><p><b>Ps 0</b> guarda R1 en M[00]. <b>Pr 0</b> recupera ese valor. Usa direcciones del 0 al 63. La primera carga ocupa R1 y la siguiente R2.</p><p><b>Ls1</b> suma, <b>Ls2</b> resta, <b>Lm</b> multiplica, <b>Li</b> divide y <b>Lw</b> calcula la raíz de R1. La operación deja el resultado en R1.</p><p>Para cambiar de orden, mueve la línea. Las ocho perforaciones se generan al montar la cinta.</p><button id="new">Nueva</button> <button id="save">Guardar y montar</button> <button id="remove">Borrar copia</button><p id="editmsg"></p></div></div></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),put=(id,v)=>$(id).textContent=v,bind=(id,fn)=>$(id).onclick=fn;
+const bin=(n,w)=>n.toString(2).padStart(w,'0'),pad=n=>String(n).padStart(2,'0'),fmt=v=>v==null?'—':Number(v.toPrecision(7)).toString();
+const ops={Lu:[112,9,'Entrada'],Ld:[120,9,'Salida'],Pr:[192,1,'Leer'],Ps:[128,1,'Guardar'],Lm:[72,16,'Producto'],Li:[80,18,'División'],Lw:[88,20,'Raíz'],Ls1:[96,3,'Suma'],Ls2:[104,4,'Resta']};
+function parse(src){
+ const lines=src.trim().split(/\r?\n/);if(lines.length>256)throw Error('Máximo 256 filas');
+ return lines.map((s,i)=>{let [op,a,...extra]=s.trim().split(/\s+/);let k=Object.keys(ops).find(x=>x.toLowerCase()==op.toLowerCase());
+ if(!k||extra.length||(['Pr','Ps'].includes(k)?(!/^\d{1,2}$/.test(a)||+a>63):a!==undefined))throw Error('Revisa la fila '+(i+1));
+ return ops[k][0]+(+a||0)})
+}
+function decode(byte){let k=byte>=192?'Pr':byte>=128?'Ps':Object.keys(ops).find(i=>ops[i][0]===byte);return [k,byte&63]}
+function label(b){let [k,a]=decode(b);return k+(['Pr','Ps'].includes(k)?' '+pad(a):'')}
+function word(v){
+ if(!Number.isFinite(v))throw Error('Resultado indefinido');
+ if(!v)return '01000000'+'0'.repeat(14);
+ let e=Math.floor(Math.log2(Math.abs(v))),m=Math.round((Math.abs(v)/2**e-1)*16384);
+ if(m===16384){m=0;e++}if(e>62||e< -63)throw Error('Exponente fuera de rango');
+ return +(v<0)+bin(e&127,7)+bin(m,14)
+}
+function value(s){let e=parseInt(s.slice(1,8),2);if(e>=64)e-=128;return e===-64?0:(s[0]==='1'?-1:1)*(1+parseInt(s.slice(8),2)/16384)*2**e}
+const q=v=>value(word(v)), ram=Array(64).fill(null),load2='Lu Ps 0 Lu Ps 1 Pr 0 Pr 1 ',sq='Lu Ps 0 Pr 0 Pr 0 Lm ';
+let lib=[
+['Pitágoras','√(A² + B²) · prueba 3 y 4','Lu Ps 0 Lu Ps 1 Pr 0 Pr 0 Lm Ps 2 Pr 1 Pr 1 Lm Pr 2 Ls1 Lw Ld',[3,4]],
+...['Suma','Resta','Producto','División'].map((n,i)=>[n,'A '+['+','−','×','÷'][i]+' B',load2+['Ls1','Ls2','Lm','Li'][i]+' Ld',[12,4]]),
+['Raíz cuadrada','√A · prueba 144','Lu Lw Ld',[144]],
+['Cuadrado','A × A',sq+'Ld',[9]],
+['Triángulo','Base × altura ÷ 2',load2+'Lm Ps 2 Lu Ps 3 Pr 2 Pr 3 Li Ld',[8,5,2]],
+['Media','(A + B) ÷ 2',load2+'Ls1 Ps 2 Lu Ps 3 Pr 2 Pr 3 Li Ld',[7,11,2]],
+['Hipotenusa al cuadrado','A² + B²','Lu Ps 0 Lu Ps 1 Pr 0 Pr 0 Lm Ps 2 Pr 1 Pr 1 Lm Pr 2 Ls1 Ld',[5,12]]
+].map(([n,f,s,d])=>({n,f,t:parse(s.replace(/ (?=[LP])/g,'\n')),d}));
+const stock=lib.length,key='universe.z3.r42';
+try{for(const o of JSON.parse(localStorage.getItem(key)||'[]'))lib.push({n:String(o.n),f:'Cinta local',t:parse(o.s),d:[]})}catch{}
+let film,pc=0,R=null,S=null,out=null,on=false,running=false,waiting=false,addr=0,cycles=0,left=0,duration=0,view=0,inputs=0,entry=0,historyLine='',fault='',relay=0,last='',context,mute=true,sw=false,acc=0;
+const rates=[.25,.5,1,2,5,15],speed=()=>rates[+$('speed').value],tape=()=>film.t,op=()=>decode(tape()[pc]??112)[0];
+function clickSound(){
+ if(mute||!context)return;
+ let a=context,o=a.createBufferSource(),g=a.createGain(),buf=a.createBuffer(1,1200,a.sampleRate),v=buf.getChannelData(0);
+ for(let i=0;i<v.length;i++)v[i]=(Math.random()-.5)*Math.exp(-i/155)*.27;
+ o.buffer=buf;o.connect(g);g.connect(a.destination);o.start()
+}
+function stop(){running=false;acc=0}
+function reset(){stop();moveAt=-1000;ram.fill(null);R=S=out=null;left=inputs=cycles=pc=addr=0;waiting=sw=false;last=fault='';historyLine='';suggest();update()}
+function mount(i){$('library').replaceChildren(...lib.map((o,j)=>new Option(pad(j+1)+' · '+o.n,j)));$('library').value=i;film=lib[i];put('formula',film.f);reset()}
+function suggest(){$('data').value=film.d[inputs]??'';$('exp').value='0'}
+function accept(){
+ if(!waiting)return;
+ let t=$('data').value.trim();if(!/^[+-]?\d{1,4}$/.test(t)){put('msg','Introduce de 1 a 4 cifras con signo opcional');return}
+ entry=+t*10**(+$('exp').value);waiting=false;left=duration=9+4*Math.abs(+$('exp').value);inputs++;$('data').value='';$('data').blur();update()
+}
+function tick(){
+ if(!on||waiting||fault||pc>=tape().length)return;
+ let b=tape()[pc],[k,a]=decode(b);
+ if(!left){
+ if(k==='Lu'){if(inputs)suggest();waiting=true;update();$('data').focus();$('data').select();return}
+ if(k==='Pr'||k==='Ps')addr=a;
+ left=duration=ops[k][1];if(k==='Ls2'&&R<S)left++;
+ if(k==='Ld'&&R)left+=4*Math.min(8,Math.abs(Math.floor(Math.log10(Math.abs(R)))));
+ }
+ cycles++;left--;clickSound();
+ if(!left){
+ let x=R??0,y=S??0,n;
+ switch(k){
+ case 'Lu':R=q(entry);S=null;break;
+ case 'Ld':out=x;R=S=null;stop();break;
+ case 'Ps':ram[a]=word(x);R=S=null;break;
+ case 'Pr':n=ram[a]?value(ram[a]):0;if(R===null)R=n;else S=n;break;
+ default:
+ if(k==='Li'&&!y)throw Error('División por cero');
+ if(k==='Lw'&&x<0)throw Error('Raíz negativa');
+ R=q(({Lm:()=>x*y,Li:()=>x/y,Lw:()=>Math.sqrt(x),Ls1:()=>x+y,Ls2:()=>x-y})[k]());S=null;
+ }
+ last=label(b);historyLine=last+'   ·   '+(k==='Ps'?'M['+pad(a)+'] ← '+fmt(x):k==='Ld'?'Lámparas ← '+fmt(out):k==='Pr'?'M['+pad(a)+'] → '+fmt(n):k==='Lu'?'R1 ← '+fmt(R):(k==='Lw'?'√'+fmt(x):fmt(x)+' '+({Lm:'×',Li:'÷',Ls1:'+',Ls2:'−'})[k]+' '+fmt(y))+' = '+fmt(R));
+ pc++;moveAt=performance.now();if(pc===tape().length)stop()
+ }
+ update()
+}
+function advance(){try{tick()}catch(e){stop();fault=e.message;update()}}
+function start(single){
+ if(!on||fault)return;
+ if(!single&&running&&!waiting){stop();update();return}
+ if(pc===tape().length)reset();
+ running=!single;
+ if(waiting){$('data').focus();return}
+ if(single){do{advance()}while(left&&!fault)}else advance()
+}
+const pages=[
+['Z3 Simulator','Sala de máquinas','De la cinta al relé','En Berlín, en 1941, la Z3 seguía una secuencia de órdenes perforadas. La película contiene el programa. Los armarios conservan los números.','Pulsa un gabinete, la consola o el lector para ampliar.'],
+['Memoria','Banco de memoria · 64 palabras','Un relé por bit','Cada fila guarda un número. Ámbar indica el signo, azul el exponente y verde la fracción. Una fila gris aún no recibió datos.','Selecciona una fila para ver su valor y su representación binaria.'],
+['Aritmética','Unidad aritmética','Dos caminos','La parte A trabaja con exponentes. La B opera con las cifras significativas. Para sumar, hay que igualar exponentes. Para multiplicar se suman los exponentes.','Pr carga R1 y luego R2. La operación devuelve su resultado a R1.'],
+['Relés','Laboratorio de relés','El contacto','Una corriente en la bobina atrae la armadura y conmuta el contacto. Un resorte la devuelve al cortar la corriente. Esta ampliación sigue un bit de R1.','Pulsa la bobina para probarla de forma aislada o elige otro bit.'],
+['Lector','Película perforada · 8 pistas','Ocho posiciones','Cada fila representa una orden. Pr y Ps reservan seis posiciones para la dirección. Las otras órdenes llevan un código fijo. La película avanza en orden, sin salto condicional.','La línea dorada marca la fila que se va a ejecutar.'],
+['Consola','Puesto del operador','Entrada decimal','Lu detiene la lectura hasta que se confirme un dato. Introduce hasta cuatro cifras y elige una potencia de diez. Para 3,5 escribe 35 con exponente −1.','Ld detiene el avance y presenta el resultado. Iniciar continúa si queda cinta.']
+];
+pages.forEach((p,i)=>{let b=document.createElement('button');b.textContent=p[0];b.onclick=()=>show(i);$('tabs').append(b)});
+function show(i){view=i;sw=false;[...$('tabs').children].forEach((b,j)=>b.classList.toggle('on',i===j));['title','subject','story','summary'].forEach((id,j)=>put(id,pages[i][j+1]));update()}
+function display(v){
+ if(v==null)return ['',''];if(v===0)return ['00000','0'];
+ let e=Math.max(-8,Math.floor(Math.log10(Math.abs(v)))-3),d=Math.round(Math.abs(v)/10**e);
+ if(e>8||!d)return ['','!'];return [String(d).padStart(5,'0'),String(e)]
+}
+function update(){
+ const end=pc>=tape().length,k=op(),b=tape()[pc],status=!on?'APAGADA':fault?'FALLO':waiting?'ESPERA · Lu':end?'FIN DE CINTA':running?'EN MARCHA':left?'PAUSA':'LISTA';
+ put('state',status);put('power',on?'● POWER':'⏻ POWER');$('power').classList.toggle('live',on);$('run').disabled=$('step').disabled=!on||!!fault;
+ put('run',end?'REPETIR':waiting?'ESPERA':running?'PAUSA':'INICIAR');
+ $('run').disabled=$('step').disabled=!on||!!fault||waiting;
+ const pit=film===lib[0]||film===lib[9],question=pit?'Cateto '+(inputs?'B · 2/2':'A · 1/2'):'Dato '+(inputs+1);
+ const nextB=pit&&inputs===1&&!waiting&&!end;
+ put('rate',(16/3*speed()).toFixed(2)+' Hz');put('position','Fila '+pad(Math.min(pc+1,tape().length))+' / '+tape().length);
+ $('bits').innerHTML=(end?'00000000':bin(b,8)).split('').map(v=>'<i class="'+(on&&v==='1'?'hot':'')+'"></i>').join('');
+ let rows='',count=Math.max(1,Math.min(9,Math.floor($('queue').clientHeight/29))),from=Math.max(0,Math.min(pc-Math.floor(count/2),tape().length-count));
+ tape().slice(from,from+count).forEach((u,i)=>{rows+='<div class="'+(i+from===pc?'now':'')+'">'+pad(i+from+1)+'  '+label(u).padEnd(6)+' '+ops[decode(u)[0]][2]+'</div>'});$('queue').innerHTML=rows;
+ put('status',fault||(!on?'Sin alimentación':end?'Película terminada':waiting?'Lu · confirma el dato':label(b)+' · '+ops[k][2]+(left?' · '+(duration-left)+'/'+duration:'')));
+ $('entry').classList.toggle('pending',waiting);put('ask',waiting?question:nextB?'Guardando A…':'Entrada');$('send').disabled=!waiting;put('send',waiting?'Confirmar '+question+' ↵':'Ingresar dato ↵');$('data').disabled=$('exp').disabled=!waiting&&(pc!==0||left>0);
+ for(let [id,v] of [['r1',R],['r2',S],['mem',ram[addr]?value(ram[addr]):null],['result',out]])put(id,fmt(v));
+ put('addr','M['+pad(addr)+']');put('cycles',cycles);
+ put('caption',fault?'Detención · '+fault+'. Pulsa RESET para reiniciar.':nextB?(running?'Guardando el primer cateto en M[00]. A continuación se pedirá el cateto B.':'Pulsa PASO para avanzar hasta el cateto B.'):waiting?question+' · Escribe el valor y confirma con Enter.'+((film.d[inputs]!=null)?' Valor sugerido para esta demostración: '+film.d[inputs]+'.':''):!on?'Pulsa POWER para energizar los bancos de relés. Elige una película y pulsa INICIAR.':(historyLine||'Máquina energizada. INICIAR avanza automáticamente y PASO ejecuta una orden.')+(end?'   ·   Fin de película.':''));
+ put('msg',fault||(!on?'En espera':waiting?'Esperando al operador':end?'Resultado   '+fmt(out):left?ops[k][2]+'   ·   ciclo '+(duration-left)+' de '+duration:film.n));
+ dirty=true
+}
+let dirty=true,moveAt=-1000,phase=0;
+function filmPos(){return pc-Math.max(0,1-(performance.now()-moveAt)/Math.min(130,175/speed()))}
+for(let i=-8;i<=8;i++)$('exp').add(new Option('10 ^ '+i,i));
+bind('power',()=>{on=!on;reset();clickSound()});bind('step',()=>start(true));bind('run',()=>start(false));bind('reset',reset);bind('send',()=>{accept();if(!running&&left&&!waiting)while(left&&!fault)advance()});
+$('speed').oninput=update;$('library').onchange=e=>mount(+e.target.value);
+bind('audio',()=>{context??=new AudioContext();context.resume();mute=!mute;put('audio',mute?'Sonido ○':'Sonido ●');clickSound()});
+bind('full',()=>{if(document.fullscreenElement)document.exitFullscreen();else if(window.frameElement?.id==='universeZ3')parent.postMessage('Z3-full',location.origin);else document.documentElement.requestFullscreen?.().catch(()=>{})});
+bind('exit',()=>{stop();if(window.frameElement?.id==='universeZ3')parent.postMessage('Z3-exit',location.origin);else if(location.pathname.includes('/media/categorias/'))location.assign('../../../../../categoria.php?ruta='+encodeURIComponent('03.- Simulación de Computadoras/01.- Pioneras y Prototipos'));else{on=false;reset();show(0);put('msg','Sesión finalizada. Puedes cerrar la pestaña.')}});
+function info(html){stop();update();$('text').innerHTML=html;$('info').showModal()}
+bind('hist',()=>info('<h2>Berlín · 12 de mayo de 1941</h2><p>Konrad Zuse presentó la Z3, una calculadora automática programable de relés. La original fue destruida en 1943. Una reconstrucción posterior se conserva en el Deutsches Museum. Esta sala es una interpretación gráfica de sus módulos.</p><h3>Una máquina electromecánica</h3><p>Un motor y un distribuidor de contactos coordinaban cinco etapas por ciclo. La corriente accionaba bobinas que movían contactos. Se usaban unos 600 relés para el procesador y unos 1.800 para el almacenamiento y sus circuitos. El conjunto se suele estimar en unos 2.600.</p><p>El lector interpreta una fila de ocho bits. Dos registros alimentan los circuitos de exponente y mantisa. La memoria contiene 64 números, pero la película guarda el programa. La Baby de 1948, en cambio, guardó instrucciones en memoria electrónica.</p><h3>Hasta dónde llega esta recreación</h3><p>Son funcionales las nueve órdenes, la codificación de la cinta y la memoria de 22 bits. Los paneles, el sonido y la mecánica son esquemáticos. Los cálculos se redondean al formato de memoria, con tiempos aproximados de conversión y sin solapamiento de escritura. Los errores de dominio y rango detienen el modelo. El visor lateral conserva el resultado numérico aunque el panel decimal quede fuera de rango.</p><p>Fuente técnica · Raúl Rojas, <a target="_blank" rel="noopener" href="https://ed-thelen.org/comp-hist/Zuse_Z1_and_Z3.pdf">Konrad Zuse’s Legacy: The Architecture of the Z1 and Z3</a>, IEEE Annals of the History of Computing, 1997, tablas 1 y 2 y figura 2.</p>'));
+bind('practice',()=>info('<h2>Tu primera película · Pitágoras</h2><p>1. Selecciona Pitágoras, enciende POWER y pulsa INICIAR. El lector se detendrá al encontrar Lu.</p><p>2. Confirma el cateto A con 3. La máquina lo guarda en M[00]. Espera a que aparezca Cateto B · 2/2 y confirma 4.</p><p>3. M[01] guarda el segundo cateto. La Z3 calcula los cuadrados y guarda 9 en M[02]. Luego suma 16 y 9 y extrae la raíz. Ld muestra 5.</p><p>4. Prueba 5 y 12. PASO ejecuta una orden por pulsación. En modo paso, confirmar un dato completa Lu. El botón RESET borra los datos y rebobina la película.</p><p>El reloj nominal es 5,33 Hz. El control de velocidad acelera la demostración. Teclas · P encendido, espacio marcha/pausa, flecha derecha paso, R reinicio y F8 editor.</p>'));
+function listCode(){return film.t.map(label).join('\n')}
+bind('edit',()=>{stop();update();$('code').value=listCode();$('name').value=$('library').selectedIndex<stock?'':film.n;$('remove').disabled=$('library').selectedIndex<stock;put('editmsg','Las copias se guardan en este navegador.');$('editor').showModal()});
+bind('new',()=>{$('code').value='Lu\nLd';$('name').value='';$('remove').disabled=true;$('name').focus()});
+function persist(next,i){try{localStorage.setItem(key,JSON.stringify(next.slice(stock).map(o=>({n:o.n,s:o.t.map(label).join('\n')}))));lib=next;mount(i);$('editor').close()}catch{put('editmsg','No se pudo guardar en este navegador.')}}
+bind('save',()=>{try{let n=$('name').value.trim(),t=parse($('code').value),i=lib.findIndex(o=>o.n===n);if(!n||n.length>48||i>=0&&(i<stock||lib[i]!==film))throw Error('Elige un nombre nuevo de 1 a 48 caracteres.');let next=lib.slice();if(i<0)i=next.length;next[i]={n,t,d:[],f:'Cinta local'};persist(next,i)}catch(e){put('editmsg',e.message)}});
+bind('remove',()=>{if(lib.indexOf(film)>=stock&&confirm('¿Borrar esta cinta local?'))persist(lib.filter(o=>o!==film),0)});
+document.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]'))return;
+ if(e.key==='Enter'&&waiting){e.preventDefault();if(!e.repeat)$('send').click();return}
+ if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;
+ let id=({p:'power',r:'reset',' ':'run',arrowright:'step',f8:'edit'})[e.key.toLowerCase()];if(id){e.preventDefault();if(!e.repeat)$(id).click()}});
+const c=$('c'),g=c.getContext('2d'),gold='#efc384',mint='#89f3c0',steel='#98aca6',ink='#101717',copper='#bc7744',cream='#f5e6c7';
+let hits=[],scale,ox,oy;
+function rect(x,y,w,h,col,r=0){g.fillStyle=col;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()}
+function grad(x,y,w,h,cols,horiz=false,r=0){let z=g.createLinearGradient(x,y,horiz?x+w:x,horiz?y:y+h);cols.split(' ').forEach((v,i,a)=>z.addColorStop(i/(a.length-1),v));rect(x,y,w,h,z,r)}
+function dot(x,y,r,col){g.fillStyle=col;g.beginPath();g.arc(x,y,r,0,7);g.fill()}
+function line(x,y,X,Y,col,w=2){g.strokeStyle=col;g.lineWidth=w;g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);g.stroke()}
+function txt(s,x,y,size=16,col=cream,align='center'){g.textAlign=align;g.fillStyle=col;g.font='bold '+size+'px monospace';g.fillText(s,x,y)}
+function hit(x,y,w,h,fn){hits.push({x,y,w,h,fn})}
+c.onclick=e=>{let r=c.getBoundingClientRect(),x=((e.clientX-r.x)*c.width/r.width-ox)/scale,y=((e.clientY-r.y)*c.height/r.height-oy)/scale;hits.slice().reverse().find(a=>x>=a.x&&x<=a.x+a.w&&y>=a.y&&y<=a.y+a.h)?.fn()};
+function lamp(x,y,r,active,col=gold){dot(x,y+1,r+2,'#6d6552');dot(x,y,r+2,'#101512');if(active){g.shadowColor=col;g.shadowBlur=r*1.7;dot(x,y,r,col);g.shadowBlur=0;dot(x-r*.21,y-r*.25,r*.36,'#fffbdc')}else dot(x,y,r,'#363932')}
+function screw(x,y){dot(x,y,4,'#131614');dot(x,y,3,'#a99b7f');line(x-2,y+1,x+2,y-1,'#342b26',1)}
+function plate(x,y,w,h){rect(x+4,y+7,w,h,'#0008',6);grad(x,y,w,h,'#aa9e80 #554f41 #252823',false,5);grad(x+3,y+3,w-6,h-6,'#484f47 #2d3531 #202826',false,4);for(let u of [x+10,x+w-10])for(let v of [y+10,y+h-10])screw(u,v)}
+function wood(x,y,w,h){grad(x,y,w,h,'#301c13 #a56838 #744121 #8e532b #462413',true,3);for(let j=2;j<h;j+=4)line(x,y+j,x+w,y+j,'#31180e40',1)}
+function header(s,x,y,w){rect(x,y,w,30,'#141b19',3);txt(s,x+w/2,y+21,16,gold)}
+function dots(s,x,y,w,r){for(let j=0;j<s.length;j++)lamp(x+j*w,y,r,on&&s[j]==='1',j===0?gold:j<8?'#7bdfff':mint)}
+function bank(x,y,id){
+ let w=292,h=391;
+ rect(x+8,y-6,w,h+8,'#57432c',3);rect(x+5,y+7,w+8,h,'#0007',6);
+ wood(x,y,w,h);rect(x+10,y+12,w-20,h-25,'#171c1a');plate(x+13,y+12,w-26,40);
+ txt(['I   ·   MEMORIA  00–31','II   ·   MEMORIA  32–63','III   ·   CÁLCULO'][id],x+w/2,y+38,17,gold);
+ for(let k=0;k<8;k++){
+ let v=y+58+k*39;grad(x+13,v,w-26,37,'#667064 #232a28 #121615 #53574a',false,2);
+ for(let j=0;j<11;j++){
+ let u=x+22+j*23;
+ rect(u,v+3,20,30,'#101514',2);
+ grad(u+2,v+5,16,15,'#53361f #c78148 #8e4b28 #412718',true,1);
+ for(let l=0;l<5;l++)line(u+2,v+6+l*3,u+18,v+6+l*3,'#3115079c',1);
+ rect(u+4,v+4,12,3,'#b7afa0');rect(u+4,v+19,12,3,'#939688');
+ for(let b=0;b<8;b++){
+ let a=id*32+k*4+(b>>1),bit=(b%2)*11+j,active=id<2?ram[a]?.[bit]==='1':(k<3?R!=null&&word(R)[bit]==='1':k<6?S!=null&&word(S)[bit]==='1':bin(tape()[pc]??0,8)[(j+b)%8]==='1'&&(k===6||left>0));
+ rect(u+2+(b%4)*4,v+23+(b>>2)*5,3,3,on&&active?mint:'#615e4d')}
+ }
+ for(let t of [x+17,x+w-17]){line(t,v+7,t,v+29,'#aa7440',2);dot(t,v+4,2,gold);dot(t,v+31,2,gold)}
+ if(on&&id<2&&addr>>5===id&&(addr%32>>2)===k&&ram[addr])rect(x+10,v,4,35,mint)
+ }
+ for(let u of [x+22,x+w-22])screw(u,y+h-10);
+ hit(x,y,w,h,()=>{if(id<2)addr=id*32;show(id===2?2:1)})
+}
+function filmStrip(x,y,w,h,pitch){
+ rect(x,y,w,h,'#090e0c');let gap=w/11;
+ for(let i=0;i<tape().length;i++){
+ let yy=y+h/2+(i-filmPos())*pitch;if(yy<y+pitch*.42||yy>y+h-pitch*.42)continue;
+ rect(x+2,yy-pitch*.49,w-4,pitch*.98,i===pc?'#edc278':'#a78d63');
+ for(let j=0;j<8;j++)if(bin(tape()[i],8)[j]==='1')dot(x+(j+2)*gap,yy,Math.min(pitch*.33,gap*.36),ink);
+ for(let a of [x+gap*.45,x+w-gap*1.05])rect(a,yy-pitch*.25,gap*.6,pitch*.5,ink);
+ }
+ line(x-6,y+h/2,x+w+6,y+h/2,'#ff682c',2)
+}
+function reel(x,y,r){dot(x+3,y+6,r,'#0007');dot(x,y,r,'#b5ac91');dot(x,y,r-3,'#65695e');dot(x,y,r*.85,'#979a88');for(let i=0;i<6;i++){let a=i*Math.PI/3+filmPos()*.34;dot(x+Math.cos(a)*r*.61,y+Math.sin(a)*r*.61,r*.19,'#222927')}dot(x,y,r*.24,'#433b2e');dot(x,y,r*.15,gold);screw(x,y)}
+function consolePanel(){
+ plate(52,42,896,554);header('AUSGABE    ·    INDICADOR DECIMAL',100,63,800);
+ let [digits,e]=display(out);
+ for(let j=0;j<5;j++){let x=174+j*157;rect(x-65,106,130,194,'#19211f',6);for(let i=0;i<10;i++){
+ let u=x-25+i%2*50,v=131+Math.floor(i/2)*37;lamp(u,v,12,digits[j]===String(i)&&on);txt(i,u,v+5,15,digits[j]===String(i)?ink:steel)}}
+ txt((out==null?'':out<0?'−':'+')+' '+(digits||(e==='!'?'FUERA DE ESCALA':'—'))+'  ×  10 ^ '+(e||'—'),500,337,23,gold);
+ header('EINGABE    ·    TECLADO DECIMAL',100,353,800);
+ for(let i=0;i<12;i++){let u=107+i*66;dot(u+31,430,28,ink);dot(u+31,427,24,'#c9bb98');txt(['±','0','1','2','3','4','5','6','7','8','9','⌫'][i],u+31,435,22,ink);hit(u,398,64,64,()=>{let d=$('data');if(d.disabled)return;if(i===0)d.value=d.value.startsWith('-')?d.value.slice(1):'-'+d.value;else if(i===11)d.value=d.value.slice(0,-1);else{if(d.selectionStart===0&&d.selectionEnd===d.value.length)d.value='';if(d.value.replace(/[-+]/g,'').length<4)d.value+=i-1;}dirty=true})}
+ for(let i=-8;i<=8;i++){let x=112+(i+8)*46;rect(x,475,40,35,+$('exp').value===i?gold:ink,4);txt(i,x+20,498,17,+$('exp').value===i?ink:cream);hit(x,475,40,35,()=>{if($('exp').disabled)return;$('exp').value=i;dirty=true})}
+ txt(($('data').value||'—')+' × 10 ^ '+$('exp').value,320,563,24,mint);rect(565,528,309,49,waiting?'#27664f':ink,5);txt('CONFIRMAR   ↵',720,559,19,waiting?mint:steel);hit(565,528,309,49,()=>$('send').click())
+}
+function draw(){
+ dirty=false;hits=[];let w=c.width,h=c.height;scale=Math.min(w/1000,h/650);ox=(w-1000*scale)/2;oy=(h-650*scale)/2;
+ g.setTransform(1,0,0,1,0,0);grad(0,0,w,h,'#121d1e #243736 #0b1516');g.setTransform(scale,0,0,scale,ox,oy);
+ for(let i=-400;i<1500;i+=25)line(i,-500,i,1200,'#a9cec20b',1);for(let i=-400;i<1200;i+=25)line(-500,i,1500,i,'#a9cec20b',1);
+ if(view===0){
+ for(let i=0;i<3;i++)bank(34+i*313,27,i);
+ for(let i=0;i<6;i++){g.beginPath();g.moveTo(233+i*8,420);g.bezierCurveTo(250,566+i*4,505,425,645+i*10,411);g.strokeStyle=['#251c12','#a06b38','#423727'][i%3];g.lineWidth=4;g.stroke()}
+ wood(35,445,928,164);rect(37,604,924,16,'#392115');plate(54,433,307,155);filmStrip(178,439,58,140,12);reel(116,495,47);reel(297,495,47);txt('LECTOR',115,570,15);txt(pad(pc)+' / '+tape().length,297,570,15,gold);hit(54,433,307,155,()=>show(4));
+ plate(373,465,178,123);txt('TAKT',462,492,17,gold);for(let i=0;i<5;i++)lamp(402+i*30,515,8,on&&(phase===i),mint);rect(397,539,130,32,on?'#185643':'#803721',5);txt('⏻  POWER',462,561,16);hit(397,539,130,32,()=>$('power').click());hit(374,465,177,68,()=>show(3));
+ plate(566,433,378,155);txt('KONRAD  ZUSE    ·    Z 3',755,458,17,gold);rect(585,470,340,35,ink,4);
+ let [digits,e]=display(out);for(let i=0;i<5;i++){lamp(614+i*48,486,12,!!digits);txt(digits[i]||'·',614+i*48,492,17,digits?ink:steel)}
+ txt(digits?(out<0?'− ':'+ ')+'E'+e:'E —',873,493,18,gold);
+ for(let i=0;i<34;i++){let x=598+i%17*19,y=527+Math.floor(i/17)*22;dot(x,y+2,8,'#101413');dot(x,y,7,i%5===0?'#ab5632':'#d3c3a5')}
+ txt('CONSOLA',754,578,14);hit(566,433,378,155,()=>show(5));
+ }else if(view===1){
+ for(let j=0;j<64;j++){let x=24+485*(j>>5),y=39+j%32*17;
+ if(j===addr)rect(x,y-13,463,17,'#73512a',2);
+ txt(pad(j),x+20,y,14,gold);let s=ram[j];
+ for(let k=0;k<22;k++)rect(x+48+14*k,y-10,10,10,!s?'#44504c':s[k]==='0'?'#0b1313':k===0?gold:k<8?'#7bdfff':mint,2);
+ txt(s?fmt(value(s)):'·',x+454,y,14,s?cream:steel,'right');hit(x,y-13,463,17,()=>{addr=j;update()})}
+ let s=ram[addr]||'·'.repeat(22);txt('M['+pad(addr)+']    '+s[0]+'    '+s.slice(1,8)+'    '+s.slice(8)+'    '+(ram[addr]?fmt(value(s)):'vacía'),500,613,22,gold)
+ }else if(view===2){
+ for(let i=0;i<2;i++){let y=34+i*145,v=i?S:R;plate(38,y,924,120);txt('R'+(i+1)+'   '+fmt(v),75,y+35,23,gold,'left');txt('SIGNO   /   EXPONENTE   /   FRACCIÓN',921,y+34,16,steel,'right');dots(v===null?'':word(v),77,y+79,40,12)}
+ for(let i=0;i<2;i++){let x=55+i*466;line(x+211,299,x+211,360,copper,5);plate(x,359,423,119);header(i?'B   ·   SIGNIFICANDO':'A   ·   EXPONENTE',x+16,373,391);
+ for(let j=0;j<2;j++){let v=j?S:R,e=v?Math.floor(Math.log2(Math.abs(v))):0;txt('R'+(j+1)+'   '+(!v?v===0?(i?'0':'−64'):'—':i?'1.'+word(v).slice(8):e),x+211,433+26*j,19,mint)}}
+ txt(historyLine||'Esperando operandos',500,538,23,cream);txt('OPERACIÓN   '+(pc<tape().length?label(tape()[pc]):'FIN')+'     '+(left?duration-left:0)+' / '+(left?duration:0)+' CICLOS',500,598,18,gold)
+ }else if(view===3){
+ const closed=on&&(sw?!(R!==null&&word(R)[relay]==='1'):R!==null&&word(R)[relay]==='1');
+ plate(52,42,896,563);header('R1   /   SELECCIONA UN BIT PARA SEGUIR SU ESTADO',98,65,804);
+ for(let i=0;i<22;i++){let x=101+i*38;lamp(x,139,10,on&&R!==null&&word(R)[i]==='1',mint);txt(i,x,173,15,relay===i?gold:steel);if(i===relay)line(x-13,180,x+13,180,gold,3);hit(x-18,119,36,68,()=>{relay=i;sw=false;dirty=true})}
+ rect(174,466,610,29,'#151a18');grad(247,331,218,137,'#504634 #ede2cb #4a493e',true);for(let i=0;i<25;i++)grad(224,341+i*4.6,265,4.5,closed?'#af5223 #ffd183 #af5223':'#622c16 #ba6940 #572a12',true);
+ rect(299,297,118,43,'#9b9e91');rect(174,258,30,210,'#6b736b');line(186,269,741,closed?311:224,'#cca25f',17);screw(186,269);
+ rect(701,322,29,147,'#b28954');dot(716,321,11,gold);dot(716,closed?305:226,10,gold);lamp(837,308,29,closed,mint);txt(closed?'CERRADO':'ABIERTO',837,367,18,closed?mint:cream);
+ txt('ARMADURA',356,219,17);txt('BOBINA',358,404,21,ink);txt('CONTACTO',600,367,16);txt('BIT '+relay+'   ·   '+(sw?'PRUEBA AISLADA':'SIGUIENDO R1'),500,539,20,gold);txt(on?'Pulsa la bobina para alternar la prueba':'Enciende POWER',500,574,17,cream);hit(218,320,290,155,()=>{if(on)sw=!sw;clickSound();dirty=true})
+ }else if(view===4){
+ plate(35,25,930,600);filmStrip(287,44,407,562,48);reel(158,169,82);reel(158,480,82);txt(pc===tape().length?'FIN':'FILA  '+pad(pc+1),154,332,23,gold);
+ tape().forEach((b,i)=>{let y=325+(i-filmPos())*48;if(y>=65&&y<=588){txt(label(b),740,y+7,20,i===pc?gold:cream,'left');txt(bin(b,8),934,y+7,18,i===pc?mint:steel,'right')}})
+ }else consolePanel()
+}
+function resize(){let d=Math.min(2,window.devicePixelRatio||1);c.width=c.clientWidth*d;c.height=c.clientHeight*d;update()}
+$('data').oninput=$('exp').onchange=()=>dirty=true;
+mount(0);show(0);new ResizeObserver(resize).observe($('screen'));resize();
+let prev=performance.now();
+function loop(t){let dt=Math.min(120,t-prev);prev=t;if(running&&!waiting&&!document.hidden){acc+=dt*speed()*16/3000;while(acc>=1&&running&&!waiting){acc--;advance()}}let ph=running&&!waiting?Math.min(4,Math.floor(acc*5)):0;
+ if(phase!==ph){phase=ph;if(view===0)dirty=true}
+ if(dirty||t-moveAt<180)draw();requestAnimationFrame(loop)}requestAnimationFrame(loop)
+</script></body></html>

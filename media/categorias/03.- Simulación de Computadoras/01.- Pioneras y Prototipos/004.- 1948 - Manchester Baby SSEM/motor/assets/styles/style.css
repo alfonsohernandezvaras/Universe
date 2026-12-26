@@ -1,0 +1,335 @@
+*{box-sizing:border-box} html,body{height:100%;margin:0;overflow:hidden;background:#030404;color:#e8dcc2;font-family:Consolas,'Courier New',monospace}body{background:radial-gradient(circle at 50% -30%,#253139 0,#091014 48%,#020303 100%)}.scanlines{position:fixed;inset:0;pointer-events:none;z-index:30;background:linear-gradient(rgba(255,255,255,.018) 50%,rgba(0,0,0,.11) 50%);background-size:100% 4px;mix-blend-mode:overlay}.crtGlow{position:fixed;inset:-20%;pointer-events:none;z-index:29;background:radial-gradient(circle,transparent 45%,rgba(0,0,0,.45) 77%)}.app{height:100%;padding:8px}.topbar{height:66px;display:grid;grid-template-columns:300px 1fr 250px 150px;gap:8px}.brand,.headCard,.panel,.tabs button{border:1px solid #3d4a46;background:linear-gradient(180deg,#1c2524,#080b0c);border-radius:7px;box-shadow:inset 0 0 18px #000,0 0 0 2px #030404}.brand{padding:9px 16px}.title{font-size:30px;font-weight:bold;letter-spacing:2px;color:#fff3cc;text-shadow:0 0 12px rgba(255,210,90,.25)}.subtitle{font-size:11px;color:#90e8ff;font-weight:bold;letter-spacing:1px}.tabs{display:flex;gap:6px;align-items:center;overflow:hidden}.tabs button{height:44px;color:#d7e9e7;font-weight:bold;font-size:12px;padding:0 12px;cursor:pointer}.tabs button.active{border-color:#00e5ff;color:#fff;box-shadow:inset 0 0 18px #000,0 0 18px rgba(0,229,255,.35)}.headCard{padding:8px;text-align:center}.headCard span{display:block;font-size:10px;color:#9eeaff}.headCard b{font-size:13px;color:#fff}.mainGrid{height:calc(100% - 74px);display:grid;grid-template-columns:300px 1fr 330px;gap:8px}.panel{overflow:hidden;background:linear-gradient(180deg,#151d1d,#050707)}.panelTitle{height:30px;padding:7px 10px;border-bottom:1px solid #35423f;background:linear-gradient(180deg,#26302e,#101514);font-weight:bold;color:#ffe5ad;font-size:13px;letter-spacing:.5px}.panelTitle.inline{position:absolute;left:0;right:0;top:0;z-index:5}.panelTitle small{float:right;color:#9fb8b5;font-size:11px;font-weight:normal}.leftPanel,.rightPanel{display:flex;flex-direction:column}.stateBlock{margin:10px;border:1px solid #394845;border-radius:5px;background:#030606;text-align:center;padding:11px 8px;box-shadow:inset 0 0 20px #000}.stateBlock span{font-size:12px;color:#c8fff8}.stateBlock b{display:block;font-size:32px;color:#ffb13d;text-shadow:0 0 12px rgba(255,165,40,.8)}.stateBlock.on b{color:#33ff72;text-shadow:0 0 15px rgba(51,255,114,.8)}.sectionTitle{height:26px;padding:6px 10px;margin-top:8px;background:linear-gradient(180deg,#222c2a,#0d1111);border-top:1px solid #34413e;border-bottom:1px solid #1b2422;font-size:13px;font-weight:bold;color:#f5ddb0}.powerStack{padding:8px 10px}.powerRow{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(120,255,230,.11);padding:6px 0;font-size:12px}.lamp{width:12px;height:12px;border-radius:50%;background:#291411;border:1px solid #674}.lamp.on{background:#4cff82;box-shadow:0 0 14px #4cff82}.manuals{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;padding:10px}.manuals button,.wide{height:35px;border-radius:4px;border:1px solid #777;color:#fff;font-weight:bold;cursor:pointer;box-shadow:inset 0 0 12px #000}.red{background:linear-gradient(#d4281e,#650604)}.green{background:linear-gradient(#17b64c,#064d20)}.amber{background:linear-gradient(#dca519,#6d4b00)}.blue{background:linear-gradient(#2383c8,#073454)}.wide{margin:8px 10px;width:calc(100% - 20px);background:linear-gradient(#283c44,#0b1619)}.sliders{padding:8px 12px}.slider label{display:grid;grid-template-columns:1fr 58px;font-size:12px}.slider b{color:#8ffcff;text-align:right}.slider input{width:100%;accent-color:#00d7ff}.programSelect{margin:10px;width:calc(100% - 20px);height:34px;background:#071011;color:#e9f8f5;border:1px solid #3a4b48;border-radius:4px}.hint{margin:4px 12px;color:#9fb2ae;font-size:11px;line-height:1.45}.centerArea{display:grid;grid-template-rows:1fr 200px;gap:8px;min-width:800px}.machineFrame{position:relative;min-height:0}#scene{position:absolute;inset:30px 0 0 0;width:100%;height:calc(100% - 30px);display:block;background:#020404}.overlayCard{position:absolute;z-index:7;background:rgba(3,8,9,.74);border:1px solid #4b5a56;border-radius:5px;box-shadow:inset 0 0 18px #000,0 0 16px rgba(0,0,0,.8);backdrop-filter:blur(2px)}.cardTitle{height:24px;padding:6px 8px;color:#ffe6b5;font-size:12px;font-weight:bold;border-bottom:1px solid #333}.statusCard{left:12px;top:58px;width:220px;height:195px}.opCard{right:12px;top:58px;width:230px;height:140px}.regGrid{padding:9px}.reg{display:flex;justify-content:space-between;border-bottom:1px solid #1a2928;padding:5px 0;font-size:13px}.reg b{color:#6bff8a}.instructionBox{padding:12px;font-size:15px;color:#bffaff;line-height:1.6}.bottomGrid{display:grid;grid-template-columns:1.1fr .9fr 1fr;gap:8px;min-height:0}.bottomGrid canvas{width:100%;height:calc(100% - 30px);display:block}.gaugeGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}.gauge{height:108px;background:#030607;border:1px solid #30413e;border-radius:6px;padding:7px;position:relative;box-shadow:inset 0 0 15px #000}.gauge .gname{font-size:10px;color:#d6efe9}.gauge canvas{width:100%;height:62px}.gauge .gval{position:absolute;bottom:7px;left:0;right:0;text-align:center;color:#51ff7b;font-weight:bold;font-size:16px}.systemList{padding:8px 12px;font-size:12px}.systemList div{display:flex;justify-content:space-between;border-bottom:1px solid #172323;padding:5px 0}.systemList b{color:#35ff70}.events{height:155px;margin:8px 12px 0;padding:8px;background:#030706;border:1px solid #30413e;border-radius:5px;color:#47ff76;font-size:12px;line-height:1.45;overflow:hidden}.inspect{margin:8px 12px;color:#b7fff5;font-size:12px;line-height:1.55}.inspect code{color:#ffe6aa}.rackLabel{position:absolute}.bitTable{font-size:10px}@media(max-width:1400px){.mainGrid{grid-template-columns:270px 1fr 295px}.topbar{grid-template-columns:270px 1fr 210px 135px}.tabs button{font-size:11px;padding:0 8px}.title{font-size:25px}.centerArea{grid-template-rows:1fr 175px}}
+
+/* === MIT - BABY SSEM REALISM PATCH === */
+body{background:radial-gradient(circle at 50% -35%,#24231b 0,#090b0a 55%,#020202 100%)}
+.panel,.brand,.headCard,.tabs button{border-color:#746a54;background:linear-gradient(145deg,#28261e,#10110d 45%,#050504);box-shadow:inset 0 0 24px #000,0 2px 0 #1f1c16,0 0 18px rgba(255,210,120,.05)}
+.panelTitle{background:linear-gradient(#3a3326,#161610);border-bottom-color:#82775c;color:#f3dfab;text-shadow:0 1px #000}.title{color:#ead7aa}.subtitle,.headCard span{color:#a8ffe0}.tabs button{color:#e9dec2}.tabs button.active{border-color:#e7c56f;color:#fff0bd;box-shadow:inset 0 0 20px #000,0 0 18px rgba(255,205,95,.24)}
+.powerRow.real{grid-template-columns:1fr 54px 16px;display:grid;gap:8px;align-items:center}.powerRow button{height:23px;border:1px solid #8a7652;background:linear-gradient(#514634,#16140e);color:#ffe7ad;border-radius:3px;font-weight:bold;cursor:pointer}.powerRow button:hover{filter:brightness(1.25)}
+#scene{background:#060706}.events,.current-track,.crt-list{background:radial-gradient(circle at 50% 35%,#08140d,#020403 70%);text-shadow:0 0 7px rgba(55,255,130,.45)}
+.manuals button,.wide{border-color:#9a8357}.manuals button:active,.wide:active,.tabs button:active{transform:translateY(1px)}
+.scanlines{opacity:.62}.crtGlow{background:radial-gradient(circle,transparent 52%,rgba(0,0,0,.52) 82%)}
+.crtBtn{border-color:#6dff8c!important;color:#dffff0!important;background:linear-gradient(#1b4230,#07120b)!important;box-shadow:inset 0 0 16px #000,0 0 14px rgba(81,255,122,.18)!important}
+
+.hiddenTelemetry{display:none!important}
+.statusCard,.opCard{display:none!important}
+
+/* LABBEING layout patch: compact right rail + embedded monitor 2 */
+.topbar{grid-template-columns:300px 1fr 330px}.clockWide{width:100%}.brand .title{font-size:28px;letter-spacing:3px}.manuals{grid-template-columns:.8fr .8fr 1.15fr .8fr}.manuals button{font-size:13px;padding:0 6px}.headCard b{font-size:15px}.rightPanel .panelTitle:first-child{height:28px;padding-top:6px}.gaugeGrid{grid-template-columns:1fr;gap:5px;padding:7px 8px}.gauge{height:42px;padding:5px 8px;display:grid;grid-template-columns:42px 1fr 52px;align-items:center;gap:8px}.gauge .gname{font-size:10px;color:#9ffcff}.gauge canvas{display:none}.gauge .gval{position:static;text-align:right;font-size:13px;color:#70ff8e}.gbar{height:10px;border:1px solid #2f4540;background:#02100d;border-radius:8px;box-shadow:inset 0 0 10px #000;overflow:hidden}.gbar i{display:block;height:100%;width:0%;background:linear-gradient(90deg,#0f6,#d6ff64,#ffbb45);box-shadow:0 0 10px #55ff88}.monitor2Box{height:260px;margin:8px 10px;border:1px solid #34524c;border-radius:7px;background:#010303;position:relative;box-shadow:inset 0 0 25px #000,0 0 14px rgba(0,255,180,.08);overflow:hidden}.monitor2Box.off{filter:grayscale(1) brightness(.45)}#monitor2Canvas{position:absolute;left:0;right:0;top:0;width:100%;height:75%;background:radial-gradient(circle at 50% 50%,#07120d,#000)}.monitor2Controls{position:absolute;left:0;right:0;bottom:0;height:25%;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:8px 12px;border-top:1px solid #2b403b;background:linear-gradient(180deg,#111915,#030504);color:#baffd0;font-size:12px}.monitor2Controls b{color:#4cff82}.monitor2Controls span{color:#9ffcff;font-size:11px}.events{height:120px}.inspect{font-size:11px;line-height:1.35}.sectionTitle{height:24px;padding:5px 8px;margin-top:5px}.centerArea{grid-template-rows:1fr 190px}@media(max-width:1400px){.topbar{grid-template-columns:270px 1fr 295px}.gauge{height:38px}.monitor2Box{height:220px}.events{height:95px}}
+
+/* Monitor 2 integrado: usa exactamente la misma página/decoder del CRT externo */
+.monitor2Box{height:360px;min-height:320px;}
+.monitor2Frame{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;transform-origin:0 0;}
+.monitor2Overlay{position:absolute;left:10px;right:10px;bottom:8px;min-height:26px;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 9px;border:1px solid rgba(80,255,180,.25);border-radius:5px;background:rgba(0,8,6,.68);backdrop-filter:blur(2px);color:#baffd0;font-size:10px;pointer-events:none;}
+.monitor2Overlay b{color:#4cff82}.monitor2Overlay span{color:#9ffcff}.monitor2Box.off .monitor2Frame{opacity:.08;filter:grayscale(1) brightness(.2)}.monitor2Box.off .monitor2Overlay{top:0;bottom:0;justify-content:center;flex-direction:column;font-size:12px;background:rgba(0,0,0,.72)}
+@media(max-width:1400px){.monitor2Box{height:300px;min-height:280px}}
+
+/* MONITOR 2 INTEGRADO - SOLO CRT, SIN UI EXTERNA */
+.monitor2Box{height:360px;min-height:320px;margin:8px 10px;border:1px solid #34524c;border-radius:7px;background:radial-gradient(circle at 50% 50%,#07120d,#000 68%);position:relative;box-shadow:inset 0 0 34px #000,0 0 14px rgba(0,255,180,.10);overflow:hidden;padding:0;}
+.monitor2Box:before{content:"";position:absolute;inset:0;border-radius:7px;background:radial-gradient(ellipse at 50% 50%,transparent 42%,rgba(0,0,0,.48) 78%,rgba(0,0,0,.72) 100%);pointer-events:none;z-index:2;}
+.monitor2Box:after{content:"";position:absolute;left:0;right:0;top:0;bottom:0;background:linear-gradient(rgba(255,255,255,.025) 50%,rgba(0,0,0,.12) 50%);background-size:100% 4px;pointer-events:none;z-index:3;mix-blend-mode:overlay;}
+.monitor2Box.off{filter:grayscale(.75) brightness(.42)}
+#monitor2Canvas{position:absolute;inset:0;width:100%;height:100%;display:block;background:#000;}
+.monitor2Frame,.monitor2Overlay,.monitor2Controls{display:none!important;}
+@media(max-width:1400px){.monitor2Box{height:300px;min-height:280px}}
+
+/* PATCH LB01 REALITY + MEMORY AUTHORING */
+.brand{justify-content:center;align-items:flex-start;padding-top:16px}.brand .subtitle{display:none!important}.brand .title{font-size:30px!important;letter-spacing:5px!important;line-height:1!important}.headCard.clockWide{align-items:center}.machineFrame .panelTitle.inline small{display:none}.machineFrame .panelTitle.inline span{letter-spacing:.6px}.wide:nth-of-type(2),.wide:nth-of-type(3){height:32px;font-size:12px;border-color:#d0b36d;background:linear-gradient(#3d3320,#11100a)}
+/* más espacio para monitor 2 y registro */
+.gauge{height:36px!important}.gaugeGrid{gap:4px!important;padding:6px 8px!important}.monitor2Box{height:390px!important;min-height:360px!important}.events{height:150px!important}.inspect{display:none!important}.rightPanel .sectionTitle:last-of-type{display:none!important}
+@media(max-width:1400px){.monitor2Box{height:330px!important;min-height:310px!important}.events{height:110px!important}}
+
+/* V3 scene patch: background only inside SSEM SIMULATOR canvas */
+#scene{background:#000!important; image-rendering:auto;}
+.machineFrame{background:#030303!important;}
+.tabs{z-index:20;}
+.centerArea{grid-template-rows:1fr 190px;}
+
+
+/* LAB V3 PHOTO SCENE — monitor 2 solo en la imagen, registro expandido */
+.mainGrid{grid-template-columns:300px 1fr 330px!important;}
+.centerArea{grid-template-rows:1fr 86px!important;}
+.machineFrame{background:#020303!important;}
+#scene{background:#000!important;}
+.bottomGrid{min-height:86px!important;}
+.bottomGrid .panelTitle{height:24px!important;padding:5px 8px!important;font-size:11px!important;}
+.bottomGrid canvas{height:calc(100% - 24px)!important;}
+.rightPanel{display:flex!important;flex-direction:column!important;}
+.rightPanel .sectionTitle{flex:0 0 auto;}
+.gaugeGrid{flex:0 0 auto;}
+.events{flex:1 1 auto!important;height:auto!important;min-height:300px;margin-bottom:8px;overflow:auto!important;}
+.inspect{display:none!important;}
+.monitor2Box,#monitor2Canvas{display:none!important;}
+@media(max-width:1400px){.centerArea{grid-template-rows:1fr 70px!important}.events{min-height:220px}}
+
+/* LAB V4: el monitor 2 vive solo dentro de la fotografía; registro de eventos aprovecha la columna */
+.monitor2Box,#monitor2Canvas,.monitor2Frame,.monitor2Overlay,.monitor2Controls{display:none!important;}
+.rightPanel{min-height:0;}
+.rightPanel .events{flex:1 1 auto!important;height:auto!important;min-height:420px!important;margin-bottom:8px!important;}
+.rightPanel .inspect{display:none!important;}
+.rightPanel .sectionTitle:last-of-type{display:none!important;}
+#scene{background:#000!important;}
+/* LAB V5: Power único y panel lateral operable */
+.manuals button.green.powerOff{background:linear-gradient(#d4281e,#650604);border-color:#ff7b68;box-shadow:inset 0 0 12px #000,0 0 10px rgba(255,30,20,.22)}
+.powerRow.real{grid-template-columns:1fr 54px 16px;display:grid;gap:8px;align-items:center}.powerRow.real button{height:23px;border:1px solid #8a7652;background:linear-gradient(#514634,#16140e);color:#ffe7ad;border-radius:3px;font-weight:bold;cursor:pointer}.powerRow.real button:hover{filter:brightness(1.25)}
+
+
+/* LAB V6 POWER ÚNICO */
+.manuals{grid-template-columns:1.15fr 1fr 1.25fr 1fr}
+.manuals button.powerMaster{height:35px;border-radius:4px;border:1px solid #777;color:#fff;font-weight:bold;cursor:pointer;box-shadow:inset 0 0 12px #000;}
+.manuals button.powerMaster.powerOff{background:linear-gradient(#b51b16,#4c0403);border-color:#ff5a45;text-shadow:0 0 8px #000;}
+.manuals button.powerMaster.powerOn{background:linear-gradient(#17b64c,#064d20);border-color:#63ff91;text-shadow:0 0 8px #000;}
+.powerRow button.seqBtn{min-width:56px;height:25px;border-radius:4px;border:1px solid #685d43;color:#fff3bd;font-weight:bold;background:linear-gradient(#5b4b24,#140d05);box-shadow:inset 0 0 9px #000;cursor:pointer;}
+.powerRow button.seqBtn.on{border-color:#69ff93;background:linear-gradient(#19743d,#063818);color:#f2fff4;}
+.powerRow button.seqBtn.off{border-color:#7b574c;background:linear-gradient(#6d271f,#210704);color:#ffd8c8;}
+/* V42: no ocultar pestañas; CRT 2 agregó una quinta entrada real. */
+/* LAB V7 alignment fixes */
+#powerBtn{white-space:nowrap!important;font-size:13px!important;line-height:1!important;}
+.tabs button{display:inline-flex!important;align-items:center;justify-content:center;}
+/* V42: no ocultar pestañas; CRT 2 agregó una quinta entrada real. */
+
+/* LAB V10: carrete siempre al frente, como sprite DOM sobre el canvas */
+#tapeReelFront{
+  position:absolute;
+  z-index:26;
+  pointer-events:none;
+  width:92px;
+  height:92px;
+  object-fit:contain;
+  transform-origin:center center;
+  filter:drop-shadow(0 0 8px rgba(255,210,140,.18));
+}
+
+/* ========================================================================== */
+/* V40 · CABECERA Y PANEL DE MANDOS CON APARIENCIA DE LABORATORIO DE 1948.    */
+/* Estas reglas sustituyen visualmente controles web sin aumentar el frame.   */
+/* ========================================================================== */
+
+/* Mantiene la marca en una sola línea y perfectamente centrada en su card. */
+.brand{display:flex;align-items:center!important;justify-content:center!important;padding:6px 10px!important;min-width:0;overflow:hidden}
+.brand .title{display:block;width:100%;white-space:nowrap;overflow:hidden;text-align:center;font-size:clamp(18px,1.55vw,27px)!important;line-height:1!important;letter-spacing:clamp(1px,.22vw,4px)!important}
+
+/* Compacta los dos relojes dentro de la altura original de la barra superior. */
+.headCard.clockWide{display:grid;grid-template-rows:12px 1fr 1fr;align-content:center;gap:1px;padding:4px 8px!important;overflow:hidden}
+.headCard.clockWide>span{font-size:9px;line-height:11px;letter-spacing:1px;color:#a8ffe0}
+.clockLine{display:grid;grid-template-columns:58px 1fr;align-items:center;min-width:0;line-height:15px}
+.clockLine em{font-style:normal;text-align:left;font-size:9px;color:#c7b98f;letter-spacing:.5px}
+.clockLine b{white-space:nowrap;text-align:right;font-size:11px!important;color:#fff4cf;font-weight:bold;letter-spacing:.25px}
+
+/* Convierte los cuatro mandos en una placa de dos filas, dos controles por fila. */
+.manuals.vintageControls{grid-template-columns:1fr 1fr!important;grid-auto-rows:43px;gap:8px;padding:9px 10px 10px}
+.manuals.vintageControls .panelSwitch{position:relative;height:43px!important;padding:0 30px 0 9px!important;border-radius:3px!important;border:1px solid #8a7650!important;background:linear-gradient(180deg,#302c22 0%,#151510 48%,#050504 100%)!important;box-shadow:inset 0 1px 0 rgba(255,240,190,.16),inset 0 -8px 14px #000,0 1px 0 #3a3325!important;color:#f5e5bd!important;text-align:left;letter-spacing:.35px;font-family:Consolas,'Courier New',monospace;font-size:12px!important;overflow:hidden}
+.manuals.vintageControls .panelSwitch span{position:relative;z-index:2;text-shadow:0 1px 2px #000}
+.manuals.vintageControls .panelSwitch i{position:absolute;right:9px;top:9px;width:14px;height:24px;border-radius:7px 7px 5px 5px;border:1px solid #8c7b5b;background:linear-gradient(90deg,#15130f,#9b8b6b 45%,#2a251c 55%,#080706);box-shadow:inset 0 0 3px #000,0 2px 3px #000;transform:rotate(-7deg);transform-origin:50% 78%}
+.manuals.vintageControls .panelSwitch:active i{transform:rotate(7deg) translateY(1px)}
+.manuals.vintageControls .powerMaster.powerOn i,.manuals.vintageControls .latch:active i{box-shadow:inset 0 0 3px #000,0 0 8px rgba(95,255,130,.38)}
+.manuals.vintageControls .guarded{border-color:#895446!important}
+.manuals.vintageControls .guarded i{background:linear-gradient(90deg,#260703,#b9442d 46%,#501109 58%,#100302)}
+
+/* Interruptores de la secuencia: placa, palanca y piloto separados. */
+.powerRow.real{grid-template-columns:1fr 58px 14px;display:grid!important;gap:7px;min-height:37px;padding:4px 0!important}
+.powerRow.real>span{align-self:center;letter-spacing:.4px;color:#f0dfb7}
+.powerRow.real .seqBtn,.powerRow.real>button{position:relative;width:58px;height:28px;border:1px solid #846f4c;border-radius:3px;background:linear-gradient(#2d291f,#080807);color:#dbcba6;font:bold 11px Consolas;box-shadow:inset 0 0 8px #000,0 1px 0 #393226;cursor:pointer}
+.powerRow.real .seqBtn.on,.powerRow.real>button.on{color:#d8ffe3;border-color:#4a9b66;background:linear-gradient(#173923,#07110a);text-shadow:0 0 5px #58ff8b}
+.powerRow.real .lamp{align-self:center;justify-self:center;width:11px;height:11px}
+
+/* Potenciómetro lineal: escala, ranura metálica y cursor físico horizontal. */
+.vintageSlider{position:relative;padding-top:1px}
+.vintageSlider label{margin-bottom:2px}
+.vintageSlider .scaleMarks{display:flex;justify-content:space-between;padding:0 5px;color:#8f866f;font-size:8px;line-height:9px}
+.vintageSlider input[type=range]{appearance:none;-webkit-appearance:none;height:20px;margin:0;width:100%;background:transparent;cursor:pointer}
+.vintageSlider input[type=range]::-webkit-slider-runnable-track{height:7px;border:1px solid #74694f;border-radius:2px;background:linear-gradient(#050504,#19170f 45%,#070706);box-shadow:inset 0 1px 3px #000,0 1px 0 rgba(220,200,150,.14)}
+.vintageSlider input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:20px;margin-top:-7px;border-radius:3px;border:1px solid #9f8c65;background:linear-gradient(90deg,#1a1812,#b4a17a 45%,#3a3325 60%,#0c0b08);box-shadow:inset 0 0 3px #000,0 2px 4px #000}
+.vintageSlider input[type=range]::-moz-range-track{height:7px;border:1px solid #74694f;border-radius:2px;background:#11100b}
+.vintageSlider input[type=range]::-moz-range-thumb{width:18px;height:20px;border-radius:3px;border:1px solid #9f8c65;background:#75684e}
+
+/* Evita que el nuevo contenido empuje el directorio fuera de la columna. */
+.leftPanel .stateBlock{margin-top:8px;margin-bottom:6px;padding-top:8px;padding-bottom:8px}
+.leftPanel .powerStack{padding-top:5px;padding-bottom:4px}
+.leftPanel .sectionTitle{flex:0 0 auto}
+.leftPanel .programSelect{margin-top:7px;margin-bottom:4px}
+.leftPanel .wide{margin-top:5px;margin-bottom:5px}
+
+/* V41 · EL MISMO #memoryCanvas SE MONTA DIRECTAMENTE SOBRE EL CRT WILLIAMS DEL MAIN. */
+.machineFrame{overflow:hidden;}
+.williamsMemoryCanvasOverlay{
+  position:absolute;
+  z-index:20;
+  display:block;
+  margin:0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:#020505;
+  box-shadow:none;
+  pointer-events:none;
+  image-rendering:auto;
+}
+/* La franja inferior conserva únicamente ciclo y bus; Williams ya vive sobre la máquina. */
+.bottomGrid{grid-template-columns:1fr 1fr!important;}
+
+
+/* CAPA DE CANVAS EXCLUSIVA DE SSEM SIMULATOR / MAIN.
+   Ocultarla cambia solo la vista: el motor, reloj, memoria y relés continúan activos. */
+#mainOverlayLayer{
+  position:absolute;
+  inset:0;
+  z-index:20;
+  pointer-events:none;
+  overflow:visible;
+}
+#mainOverlayLayer[hidden]{
+  display:none !important;
+  visibility:hidden !important;
+}
+
+
+/* CONTROL CENTRAL DE ESCENAS.
+   Los objetos DOM del MAIN desaparecen físicamente en las otras pestañas,
+   mientras el motor SSEM continúa ejecutándose sin reinicio. */
+body:not([data-active-scene="lab"]) #mainOverlayLayer,
+.machineFrame:not([data-active-scene="lab"]) #mainOverlayLayer,
+#mainOverlayLayer[aria-hidden="true"]{
+  display:none !important;
+  visibility:hidden !important;
+  opacity:0 !important;
+}
+body[data-active-scene="lab"] #mainOverlayLayer{
+  display:block;
+  visibility:visible;
+  opacity:1;
+}
+
+
+/* ESTADO MÁQUINA: altura estable y texto siempre en una sola línea. */
+.stateBlock{height:86px;min-height:86px;max-height:86px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.stateBlock span{flex:0 0 auto;line-height:16px}
+.stateBlock b{height:38px;min-height:38px;line-height:38px;white-space:nowrap;overflow:hidden;text-overflow:clip;width:100%;letter-spacing:1px}
+.hint{min-height:48px;max-height:48px;overflow:hidden}
+
+/* PROGRAMAS CREADOS: borrado disponible solo para proyectos portables. */
+.deleteProgram{background:linear-gradient(#5b2b27,#24100e);border-color:#85524b;color:#ffd6ce}.deleteProgram:not(:disabled):hover{background:linear-gradient(#7a332d,#32100d);border-color:#d77a6d}.deleteProgram:disabled{opacity:.34;cursor:not-allowed;filter:grayscale(.55)}
+
+
+/* === FINAL VISUAL POLISH · OPERATOR PANELS === */
+/* The telemetry bus and empty quick-inspection block were removed in markup. */
+.bottomGrid.cycleOnly{
+  grid-template-columns:1fr!important;
+  width:100%;
+  justify-self:stretch;
+}
+.bottomGrid.cycleOnly .cyclePanel{
+  width:100%;
+  max-width:none;
+  justify-self:center;
+}
+/* Command buttons remain functional but no longer imitate tiny toggle switches. */
+.manuals.vintageControls .panelSwitch.cleanCommand{
+  padding:0 12px!important;
+  text-align:left;
+}
+.manuals.vintageControls .panelSwitch.cleanCommand span{
+  display:block;
+  width:100%;
+}
+
+
+
+/* I/O RELAY INDICATORS · transparent, non-interactive layer above the frozen photo. */
+.relayIndicatorCanvasOverlay{
+  position:absolute;
+  left:0; right:0; top:30px; bottom:0;
+  width:100%; height:calc(100% - 30px);
+  z-index:31;
+  display:block;
+  pointer-events:none;
+  background:transparent;
+}
+
+/* ALL PHYSICAL CONTROL KNOBS · one transparent overlay above the frozen photo.
+   One canvas avoids pointer conflicts between the power and CRT control banks. */
+.controlKnobCanvasOverlay{
+  position:absolute;
+  left:0; right:0; top:30px; bottom:0;
+  width:100%; height:calc(100% - 30px);
+  z-index:32;
+  display:block;
+  pointer-events:auto;
+  background:transparent;
+  touch-action:none;
+}
+
+/* PROGRAM EDITOR: visible solo para programas abiertos ★ / *. */
+.programEditorPanel{position:absolute;inset:42px 10px 10px 10px;z-index:80;display:none;background:linear-gradient(180deg,rgba(7,13,12,.985),rgba(2,6,5,.99));border:1px solid #81735a;box-shadow:0 0 0 2px #12100d,0 12px 40px #000;color:#d8eadc;font-family:Consolas,monospace}
+.programEditorPanel.visible{display:flex;flex-direction:column}.programEditorHead,.programEditorFooter{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;background:#111511;border-bottom:1px solid #4d493d}.programEditorHead small{display:block;color:#98af9f;margin-top:3px}.programEditorActions,.programEditorFooter{justify-content:flex-end}.programEditorActions button,.programEditorFooter button{background:#1a211d;border:1px solid #6d725f;color:#dce9dd;padding:7px 11px;font-family:inherit}.programEditorActions button.active{background:#39483d;color:#baffca}.programEditorBody{flex:1;min-height:0;padding:10px}.programEditorBody.matrixHidden{display:none}#programSource{width:100%;height:100%;resize:none;box-sizing:border-box;background:#020705;color:#8effad;border:1px solid #35483b;padding:12px;font:14px/1.42 Consolas,monospace;tab-size:4;outline:none}#programMatrixCanvas{display:block;max-width:100%;max-height:100%;width:auto;height:100%;aspect-ratio:1/1;margin:auto;background:#010604;border:1px solid #52604f;image-rendering:pixelated}.programEditorFooter{border-top:1px solid #4d493d;border-bottom:0}.programEditorFooter span{margin-right:auto;color:#e5c978;font-size:12px}
+
+/* PROGRAM EDITOR V2: botón lateral y overlay ASM, sin pestaña ni matriz duplicada. */
+.programEditorButton:disabled{opacity:.38;cursor:not-allowed;filter:grayscale(1)}
+.programEditorOverlay{position:fixed;inset:0;z-index:500;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(0,0,0,.78)}
+.programEditorOverlay.visible{display:flex}
+.programEditorWindow{box-sizing:border-box;width:min(940px,calc(100vw - 56px));height:min(720px,calc(100vh - 56px));max-width:100%;max-height:100%;display:flex;flex-direction:column;background:#040907;border:1px solid #8b7857;box-shadow:0 0 0 2px #17130e,0 18px 60px #000;color:#dce8dd;font-family:Consolas,monospace}
+.programEditorWindow header,.programEditorWindow footer{display:flex;align-items:center;gap:9px;padding:10px 12px;background:#101410;border-bottom:1px solid #514936}
+.programEditorWindow header{justify-content:space-between}.programEditorWindow header small{display:block;margin-top:3px;color:#91aa98}.programEditorWindow header button{font-size:24px;line-height:1;width:38px;height:32px}
+.programEditorWindow textarea{box-sizing:border-box;flex:1;min-height:0;width:auto;max-width:calc(100% - 24px);resize:none;margin:10px 12px;background:#010604;color:#8fffad;border:1px solid #344b3b;padding:14px;font:15px/1.45 Consolas,monospace;tab-size:4;outline:none}
+.programEditorWindow footer{justify-content:flex-end;border-top:1px solid #514936;border-bottom:0;flex-wrap:wrap}.programEditorWindow footer span{margin-right:auto;color:#e4c878}.programEditorWindow footer span.error{color:#ff8f78}
+.programEditorWindow button{background:#171d19;border:1px solid #6e705c;color:#e0eadf;padding:7px 11px;font-family:inherit}.programEditorWindow button:hover{border-color:#a8c196;color:#baffca}
+
+.programEditorWindow button:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(1)}
+
+
+/* MONITOR CRT 2 · form local separado de WILLIAMS. */
+.crtDisplayLayer{position:absolute;inset:30px 0 0 0;z-index:45;display:none;flex-direction:column;padding:14px;background:radial-gradient(circle at 50% 38%,#121814 0,#050807 58%,#010202 100%);overflow:hidden}
+.crtDisplayStage{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:1100px;margin:0 auto;padding:12px 20px}
+.crtDisplayUnit{min-width:0;min-height:0;display:flex;flex-direction:column;border:1px solid #5f5948;border-radius:9px;padding:12px;background:linear-gradient(145deg,#27261f,#080a08 32%,#020303);box-shadow:inset 0 0 30px #000,0 0 0 2px #020303}
+.crtDisplayUnit header{height:34px;display:flex;justify-content:space-between;align-items:center;padding:0 5px;color:#f0dcb4;font-size:13px;letter-spacing:.4px}.crtDisplayUnit header span{color:#77d7c2;font-size:10px}
+.crtDisplayTube{flex:1;min-height:0;position:relative;overflow:hidden;border:9px solid #29291f;border-radius:18px;background:#000;box-shadow:inset 0 0 35px #000,0 0 0 2px #756a50,0 0 26px rgba(50,255,130,.08)}
+.crtDisplayTube:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(255,255,255,.018) 50%,rgba(0,0,0,.08) 50%);background-size:100% 4px;mix-blend-mode:overlay}
+.crtDisplayTube canvas{position:absolute;inset:0;width:100%;height:100%;display:block;background:#000}
+.crtDisplayStatus{height:30px;flex:0 0 auto;display:flex;justify-content:space-between;align-items:center;margin:0 20px;padding:0 10px;border:1px solid #303c35;background:#030706;color:#80ddb1;font-size:11px}.crtDisplayStatus b{color:#75ff9b}
+@media(max-width:1400px){.crtDisplayLayer{padding:9px}.crtDisplayStage{padding:7px 10px}.crtDisplayUnit{padding:8px}.crtDisplayTube{border-width:6px}}
+
+
+/* ==========================================================================
+   V42 · TOOLBAR DE CINCO PESTAÑAS
+   Corrige la regla histórica que ocultaba todo botón desde el quinto.
+   Mantiene visibles: SSEM SIMULATOR, WILLIAMS, CRT 2, RELAYS e I/O PANEL.
+   ========================================================================== */
+.topbar{grid-template-columns:minmax(250px,300px) minmax(0,1fr) minmax(270px,330px)!important;}
+.tabs{display:flex!important;min-width:0!important;overflow:visible!important;gap:6px!important;align-items:center!important;}
+.tabs button,
+.tabs button:nth-child(n){display:inline-flex!important;visibility:visible!important;flex:0 1 auto!important;min-width:0!important;max-width:none!important;height:44px!important;padding:0 clamp(7px,.72vw,12px)!important;font-size:clamp(10px,.70vw,12px)!important;white-space:nowrap!important;}
+@media(max-width:1450px){
+  .topbar{grid-template-columns:minmax(235px,270px) minmax(0,1fr) minmax(245px,295px)!important;}
+  .tabs{gap:4px!important;}
+  .tabs button,.tabs button:nth-child(n){padding:0 6px!important;font-size:10px!important;}
+}
+
+/* V43 · CRT 2 LOCAL OPTIMIZADO
+   Monitor 4:3 más contenido: reduce el área de escalado sin perder definición. */
+.crtDisplayStage{display:flex!important;align-items:center!important;justify-content:center!important;max-width:980px!important;padding:10px 18px!important;}
+.crtDisplayUnit{width:min(900px,88vw)!important;height:auto!important;max-height:calc(100vh - 145px)!important;}
+.crtDisplayTube{flex:none!important;width:100%!important;aspect-ratio:4/3!important;max-height:calc(100vh - 205px)!important;margin:auto!important;}
+.crtDisplayTube canvas{image-rendering:auto;}
+@media(max-width:1200px){
+  .crtDisplayUnit{width:min(780px,90vw)!important;}
+  .crtDisplayStage{padding:6px 10px!important;}
+}
+
+/* BABY SOUND UNIT · peripheral control block */
+.babySoundUnit{margin:10px 0 12px;padding:0 0 9px;border-bottom:1px solid rgba(255,184,90,.16)}
+.babySoundUnit .soundTitle{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.babySoundUnit .soundTitle b{font-size:9px;letter-spacing:1px;color:#8fe7ae;text-shadow:0 0 7px rgba(93,255,145,.35)}
+.soundMasterRow{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:7px 0}
+.soundToggle,.soundMasterRow select{min-height:27px;border:1px solid rgba(255,179,74,.34);background:linear-gradient(#29261f,#15130f);color:#f1c682;font:700 10px/1 monospace;letter-spacing:.7px;box-shadow:inset 0 1px rgba(255,255,255,.05),0 2px 4px #0008}
+.soundToggle.isOff{color:#c27c65;border-color:rgba(194,83,65,.35)}
+.soundMasterRow select{padding:0 4px}
+.soundSlider{display:grid;grid-template-columns:54px 1fr 25px;align-items:center;gap:5px;min-height:22px;color:#bfae8a;font:700 9px/1 monospace;letter-spacing:.5px}
+.soundSlider input{width:100%;accent-color:#d99b42;height:12px}
+.soundSlider b{text-align:right;color:#e9c48b;font-size:9px}
+.soundLegend{text-align:center;margin-top:4px;color:#776a54;font:700 8px/1 monospace;letter-spacing:.55px}
+
+/* BABY SOUND UNIT · ubicación final en columna derecha, sobre Registro de Eventos */
+.rightPanel #babySoundUnit{flex:0 0 auto;margin:0 0 4px;padding:0 8px 8px;border-bottom:1px solid rgba(255,184,90,.16)}
+.rightPanel #babySoundUnit .soundTitle{margin-left:-8px;margin-right:-8px;margin-top:0}
+.rightPanel #babySoundUnit .soundMasterRow{margin-top:7px}
+.rightPanel #babySoundUnit + .sectionTitle{margin-top:0}
+.rightPanel .events{min-height:0!important}

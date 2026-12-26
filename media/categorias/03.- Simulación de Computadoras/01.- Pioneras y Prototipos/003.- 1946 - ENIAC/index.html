@@ -1,0 +1,228 @@
+<!doctype html><html lang="es"><head><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Universe · ENIAC · 1946</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:repeating-linear-gradient(0deg,#111615,#111615 2px,#101313 3px);color:#eae1c9;font:clamp(12px,.91vw,17px)/1.38 system-ui;--gold:#edc17c;--lit:#8af2cb;--line:#45463a;overflow:hidden}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #706348;border-radius:4px;background:linear-gradient(#36362f,#191a17 58%,#1d1d18);padding:.6em;min-width:0;box-shadow:inset 0 1px #ffffff15,0 2px 3px #0009;cursor:pointer}button{font-weight:600}button:hover,button.on,select:hover{border-color:var(--gold);color:#ffdd91;background:#42331e}button:active{transform:translateY(1px)}button:disabled{opacity:.5}button.live,#run{background:linear-gradient(#245547,#0e3029);color:var(--lit);border-color:#528472}button:focus-visible,select:focus-visible{outline:2px solid var(--lit)}select,option,input,textarea{background:#141b19}input,textarea{cursor:text;font-family:monospace;color:var(--lit)}header,footer,.row,nav{display:flex;align-items:center;gap:.55em}header{height:9vh;padding:0 1vw;border-bottom:1px solid #686148;box-shadow:0 3px 15px #000;white-space:nowrap}header strong{font: bold 2.4em Georgia;letter-spacing:-.05em;color:#ffdb9a}header small{font: .84em monospace;letter-spacing:.16em;color:#c2a472}nav{margin:auto}nav button{font-size:.9em;text-transform:uppercase;padding:.8em 1em}main{display:grid;grid-template-columns:17% 1fr 20%;gap:.7vw;padding:.7vw;height:85vh}aside,section,.panel{min-height:0;min-width:0;display:flex;flex-direction:column;gap:.68em}section,.panel{background:linear-gradient(122deg,#222825,#141918 70%);border:1px solid var(--line);border-radius:7px;box-shadow:inset 0 1px #ffffff10,0 4px 9px #0007;padding:.86em}h3,footer,.mono{font: bold .93em/1.35 monospace;letter-spacing:.06em;color:var(--gold);text-transform:uppercase;margin:0}h3{border-bottom:1px solid var(--line);padding-bottom:.48em}section{padding:0;overflow:hidden;gap:0}section h3{display:flex;justify-content:space-between;padding:.75em 1em}#screen{position:relative;flex:1;min-height:0}canvas{display:block;width:100%;height:100%;cursor:pointer}#caption{padding:.8em 1em;background:#18221e;min-height:4.5em;border-top:1px solid #535445;display:flex;align-items:center}footer{height:6vh;padding:0 1.3vw;justify-content:space-between;border-top:1px solid var(--line);background:#101412}b,#msg,#state{color:var(--lit)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:.55em}.row>*{flex:1}.row span{color:#c7caba}.row b{text-align:right;font:1.1em monospace;overflow-wrap:anywhere}p{margin:0;color:#c6c9bd}.big{font:1.65em Georgia;color:#ffe0a4}.grow{flex:1}#queue{overflow:hidden;flex:1;display:flex;flex-direction:column;justify-content:center;font:1.04em monospace}#queue div{padding:.35em .4em;white-space:pre;opacity:.73}#queue .now{background:#4f3e23;color:#ffdb8c;opacity:1;border-left:3px solid orange}#result{font:bold 2em monospace;line-height:1.3;text-align:center;background:#0d1410;color:#ffc460;text-shadow:0 0 12px #ff9f30a0;border:1px inset #46483c;padding:.16em;overflow-wrap:anywhere}#bits{display:flex;justify-content:space-between}#bits i{background:#332e23;border-radius:50%;width:1.15em;aspect-ratio:1;border:2px solid #0c0c09;box-shadow:0 1px #645c44}#bits i.hot{background:#ffdc78;box-shadow:0 0 9px #ffc448}#data{font-size:1.3em;width:100%;text-align:center}#status{font:1em monospace;min-height:2.5em}dialog{width:min(850px,90vw);max-height:94vh;background:#19211f;color:#eee4cb;border:1px solid #ab8c54;border-radius:10px;padding:1.6em}dialog::backdrop{background:#020807cd}dialog p{margin:.8em 0}dialog a{color:var(--lit)}textarea{width:100%;height:42vh;resize:none}#editor>div{display:grid;grid-template-columns:1fr 1fr;gap:1em}#code{font-size:1.2em}#editmsg{color:#ffcf88}#entry.pending{border-color:orange;box-shadow:0 0 15px #e6a24744}#story{line-height:1.5}#read{display:flex;gap:.55em}#read input{width:60%}#read select{width:40%}#speed{padding:0;width:100%;accent-color:#eabe77}#summary{font-size:.95em}#name{width:100%}
+@media(max-height:800px),(max-width:1250px){body{font-size:12px}.panel{gap:.48em;padding:.65em}main{grid-template-columns:18% 1fr 21%}button,select{padding:.48em}nav button{padding:.65em}#story{line-height:1.35}.big{font-size:1.45em}}
+@media(max-height:680px){body{font-size:11px}.panel{gap:.3em}aside{gap:.35em}#summary{display:none}}
+@media(max-width:1000px){header small{display:none}nav button{font-size:.75em}main{grid-template-columns:19% 1fr 22%}body{font-size:11px}}
+@media(max-width:780px),(orientation:portrait){body{overflow:auto}header,footer{height:auto;flex-wrap:wrap;padding:8px}nav{order:5;flex-wrap:wrap}main{height:auto;grid-template-columns:1fr 1fr}section{grid-row:1;grid-column:1/3;height:64vw}#queue{min-height:13em}footer{gap:1em}#editor>div{grid-template-columns:1fr}}
+#bits i{width:3.4%;border:0}#bits i:nth-child(8n){margin-right:4%}#queue{font-size:.93em}#values{display:grid;grid-template-columns:1fr 1fr;gap:.45em}#values label{font:1em monospace;color:#efc384}#values input{width:100%;padding:.38em;margin-top:.2em}#result{font-size:1.3em}#details{display:grid;grid-template-columns:34% 1fr;gap:.45em}#details b{text-align:right;overflow-wrap:anywhere;font-family:monospace}header strong{font-size:2em}.panel{gap:.55em}#editor>div{grid-template-columns:1fr 1.25fr}#editor textarea{height:36vh}section{background:#16242a}body{--gold:#f1c47a;--line:#4a5559;background:#10181e}.panel{background:linear-gradient(145deg,#223037,#121e24)}#caption{background:#203139}#library{width:100%}#queue div{padding:.27em}#code{font-size:1.05em}@media(max-height:760px){.panel{padding:.55em;gap:.38em}#story{line-height:1.3}#summary{font-size:.88em}}@media(max-width:1150px){header small{display:none}nav button{padding:.54em}.panel{gap:.32em}#story{line-height:1.3}}@media(max-width:820px){header strong{font-size:1.2em}header{gap:3px}header button{padding:.35em}} #bits{display:block;text-align:center;color:#ffbc76;font:bold 1.1em monospace} #screen{background:#10161a} </style></head><body>
+<header><strong>ENIAC</strong><small> MOORE SCHOOL<br> EE. UU. · 1946</small><nav id="tabs"></nav><button id="hist">Historia</button><button id="audio">Sonido ○</button><button id="full" title="Pantalla completa">⛶</button><button id="exit">Salir</button></header>
+<main><aside>
+<div class="panel"><h3>Mandos ENIAC</h3><div class="grid"><button id="power">⏻ POWER</button><button id="step">PASO</button><button id="run">INICIAR</button><button id="reset">RESET</button></div><div class="row"><span>Reloj</span><b id="rate"></b></div><input id="speed" aria-label="Velocidad" type="range" min="0" max="5" value="2"></div>
+<div class="panel"><h3>Programa · conexiones</h3><select id="library" aria-label="Programa"></select><p id="formula"></p><button id="edit">Editar / crear programa</button></div>
+<div class="panel grow"><h3 id="position"></h3><div id="bits"></div><div id="queue"></div><div id="status"></div></div>
+</aside>
+<section><h3><span id="title"></span><span id="state"></span></h3><div id="screen"><canvas id="c" aria-label="Esquema interactivo de los componentes de la ENIAC"></canvas></div><div id="caption"></div></section>
+<aside><div class="panel"><h3>Constantes de entrada</h3><div id="values"></div><button id="settings">Ver tarjeta</button></div>
+<div class="panel"><h3>Última salida</h3><div id="result">—</div><div id="details"><span id="reg"></span><b id="val"></b><span>Ciclos</span><b id="cy"></b><span>Tiempo demo</span><b id="time"></b></div></div>
+<div class="panel grow"><h3>Guía del operador</h3><div class="big" id="subject"></div><p id="story"></p><div class="grow"></div><p id="summary"></p><button id="practice">Cómo empezar</button></div></aside></main>
+<footer><span>UNIVERSE　/　PIONERAS　·　03</span><span id="msg"></span><span>ENIAC　·　1946　/　R46</span></footer>
+<dialog id="info"><button style="float:right" onclick="this.parentNode.close()">Cerrar ×</button><div id="text"></div></dialog>
+<dialog id="editor"><button style="float:right" onclick="this.parentNode.close()">Cerrar ×</button><h2>Taller de programa · código didáctico</h2><div><div><input id="name" placeholder="Nombre de la copia" maxlength="48"><textarea id="code" spellcheck="false"></textarea></div><div><h3>Operación　destino　origen</h3><p><b>MOV A01 K01</b> copia la constante 01 al acumulador 01. Usa K01–K08 y A01–A20 como origen.</p><p><b>ADD A01 K02</b> suma K02 al valor de A01. SUB resta, MUL multiplica y DIV divide. Usa <b>IMP A01</b> para imprimir.</p><p>Una fila por orden. Los selectores se guardan con tu copia. Los programas de ejemplo están protegidas.</p><button id="fresh">Nueva</button> <button id="save">Guardar y montar</button> <button id="remove">Eliminar</button><p id="editmsg"></p></div></div></dialog>
+<dialog id="dial"><h2>Banco de constantes</h2><p>Hasta 10 cifras enteras. Aplicar reinicia el montaje.</p><div class="row"><select id="kn"></select><input id="kv" aria-label="Valor de la constante"><button id="set">Aplicar</button><button onclick="this.parentNode.parentNode.close()">Cerrar</button></div><p id="diag"></p></dialog>
+<script>
+'use strict';
+const $=i=>document.getElementById(i),put=(i,v)=>$(i).textContent=v,bind=(i,f)=>$(i).onclick=f,pad=n=>String(n).padStart(2,'0'),unit=1n,abs=v=>v<0n?-v:v;
+const format=v=>String(v);
+function number(s){s=String(s).trim();if(!/^[+-]?\d{1,10}$/.test(s))throw Error('Usa un entero de hasta diez cifras.');return BigInt(s)}
+const ops=['','MOV','ADD','SUB','MUL','DIV','IMP'],duration=[0,1,1,1,18,46,3],words=['','Copia','Suma','Resta','Producto','División','Salida'];
+function compile(src){
+ let lines=src.trim().toUpperCase().split(/\r?\n/);if(lines.length>256)throw Error('Máximo 256 órdenes');
+ return lines.map((s,i)=>{let [o,d,r,...rest]=s.trim().split(/\s+/),f=ops.indexOf(o);
+ function idx(t,onlyA){if(!/^[AK]\d\d?$/.test(t)||onlyA&&t[0]!=='A')return 0;let n=+t.slice(1);return n>0&&n<=(t[0]==='K'?8:20)?n+(t[0]==='K'?100:0):0}
+ let a=idx(d,true),b=idx(r,false);
+ if(f<1||!a||rest.length||(f===6?r!==undefined:!b))throw Error('Orden incorrecta en la fila '+(i+1));
+ return f===6?[200,a,6]:[a,b,f]})
+}
+const id=x=>x===200?'PAPEL':x>100?'K'+pad(x-100):'A'+pad(x),label=([d,s,o])=>ops[o]+' '+(o===6?'':id(d)+' ')+id(s),binary=t=>t.map(x=>x.toString(2).padStart(8,'0')).join('');
+let lib=[
+['Acarreo decimal','999 + 1 · observa las anillos',['999','1'],'MOV A01 K01;ADD A01 K02;IMP A01'],
+['Tabla de multiplicar','Diez múltiplos de K01',['7'],('ADD A01 K01;IMP A01;').repeat(10).slice(0,-1)],
+['Cuadrados','Impares sucesivos → 1, 4, 9…',['1','2'],'MOV A02 K01;'+('ADD A01 A02;IMP A01;ADD A02 K02;').repeat(10).slice(0,-1)],
+['Media aritmética','(A + B + C) ÷ 3',['9','12','15','3'],'MOV A01 K01;ADD A01 K02;ADD A01 K03;DIV A01 K04;IMP A01'],
+['Diferencia','K01 − K02',['345','678'],'MOV A01 K01;SUB A01 K02;IMP A01'],
+['Velocidad media','Distancia ÷ tiempo',['150','3'],'MOV A01 K01;DIV A01 K02;IMP A01'],
+['Fahrenheit','°C × 9 ÷ 5 + 32',['20','9','5','32'],'MOV A01 K01;MUL A01 K02;DIV A01 K03;ADD A01 K04;IMP A01'],
+['Hipotenusa al cuadrado','a² + b²',['3','4'],'MOV A01 K01;MOV A02 K02;MUL A01 A01;MUL A02 A02;ADD A01 A02;IMP A01'],
+['Potencias de dos','Duplicar diez veces',['1'],'MOV A01 K01;'+('ADD A01 A01;IMP A01;').repeat(10).slice(0,-1)],
+['Fibonacci','Suma alternada de acumuladores',['1'],'MOV A01 K01;MOV A02 K01;IMP A01;IMP A02;'+('ADD A01 A02;IMP A01;ADD A02 A01;IMP A02;').repeat(4).slice(0,-1)]
+].map(([n,f,k,s])=>({n,f,k,t:compile(s.replaceAll(';','\n'))}));
+const stock=lib.length,key='universe.eniac.r46',K=Array(9).fill(0n),A=Array(21).fill(0n),rates=[.25,1,3,6,12,30];
+try{for(let x of JSON.parse(localStorage.getItem(key)||'[]')){x.k.forEach(number);lib.push({n:x.n,k:x.k,t:compile(x.s),f:'Programa del operador'})}}catch{}
+let on=false,run=false,pc=0,cycles=0,left=0,selected=1,bank=1,paper=[],note='',fault='',film,view=0,acc=0,dirty=true,prev=0,angle=0,context,mute=true,last=null,from=0n,turn=-1000,offset=0;
+function clickSound(){
+ if(mute||!context)return;
+ let a=context,o=a.createBufferSource(),g=a.createGain(),buf=a.createBuffer(1,1200,a.sampleRate),v=buf.getChannelData(0);
+ for(let i=0;i<v.length;i++)v[i]=(Math.random()-.5)*Math.exp(-i/155)*.27;
+ o.buffer=buf;o.connect(g);g.connect(a.destination);o.start()
+}
+const c=$('c'),g=c.getContext('2d'),gold='#efc384',mint='#89f3c0',steel='#98aca6',ink='#101717',copper='#bc7744',cream='#f5e6c7';
+let hits=[],scale,ox,oy;
+function rect(x,y,w,h,col,r=0){g.fillStyle=col;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()}
+function grad(x,y,w,h,cols,horiz=false,r=0){let z=g.createLinearGradient(x,y,horiz?x+w:x,horiz?y:y+h);cols.split(' ').forEach((v,i,a)=>z.addColorStop(i/(a.length-1),v));rect(x,y,w,h,z,r)}
+function dot(x,y,r,col){g.fillStyle=col;g.beginPath();g.arc(x,y,r,0,7);g.fill()}
+function line(x,y,X,Y,col,w=2){g.strokeStyle=col;g.lineWidth=w;g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);g.stroke()}
+function txt(s,x,y,size=16,col=cream,align='center'){g.textAlign=align;g.fillStyle=col;g.font='bold '+size+'px monospace';g.fillText(s,x,y)}
+function hit(x,y,w,h,fn){hits.push({x,y,w,h,fn})}
+c.onclick=e=>{let r=c.getBoundingClientRect(),x=((e.clientX-r.x)*c.width/r.width-ox)/scale,y=((e.clientY-r.y)*c.height/r.height-oy)/scale;hits.slice().reverse().find(a=>x>=a.x&&x<=a.x+a.w&&y>=a.y&&y<=a.y+a.h)?.fn()};
+function lamp(x,y,r,active,col=gold){dot(x,y+1,r+2,'#6d6552');dot(x,y,r+2,'#101512');if(active){g.shadowColor=col;g.shadowBlur=r*1.7;dot(x,y,r,col);g.shadowBlur=0;dot(x-r*.21,y-r*.25,r*.36,'#fffbdc')}else dot(x,y,r,'#363932')}
+function screw(x,y){dot(x,y,4,'#131614');dot(x,y,3,'#a99b7f');line(x-2,y+1,x+2,y-1,'#342b26',1)}
+function plate(x,y,w,h){rect(x+4,y+7,w,h,'#0008',6);grad(x,y,w,h,'#aa9e80 #554f41 #252823',false,5);grad(x+3,y+3,w-6,h-6,'#484f47 #2d3531 #202826',false,4);for(let u of [x+10,x+w-10])for(let v of [y+10,y+h-10])screw(u,v)}
+function wood(x,y,w,h){grad(x,y,w,h,'#301c13 #a56838 #744121 #8e532b #462413',true,3);for(let j=2;j<h;j+=4)line(x,y+j,x+w,y+j,'#31180e40',1)}
+function header(s,x,y,w){rect(x,y,w,30,'#141b19',3);txt(s,x+w/2,y+21,16,gold)}
+const pages=[
+['Sala','Moore School · Filadelfia','Programar con cables','En 1946, el recorrido de las señales se fijaba con cables e interruptores. Una conexión llevaba los dígitos y otra indicaba cuándo actuar.','Pulsa un panel para examinarlo.'],
+['Entrada','Lectura de tarjeta · 80 columnas','Ocho campos','Esta tarjeta didáctica contiene ocho enteros de diez cifras. Una perforación por columna indica su dígito. El signo se muestra aparte.','Pulsa un campo K para cambiar su valor.'],
+['Acumuladores','20 acumuladores · diez décadas','Un anillo por cifra','Diez estados representan del cero al nueve. El décimo pulso devuelve el anillo a cero y transmite un acarreo a la izquierda.','Selecciona un acumulador. Se muestra la magnitud y el signo por separado.'],
+['Cableado','Mesa de conexiones','Construye un programa','Elige origen, destino y operación. Añade la conexión al montaje, luego inicia la secuencia. IMP envía el acumulador de origen a la salida.','Usa Vaciar para empezar de cero. F8 guarda una copia local.'],
+['Pulsos','Transmisión decimal en paralelo','Una línea por cifra','Cada línea transmite tantos pulsos como indica su cifra. El cero deja la línea en silencio. Aquí se ralentizan las nueve oportunidades de pulso.','Activa PASO para observar el último dato transmitido.'],
+['Salida','Perforadora de salida','Resultados en tarjetas','Las tarjetas podían procesarse después en equipos de tabulación. Esta vista reúne los resultados de las órdenes IMP en un listado legible.','Prueba el programa Cuadrados.']
+];
+const current=()=>film.t[pc],speed=()=>rates[+$('speed').value];
+function update(){
+ let t=current(),end=!t;
+ put('state',fault?'FALLO':!on?'APAGADA':end?'FIN DE PROGRAMA':run?'EN MARCHA':pc||left?'PAUSA':'LISTA');
+ put('position','Fila '+pad(Math.min(pc+1,film.t.length))+' / '+film.t.length);
+ put('power',on?'● POWER':'⏻ POWER');$('power').classList.toggle('live',on);
+ $('run').disabled=$('step').disabled=!on||!!fault||!film.t.length;put('run',end?'REPETIR':run?'PAUSA':'INICIAR');put('rate',speed()+'×');
+ put('cy',cycles);put('time',(cycles/3).toFixed(2)+' s');put('reg',id(selected));put('val',format(A[selected]));put('result',paper.at(-1)??'—');
+ put('msg',fault||(!on?'Enciende POWER':run?'Pulsos activos':end?'Fin de programa · '+paper.length+' impresiones':'Listo · PASO o INICIAR'));
+ put('status',t?words[t[2]]+' · '+(left||duration[t[2]])+' ciclos pendientes':'Fin de programa');
+ put('caption',fault||note||'Enciende POWER y pulsa PASO para seguir cada orden. Las constantes se pueden cambiar antes de arrancar.');
+ $('bits').textContent=t?id(t[1])+' → '+id(t[0]):'Secuencia completa';
+ let count=Math.max(1,Math.min(10,Math.floor($('queue').clientHeight/28))),first=Math.max(0,Math.min(pc-2,film.t.length-count));
+ $('queue').innerHTML=film.t.slice(first,first+count).map((v,i)=>'<div class="'+(i+first===pc?'now':'')+'">'+pad(i+first+1)+'  '+label(v)+'</div>').join('');
+ document.querySelectorAll('#values input').forEach(el=>el.disabled=run||!!left);dirty=true
+}
+function reset(){signal=0n;A.fill(0n);pc=cycles=left=offset=acc=0;run=false;selected=1;last=null;paper=[];turn=-1000;note=fault='';update()}
+function inputs(){
+ let ks=[...new Set(film.t.map(t=>t[1]).filter(x=>x>100))].sort((a,b)=>a-b).slice(0,4);
+ $('values').replaceChildren();for(let k of ks){let l=document.createElement('label'),v=document.createElement('input');l.textContent=id(k);v.value=format(K[k-100]);v.onchange=()=>{try{K[k-100]=number(v.value);reset()}catch(e){put('caption',e.message)}v.value=format(K[k-100])};l.append(v);$('values').append(l)}
+}
+function mount(i){draft=false;$('library').replaceChildren(...lib.map((o,j)=>new Option(pad(j+1)+' · '+o.n,j)));$('library').value=i;film=lib[i];put('formula',film.f);K.fill(0n);film.k.forEach((v,j)=>K[j+1]=number(v));inputs();reset()}
+function tick(){
+ let t=current();if(!t||fault||!on)return;
+ let [d,s,o]=t,x=A[d],y=s>100?K[s-100]:A[s];
+ if(!left){signal=y;left=duration[o]};cycles++;left--;clickSound();
+ if(!left){
+ if(o===6){paper.push(format(y));offset=0;note=id(s)+' → Perforadora   ·   '+format(y)}
+ else{
+ if(o===5&&y===0n){fault='División por cero. Corrige el divisor y reinicia.';run=false;update();return}
+ let v=o===1?y:o===2?x+y:o===3?x-y:o===4?x*y/unit:x*unit/y;
+ if(abs(v)>=10n**10n){fault='El resultado excede las 10 cifras. Reinicia con datos menores.';run=false;update();return}
+ last={x,y,v,d,o};selected=d;A[d]=v;
+ note=id(d)+' ← '+(o===1?id(s):format(x)+['','',' + ',' − ',' × ',' ÷ '][o]+format(y))+'   =   '+format(v);
+ }
+ pc++;turn=performance.now();if(!current())run=false;
+ }else note=words[o]+' en curso  ·  '+id(s)+' → '+id(d)+'  ·  '+(duration[o]-left)+' de '+duration[o]+' ciclos';
+ update()
+}
+function start(step){if(!film.t.length)return;if(!on||fault)return;if(!current())reset();if(!step&&run){run=false;update();return}
+ run=!step;acc=0;if(step){do{angle+=.6;tick()}while(left&&!fault)}else update()}
+function show(i){view=i;[...$('tabs').children].forEach((x,j)=>x.classList.toggle('on',i===j));['title','subject','story','summary'].forEach((x,j)=>put(x,pages[i][j+1]));dirty=true}
+pages.forEach((r,i)=>{let b=document.createElement('button');b.textContent=r[0];b.onclick=()=>show(i);$('tabs').append(b)});
+bind('power',()=>{on=!on;reset();clickSound()});bind('reset',reset);bind('step',()=>start(true));bind('run',()=>start(false));bind('settings',()=>show(1));$('speed').value=1;$('speed').oninput=update;$('library').onchange=e=>mount(+e.target.value);
+for(let i=1;i<=8;i++)$('kn').add(new Option(id(100+i),i));
+$('kn').onchange=()=>$('kv').value=format(K[+$('kn').value]);
+function dial(k){run=false;update();$('kn').value=k;$('kn').onchange();put('diag','');$('dial').showModal()}
+bind('set',()=>{try{K[+$('kn').value]=number($('kv').value);$('dial').close();inputs();reset()}catch(e){put('diag',e.message)}});
+function info(s){run=false;update();$('text').innerHTML=s;$('info').showModal()}
+bind('hist',()=>info('<h2>ENIAC · 1946</h2><p>John Mauchly y J. Presper Eckert dirigieron su construcción en la Universidad de Pensilvania. La máquina empleaba cerca de 18 000 válvulas y podía realizar unas 5 000 sumas por segundo.</p><p>Kathleen McNulty, Frances Bilas, Betty Jean Jennings, Elizabeth Snyder, Ruth Lichterman y Marlyn Wescoff prepararon programas conectando unidades y configurando controles.</p><p>Este modelo educativo ejecuta conexiones en serie con órdenes propias. Simplifica signos, tiempos y conexiones físicas. La ENIAC original podía trabajar en paralelo.</p>'));
+bind('practice',()=>info('<h2>Del cable al resultado</h2><p>Enciende POWER. En Acumuladores pulsa PASO para cargar 999 y otra vez para sumar 1. Un tercer PASO envía 1000 a Salida.</p><p>En Cableado pulsa Vaciar. Añade K01 → A01 con MOV, K02 → A01 con ADD y A01 con IMP. Pulsa INICIAR. Con F8 puedes guardar tu montaje.</p>'));
+bind('edit',()=>{run=false;update();$('code').value=film.t.map(label).join('\n');$('name').value=lib.indexOf(film)<stock?'':film.n;$('remove').disabled=lib.indexOf(film)<stock;put('editmsg','Guardado local en este navegador.');$('editor').showModal()});
+bind('fresh',()=>{$('code').value='MOV A01 K01\nIMP A01';$('name').value='';$('remove').disabled=true;$('name').focus()});
+function persist(next,i){try{localStorage.setItem(key,JSON.stringify(next.slice(stock).map(o=>({n:o.n,k:o.k,s:o.t.map(label).join('\n')}))));lib=next;mount(i);$('editor').close()}catch{put('editmsg','No se pudo guardar en este navegador.')}}
+bind('save',()=>{try{let n=$('name').value.trim(),t=compile($('code').value),i=lib.findIndex(o=>o.n===n);if(!n||i>=0&&(i<stock||lib[i]!==film))throw Error('Elige otro nombre.');let next=lib.slice();if(i<0)i=next.length;next[i]={n,t,k:K.slice(1).map(format),f:'Programa local'};persist(next,i)}catch(e){put('editmsg',e.message)}});
+bind('remove',()=>{if(lib.indexOf(film)>=stock&&confirm('¿Borrar esta copia?'))persist(lib.filter(o=>o!==film),0)});
+document.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]')||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;let k=({p:'power',r:'reset',' ':'run',arrowright:'step',f8:'edit'})[e.key.toLowerCase()];if(k){e.preventDefault();if(!e.repeat)$(k).click()}});
+bind('audio',()=>{context??=new AudioContext();context.resume();mute=!mute;put('audio',mute?'Sonido ○':'Sonido ●');clickSound()});
+bind('full',()=>{if(document.fullscreenElement)document.exitFullscreen();else if(window.frameElement?.id==='universeENIAC')parent.postMessage('ENIAC-full',location.origin);else document.documentElement.requestFullscreen?.().catch(()=>{})});
+bind('exit',()=>{run=false;if(window.frameElement?.id==='universeENIAC')parent.postMessage('ENIAC-exit',location.origin);else if(location.pathname.includes('/media/categorias/'))location.assign('../../../../../categoria.php?ruta='+encodeURIComponent('03.- Simulación de Computadoras/01.- Pioneras y Prototipos'));else{on=false;reset();show(0);put('msg','Sesión finalizada. Puedes cerrar la pestaña.')}});
+let signal=0n,draft=false,src=101,dst=1,op=1;
+const digs=v=>String(abs(v)).padStart(10,'0'),amber='#ffae50',cyan='#72d8df';
+function btn(x,y,w,h,s,fn,active=false){
+ grad(x,y,w,h,active?'#f9ce85 #d08138':'#50606a #1a232b',false,5);txt(s,x+w/2,y+h/2+7,20,active?ink:cream);hit(x,y,w,h,fn)
+}
+function cable(x,y,u,v,col,drop=70){
+ g.beginPath();g.moveTo(x,y);g.bezierCurveTo(x,y+drop,u,v+drop,u,v);
+ for(let [w,c] of [[10,'#090e10'],[6,col]]){g.strokeStyle=c;g.lineWidth=w;g.stroke()}
+ for(let [a,b] of [[x,y],[u,v]]){dot(a,b,9,'#b5a787');dot(a,b,6,col)}
+}
+function rings(i,x,y,w,h){
+ let a=digs(A[i]);rect(x,y,w,h,'#0b1113',4);
+ for(let k=0;k<10;k++)for(let j=0;j<10;j++)lamp(x+w*(k+.5)/10,y+h*(j+.5)/10,Math.min(w,h)*.029,on&&+a[k]===j,amber)
+}
+function room(){
+ header('E N I A C     /     UNIVERSITY OF PENNSYLVANIA',30,16,940);
+ for(let i=0;i<5;i++){
+ let x=29+189*i;
+ grad(x,58,186,423,'#707573 #252c30 #333e44 #121719',true,4);
+ for(let j=0;j<4;j++){
+ let a=1+i*4+j,X=x+9+j%2*85,Y=74+Math.floor(j/2)*155;
+ txt(id(a),X+41,Y+14,14,a===selected?mint:cream);rings(a,X,Y+21,82,95);
+ for(let l=0;l<5;l++){dot(X+10+l*15,Y+132,7,'#111416');line(X+10+l*15,Y+132,X+7+l*15,Y+127,steel)}
+ hit(X,Y,84,150,()=>{selected=a;update();show(2)})
+ }
+ for(let j=0;j<6;j++)for(let k=0;k<10;k++){let u=x+12+18*k,v=391+j*14;dot(u,v,5,'#857766');dot(u,v,3,ink)}
+ for(let j=0;j<4;j++)cable(x+12+j*18,391+j*14,x+156-j*18,419+j%2*14,[cyan,'#b45247','#dbab64','#718c76'][j],88+j*10)
+ }
+ hit(30,378,940,133,()=>show(3));
+ ['ENTRADA','CABLEADO','PULSOS','SALIDA'].forEach((s,j)=>{
+ let x=30+j*238;plate(x,514,226,115);header(s,x+14,585,198);
+ if(j===0||j===3){rect(x+32,528,162,46,'#e8c995');let a=digs(j?BigInt(paper.at(-1)||0):K[1]);for(let k=0;k<10;k++)if(!j||paper.length)rect(x+40+k*15,531+4*a[k],7,4,ink)}
+ else if(j===1){for(let k=0;k<5;k++)cable(x+30+k*17,535,x+126+k*17,535,k%2?cyan:amber,51)}
+ else for(let k=0;k<10;k++)lamp(x+22+20*k,550,6,on&&+digs(signal)[k]>0,amber);
+ hit(x,514,226,115,()=>show([1,3,4,5][j]))
+ })
+}
+function patch(clear){
+ if(run||left)return;
+ if(!clear&&op===6&&src>100){put('caption','Elige un acumulador A como origen de IMP.');return}
+ let t=clear?[]:film.t.concat([op===6?[200,src,6]:[dst,src,op]]);
+ if(t.length>256){put('caption','Límite de 256 conexiones.');return}
+ film={n:'',f:'Montaje temporal',t};draft=true;$('library').selectedIndex=-1;put('formula','Montaje temporal · F8 para guardar');inputs();reset()
+}
+function board(){
+ header('ORIGEN    /    CONSTANTES Y ACUMULADORES',40,23,920);
+ for(let i=0;i<28;i++){let a=i<8?101+i:i-7;btn(49+i%14*65,65+Math.floor(i/14)*48,61,42,id(a),()=>{src=a;dirty=true},src===a)}
+ for(let i=1;i<=6;i++)btn(52+150*(i-1),182,142,48,ops[i],()=>{op=i;dirty=true},op===i)
+ let d=op===6?200:dst;
+ header(id(src),75,266,176);header(words[op],416,266,168);header(id(d),750,266,176);
+ cable(165,300,450,300,cyan,85);cable(550,300,838,300,amber,85);
+ header('DESTINO    /    '+(op===6?'PERFORADORA AUTOMÁTICA':'ACUMULADOR'),40,382,920);
+ for(let i=0;i<20;i++)btn(52+i%10*90,422+Math.floor(i/10)*47,84,42,id(i+1),()=>{dst=i+1;dirty=true},d===i+1)
+ btn(50,540,166,53,'Vaciar',()=>patch(true));btn(230,540,345,53,'Añadir conexión',()=>patch(false),!run&&!left);btn(590,540,355,53,'F8 · Revisar y guardar',()=>$('edit').click());
+ txt(run||left?'Termina la operación o pulsa RESET para modificar':film.t.length+' conexiones en secuencia',500,622,18,gold)
+}
+function draw(){
+ dirty=false;hits=[];let w=c.width,h=c.height;scale=Math.min(w/1000,h/650);ox=(w-1000*scale)/2;oy=(h-650*scale)/2;
+ g.setTransform(1,0,0,1,0,0);grad(0,0,w,h,'#111b22 #283941 #101619');g.setTransform(scale,0,0,scale,ox,oy);
+ if(view===0)return room();
+ if(view===3)return board();
+ if(view===1){
+ header('TARJETA DE DATOS    /    8 × 10 COLUMNAS',30,35,940);
+ grad(35,99,930,347,'#e2bd80 #ffe5b6 #d6b483');
+ for(let i=0;i<8;i++){let x=60+i*110,a=digs(K[i+1]);txt(id(i+101)+(K[i+1]<0?' −':' +'),x+52,135,20,ink);
+ for(let j=0;j<10;j++){for(let k=0;k<10;k++)rect(x+j*10,160+25*k,7,17,k===+a[j]?ink:'#9a73462b');txt(a[j],x+j*10+3,428,14,ink)}
+ hit(x,100,108,347,()=>dial(i+1));btn(47+i%4*230,473+Math.floor(i/4)*64,218,55,id(101+i)+' '+K[i+1],()=>dial(i+1))}
+ for(let j=0;j<10;j++)txt(j,46,175+j*25,16,ink)
+ }else if(view===2){
+ for(let i=1;i<=20;i++)btn(54+(i-1)%10*90,27+Math.floor((i-1)/10)*51,83,45,id(i),()=>{selected=i;update()},i===selected);
+ header(id(selected)+'    /    '+format(A[selected]),55,145,890);rings(selected,60,185,880,384);
+ for(let i=0;i<10;i++){txt(i,35,210+i*38.4,20);txt(digs(A[selected])[i],104+i*88,613,32,amber)}
+ }else if(view===4){
+ header('ÚLTIMA FUENTE    /    '+signal+'    ·    PULSOS POR DÉCADA',32,25,936);
+ let n=Math.min(9,Math.floor((performance.now()-turn)/145)+1);
+ for(let k=0;k<9;k++)txt(k+1,200+k*88,96,20,gold);
+ for(let j=0;j<10;j++){let y=133+j*48,v=+digs(signal)[j];txt('10 ^ '+(9-j),78,y+6,18,steel);line(145,y,923,y,'#48625c');for(let k=0;k<9;k++)lamp(200+k*88,y,12,on&&k<v&&k<n,cyan);txt(v,951,y+8,25,amber)}
+ }else{
+ grad(90,34,820,505,'#d6c6a9 #fff6db #eadcbe',true);
+ let end=paper.length-offset;for(let i=Math.max(0,end-14);i<end;i++){txt(pad(i+1),150,537-(end-i)*33,22,'#846c55');txt(paper[i],837,537-(end-i)*33,26,ink,'right')}
+ if(!end)txt('A la espera de una orden IMP',500,255,25,ink);
+ for(let j of [0,1]){let x=110+j*425;header(j?'Más recientes ↓':'↑ Anteriores',x,567,350);hit(x,550,350,62,()=>{offset=Math.max(0,Math.min(paper.length-14,offset+(j?-14:14)));dirty=true})}
+ }
+}
+function resize(){let d=Math.min(2,window.devicePixelRatio||1);c.width=c.clientWidth*d;c.height=c.clientHeight*d;update()}
+mount(0);show(0);new ResizeObserver(resize).observe($('screen'));resize();
+function loop(t){let dt=Math.min(100,t-prev);prev=t;if(run&&!document.hidden){angle+=dt*.002*speed();acc+=dt*speed()*.003;while(acc>=1&&run){acc--;tick()}dirty=true}if(dirty||t-turn<1800)draw();requestAnimationFrame(loop)}requestAnimationFrame(loop)
+</script></body></html>

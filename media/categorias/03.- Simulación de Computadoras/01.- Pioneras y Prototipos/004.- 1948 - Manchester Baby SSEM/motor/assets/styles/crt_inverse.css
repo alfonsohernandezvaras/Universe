@@ -1,0 +1,68 @@
+body.crtOnly{overflow:hidden;background:radial-gradient(circle at 50% -10%,#182119 0,#030604 58%,#000 100%);color:#dfffe4}.crtVignette{position:fixed;inset:-10%;pointer-events:none;background:radial-gradient(circle,transparent 42%,rgba(0,0,0,.68) 78%);z-index:20}.crtRig{height:100vh;padding:10px;display:grid;grid-template-rows:68px 1fr;gap:10px}.crtHeader{display:grid;grid-template-columns:1fr 650px;gap:10px;border:1px solid #5d604c;background:linear-gradient(#2a2d22,#080908);border-radius:8px;box-shadow:inset 0 0 22px #000;padding:10px 16px}.crtHeader b{font-size:28px;color:#fff2ba;letter-spacing:2px}.crtHeader span{display:block;color:#8afec1;font-size:12px}.crtTelemetry{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.crtTelemetry span{border:1px solid #323f35;background:#030604;border-radius:5px;text-align:center;padding:7px;color:#b7ffcc}.crtTelemetry b{display:block;font-size:18px;color:#62ff82}.crtMain{display:grid;grid-template-columns:1fr 340px;gap:10px;min-height:0}.crtCabinet{border:1px solid #665b43;border-radius:10px;background:linear-gradient(135deg,#403728,#11110d 48%,#040404);padding:28px;box-shadow:inset 0 0 38px #000}.tubeBezel{position:relative;width:100%;height:calc(100% - 74px);border-radius:38px;background:radial-gradient(circle at 50% 52%,#0a1c10,#020503 72%);border:18px solid #17140e;box-shadow:inset 0 0 55px #000,0 0 45px rgba(58,255,116,.12)}#inverseCrt{position:absolute;inset:24px;width:calc(100% - 48px);height:calc(100% - 48px);border-radius:26px;background:#020503;filter:contrast(1.08) saturate(1.2)}.tubeReflection{position:absolute;inset:22px;border-radius:28px;background:linear-gradient(130deg,rgba(255,255,255,.13),transparent 28%,transparent 70%,rgba(255,255,255,.05));pointer-events:none;mix-blend-mode:screen}.sweepLine{position:absolute;left:36px;right:36px;height:3px;top:50%;background:linear-gradient(90deg,transparent,#b8ffc8,transparent);box-shadow:0 0 14px #67ff86;animation:sweep 2.4s linear infinite;opacity:.4}@keyframes sweep{0%{top:36px}100%{top:calc(100% - 38px)}}.crtDials{height:64px;margin-top:10px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.crtDials label{border:1px solid #4c4738;background:#090b08;border-radius:6px;padding:7px;font-size:11px;color:#ffe8ae}.crtDials input{width:100%;accent-color:#69ff83}.crtSide{border:1px solid #4a5241;background:linear-gradient(#151b15,#050705);border-radius:8px;overflow:hidden;box-shadow:inset 0 0 22px #000}.wordList{height:58%;overflow:hidden;padding:9px;font-size:11px}.word{display:grid;grid-template-columns:34px 1fr 92px;gap:8px;border-bottom:1px solid rgba(98,255,130,.12);padding:3px 0}.word.active{color:#fff7ad;text-shadow:0 0 8px #ffe16c}.bits{letter-spacing:1px;color:#69ff83}.crtSide p{padding:12px;margin:0;color:#b5c9bd;font-size:12px;line-height:1.55}.crtLampBank{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;padding:14px}.crtLampBank i{height:18px;border-radius:50%;background:#173018;border:1px solid #315b31;box-shadow:inset 0 0 8px #000}.crtLampBank i:nth-child(odd){animation:lamp 1.4s infinite}.crtLampBank i:nth-child(even){animation:lamp 1.9s infinite reverse}@keyframes lamp{50%{background:#60ff83;box-shadow:0 0 16px #60ff83}}
+.crtTelemetry span#decoderState{border-color:rgba(255,230,120,.45);color:#ffe680;background:rgba(255,210,60,.08)}
+.crtDials select{background:#081313;color:#dff;border:1px solid rgba(140,255,220,.35);border-radius:7px;padding:5px 8px;font-family:Consolas,monospace;outline:none;}
+.word.tagged{background:rgba(255,230,120,.06);border-left:3px solid rgba(255,230,120,.55)}
+.word em{font-style:normal;color:#ffe680;font-size:10px;margin-left:6px;white-space:nowrap;}
+
+/* === USER PATCH 2026-07-06 ===
+   CRT inverso automático: sin selector manual ni frame de decoder.
+   Controles de video desplazados al 25% para liberar la primera franja visual. */
+.crtHeader{grid-template-columns:1fr 560px}
+.crtTelemetry{grid-template-columns:repeat(5,1fr)}
+.crtTelemetry span#decoderState{display:none!important}
+.tubeBezel{height:calc(100% - 92px)}
+.crtDials{height:76px;margin-top:12px;margin-left:25%;width:75%;grid-template-columns:repeat(4,1fr)}
+.crtDials label{min-width:0}
+.crtDials select{display:none!important}
+@media(max-width:1400px){.crtDials{margin-left:18%;width:82%}.crtHeader{grid-template-columns:1fr 520px}}
+
+
+/* === CRT2 REMOTE DISPLAY QUALITY UPDATE 2026-07-19 === */
+.crtRig{padding:6px;grid-template-rows:58px 1fr;gap:6px}
+.crtHeader{padding:7px 14px;grid-template-columns:1fr 610px}
+.crtHeader b{font-size:24px}
+.crtHeader span{font-size:11px}
+.crtTelemetry span{padding:5px}
+.crtMain{grid-template-columns:minmax(0,1fr) 285px;gap:6px}
+.crtCabinet{padding:12px}
+.tubeBezel{height:calc(100% - 70px);border-width:12px;border-radius:30px}
+#inverseCrt{inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);border-radius:20px;filter:contrast(1.12) saturate(1.08)}
+.tubeReflection{inset:12px;border-radius:20px;opacity:.38}
+.sweepLine{left:22px;right:22px;opacity:.22}
+.crtDials{height:56px;margin-top:7px;margin-left:0;width:100%;grid-template-columns:repeat(4,1fr)}
+.crtDials label{padding:5px}
+.wordList{height:61%;font-size:10px;padding:7px}
+.word{grid-template-columns:28px 1fr 62px;gap:5px;padding:2px 0}
+.crtSide p{font-size:11px;line-height:1.45;padding:10px}
+@media(max-width:1200px){.crtMain{grid-template-columns:minmax(0,1fr) 240px}.crtHeader{grid-template-columns:1fr 520px}.crtTelemetry{gap:4px}}
+
+
+/* === CRT2 SQUARE TERMINAL PROFILES + PURE BLACK TUBE 2026-07-19 === */
+body.crtOnly{background:#000!important}
+.crtVignette{display:none!important}
+.crtCabinet{display:flex;flex-direction:column;min-width:0;min-height:0;background:#050505}
+.tubeBezel{
+  flex:1 1 auto;
+  align-self:center;
+  aspect-ratio:1/1;
+  width:auto;
+  height:min(calc(100% - 68px),calc(100vw - 315px));
+  max-width:100%;
+  max-height:calc(100% - 68px);
+  background:#000!important;
+  border-radius:22px;
+  overflow:hidden;
+}
+#inverseCrt{
+  inset:10px;
+  width:calc(100% - 20px);
+  height:calc(100% - 20px);
+  background:#000!important;
+  border-radius:12px;
+  image-rendering:auto;
+}
+.tubeReflection{display:none!important}
+.sweepLine{opacity:.12}
+.crtDials{flex:0 0 58px;height:58px;grid-template-columns:1.35fr repeat(4,1fr)}
+.crtDials select{display:block!important;width:100%;height:27px;background:#000;color:#8cffaa;border:1px solid #315b3a;font:11px Consolas,monospace}
+@media(max-width:1100px){.crtSide{display:none}.crtMain{grid-template-columns:1fr}.tubeBezel{height:min(calc(100% - 68px),calc(100vw - 40px))}.crtHeader{grid-template-columns:1fr 500px}}

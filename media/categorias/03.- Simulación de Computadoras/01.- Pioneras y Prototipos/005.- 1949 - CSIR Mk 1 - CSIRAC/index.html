@@ -1,0 +1,162 @@
+<!doctype html><html lang="es"><head><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Universe · CSIRAC · 1949</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:repeating-linear-gradient(0deg,#111615,#111615 2px,#101313 3px);color:#eae1c9;font:clamp(12px,.91vw,17px)/1.38 system-ui;--gold:#edc17c;--lit:#8af2cb;--line:#45463a;overflow:hidden}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #706348;border-radius:4px;background:linear-gradient(#36362f,#191a17 58%,#1d1d18);padding:.6em;min-width:0;box-shadow:inset 0 1px #ffffff15,0 2px 3px #0009;cursor:pointer}button{font-weight:600}button:hover,button.on,select:hover{border-color:var(--gold);color:#ffdd91;background:#42331e}button:active{transform:translateY(1px)}button:disabled{opacity:.5}button.live,#run{background:linear-gradient(#245547,#0e3029);color:var(--lit);border-color:#528472}button:focus-visible,select:focus-visible{outline:2px solid var(--lit)}select,option,input,textarea{background:#141b19}input,textarea{cursor:text;font-family:monospace;color:var(--lit)}header,footer,.row,nav{display:flex;align-items:center;gap:.55em}header{height:9vh;padding:0 1vw;border-bottom:1px solid #686148;box-shadow:0 3px 15px #000;white-space:nowrap}header strong{font: bold 2.4em Georgia;letter-spacing:-.05em;color:#ffdb9a}header small{font: .84em monospace;letter-spacing:.16em;color:#c2a472}nav{margin:auto}nav button{font-size:.9em;text-transform:uppercase;padding:.8em 1em}main{display:grid;grid-template-columns:17% 1fr 20%;gap:.7vw;padding:.7vw;height:85vh}aside,section,.panel{min-height:0;min-width:0;display:flex;flex-direction:column;gap:.68em}section,.panel{background:linear-gradient(122deg,#222825,#141918 70%);border:1px solid var(--line);border-radius:7px;box-shadow:inset 0 1px #ffffff10,0 4px 9px #0007;padding:.86em}h3,footer,.mono{font: bold .93em/1.35 monospace;letter-spacing:.06em;color:var(--gold);text-transform:uppercase;margin:0}h3{border-bottom:1px solid var(--line);padding-bottom:.48em}section{padding:0;overflow:hidden;gap:0}section h3{display:flex;justify-content:space-between;padding:.75em 1em}#screen{position:relative;flex:1;min-height:0}canvas{display:block;width:100%;height:100%;cursor:pointer}#caption{padding:.8em 1em;background:#18221e;min-height:4.5em;border-top:1px solid #535445;display:flex;align-items:center}footer{height:6vh;padding:0 1.3vw;justify-content:space-between;border-top:1px solid var(--line);background:#101412}b,#msg,#state{color:var(--lit)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:.55em}.row>*{flex:1}.row span{color:#c7caba}.row b{text-align:right;font:1.1em monospace;overflow-wrap:anywhere}p{margin:0;color:#c6c9bd}.big{font:1.65em Georgia;color:#ffe0a4}.grow{flex:1}#queue{overflow:hidden;flex:1;display:flex;flex-direction:column;justify-content:center;font:1.04em monospace}#queue div{padding:.35em .4em;white-space:pre;opacity:.73}#queue .now{background:#4f3e23;color:#ffdb8c;opacity:1;border-left:3px solid orange}#result{font:bold 2em monospace;line-height:1.3;text-align:center;background:#0d1410;color:#ffc460;text-shadow:0 0 12px #ff9f30a0;border:1px inset #46483c;padding:.16em;overflow-wrap:anywhere}#bits{display:flex;justify-content:space-between}#bits i{background:#332e23;border-radius:50%;width:1.15em;aspect-ratio:1;border:2px solid #0c0c09;box-shadow:0 1px #645c44}#bits i.hot{background:#ffdc78;box-shadow:0 0 9px #ffc448}#data{font-size:1.3em;width:100%;text-align:center}#status{font:1em monospace;min-height:2.5em}dialog{width:min(850px,90vw);max-height:94vh;background:#19211f;color:#eee4cb;border:1px solid #ab8c54;border-radius:10px;padding:1.6em}dialog::backdrop{background:#020807cd}dialog p{margin:.8em 0}dialog a{color:var(--lit)}textarea{width:100%;height:42vh;resize:none}#editor>div{display:grid;grid-template-columns:1fr 1fr;gap:1em}#code{font-size:1.2em}#editmsg{color:#ffcf88}#entry.pending{border-color:orange;box-shadow:0 0 15px #e6a24744}#story{line-height:1.5}#read{display:flex;gap:.55em}#read input{width:60%}#read select{width:40%}#speed{padding:0;width:100%;accent-color:#eabe77}#summary{font-size:.95em}#name{width:100%}
+@media(max-height:800px),(max-width:1250px){body{font-size:12px}.panel{gap:.48em;padding:.65em}main{grid-template-columns:18% 1fr 21%}button,select{padding:.48em}nav button{padding:.65em}#story{line-height:1.35}.big{font-size:1.45em}}
+@media(max-height:680px){body{font-size:11px}.panel{gap:.3em}aside{gap:.35em}#summary{display:none}}
+@media(max-width:1000px){header small{display:none}nav button{font-size:.75em}main{grid-template-columns:19% 1fr 22%}body{font-size:11px}}
+@media(max-width:780px),(orientation:portrait){body{overflow:auto}header,footer{height:auto;flex-wrap:wrap;padding:8px}nav{order:5;flex-wrap:wrap}main{height:auto;grid-template-columns:1fr 1fr}section{grid-row:1;grid-column:1/3;height:64vw}#queue{min-height:13em}footer{gap:1em}#editor>div{grid-template-columns:1fr}}
+#bits i{width:3.4%;border:0}#bits i:nth-child(8n){margin-right:4%}#queue{font-size:.93em}#values{display:grid;grid-template-columns:1fr 1fr;gap:.45em}#values label{font:1em monospace;color:#efc384}#values input{width:100%;padding:.38em;margin-top:.2em}#result{font-size:1.3em}#details{display:grid;grid-template-columns:34% 1fr;gap:.45em}#details b{text-align:right;overflow-wrap:anywhere;font-family:monospace}header strong{font-size:2em}.panel{gap:.55em}#editor>div{grid-template-columns:1fr 1.25fr}#editor textarea{height:36vh}section{background:#16242a}body{--gold:#f1c47a;--line:#4a5559;background:#10181e}.panel{background:linear-gradient(145deg,#223037,#121e24)}#caption{background:#203139}#library{width:100%}#queue div{padding:.27em}#code{font-size:1.05em}@media(max-height:760px){.panel{padding:.55em;gap:.38em}#story{line-height:1.3}#summary{font-size:.88em}}@media(max-width:1150px){header small{display:none}nav button{padding:.54em}.panel{gap:.32em}#story{line-height:1.3}}@media(max-width:820px){header strong{font-size:1.2em}header{gap:3px}header button{padding:.35em}} #bits{display:block;text-align:center;color:#ffbc76;font:bold 1.1em monospace} #screen{background:#10161a} </style></head><body>
+<header><strong>CSIRAC</strong><small> CSIR Mk 1<br> AUSTRALIA · 1949</small><nav id="tabs"></nav><button id="hist">Historia</button><button id="audio">Sonido ○</button><button id="full" title="Pantalla completa">⛶</button><button id="exit">Salir</button></header>
+<main><aside>
+<div class="panel"><h3>Mandos CSIRAC</h3><div class="grid"><button id="power">⏻ POWER</button><button id="step">PASO</button><button id="run">INICIAR</button><button id="reset">RESET</button></div><div class="row"><span>Órdenes / s</span><b id="rate"></b></div><input id="speed" aria-label="Velocidad" type="range" min="0" max="5" value="2"></div>
+<div class="panel"><h3>Cinta de programa</h3><select id="library" aria-label="Programa"></select><p id="formula"></p><button id="edit">Editar / crear programa</button></div>
+<div class="panel grow"><h3 id="position"></h3><div id="bits"></div><div id="queue"></div><div id="status"></div></div>
+</aside>
+<section><h3><span id="title"></span><span id="state"></span></h3><div id="screen"><canvas id="c" aria-label="Esquema interactivo de los componentes de la CSIRAC"></canvas></div><div id="caption"></div></section>
+<aside><div class="panel"><h3>Datos iniciales</h3><div id="values"></div><button id="settings">Examinar memoria</button></div>
+<div class="panel"><h3>Teletipo</h3><div id="result">—</div><div id="details"><span id="reg"></span><b id="val"></b><span>Órdenes</span><b id="cy"></b><span>PC</span><b id="time"></b></div></div>
+<div class="panel grow"><h3>Guía del operador</h3><div class="big" id="subject"></div><p id="story"></p><div class="grow"></div><p id="summary"></p><button id="practice">Cómo empezar</button></div></aside></main>
+<footer><span>UNIVERSE　/　PIONERAS　·　05</span><span id="msg"></span><span>CSIRAC　·　1949　/　R47</span></footer>
+<dialog id="info"><button style="float:right" onclick="this.parentNode.close()">Cerrar ×</button><div id="text"></div></dialog>
+<dialog id="editor"><button style="float:right" onclick="this.parentNode.close()">Cerrar ×</button><h2>Taller de programa · código didáctico</h2><div><div><input id="name" placeholder="Nombre de la copia" maxlength="48"><textarea id="code" spellcheck="false"></textarea></div><div><h3>Ensamblador educativo</h3><p>Una orden por línea. Las direcciones empiezan en 0. Usa LDA para leer, STO para guardar, ADD, SUB y MUL para calcular. JMP salta a una línea y JNZ salta si el acumulador es distinto de cero.</p><p>OUT imprime y HLT detiene. Los cuatro datos de entrada ocupan 508 a 511. Usa otras posiciones libres como variables. Cada palabra tiene 20 bits.</p><button id="fresh">Nueva</button> <button id="save">Guardar y montar</button> <button id="remove">Eliminar</button><p id="editmsg"></p></div></div></dialog>
+<script>
+const $=i=>document.getElementById(i),put=(i,v)=>$(i).textContent=v,bind=(i,f)=>$(i).onclick=f,pad=n=>String(n).padStart(2,'0'),unit=1n,abs=v=>v<0n?-v:v;
+function clickSound(){
+ if(mute||!context)return;
+ let a=context,o=a.createBufferSource(),g=a.createGain(),buf=a.createBuffer(1,1200,a.sampleRate),v=buf.getChannelData(0);
+ for(let i=0;i<v.length;i++)v[i]=(Math.random()-.5)*Math.exp(-i/155)*.27;
+ o.buffer=buf;o.connect(g);g.connect(a.destination);o.start()
+}
+const c=$('c'),g=c.getContext('2d'),gold='#efc384',mint='#89f3c0',steel='#98aca6',ink='#101717',copper='#bc7744',cream='#f5e6c7';
+let hits=[],scale,ox,oy;
+function rect(x,y,w,h,col,r=0){g.fillStyle=col;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()}
+function grad(x,y,w,h,cols,horiz=false,r=0){let z=g.createLinearGradient(x,y,horiz?x+w:x,horiz?y:y+h);cols.split(' ').forEach((v,i,a)=>z.addColorStop(i/(a.length-1),v));rect(x,y,w,h,z,r)}
+function dot(x,y,r,col){g.fillStyle=col;g.beginPath();g.arc(x,y,r,0,7);g.fill()}
+function line(x,y,X,Y,col,w=2){g.strokeStyle=col;g.lineWidth=w;g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);g.stroke()}
+function txt(s,x,y,size=16,col=cream,align='center'){g.textAlign=align;g.fillStyle=col;g.font='bold '+size+'px monospace';g.fillText(s,x,y)}
+function hit(x,y,w,h,fn){hits.push({x,y,w,h,fn})}
+c.onclick=e=>{let r=c.getBoundingClientRect(),x=((e.clientX-r.x)*c.width/r.width-ox)/scale,y=((e.clientY-r.y)*c.height/r.height-oy)/scale;hits.slice().reverse().find(a=>x>=a.x&&x<=a.x+a.w&&y>=a.y&&y<=a.y+a.h)?.fn()};
+function lamp(x,y,r,active,col=gold){dot(x,y+1,r+2,'#6d6552');dot(x,y,r+2,'#101512');if(active){g.shadowColor=col;g.shadowBlur=r*1.7;dot(x,y,r,col);g.shadowBlur=0;dot(x-r*.21,y-r*.25,r*.36,'#fffbdc')}else dot(x,y,r,'#363932')}
+function screw(x,y){dot(x,y,4,'#131614');dot(x,y,3,'#a99b7f');line(x-2,y+1,x+2,y-1,'#342b26',1)}
+function plate(x,y,w,h){rect(x+4,y+7,w,h,'#0008',6);grad(x,y,w,h,'#aa9e80 #554f41 #252823',false,5);grad(x+3,y+3,w-6,h-6,'#484f47 #2d3531 #202826',false,4);for(let u of [x+10,x+w-10])for(let v of [y+10,y+h-10])screw(u,v)}
+function wood(x,y,w,h){grad(x,y,w,h,'#301c13 #a56838 #744121 #8e532b #462413',true,3);for(let j=2;j<h;j+=4)line(x,y+j,x+w,y+j,'#31180e40',1)}
+function header(s,x,y,w){rect(x,y,w,30,'#141b19',3);txt(s,x+w/2,y+21,16,gold)}
+function btn(x,y,w,h,s,fn,active=false){
+ grad(x,y,w,h,active?'#f9ce85 #d08138':'#50606a #1a232b',false,5);txt(s,x+w/2,y+h/2+7,20,active?ink:cream);hit(x,y,w,h,fn)
+}
+const pages=[
+['Sala','CSIR Mk 1 · Sídney','Un programa en memoria','La cinta carga las órdenes. Después, el control lee cada palabra de memoria. Un salto puede volver a una posición anterior sin mover la cinta.','Pulsa un módulo para ampliarlo.'],
+['Memoria','512 palabras · 20 bits','Datos y órdenes','La dirección PC señala la próxima orden. Las últimas cuatro palabras contienen los datos de entrada. Un punto encendido representa un uno.','Pulsa una fila para leerla. Las posiciones se numeran desde cero.'],
+['Retardo','Memoria acústica de mercurio','El dato vuelve','Un transductor convertía impulsos eléctricos en ondas de presión. Al llegar al otro extremo se detectaban, amplificaban y enviaban de nuevo.','El esquema ralentiza la recirculación de una palabra. Selecciónala en Memoria.'],
+['Cinta','Lector de papel','Cinco pistas','El lector transforma agujeros en impulsos. Aquí cada grupo de cuatro filas codifica una palabra de 20 bits. F8 permite preparar otra cinta.','Se muestra la cinta de carga original. El marcador sigue el PC como ayuda visual.'],
+['Cálculo','Unidad aritmética','Sigue los bits','El acumulador conserva el resultado. STO lo escribe en memoria. Prueba la cuenta atrás para ver cómo JNZ devuelve el control al bucle.','Los negativos usan complemento a dos. Un desbordamiento conserva los 20 bits inferiores.'],
+['Teletipo','Registro de salida','Imprimir un resultado','OUT envía una copia del acumulador al teletipo sin modificarlo. La salida de un bucle puede imprimir una serie completa.','El listado conserva los últimos 200 resultados.']
+];
+const ops=['','LDA','STO','ADD','SUB','MUL','JMP','JNZ','OUT','HLT'],bits=n=>(n&1048575).toString(2).padStart(20,'0'),signed=n=>n<<12>>12,addr=n=>String(n).padStart(3,'0'),mem=new Int32Array(512);
+function compile(s){let lines=s.trim().toUpperCase().split(/\r?\n/);if(lines.length>508)throw Error('Máximo 508 órdenes');return lines.map((l,i)=>{let [op,a,...more]=l.trim().split(/\s+/),o=ops.indexOf(op);if(o<1||more.length||(o>=8?a!==undefined:!/^\d{1,3}$/.test(a)||+a>511))throw Error('Revisa la dirección '+i);return (o<<9)|(+a||0)})}
+const label=w=>{let o=w>>>9;return ops[o]?ops[o]+(o<8?' '+addr(w&511):''):'DATO '+w};
+let lib=[
+['Cuenta atrás','Desde 5 hasta 1',[5,1],'LDA 508;OUT;SUB 509;JNZ 1;HLT'],
+['Suma','A + B',[1949,7],'LDA 508;ADD 509;OUT;HLT'],
+['Diferencia','A − B',[15,42],'LDA 508;SUB 509;OUT;HLT'],
+['Producto','A × B',[24,7],'LDA 508;MUL 509;OUT;HLT'],
+['Cuadrados','A² + B²',[3,4],'LDA 508;MUL 508;STO 400;LDA 509;MUL 509;ADD 400;OUT;HLT'],
+['Triangulares','Sumar del 1 al 10',[10,1],'LDA 400;ADD 509;STO 400;ADD 401;STO 401;OUT;LDA 508;SUB 400;JNZ 0;HLT'],
+['Potencias','Duplicar ocho veces',[1,2],'LDA 508;'+('MUL 509;OUT;').repeat(8)+'HLT'],
+['Fibonacci','Diez términos',[1,1],'LDA 508;OUT;LDA 509;OUT;'+('ADD 508;STO 508;OUT;ADD 509;STO 509;OUT;').repeat(4)+'HLT'],
+['Perímetro','2 × (A + B)',[7,12,2],'LDA 508;ADD 509;MUL 510;OUT;HLT'],
+['Desbordamiento','Máximo positivo + 1',[524287,1],'LDA 508;OUT;ADD 509;OUT;HLT']
+].map(([n,f,k,s])=>({n,f,k,s:s.replaceAll(';','\n')}));
+const key='universe.csirac.47',stock=lib.length;
+try{for(let o of JSON.parse(localStorage.getItem(key)||'[]')){compile(o.s);if(Array.isArray(o.k))lib.push(o)}}catch{}
+let on=false,run=false,pc=0,cycles=0,a=0,v=0,film,tape,view=0,sel=0,page=0,paper=[],note='',end=false,dirty=true,prev=0,acc=0,context,mute=true,offset=0;
+const speed=()=>[1,2,4,8,25,100][+$('speed').value];
+function update(){
+ dirty=true;put('power',on?'● POWER':'⏻ POWER');$('power').classList.toggle('live',on);put('run',run?'PAUSA':end?'REPETIR':'INICIAR');$('run').disabled=$('step').disabled=!on;
+ put('state',!on?'APAGADA':end?'DETENIDA':run?'EN MARCHA':'LISTA');put('rate',speed());put('reg','ACC');put('val',a);put('cy',cycles);put('time',addr(pc));put('result',paper.at(-1)??'—');put('caption',note);put('msg',!on?'Enciende POWER':end?'Fin de ejecución':'PC '+addr(pc)+' · '+label(mem[pc]));
+ put('position','CONTROL · '+addr(pc));put('bits',bits(mem[pc]));put('status',end?'Detenida':'Siguiente · '+label(mem[pc]));
+ $('queue').replaceChildren();for(let i=Math.max(0,pc-2);i<Math.min(512,pc+5);i++){let el=document.createElement('div');el.textContent=addr(i)+'  '+label(mem[i]);if(i===pc)el.className='now';$('queue').append(el)}
+}
+function reset(){run=end=false;pc=a=v=cycles=acc=offset=sel=page=0;paper=[];mem.fill(0);mem.set(tape);mem.set(film.k.slice(0,4),508);note='Cinta cargada · '+tape.length+' órdenes. PASO ejecuta una orden.';update()}
+function mount(i){
+ $('library').replaceChildren(...lib.map((o,j)=>new Option(pad(j+1)+' · '+o.n,j)));$('library').value=i;film={...lib[i],k:[...lib[i].k]};tape=compile(film.s);put('formula',film.f);$('values').replaceChildren();
+ for(let j=0;j<4;j++){let l=document.createElement('label'),el=document.createElement('input');el.value=film.k[j]??0;l.textContent='M'+(508+j);l.append(el);$('values').append(l);el.onchange=()=>{let n=+el.value;if(Number.isInteger(n)&&n>=-524288&&n<=524287){film.k[j]=n;reset()}else put('caption','Usa un entero entre −524288 y 524287.');el.value=film.k[j]??0}}
+ reset()
+}
+function tick(){
+ if(!on||end)return;
+ let old=pc,w=mem[pc],o=w>>>9,d=w&511;v=mem[d];pc=(pc+1)%512;cycles++;clickSound();
+ switch(o){case 1:a=v;break;case 2:mem[d]=a;break;case 3:a+=v;break;case 4:a-=v;break;case 5:a*=v;break;case 6:pc=d;break;case 7:if(a!==0)pc=d;break;case 8:paper.push(a);if(paper.length>200)paper.shift();offset=0;break;case 9:end=true;break;default:end=true}
+ let overflow=a!==signed(a);a=signed(a);note=addr(old)+' · '+(ops[o]?label(w):'Orden inválida')+'   →   ACC '+a+'   ·   PC '+addr(pc)+(overflow?' · Desbordamiento':'');
+ if(cycles>=50000&&!end){end=true;note='Límite de 50 000 órdenes. Revisa el bucle.'}
+ if(end)run=false;sel=pc;page=pc>>4;update()
+}
+function show(i){view=i;[...$('tabs').children].forEach((b,j)=>b.classList.toggle('on',i===j));['title','subject','story','summary'].forEach((x,j)=>put(x,pages[i][j+1]));dirty=true}
+pages.forEach((r,i)=>{let b=document.createElement('button');b.textContent=r[0];b.onclick=()=>show(i);$('tabs').append(b)});
+bind('power',()=>{on=!on;reset()});bind('reset',reset);bind('step',()=>{run=false;if(end)reset();tick()});bind('run',()=>{if(end)reset();run=!run;update()});bind('settings',()=>{show(1);page=31;sel=508});$('speed').oninput=update;$('library').onchange=e=>mount(+e.target.value);
+function info(s){run=false;update();$('text').innerHTML=s;$('info').showModal()}
+bind('hist',()=>info('<h2>Del CSIR Mk 1 al CSIRAC</h2><p>Trevor Pearcey y Maston Beard dirigieron el desarrollo en Sídney. En noviembre de 1949 la máquina ejecutó su primer programa de prueba. Tras su traslado a Melbourne se inauguró en 1956 como CSIRAC.</p><p>Se representa una configuración posterior de 512 palabras. El ensamblador, la codificación, el sonido y los tiempos son didácticos. El original utilizaba transferencias entre fuentes y destinos.</p>'));
+bind('practice',()=>info('<h2>Una cuenta atrás</h2><p>Enciende POWER y abre Cálculo. Pulsa PASO cuatro veces. JNZ devuelve el control a la dirección 001. Inicia la marcha y observa el teletipo.</p><p>Cambia M508 a 8 para repetir desde otro número. F8 guarda una copia con tus datos.</p>'));
+bind('edit',()=>{run=false;update();$('code').value=film.s;$('name').value=+$('library').value<stock?'':film.n;$('remove').disabled=+$('library').value<stock;put('editmsg','Guardado local en este navegador.');$('editor').showModal()});
+bind('fresh',()=>{$('code').value='LDA 508\nOUT\nHLT';$('name').value='';$('remove').disabled=true});
+function save(list,i){localStorage.setItem(key,JSON.stringify(list.slice(stock)));lib=list;mount(i);$('editor').close()}
+bind('save',()=>{try{let n=$('name').value.trim(),s=$('code').value;compile(s);let i=lib.findIndex(o=>o.n===n);if(!n||i>=0&&(i<stock||i!==+$('library').value))throw Error('Elige otro nombre');if(i<0)i=lib.length;let list=lib.slice();list[i]={n,s,k:film.k,f:'Cinta local'};save(list,i)}catch(e){put('editmsg',e.message)}});
+bind('remove',()=>{let i=+$('library').value;if(i>=stock&&confirm('¿Eliminar copia?'))save(lib.filter((_,j)=>i!==j),0)});
+document.addEventListener('keydown',e=>{if(e.key==='F8'&&!document.querySelector('dialog[open]')){e.preventDefault();$('edit').click()}});
+function lamps(n,x,y,u){[...bits(n)].forEach((b,i)=>lamp(x+i*u,y,u*.23,on&&b==='1',mint))}
+function draw(t=0){
+ dirty=false;hits=[];let w=c.width,h=c.height;scale=Math.min(w/1000,h/650);ox=(w-1000*scale)/2;oy=(h-650*scale)/2;
+ g.setTransform(1,0,0,1,0,0);grad(0,0,w,h,'#152120 #364945 #101719');g.setTransform(scale,0,0,scale,ox,oy);
+ plate(16,12,968,622);
+ if(!view){
+ for(let j=0;j<4;j++){let x=38+232*j;
+ grad(x,32,225,329,'#677870 #a0aaa0 #485f58',true,4);header(['CONTROL','ARITMÉTICA','RETARDO','MEMORIA'][j],x+8,42,209);
+ for(let i=0;i<5;i++){let y=80+i*55;rect(x+10,y,205,50,ink,3);
+ for(let k=0;k<8;k++){let X=x+16+k*25;
+ if(j===2)grad(X,y+3,20,44,'#77512f #efd297 #704928',true,4);
+ else{grad(X,y+6,18,35,'#424840 #a1aaa2 #4c5048 #272d2b',true,8);rect(X+3,y+16,12,20,'#231c16');lamp(X+9,y+29,3,on,'#ff9741');rect(X,y+39,19,6,'#ab8968')}
+ }}
+ hit(x,32,225,329,()=>show([4,4,2,1][j]))}
+ wood(32,380,936,230);plate(46,390,192,203);header('LECTOR',57,398,170);
+ rect(81,436,122,142,'#e1c089');for(let j=0;j<12;j++)for(let k=0;k<5;k++)dot(99+k*21,444+j*11, bits(tape[(j>>2)]||0)[j%4*5+k]==='1'?4:1,ink);
+ hit(45,390,193,205,()=>show(3));
+ plate(253,390,433,203);dot(360,490,92,'#aa9570');dot(360,490,86,'#101818');dot(360,490,78,'#0c3024');
+ for(let i=0;i<10;i++)for(let k=0;k<20;k++)dot(303+k*6,453+i*8,2,on&&bits(mem[i])[k]==='1'?mint:'#174d34');
+ hit(255,390,200,200,()=>show(1));header('ACC   '+a,460,404,210);lamps(a,470,465,10);
+ for(let j=0;j<10;j++){let x=474+j*20;dot(x,516,8,ink);line(x,516,x,502+26*Number(bits(pc)[10+j]),cream,4)}
+ header('PC   '+addr(pc),460,544,210);hit(458,390,220,200,()=>show(4));
+ plate(700,390,252,203);rect(719,386,214,88,'#f5e5bf');paper.slice(-3).reverse().forEach((n,i)=>txt(n,827,458-i*25,21,ink));
+ for(let i=0;i<4;i++)for(let k=0;k<12;k++){dot(722+k*18+i*3,494+i*18,8,steel);dot(722+k*18+i*3,494+i*18,6,ink)}
+ header('TELETIPO',713,557,226);hit(700,380,254,218,()=>show(5))
+ }else if(view===1){
+ btn(45,32,111,40,'−16',()=>{page=(page+31)%32;dirty=true});btn(844,32,111,40,'+16',()=>{page=(page+1)%32;dirty=true});header('DIRECCIÓN     /     PALABRA     /     ENTERO',173,38,653);
+ for(let i=0;i<16;i++){let d=page*16+i,y=100+i*30;rect(45,y-14,910,28,d===sel?'#336452':ink);txt(addr(d),101,y+7,19,d===pc?gold:cream);lamps(mem[d],187,y,31);txt(mem[d],856,y+7,19);hit(45,y-14,910,28,()=>{sel=d;dirty=true})}
+ btn(80,576,840,42,'M'+addr(sel)+'  ·  '+bits(mem[sel])+'   →   Ver retardo',()=>show(2))
+ }else if(view===2){
+ header('M'+addr(sel)+'    /    '+bits(mem[sel]),50,57,900);
+ for(let j=0;j<2;j++){let y=211+j*222;grad(68,y-51,864,102,'#626963 #e0ded0 #859289 #374242',false,30);rect(100,y-30,800,60,ink,12);
+ for(let i=0;i<20;i++){let x=100+(40*i+t*.08)%800;lamp(j?1000-x:x,y,10,on&&bits(mem[sel])[i]==='1',j?gold:mint)}
+ txt(j?'←   REGENERACIÓN ELÉCTRICA':'ONDAS DE PRESIÓN   →',500,y+88,22)}
+ for(let x of [71,929]){grad(x-19,163,38,316,'#774023 #ebc080 #804629',true,8);lamp(x,322,10,on)}
+ txt('Emisor',111,577,20,gold);txt('Receptor',873,577,20,gold)
+ }else if(view===3){
+ header('CARGA    /    4 FILAS POR PALABRA',45,35,910);
+ let first=Math.max(0,Math.min(pc-2,tape.length-5));
+ for(let j=0;j<5;j++){let i=first+j,y=90+j*104;if(i>=tape.length)break;rect(126,y,347,102,i===pc?'#f4bc6c':'#f6e1af');
+ [...bits(tape[i])].forEach((b,k)=>dot(183+k%5*58,y+13+25*(k>>2),b==='1'?9:2,ink));txt(addr(i)+'    '+label(tape[i]),680,y+55,26,i===pc?gold:cream)}
+ }else if(view===4){
+ [mem[pc],v,a].forEach((n,j)=>{let y=63+j*182;header(['PRÓXIMA ORDEN · '+label(n),'ÚLTIMO CAMPO DE DIRECCIÓN · CONTENIDO LEÍDO','ACUMULADOR'][j],55,y,890);lamps(n,93,y+72,43);txt(bits(n)+'   /   '+n,500,y+130,26,mint)})
+ }else{
+ grad(90,34,820,505,'#d6c6a9 #fff6db #eadcbe',true);
+ let end=paper.length-offset;for(let i=Math.max(0,end-14);i<end;i++){txt(pad(i+1),150,537-(end-i)*33,22,'#846c55');txt(paper[i],837,537-(end-i)*33,26,ink,'right')}
+ if(!end)txt('A la espera de una orden OUT',500,255,25,ink);
+ for(let j of [0,1]){let x=110+j*425;header(j?'Más recientes ↓':'↑ Anteriores',x,567,350);hit(x,550,350,62,()=>{offset=Math.max(0,Math.min(paper.length-14,offset+(j?-14:14)));dirty=true})}
+ }
+}
+bind('audio',()=>{context??=new AudioContext();context.resume();mute=!mute;put('audio',mute?'Sonido ○':'Sonido ●');clickSound()});
+bind('full',()=>{if(document.fullscreenElement)document.exitFullscreen();else if(window.frameElement?.id==='universeCSIRAC')parent.postMessage('CSIRAC-full',location.origin);else document.documentElement.requestFullscreen?.().catch(()=>{})});
+bind('exit',()=>{run=false;if(window.frameElement?.id==='universeCSIRAC')parent.postMessage('CSIRAC-exit',location.origin);else if(location.pathname.includes('/media/categorias/'))location.assign('../../../../../categoria.php?ruta='+encodeURIComponent('03.- Simulación de Computadoras/01.- Pioneras y Prototipos'));else{on=false;reset();show(0);put('msg','Sesión finalizada. Puedes cerrar la pestaña.')}});
+function resize(){let d=Math.min(2,window.devicePixelRatio||1);c.width=c.clientWidth*d;c.height=c.clientHeight*d;update()}
+mount(0);show(0);new ResizeObserver(resize).observe($('screen'));resize();
+function loop(t){let dt=Math.min(100,t-prev);prev=t;if(run&&!document.hidden){acc+=dt*speed()/1000;while(acc>=1&&run){acc--;tick()}}if(dirty||view===2&&on)draw(t);requestAnimationFrame(loop)}requestAnimationFrame(loop)
+</script></body></html>
